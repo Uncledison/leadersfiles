@@ -55,6 +55,31 @@ LINEUP = [
     "name": "레비 스트라우스",
     "years": "1829 — 1902",
     "hook": "금을 캐러 간 청년이 판 것은 바지였다"
+   },
+   {
+    "name": "월트 디즈니",
+    "years": "1901 — 1966",
+    "hook": "판권도 사람도 잃은 기차에서 그린 쥐"
+   },
+   {
+    "name": "레이 크록",
+    "years": "1902 — 1984",
+    "hook": "52세까지 남의 물건을 팔다, 1호점을 열다"
+   },
+   {
+    "name": "커널 샌더스",
+    "years": "1890 — 1980",
+    "hook": "월 105달러로 남은 66세, 차에 압력솥을 싣다"
+   },
+   {
+    "name": "에스티 로더",
+    "years": "1908 — 2004",
+    "hook": "거절당한 크림, 립스틱 80자루로 줄을 세우다"
+   },
+   {
+    "name": "코코 샤넬",
+    "years": "1883 — 1971",
+    "hook": "고아원 재봉사가 코르셋을 벗기다"
    }
   ]
  },
@@ -193,7 +218,12 @@ LEADERS_EN = [
    {"name": "Chung Ju-yung", "years": "1915 — 2001", "hook": "Left home on the 70 won from his father's cow", "story": "chung-1940"},
    {"name": "Lee Byung-chull", "years": "1910 — 1987", "hook": "A shop opened after 3 failures", "story": "lee-1938"},
    {"name": "Henri Nestlé", "years": "1814 — 1890", "hook": "A doctor's infant formula that nobody bought at first", "story": "nestle-1867"},
-   {"name": "Levi Strauss", "years": "1829 — 1902", "hook": "The young man who went for gold sold trousers", "story": "strauss-1873"}
+   {"name": "Levi Strauss", "years": "1829 — 1902", "hook": "The young man who went for gold sold trousers", "story": "strauss-1873"},
+   {"name": "Walt Disney", "years": "1901 — 1966", "hook": "The mouse drawn on a train, after losing the rights and the staff", "story": "disney-1928"},
+   {"name": "Ray Kroc", "years": "1902 — 1984", "hook": "A salesman until 52, then a shop of his own", "story": "kroc-1955"},
+   {"name": "Colonel Sanders", "years": "1890 — 1980", "hook": "At 66 on $105 a month, a pressure cooker in the car", "story": "sanders-1956"},
+   {"name": "Est&eacute;e Lauder", "years": "1908 — 2004", "hook": "A refused cream, 80 lipsticks and a line outside the store", "story": "lauder-1948"},
+   {"name": "Coco Chanel", "years": "1883 — 1971", "hook": "An orphanage seamstress who took off the corset", "story": "chanel-1926"}
   ]
  },
  {
