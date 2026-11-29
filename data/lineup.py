@@ -164,6 +164,26 @@ LINEUP = [
     "name": "요하네스 케플러",
     "years": "1571 — 1630",
     "hook": "같은 계산 70번, 원을 버리다"
+   },
+   {
+    "name": "알렉산더 플레밍",
+    "years": "1881 — 1955",
+    "hook": "아무도 믿지 않은 곰팡이, 10년"
+   },
+   {
+    "name": "로절린드 프랭클린",
+    "years": "1920 — 1958",
+    "hook": "그녀의 51번째 사진, 그녀 이름 없는 논문"
+   },
+   {
+    "name": "에이다 러브레이스",
+    "years": "1815 — 1852",
+    "hook": "기계가 음악을 다룰 수 있다고 적은 1843년"
+   },
+   {
+    "name": "석주명",
+    "years": "1908 — 1950",
+    "hook": "나비 75만 마리로 844개 이름을 지우다"
    }
   ]
  },
@@ -222,6 +242,11 @@ LINEUP = [
     "name": "프랭클린 루스벨트",
     "years": "1882 — 1945",
     "hook": "39세에 다리를 잃고 대통령이 되다"
+   },
+   {
+    "name": "어니스트 섀클턴",
+    "years": "1874 — 1922",
+    "hook": "배를 잃고도 28명 전원을 데리고"
    }
   ]
  }
@@ -270,7 +295,11 @@ LEADERS_EN = [
    {"name": "Alexander Graham Bell", "years": "1847 — 1922", "hook": "A teacher of the deaf who built the telephone", "story": "bell-1876"},
    {"name": "Albert Einstein", "years": "1879 — 1955", "hook": "The patent examiner who could not get a university post, 1905", "story": "einstein-1905"},
    {"name": "Galileo Galilei", "years": "1564 — 1642", "hook": "The last book, finished while blind", "story": "galileo-1638"},
-   {"name": "Johannes Kepler", "years": "1571 — 1630", "hook": "70 repetitions of the same sum, and the circle had to go", "story": "kepler-1609"}
+   {"name": "Johannes Kepler", "years": "1571 — 1630", "hook": "70 repetitions of the same sum, and the circle had to go", "story": "kepler-1609"},
+   {"name": "Alexander Fleming", "years": "1881 — 1955", "hook": "A mould nobody believed in, for 10 years", "story": "fleming-1928"},
+   {"name": "Rosalind Franklin", "years": "1920 — 1958", "hook": "Her 51st photograph, a paper without her name", "story": "franklin-1952"},
+   {"name": "Ada Lovelace", "years": "1815 — 1852", "hook": "In 1843 she wrote that a machine could work on music", "story": "lovelace-1843"},
+   {"name": "Seok Joo-myung", "years": "1908 — 1950", "hook": "750,000 butterflies, 844 names erased", "story": "seok-1940"}
   ]
  },
  {
@@ -287,7 +316,8 @@ LEADERS_EN = [
    {"name": "Yi Sun-sin", "years": "1545 — 1598", "hook": "Reduced to the ranks, and back on a ship", "story": "yi-1597"},
    {"name": "Sejong", "years": "1397 — 1450", "hook": "28 letters made against opposition", "story": "sejong-1443"},
    {"name": "Yu Gwan-sun", "years": "1902 — 1920", "hook": "The voice of a 17-year-old", "story": "yu-1919"},
-   {"name": "Franklin D. Roosevelt", "years": "1882 — 1945", "hook": "Lost the use of his legs at 39 and became president"}
+   {"name": "Franklin D. Roosevelt", "years": "1882 — 1945", "hook": "Lost the use of his legs at 39 and became president"},
+   {"name": "Ernest Shackleton", "years": "1874 — 1922", "hook": "He lost the ship and brought all 28 home", "story": "shackleton-1915"}
   ]
  }
 ]
