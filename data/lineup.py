@@ -80,6 +80,16 @@ LINEUP = [
     "name": "코코 샤넬",
     "years": "1883 — 1971",
     "hook": "고아원 재봉사가 코르셋을 벗기다"
+   },
+   {
+    "name": "모리타 아키오",
+    "years": "1921 — 1999",
+    "hook": "불탄 백화점 3층, 밥솥부터 실패한 회사"
+   },
+   {
+    "name": "유일한",
+    "years": "1895 — 1971",
+    "hook": "9세에 떠나, 전 재산을 남기고 떠나다"
    }
   ]
  },
@@ -139,6 +149,21 @@ LINEUP = [
     "name": "알렉산더 그레이엄 벨",
     "years": "1847 — 1922",
     "hook": "청각장애인을 가르치던 교사가 전화를 만들다"
+   },
+   {
+    "name": "알베르트 아인슈타인",
+    "years": "1879 — 1955",
+    "hook": "교수가 되지 못한 특허청 직원의 1905년"
+   },
+   {
+    "name": "갈릴레오 갈릴레이",
+    "years": "1564 — 1642",
+    "hook": "눈이 먼 채로 끝낸 마지막 책"
+   },
+   {
+    "name": "요하네스 케플러",
+    "years": "1571 — 1630",
+    "hook": "같은 계산 70번, 원을 버리다"
    }
   ]
  },
@@ -223,7 +248,9 @@ LEADERS_EN = [
    {"name": "Ray Kroc", "years": "1902 — 1984", "hook": "A salesman until 52, then a shop of his own", "story": "kroc-1955"},
    {"name": "Colonel Sanders", "years": "1890 — 1980", "hook": "At 66 on $105 a month, a pressure cooker in the car", "story": "sanders-1956"},
    {"name": "Est&eacute;e Lauder", "years": "1908 — 2004", "hook": "A refused cream, 80 lipsticks and a line outside the store", "story": "lauder-1948"},
-   {"name": "Coco Chanel", "years": "1883 — 1971", "hook": "An orphanage seamstress who took off the corset", "story": "chanel-1926"}
+   {"name": "Coco Chanel", "years": "1883 — 1971", "hook": "An orphanage seamstress who took off the corset", "story": "chanel-1926"},
+   {"name": "Akio Morita", "years": "1921 — 1999", "hook": "A rice cooker that failed on the third floor of a burned-out store", "story": "morita-1946"},
+   {"name": "Ilhan New", "years": "1895 — 1971", "hook": "Left at 9, and left everything behind at the end", "story": "yuhan-1926"}
   ]
  },
  {
@@ -240,7 +267,10 @@ LEADERS_EN = [
    {"name": "Charles Darwin", "years": "1809 — 1882", "hook": "A theory he could not publish for 20 years", "story": "darwin-1858"},
    {"name": "George Washington Carver", "years": "1864 — 1943", "hook": "The son of slaves who found use in the soil"},
    {"name": "Jang Yeong-sil", "years": "1390? — 1450?", "hook": "From slave to senior court rank: the hand that made the rain gauge", "story": "jang-1442"},
-   {"name": "Alexander Graham Bell", "years": "1847 — 1922", "hook": "A teacher of the deaf who built the telephone", "story": "bell-1876"}
+   {"name": "Alexander Graham Bell", "years": "1847 — 1922", "hook": "A teacher of the deaf who built the telephone", "story": "bell-1876"},
+   {"name": "Albert Einstein", "years": "1879 — 1955", "hook": "The patent examiner who could not get a university post, 1905", "story": "einstein-1905"},
+   {"name": "Galileo Galilei", "years": "1564 — 1642", "hook": "The last book, finished while blind", "story": "galileo-1638"},
+   {"name": "Johannes Kepler", "years": "1571 — 1630", "hook": "70 repetitions of the same sum, and the circle had to go", "story": "kepler-1609"}
   ]
  },
  {
