@@ -247,6 +247,31 @@ LINEUP = [
     "name": "어니스트 섀클턴",
     "years": "1874 — 1922",
     "hook": "배를 잃고도 28명 전원을 데리고"
+   },
+   {
+    "name": "존 F. 케네디",
+    "years": "1917 — 1963",
+    "hook": "두 동강 난 배에서 11명을 데리고 헤엄쳐"
+   },
+   {
+    "name": "안창호",
+    "years": "1878 — 1938",
+    "hook": "흥사단을 세우고 감옥에서도 가르치다"
+   },
+   {
+    "name": "김구",
+    "years": "1876 — 1949",
+    "hook": "문지기가 되겠다던 사람이 주석이 되다"
+   },
+   {
+    "name": "루트비히 판 베토벤",
+    "years": "1770 — 1827",
+    "hook": "유서를 쓴 뒤 교향곡 9번까지"
+   },
+   {
+    "name": "빈센트 반 고흐",
+    "years": "1853 — 1890",
+    "hook": "귀를 자른 해에 별을 그리다"
    }
   ]
  }
@@ -317,7 +342,12 @@ LEADERS_EN = [
    {"name": "Sejong", "years": "1397 — 1450", "hook": "28 letters made against opposition", "story": "sejong-1443"},
    {"name": "Yu Gwan-sun", "years": "1902 — 1920", "hook": "The voice of a 17-year-old", "story": "yu-1919"},
    {"name": "Franklin D. Roosevelt", "years": "1882 — 1945", "hook": "Lost the use of his legs at 39 and became president"},
-   {"name": "Ernest Shackleton", "years": "1874 — 1922", "hook": "He lost the ship and brought all 28 home", "story": "shackleton-1915"}
+   {"name": "Ernest Shackleton", "years": "1874 — 1922", "hook": "He lost the ship and brought all 28 home", "story": "shackleton-1915"},
+   {"name": "John F. Kennedy", "years": "1917 — 1963", "hook": "He swam from a broken boat with 11 men", "story": "kennedy-1943"},
+   {"name": "Ahn Chang-ho", "years": "1878 — 1938", "hook": "He founded the Young Korean Academy and taught through prison", "story": "ahn-1938"},
+   {"name": "Kim Koo", "years": "1876 — 1949", "hook": "The man who asked to be a gatekeeper became chairman", "story": "kimkoo-1919"},
+   {"name": "Ludwig van Beethoven", "years": "1770 — 1827", "hook": "After the testament, on to the Ninth", "story": "beethoven-1802"},
+   {"name": "Vincent van Gogh", "years": "1853 — 1890", "hook": "In the year he cut off his ear he painted the stars", "story": "vangogh-1889"}
   ]
  }
 ]
