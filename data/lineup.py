@@ -279,6 +279,16 @@ LINEUP = [
     "name": "카탈린 카리코",
     "years": "1955 — ",
     "hook": "강등된 해에도 남은 실험실의 mRNA"
+   },
+   {
+    "name": "조너스 솔크",
+    "years": "1914 — 1995",
+    "hook": "7년의 의심, 그리고 특허를 내지 않은 백신"
+   },
+   {
+    "name": "리처드 파인먼",
+    "years": "1918 — 1988",
+    "hook": "아내를 잃은 뒤 봉해 둔 편지 한 장"
    }
   ]
  },
@@ -397,6 +407,21 @@ LINEUP = [
     "name": "에멜라인 팽크허스트",
     "years": "1858 — 1928",
     "hook": "병들면 풀려나고 나으면 다시 잡힌 법"
+   },
+   {
+    "name": "윤동주",
+    "years": "1917 — 1945",
+    "hook": "죽은 뒤에 나온 첫 시집, 31편의 시"
+   },
+   {
+    "name": "프레더릭 더글러스",
+    "years": "1818 — 1895",
+    "hook": "알파벳을 배운 아이가 기차에 올랐다"
+   },
+   {
+    "name": "바츨라프 하벨",
+    "years": "1936 — 2011",
+    "hook": "금지된 극작가가 쓴 242명의 이름"
    }
   ]
  }
@@ -468,7 +493,9 @@ LEADERS_EN = [
    {"name": "Stephen Hawking", "years": "1942 — 2018", "hook": "2 years to live, and 55 years of calculation", "story": "hawking-1963"},
    {"name": "Jang Ki-ryo", "years": "1911 — 1995", "hook": "A hospital that did not ask for the fee first", "story": "jangkiryo-1951"},
    {"name": "Grace Hopper", "years": "1906 — 1992", "hook": "She taught English to a machine of arithmetic", "story": "hopper-1952"},
-   {"name": "Katalin Karikó", "years": "1955 — ", "hook": "The mRNA that stayed after the demotion", "story": "kariko-1995"}
+   {"name": "Katalin Karikó", "years": "1955 — ", "hook": "The mRNA that stayed after the demotion", "story": "kariko-1995"},
+   {"name": "Jonas Salk", "years": "1914 — 1995", "hook": "7 years of doubt, and a vaccine without a patent", "story": "salk-1955"},
+   {"name": "Richard Feynman", "years": "1918 — 1988", "hook": "One sealed letter after his wife died", "story": "feynman-1945"}
   ]
  },
  {
@@ -497,7 +524,10 @@ LEADERS_EN = [
    {"name": "Frida Kahlo", "years": "1907 — 1954", "hook": "A mirror above the bed, and a self-portrait", "story": "kahlo-1925"},
    {"name": "Han Yong-un", "years": "1879 — 1944", "hook": "1919, the cry at Taehwa-gwan", "story": "hanyongun-1919"},
    {"name": "Rosa Parks", "years": "1913 — 2005", "hook": "The 42-year-old who would not stand up", "story": "parks-1955"},
-   {"name": "Emmeline Pankhurst", "years": "1858 — 1928", "hook": "Released while ill, caught again when well", "story": "pankhurst-1913"}
+   {"name": "Emmeline Pankhurst", "years": "1858 — 1928", "hook": "Released while ill, caught again when well", "story": "pankhurst-1913"},
+   {"name": "Yun Dong-ju", "years": "1917 — 1945", "hook": "The first collection, 31 poems, published after he died", "story": "yundongju-1943"},
+   {"name": "Frederick Douglass", "years": "1818 — 1895", "hook": "The boy who learned the alphabet took a train", "story": "douglass-1838"},
+   {"name": "Václav Havel", "years": "1936 — 2011", "hook": "242 names written by a banned playwright", "story": "havel-1977"}
   ]
  }
 ]
