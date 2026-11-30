@@ -120,6 +120,21 @@ LINEUP = [
     "name": "메리 케이 애시",
     "years": "1918 — 2001",
     "hook": "45세의 퇴직, 1개월 뒤의 창업"
+   },
+   {
+    "name": "미키모토 고키치",
+    "years": "1858 — 1954",
+    "hook": "적조가 조개를 죽인 이듬해, 5알이 남았다"
+   },
+   {
+    "name": "제임스 다이슨",
+    "years": "1947 — ",
+    "hook": "5,126번의 실패, 5,127번째 시제품"
+   },
+   {
+    "name": "하워드 슐츠",
+    "years": "1953 — ",
+    "hook": "242명 가운데 217명이 거절한 계획"
    }
   ]
  },
@@ -254,6 +269,16 @@ LINEUP = [
     "name": "장기려",
     "years": "1911 — 1995",
     "hook": "진료비를 먼저 묻지 않은 병원"
+   },
+   {
+    "name": "그레이스 호퍼",
+    "years": "1906 — 1992",
+    "hook": "산수만 한다던 기계에게 영어를 가르쳤다"
+   },
+   {
+    "name": "카탈린 카리코",
+    "years": "1955 — ",
+    "hook": "강등된 해에도 남은 실험실의 mRNA"
    }
   ]
  },
@@ -406,7 +431,10 @@ LEADERS_EN = [
    {"name": "Momofuku Ando", "years": "1910 — 2007", "hook": "Bankrupt at 47, a year in a shed, the magic ramen", "story": "ando-1958"},
    {"name": "Sam Walton", "years": "1918 — 1992", "hook": "A lease with no renewal clause, and a new start 220 miles away", "story": "walton-1950"},
    {"name": "George Eastman", "years": "1854 — 1932", "hook": "What a bank clerk was making in his mother's kitchen at night", "story": "eastman-1880"},
-   {"name": "Mary Kay Ash", "years": "1918 — 2001", "hook": "Retired at 45; a company opened a month later", "story": "ash-1963"}
+   {"name": "Mary Kay Ash", "years": "1918 — 2001", "hook": "Retired at 45; a company opened a month later", "story": "ash-1963"},
+   {"name": "Kokichi Mikimoto", "years": "1858 — 1954", "hook": "The year after the red tide, 5 pearls remained", "story": "mikimoto-1893"},
+   {"name": "James Dyson", "years": "1947 — ", "hook": "5,126 failures, then prototype 5,127", "story": "dyson-1983"},
+   {"name": "Howard Schultz", "years": "1953 — ", "hook": "242 people, and 217 who said no", "story": "schultz-1987"}
   ]
  },
  {
@@ -438,7 +466,9 @@ LEADERS_EN = [
    {"name": "John Nash", "years": "1928 — 2015", "hook": "A diagnosis at 30, and some 30 years of silence", "story": "nash-1959"},
    {"name": "Katherine Johnson", "years": "1918 — 2020", "hook": "She recalculated the orbit by hand, and the astronaut trusted it", "story": "johnson-1962"},
    {"name": "Stephen Hawking", "years": "1942 — 2018", "hook": "2 years to live, and 55 years of calculation", "story": "hawking-1963"},
-   {"name": "Jang Ki-ryo", "years": "1911 — 1995", "hook": "A hospital that did not ask for the fee first", "story": "jangkiryo-1951"}
+   {"name": "Jang Ki-ryo", "years": "1911 — 1995", "hook": "A hospital that did not ask for the fee first", "story": "jangkiryo-1951"},
+   {"name": "Grace Hopper", "years": "1906 — 1992", "hook": "She taught English to a machine of arithmetic", "story": "hopper-1952"},
+   {"name": "Katalin Karikó", "years": "1955 — ", "hook": "The mRNA that stayed after the demotion", "story": "kariko-1995"}
   ]
  },
  {
