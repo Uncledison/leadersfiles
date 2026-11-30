@@ -49,7 +49,7 @@ STORY = {
 
     <h2><span class="num">03</span>1951, 영도의 교회 건물</h2>
     <p>부산에 도착한 그는 제3육군병원에서 군속으로 일했다. 그곳에서 고려신학 계통의 장로교회가 세운 경남구제위원회의 전영창을 만났다. 거창고등학교를 세운 사람이었고, 함께 있던 한상동 목사도 구제 사업을 하고 있었다. 전영창은 그에게 무료 구제 병원을 세우고 원장을 맡아 달라고 했다.</p>
-    <p>1951년 봄, 영도구 남항동의 제3교회 건물에 복음진료소가 문을 열었다. 피난민과 가난한 사람을 무료로 진료하는 곳이었다. 그해 12월에는 이름을 복음의원으로 바꾸고 서구 암남동으로 옮겼다. 병상 수십 개짜리 작은 병원이었지만, 진료비를 낼 수 없는 환자를 돌려보내지 않는 것으로 이름이 났다.</p>
+    <p>1951년 봄, 영도구 남항동의 제3교회 건물에 복음진료소가 문을 열었다. 피난민과 가난한 사람을 무료로 진료하는 곳이었다. 그해 12월에는 이름을 복음의원으로 바꾸고 서구 암남동으로 옮겼다. 작은 진료소였지만, 진료비를 낼 수 없는 환자를 돌려보내지 않는 것으로 이름이 났다.</p>
     <p>그는 이곳에서 25년을 일했다. 1953년부터는 서울대학교 의과대학 외과 교수를 겸했고, 1956년에는 부산대학교 의과대학장이 됐으며, 1965년에는 서울 가톨릭대학교 의과대학으로 자리를 옮겼다. 병원 원장 자리는 1976년까지 그대로였다.</p>
 
     <h2><span class="num">04</span>1959 — 1975, 간과 보험</h2>
@@ -58,7 +58,7 @@ STORY = {
     <p>표어는 &lsquo;건강할 때 이웃을 돕고, 병이 났을 때 도움을 받자&rsquo;였다. 1974년 말 조합원은 4,648가구 19,730명으로 늘었다. 정부가 전 국민 의료보험을 시작한 것은 1977년이었고, 1989년에야 전 국민에게 적용됐다. 그보다 9년 앞서 가난한 사람들이 병원 문을 두드릴 수 있게 만든 것이 이 조합이었다. 1975년에는 조합이 직접 운영하는 청십자병원이 문을 열었다.</p>
 
     <h2><span class="num">05</span>1976 — 1995, 옥상 사택</h2>
-    <p>1976년 그는 복음병원 원장에서 물러났다. 그해 한국청십자사회복지회를 세웠고, 1979년에는 막사이사이 사회봉사상을 받았다. 그는 평생 자기 집을 갖지 않았고, 병원 옥상의 사택에서 살았다. 월급은 환자들의 진료비로 나갔다. 돈이 없는 환자를 밤에 몰래 내보내 병원비를 대신 맞아 주었다는 이야기도 전해진다.</p>
+    <p>1976년 그는 복음병원 원장에서 물러났다. 그해 한국청십자사회복지회를 세웠고, 1979년에는 막사이사이 사회봉사상을 받았다. 그는 평생 자기 집을 갖지 않았고, 병원 옥상의 사택에서 살았다. 월급도 환자들의 진료비로 나갔다고 전한다. 돈이 없는 환자를 밤에 몰래 내보내 병원비를 대신 맞아 주었다는 이야기도 전해진다.</p>
     <p>1976년 국민훈장 동백장을 받았고, 1995년 12월 25일 성탄절 새벽 서울백병원에서 숨었다. 1911년생이었으니 만 84세였다. 이듬해 국민훈장 무궁화장이 추서됐고, 2006년에는 과학기술인 명예의 전당에 이름이 올랐다.</p>
     <p>그가 1951년에 문을 연 진료소의 이름은 오늘도 남아 있다. 부산 서구 암남동의 고신대학교 복음병원이다. 그가 세운 청십자의료보험조합은 1989년 6월 30일 20만 명의 조합원을 국민의료보험으로 넘기고 21년 만에 해산했다.</p>"""
     ,
@@ -121,7 +121,7 @@ STORY_EN = {
 
     <h2><span class="num">03</span>1951, a church building in Yeongdo</h2>
     <p>In Busan he worked as a civilian employee at the Third Army Hospital. There he met Jeon Yeong-chang of the Gyeongnam Relief Committee, set up by Presbyterian churches of the Kosin tradition; Han Sang-dong, a pastor, was working alongside him. Jeon asked Jang to found a free hospital and run it.</p>
-    <p>In the spring of 1951 a free clinic opened in the Third Church building in Namhang-dong, Yeongdo, treating refugees and the poor without charge. In December it was renamed Gospel Clinic and moved to Amnam-dong in Seo-gu. It was a small hospital with a few dozen beds, but it became known for not turning away patients who could not pay.</p>
+    <p>In the spring of 1951 a free clinic opened in the Third Church building in Namhang-dong, Yeongdo, treating refugees and the poor without charge. In December it was renamed Gospel Clinic and moved to Amnam-dong in Seo-gu. It was a small clinic, but it became known for not turning away patients who could not pay.</p>
     <p>He worked there for 25 years. From 1953 he also taught surgery at Seoul National University; in 1956 he became dean of the Pusan National University medical school; in 1965 he moved to the Catholic University medical school in Seoul. He remained director of the hospital until 1976.</p>
 
     <h2><span class="num">04</span>1959 — 1975, the liver and the insurance</h2>
@@ -130,7 +130,7 @@ STORY_EN = {
     <p>The slogan was &lsquo;Help your neighbour while you are well; be helped when you fall ill.&rsquo; By the end of 1974 the cooperative had 4,648 households and 19,730 members. The government began national medical insurance in 1977 and extended it to the whole population only in 1989. Nine years earlier, this cooperative had made it possible for poor people to walk into a hospital. In 1975 the cooperative opened its own Blue Cross Hospital.</p>
 
     <h2><span class="num">05</span>1976 — 1995, a rooftop flat</h2>
-    <p>He stepped down as director of Gospel Hospital in 1976. That year he founded the Korea Blue Cross Social Welfare Society, and in 1979 he received the Ramon Magsaysay Award for public service. He never owned a house and lived in a flat on the hospital roof. His salary went to patients' bills. It is also told that he let patients without money slip out at night and paid their bills himself.</p>
+    <p>He stepped down as director of Gospel Hospital in 1976. That year he founded the Korea Blue Cross Social Welfare Society, and in 1979 he received the Ramon Magsaysay Award for public service. He never owned a house and lived in a flat on the hospital roof. His salary, it is told, went to patients' bills. It is also told that he let patients without money slip out at night and paid their bills himself.</p>
     <p>He received the Order of Civil Merit, Dongbaek Medal, in 1976, and died at dawn on Christmas Day, 25 December 1995, at Seoul Paik Hospital. Born in 1911, he was 84. The following year he was posthumously awarded the Mugunghwa Medal, and in 2006 he was inducted into the Hall of Fame of Korean Scientists and Engineers.</p>
     <p>The clinic he opened in 1951 still exists under another name: Gospel Hospital of Kosin University in Amnam-dong, Busan. The cooperative he founded handed its 200,000 members to the national insurance scheme on 30 June 1989 and closed after 21 years.</p>""",
     'quote_text_html': """&ldquo;Help your neighbour while you are well;<br>be helped when you fall ill.&rdquo;""",
