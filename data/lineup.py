@@ -314,6 +314,11 @@ LINEUP = [
     "name": "S. 찬드라세카르",
     "years": "1910 — 1995",
     "hook": "24세의 계산을 세계적 권위가 웃어넘겼다"
+   },
+   {
+    "name": "이휘소",
+    "years": "1935 — 1977",
+    "hook": "물리학과로 못 간 학생이 표준모형의 계산을 남겼다"
    }
   ]
  },
@@ -447,6 +452,26 @@ LINEUP = [
     "name": "바츨라프 하벨",
     "years": "1936 — 2011",
     "hook": "금지된 극작가가 쓴 242명의 이름"
+   },
+   {
+    "name": "오드리 헵번",
+    "years": "1929 — 1993",
+    "hook": "굶주린 겨울이 발레를 앗아갔다"
+   },
+   {
+    "name": "말랄라 유사프자이",
+    "years": "1997 — ",
+    "hook": "15세의 머리를 지나간 총알 하나"
+   },
+   {
+    "name": "데스먼드 투투",
+    "years": "1931 — 2021",
+    "hook": "폭력이 온다고 6주 전에 편지했다"
+   },
+   {
+    "name": "안중근",
+    "years": "1879 — 1910",
+    "hook": "사형 선고 뒤에 쓴 동양평화론"
    }
   ]
  }
@@ -525,7 +550,8 @@ LEADERS_EN = [
    {"name": "Jonas Salk", "years": "1914 — 1995", "hook": "7 years of doubt, and a vaccine without a patent", "story": "salk-1955"},
    {"name": "Richard Feynman", "years": "1918 — 1988", "hook": "One sealed letter after his wife died", "story": "feynman-1945"},
    {"name": "Barbara McClintock", "years": "1902 — 1992", "hook": "Genes nobody believed, and a Nobel Prize 32 years later", "story": "mcclintock-1951"},
-   {"name": "Subrahmanyan Chandrasekhar", "years": "1910 — 1995", "hook": "The greatest authority laughed at a 24-year-old's calculation", "story": "chandrasekhar-1935"}
+   {"name": "Subrahmanyan Chandrasekhar", "years": "1910 — 1995", "hook": "The greatest authority laughed at a 24-year-old's calculation", "story": "chandrasekhar-1935"},
+   {"name": "Benjamin W. Lee", "years": "1935 — 1977", "hook": "Refused a transfer to physics, he left the Standard Model a calculation", "story": "benjaminlee-1955"}
   ]
  },
  {
@@ -557,7 +583,11 @@ LEADERS_EN = [
    {"name": "Emmeline Pankhurst", "years": "1858 — 1928", "hook": "Released while ill, caught again when well", "story": "pankhurst-1913"},
    {"name": "Yun Dong-ju", "years": "1917 — 1945", "hook": "The first collection, 31 poems, published after he died", "story": "yundongju-1943"},
    {"name": "Frederick Douglass", "years": "1818 — 1895", "hook": "The boy who learned the alphabet took a train", "story": "douglass-1838"},
-   {"name": "Václav Havel", "years": "1936 — 2011", "hook": "242 names written by a banned playwright", "story": "havel-1977"}
+   {"name": "Václav Havel", "years": "1936 — 2011", "hook": "242 names written by a banned playwright", "story": "havel-1977"},
+   {"name": "Audrey Hepburn", "years": "1929 — 1993", "hook": "A hungry winter took the ballet; the face it left took the screen", "story": "hepburn-1944"},
+   {"name": "Malala Yousafzai", "years": "1997 — ", "hook": "A bullet crossed a 15-year-old's head, and she spoke at the UN", "story": "malala-2012"},
+   {"name": "Desmond Tutu", "years": "1931 — 2021", "hook": "He wrote that the violence was coming, six weeks early", "story": "tutu-1976"},
+   {"name": "An Jung-geun", "years": "1879 — 1910", "hook": "The peace treatise he began after the death sentence", "story": "anjunggeun-1910"}
   ]
  }
 ]
