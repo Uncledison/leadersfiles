@@ -75,7 +75,7 @@ STORY = {
       <li>Stanford News, &lsquo;&lsquo;You&rsquo;ve got to find what you love,&rsquo; Jobs says&rsquo;(2005.06.14) — 2005년 6월 12일 스탠퍼드 졸업축사 전문과 해고에 대한 대목. https://news.stanford.edu/2005/06/14/jobs-061505/</li>
       <li>Wikipedia, &lsquo;History of Apple Inc.&rsquo; — 1985년 스컬리와의 갈등, 1997년 아멜리오 퇴진과 잡스의 복귀, 1997년 마이크로소프트 투자. https://en.wikipedia.org/wiki/History_of_Apple_Inc.</li>
       <li>Wikipedia, &lsquo;Macintosh 128K&rsquo; — 1984년 1월 24일 발표와 초기 판매. https://en.wikipedia.org/wiki/Macintosh_128K</li>
-      <li>Wikipedia, &lsquo;Pixar Animation Studios&rsquo;의 &lsquo;Toy Story&rsquo; 및 기업공개 항목 — 1995년 11월 22일 개봉과 1995년 11월 29일 상장. https://en.wikipedia.org/wiki/Pixar</li>""",
+      <li>Wikipedia, &lsquo;Toy Story&rsquo; — 1995년 11월 22일 개봉과 제작 경과. https://en.wikipedia.org/wiki/Toy_Story</li>""",
     'fine': """&lsquo;설탕물을 팔겠습니까&rsquo;라는 말은 잡스가 남긴 기록이 아니라 스컬리가 여러 인터뷰에서 전한 회고이며, 표현은 자료마다 조금씩 다릅니다. 넥스트 인수 금액은 위키백과 넥스트 문서가 4억 2,700만 달러, 다른 자료가 4억 2,900만 달러로 적습니다. 1997년 아멜리오의 퇴진을 잡스의 주식 매각 때문이라고 보는 해석도 있으나, 이사회의 결정에는 그 밖의 요인이 함께 있었습니다. 넥스트 컴퓨터 판매 대수 5만 대와 1994년 흑자 103만 달러는 위키백과 넥스트 문서를 따랐습니다. 인물 초상은 2010년 공개된 사진을 바탕으로 AI로 다시 그린 에디토리얼 이미지이며, 실제 사료 사진을 그대로 쓴 것이 아닙니다.""",
     'timeline': [
         {"k": "1단계", "name": "차고", "year": "1955 — 1976", "sub": ["입양", "리드 칼리지", "애플 창업"], "title": "차고의 두 사람", "body": "1955년 샌프란시스코에서 태어나 입양됐고, 리드 칼리지를 6개월 만에 그만두고 1976년 21세에 애플을 세웠습니다."},
@@ -149,7 +149,7 @@ STORY_EN = {
       <li>Stanford News, &lsquo;&lsquo;You&rsquo;ve got to find what you love,&rsquo; Jobs says&rsquo; (14 June 2005) — full text of the commencement address of 12 June 2005, including the passage on being fired. https://news.stanford.edu/2005/06/14/jobs-061505/</li>
       <li>Wikipedia, &lsquo;History of Apple Inc.&rsquo; — the 1985 conflict with Sculley, Amelio's departure and Jobs's return in 1997, and Microsoft's 1997 investment. https://en.wikipedia.org/wiki/History_of_Apple_Inc.</li>
       <li>Wikipedia, &lsquo;Macintosh 128K&rsquo; — the launch of 24 January 1984 and early sales. https://en.wikipedia.org/wiki/Macintosh_128K</li>
-      <li>Wikipedia, &lsquo;Pixar&rsquo;, sections on Toy Story and the initial public offering — release on 22 November 1995 and listing on 29 November 1995. https://en.wikipedia.org/wiki/Pixar</li>""",
+      <li>Wikipedia, &lsquo;Toy Story&rsquo; — the release on 22 November 1995 and how the film was made. https://en.wikipedia.org/wiki/Toy_Story</li>""",
     'fine': """The sugared-water line is not something Jobs wrote down; it is Sculley's recollection, given in several interviews, and the wording varies between accounts. The NeXT price is given as 427 million dollars by Wikipedia's NeXT article and as 429 million by others. Some accounts tie Amelio's removal in 1997 to Jobs's share sale that June, but the board's decision had other causes as well. The 50,000 machines sold and the 1.03 million dollar profit of 1994 follow Wikipedia's NeXT article. The portrait is an AI-generated editorial image based on a photograph released in 2010, not the historical photograph itself.""",
     'timeline': [
         {"k": "Step 1", "name": "The garage", "year": "1955 — 1976", "sub": ["Adopted", "Reed College", "Apple founded"], "title": "Two men in a garage", "body": "Born in San Francisco in 1955 and adopted, he left Reed College after 6 months and founded Apple at 21 in 1976."},
