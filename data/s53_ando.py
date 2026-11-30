@@ -40,7 +40,7 @@ STORY = {
     'lead_html': """<span class="hl">1958년 8월 25일, 48세의 안도 모모후쿠는 오사카 이케다의 집 뒤뜰 오두막에서 만든 라멘을 세상에 냈다.</span> 그해는 그가 전 재산을 잃은 이듬해였다. 그는 뜨거운 물만 부으면 먹을 수 있는 라멘을 1년 동안 혼자 만들었고, 그 물건의 이름은 닭고기 라멘이었다.""",
     'article_html': """<h2><span class="num">01</span>1910 — 1933, 타이난의 소년</h2>
     <p>안도 모모후쿠는 1910년 3월 5일 일본 통치 아래의 타이완 자이이에서 태어났다. 본래 이름은 우백복이었다. 부모가 일찍 죽어 그는 타이난에서 조부모 손에 자랐고, 조부모는 작은 섬유 가게를 했다. 그는 22세에 타이베이에서 자기 섬유 회사를 세웠다.</p>
-    <p>1933년 그는 오사카로 건너가 양복 회사를 세웠고, 리쓰메이칸 대학에서 경제학을 공부했다. 33세에 일본인 아내 안도 마사코의 성을 받아 일본 국적을 얻었고, 이름은 백복의 일본어 발음인 모모후쿠가 됐다.</p>
+    <p>1933년 그는 오사카로 건너가 양복 회사를 세웠고, 리쓰메이칸 대학에서 경제학을 공부했다. 일본인 아내 안도 마사코의 성을 받아 이름이 안도 모모후쿠가 됐고, 일본 국적은 1966년에야 얻었다.</p>
 
     <h2><span class="num">02</span>1933 — 1945, 오사카의 사업</h2>
     <p>그는 오사카에서 옷과 섬유를 다루며 돈을 벌었다. 전쟁이 길어지면서 공장은 군수품을 만들었고, 전후에는 식료품과 소금 사업으로 옮겨 갔다. 그는 전쟁으로 거의 모든 것을 잃은 사람들 사이에서 사업을 다시 시작해야 했다.</p>
@@ -61,7 +61,7 @@ STORY = {
     'quote_text_html': """즉석면이라는 발상에 이르는 데는<br>48년의 인생이 필요했다.<br>지나온 일 하나하나가 지금 하는 일과<br>보이지 않는 실로 이어져 있다.""",
     'quote_en': """&ldquo;It took 48 years of my life to arrive at the idea of instant noodles. Every past event is tied to the work I do now by an invisible thread.&rdquo;""",
     'quote_caption': """— <b>안도 모모후쿠</b> · 어록집 &lsquo;안도 모모후쿠가 말하다&rsquo;(2007)에서""",
-    'takeaway_line_html': """47세에 전 재산을 잃고<br>집 뒤 오두막에서 1년을 실험해<br><em>마법의 라멘</em>을 만들었다.""",
+    'takeaway_line_html': """47세에 전 재산을 잃은 사람이<br>오두막에서 <em>마법의 라멘</em>을 만들었다.""",
     'takeaway_sub': """안도 모모후쿠는 1957년 신용조합 파산으로 전 재산을 잃었고, 이케다의 집 뒤뜰 오두막에서 1년 동안 혼자 실험해 1958년 8월 25일 닭고기 라멘을 냈습니다. 그는 2007년 1월 5일 96세로 숨었습니다.""",
     'share_title': """1958, 오두막에서 라멘을 만들다 · LEADERS FILES""",
     'share_text': """오늘의 용기 한 줄 — 47세에 전 재산을 잃고 집 뒤 오두막에서 1년을 실험해 마법의 라멘을 만들었다. (안도 모모후쿠, 1958) · LEADERS FILES""",
@@ -110,7 +110,7 @@ STORY_EN = {
     'lead_html': """<span class="hl">On 25 August 1958 Momofuku Ando, aged 48, released a ramen he had made in a shed behind his house in Ikeda, Osaka.</span> It was the year after he lost everything he owned. He had spent a year alone making a noodle that could be eaten by pouring on hot water, and it was called Chicken Ramen.""",
     'article_html': """<h2><span class="num">01</span>1910 — 1933, a boy in Tainan</h2>
     <p>Momofuku Ando was born on 5 March 1910 at Chiayi in Taiwan, then under Japanese rule. His birth name was Go Pek-Hok. His parents died early, and he was raised in Tainan by his grandparents, who kept a small textiles shop. At 22 he started his own textiles company in Taipei.</p>
-    <p>In 1933 he moved to Osaka and set up a clothing company, studying economics at Ritsumeikan University. At 33 he took the surname of his Japanese wife, Masako Ando, became a Japanese citizen, and took the Japanese reading of his given name: Momofuku.</p>
+    <p>In 1933 he moved to Osaka and set up a clothing company, studying economics at Ritsumeikan University. He took the surname of his Japanese wife, Masako Ando, and the Japanese reading of his given name, Momofuku; Japanese citizenship came only in 1966.</p>
 
     <h2><span class="num">02</span>1933 — 1948, business in Osaka</h2>
     <p>In Osaka he made money in clothing and textiles. As the war lengthened his factory turned to military goods, and after it he moved into food and salt. He had to start again among people who had lost nearly everything to the war.</p>
@@ -131,7 +131,7 @@ STORY_EN = {
     'quote_text_html': """&ldquo;It took 48 years of my life to arrive at the idea of instant noodles. Every past event is tied to the work I do now by an invisible thread.&rdquo;""",
     'quote_en': '',
     'quote_caption': """&mdash; <b>Momofuku Ando</b> · from the posthumous collection &lsquo;Momofuku Ando Speaks&rsquo; (2007)""",
-    'takeaway_line_html': """At 47 he lost everything,<br>spent a year in a shed behind his house,<br>and made the <em>magic ramen</em>.""",
+    'takeaway_line_html': """A man who lost everything at 47<br>made the <em>magic ramen</em> in a shed.""",
     'takeaway_sub': """In 1957 the credit union Ando headed went bankrupt and he lost everything. In a shed behind his house in Ikeda he worked alone for a year, and on 25 August 1958 he released Chicken Ramen. He died on 5 January 2007 at 96.""",
     'share_title': """1958, Making Ramen in a Shed · LEADERS FILES""",
     'share_text': """One line of courage — At 47 he lost everything, spent a year in a shed behind his house, and made the magic ramen. (Momofuku Ando, 1958) · LEADERS FILES""",

@@ -59,7 +59,7 @@ STORY = {
     'quote_text_html': """시간을 기억하라.<br>10분이면 많은 일을 할 수 있다.<br>10분은 지나가면 영영 돌아오지 않는다.""",
     'quote_en': """&ldquo;Bear in mind that time is your most important resource. You can do so much in 10 minutes. Ten minutes, once gone, are gone for good.&rdquo;""",
     'quote_caption': """— <b>잉바르 캄프라드</b> · &lsquo;가구상인의 유언&rsquo;, 1976.12.20""",
-    'takeaway_line_html': """물건을 끊긴 가게는<br>가구를 <em>납작한 상자</em>로 바꿔<br>길을 뚫었다.""",
+    'takeaway_line_html': """물건이 끊긴 가게는<br>가구를 <em>납작한 상자</em>로 바꿨다.""",
     'takeaway_sub': """캄프라드는 17세에 이케아를 세웠습니다. 스웨덴 가구업계가 공급을 끊자 직접 가구를 만들었고, 1956년 직원이 탁자의 다리를 떼어 차에 실은 일이 납작한 포장의 시작이 됐습니다. 그는 2018년 1월 27일 91세로 숨었습니다.""",
     'share_title': """1956, 탁자의 다리를 떼다 · LEADERS FILES""",
     'share_text': """오늘의 용기 한 줄 — 물건을 끊긴 가게는 가구를 납작한 상자로 바꿔 길을 뚫었다. (잉바르 캄프라드, 1956) · LEADERS FILES""",
@@ -70,7 +70,7 @@ STORY = {
       <li>Ingvar Kamprad, &lsquo;The Testament of a Furniture Dealer&rsquo;(1976) — 시간과 10분에 대한 대목. https://www.inter.ikea.com/en/-/media/InterIKEA/IGI/Financial%20Reports/English_The_testament_of_a_dealer_2018.pdf</li>
       <li>Guinness World Records, &lsquo;First flatpack furniture&rsquo; — 1956년 길리스 룬드그렌과 첫 납작한 가구. https://www.guinnessworldrecords.com/world-records/107974-first-flatpack-furniture</li>
       <li>The Guardian, &lsquo;The miracle of Älmhult&rsquo;(2004.06.17) — 1956년 탁자의 다리를 떼어낸 장면과 납작한 포장의 확산. https://www.theguardian.com/lifeandstyle/2004/jun/17/shopping.retail</li>""",
-    'fine': """이케아는 납작한 가구를 발명했다고 말하지 않습니다. 이케아 박물관은 캄프라드도 이케아도 납작한 포장을 처음 만든 것은 아니라고 적고 있으며, 1953년 카탈로그에 이미 조립식 탁자 3종이 실려 있었습니다. 1956년 뢰베트 탁자 이야기도 자료마다 다릅니다. 어떤 기록은 룬드그렌이 차 트렁크에 탁자를 넣지 못했다고 하고, 어떤 기록은 카탈로그 사진 촬영장에 탁자를 옮기다 그랬다고 합니다. 공급 봉쇄는 1952년부터 시작해 늦은 1950년대에 가장 심했습니다. 난독증은 그가 직접 여러 차례 이야기한 것이며, 상품 이름 체계가 난독증 때문이라는 설명은 널리 알려졌지만 단일한 원인으로 단정하기는 어렵습니다. 인물 초상은 2010년 공개된 사진을 바탕으로 AI로 다시 그린 에디토리얼 이미지입니다.""",
+    'fine': """이케아는 납작한 가구를 발명했다고 말하지 않습니다. 이케아 박물관은 캄프라드도 이케아도 납작한 포장을 처음 만든 것은 아니라고 적고 있으며, 1953년 카탈로그에 이미 조립식 탁자 3종이 실려 있었습니다. 1956년 뢰베트 탁자 이야기도 자료마다 다릅니다. 어떤 기록은 룬드그렌이 차 트렁크에 탁자를 넣지 못했다고 하고, 어떤 기록은 카탈로그 사진 촬영장에 탁자를 옮기다 그랬다고 합니다. 공급 봉쇄는 1952년부터 시작해 늦은 1950년대에 가장 심했습니다. 첫 카탈로그는 이케아의 공식 역사가 1950년, 다른 자료가 1951년으로 적습니다. 난독증은 그가 직접 여러 차례 이야기한 것이며, 상품 이름 체계가 난독증 때문이라는 설명은 널리 알려졌지만 단일한 원인으로 단정하기는 어렵습니다. 인물 초상은 2010년 공개된 사진을 바탕으로 AI로 다시 그린 에디토리얼 이미지입니다.""",
     'timeline': [
         {"k": "1단계", "name": "성냥", "year": "1926 — 1943", "sub": ["스몰란드", "성냥", "난독증"], "title": "농장의 소년", "body": "스몰란드 농장에서 자라 5세에 성냥을 팔았고, 17세에 삼촌의 부엌 탁자에서 이케아를 세웠습니다."},
         {"k": "2단계", "name": "우편 주문", "year": "1943 — 1952", "sub": ["카탈로그", "전시장", "박람회 퇴출"], "title": "값을 붙여 팔다", "body": "우편 주문으로 시작해 1948년 가구를 넣었고, 박람회에 소비자가를 붙였다가 퇴출당했습니다."},
@@ -127,7 +127,7 @@ STORY_EN = {
     'quote_text_html': """&ldquo;Bear in mind that time is your most important resource. You can do so much in 10 minutes. Ten minutes, once gone, are gone for good.&rdquo;""",
     'quote_en': '',
     'quote_caption': """&mdash; <b>Ingvar Kamprad</b> · The Testament of a Furniture Dealer, 20 December 1976""",
-    'takeaway_line_html': """A shop with its supplies cut off<br>turned its furniture into <em>flat boxes</em><br>and found a way through.""",
+    'takeaway_line_html': """A shop with its supplies cut off<br>turned its furniture into <em>flat boxes</em>.""",
     'takeaway_sub': """Kamprad founded IKEA at 17. When the Swedish furniture trade cut off his supplies he began designing his own furniture, and in 1956 an employee took the legs off a table to fit it into a car. He died on 27 January 2018 at 91.""",
     'share_title': """1956, Taking the Legs Off a Table · LEADERS FILES""",
     'share_text': """One line of courage — A shop with its supplies cut off turned its furniture into flat boxes and found a way through. (Ingvar Kamprad, 1956) · LEADERS FILES""",
@@ -138,7 +138,7 @@ STORY_EN = {
       <li>Ingvar Kamprad, &lsquo;The Testament of a Furniture Dealer&rsquo; (1976) — the passage on time and 10 minutes. https://www.inter.ikea.com/en/-/media/InterIKEA/IGI/Financial%20Reports/English_The_testament_of_a_dealer_2018.pdf</li>
       <li>Guinness World Records, &lsquo;First flatpack furniture&rsquo; — Gillis Lundgren and the first flat pack in 1956. https://www.guinnessworldrecords.com/world-records/107974-first-flatpack-furniture</li>
       <li>The Guardian, &lsquo;The miracle of Älmhult&rsquo; (17 June 2004) — the table with its legs taken off in 1956 and the spread of the flat pack. https://www.theguardian.com/lifeandstyle/2004/jun/17/shopping.retail</li>""",
-    'fine': """IKEA does not claim to have invented the flat pack. Its museum states plainly that neither Ingvar nor IKEA invented it, and that the 1953 catalogue already offered 3 self-assembly tables. Accounts of the Lövet table differ: in some, Lundgren had to take a table to a photo studio and could not fit it into his car; in others, he was standing at a car boot with a colleague. The boycott began in 1952 and was at its worst in the late 1950s. The dyslexia is something he spoke about himself; the idea that it produced the naming system is widely told, but no single cause explains it. The portrait is an AI-generated editorial image based on a photograph released in 2010.""",
+    'fine': """IKEA does not claim to have invented the flat pack. Its museum states plainly that neither Ingvar nor IKEA invented it, and that the 1953 catalogue already offered 3 self-assembly tables. Accounts of the Lövet table differ: in some, Lundgren had to take a table to a photo studio and could not fit it into his car; in others, he was standing at a car boot with a colleague. The boycott began in 1952 and was at its worst in the late 1950s. The first catalogue is dated 1950 by IKEA's own history and 1951 by others. The dyslexia is something he spoke about himself; the idea that it produced the naming system is widely told, but no single cause explains it. The portrait is an AI-generated editorial image based on a photograph released in 2010.""",
     'timeline': [
         {"k": "Step 1", "name": "Matches", "year": "1926 — 1943", "sub": ["Småland", "Matches", "Dyslexia"], "title": "The boy on the farm", "body": "He grew up on a Småland farm, sold matches from the age of 5, and founded IKEA at 17 at his uncle's kitchen table."},
         {"k": "Step 2", "name": "Mail order", "year": "1943 — 1952", "sub": ["Catalogue", "Showroom", "Thrown out"], "title": "Marking prices", "body": "He began by post, added furniture in 1948, and was thrown out of the Stockholm trade fair for marking consumer prices."},

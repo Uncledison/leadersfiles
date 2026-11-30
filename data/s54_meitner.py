@@ -46,7 +46,7 @@ STORY = {
     <h2><span class="num">02</span>1907 — 1933, 목공소에서 교수까지</h2>
     <p>1907년 그는 베를린으로 갔다. 막스 플랑크에게 배우려는 뜻이었고, 화학자 오토 한과 함께 방사능을 연구하게 됐다. 문제는 건물이었다. 프로이센에서는 여성이 대학에 들어올 수 없었고, 화학연구소장 에밀 피셔는 한에게 지하의 옛 목공소를 실험실로 내줬다. 마이트너는 그 방에서 일했지만 연구소의 다른 곳에는 들어갈 수 없었다.</p>
     <p>그 방에는 따로 난 바깥 출입구가 있었고, 그는 그 문으로만 드나들었다. 화장실이 필요하면 길 건너 식당의 화장실을 써야 했다. 보수도 없이 일했다. 이듬해 프로이센이 여성의 대학 입학을 허용하자 피셔는 제한을 풀고 건물 안에 여자 화장실을 만들었다.</p>
-    <p>1912년 카이저 빌헬름 화학연구소가 문을 열면서 그는 자기 연구 분야를 받았다. 1917년 한과 함께 원소 프로트악티늄을 찾아냈고, 1922년 강의 자격을 얻었으며 1926년 베를린 대학의 물리학 정교수가 됐다. 독일에서 물리학 정교수가 된 첫 여성이었다.</p>
+    <p>1912년 카이저 빌헬름 화학연구소가 문을 열었을 때 그는 한의 부서에서 보수 없이 &lsquo;손님&rsquo;으로 일했다. 1917년 1월에야 자기 물리 부서를 맡고 급여를 받았다. 같은 해 한과 함께 원소 프로트악티늄을 찾아냈고, 1922년 강의 자격을 얻었으며 1926년 베를린 대학의 물리학 정교수가 됐다. 독일에서 물리학 정교수가 된 첫 여성이었다.</p>
 
     <h2><span class="num">03</span>1933 — 1938, 망명</h2>
     <p>1933년 나치가 정권을 잡았다. 유대계였던 그는 대학 강의 자리를 잃었고, 1935년 뉘른베르크법으로 연구소 직위도 잃었다. 오스트리아 국적 덕분에 연구소에는 남을 수 있었지만, 그가 남은 5년은 안전한 시간이 아니었다.</p>
@@ -65,7 +65,7 @@ STORY = {
     'quote_text_html': """나는 폭탄과는<br>아무 상관도 하지 않겠다.""",
     'quote_en': """&ldquo;I will have nothing to do with a bomb!&rdquo;""",
     'quote_caption': """— <b>리제 마이트너</b> · 로스앨러모스 합류 제안을 거절하며""",
-    'takeaway_line_html': """노벨상을 받지 못한 사람이<br>원자핵이 둘로 쪼개지는 원리를<br>눈밭에서 계산했다.""",
+    'takeaway_line_html': """노벨상을 받지 못한 사람이<br>눈밭에서 <em>핵분열</em>을 계산했다.""",
     'takeaway_sub': """마이트너는 여성이 대학에 들어갈 수 없던 비엔나에서 물리학자가 됐고, 베를린에서는 목공소에서 연구했습니다. 1938년 망명한 그해 크리스마스에 눈 덮인 숲길에서 핵분열의 원리를 계산했고, 1944년 노벨 화학상은 그녀 없이 오토 한에게 갔습니다. 그녀는 1968년 10월 27일 89세로 숨었습니다.""",
     'share_title': """1938, 눈 속에서 핵분열을 계산하다 · LEADERS FILES""",
     'share_text': """오늘의 용기 한 줄 — 노벨상을 받지 못한 사람이 원자핵이 둘로 쪼개지는 원리를 눈밭에서 계산했다. (리제 마이트너, 1938) · LEADERS FILES""",
@@ -120,7 +120,7 @@ STORY_EN = {
     <h2><span class="num">02</span>1907 — 1933, from a wood shop to a chair</h2>
     <p>In 1907 she went to Berlin, intending to study with Max Planck, and ended up studying radioactivity with the chemist Otto Hahn. The building was the problem. Women were not yet admitted to Prussian universities, so Emil Fischer, head of the chemistry institute, gave Hahn a former woodworking shop in the basement. Meitner could work in that room but could not enter the rest of the institute.</p>
     <p>The shop had its own external entrance, and she came and went through it alone. If she needed a toilet she had to use the one in the restaurant down the street. She was not paid. The following year women were admitted to Prussian universities, and Fischer lifted the restrictions and had women's toilets installed in the building.</p>
-    <p>When the Kaiser Wilhelm Institute for Chemistry opened in 1912 she was given a section of her own. In 1917, with Hahn, she identified the element protactinium; she gained her teaching qualification in 1922, and in 1926 became professor of physics at the University of Berlin, the first woman in Germany to hold such a chair.</p>
+    <p>When the Kaiser Wilhelm Institute for Chemistry opened in 1912 she worked as an unpaid &lsquo;guest&rsquo; in Hahn's section; only in January 1917 was she given her own physics section and a salary. That year, with Hahn, she identified the element protactinium, and she gained her teaching qualification in 1922. In 1926 she became professor of physics at the University of Berlin, the first woman in Germany to hold such a chair.</p>
 
     <h2><span class="num">03</span>1933 — 1938, flight</h2>
     <p>The Nazis took power in 1933. As a Jew she lost her teaching post, and in 1935 the Nuremberg Laws cost her her position at the institute. Her Austrian citizenship allowed her to stay, but the 5 years she spent there were not safe ones.</p>
@@ -139,7 +139,7 @@ STORY_EN = {
     'quote_text_html': """&ldquo;I will have nothing to do with a bomb!&rdquo;""",
     'quote_en': '',
     'quote_caption': """&mdash; <b>Lise Meitner</b> · declining to join the work at Los Alamos""",
-    'takeaway_line_html': """The woman who never won the prize<br>worked out how a nucleus splits in two<br><em>in the snow</em>.""",
+    'takeaway_line_html': """The woman left out of the prize<br>calculated <em>fission</em> in the snow.""",
     'takeaway_sub': """Meitner became a physicist in Vienna when women could not enter its university, and worked in a woodworking shop in Berlin because she was a woman. At Christmas 1938, in exile, she worked out nuclear fission in the snow, and the 1944 Nobel Prize went to Otto Hahn without her. She died on 27 October 1968 at 89.""",
     'share_title': """1938, Calculating Fission in the Snow · LEADERS FILES""",
     'share_text': """One line of courage — The woman who never won the prize worked out how a nucleus splits in two in the snow. (Lise Meitner, 1938) · LEADERS FILES""",
