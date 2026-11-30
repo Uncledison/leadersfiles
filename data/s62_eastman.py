@@ -44,7 +44,7 @@ STORY = {
     'article_html': """<h2><span class="num">01</span>1854 — 1874, 왓처빌에서 은행까지</h2>
     <p>조지 이스트먼은 1854년 7월 12일 뉴욕주 왓처빌의 농장에서 태어났다. 아버지 조지 워싱턴 이스트먼은 로체스터에서 상업학교를 운영했고, 가족은 1860년 로체스터로 옮겼다. 1862년 4월 27일 아버지가 뇌 질환으로 숨었다. 어머니 마리아는 하숙생을 들여 가계를 꾸렸다.</p>
     <p>그는 14세에 학교를 그만두었다. 집안 형편 때문이었다. 첫 직장은 보험회사 사환이었고 주당 3달러를 받았다. 1년 뒤 다른 보험회사의 사무 보조가 되어 주당 5달러를 받았고, 저녁에는 집에서 부기와 회계를 공부했다. 1874년, 보험업계에서 5년을 보낸 끝에 로체스터저축은행의 서기로 옮겼다. 급여는 주당 15달러가 넘었다.</p>
-    <p>그는 이력서에 쓸 만한 학력이 없었다. 뒤에 남긴 기록에 따르면, 그는 사진을 &lsquo;기계와 화학으로 사람의 얼굴을 붙잡아 두는 일&rsquo;로 이해했고, 그 원리를 스스로 익혔다.</p>
+    <p>그는 정규 교육을 거의 받지 못했다. 학교를 그만둔 뒤 배운 것은 대부분 스스로 익힌 것이었다.</p>
 
     <h2><span class="num">02</span>1878 — 1879, 사진 장비를 사다</h2>
     <p>1878년, 24세가 된 그는 산토도밍고로 휴가를 떠나려 했다. 동료가 여행을 사진으로 남겨 보라고 권했고, 그는 습판 사진 장비를 샀다. 카메라는 전자레인지만 했고, 삼각대와 암실 천막과 유리판과 약품과 물통을 함께 들고 다녀야 했다. 그 자신의 표현으로 &lsquo;짐말 한 마리가 질 짐&rsquo;이었다. 그는 장비 사용법을 배우는 데 5달러를 냈다.</p>
@@ -53,7 +53,7 @@ STORY = {
     <h2><span class="num">03</span>1879 — 1880, 어머니의 부엌</h2>
     <p>낮에는 은행에서 일했기 때문에 실험은 밤에 했다. 어머니의 부엌이 실험실이었다. 어머니는 나중에 이렇게 말했다. 어떤 날은 아들이 너무 지쳐서 옷을 벗지도 못하고 부엌 난로 옆 바닥에서 담요를 덮고 잤다고. 그렇게 3년이 지났다.</p>
     <p>1879년, 그는 유리판에 유제를 고르게 바르는 기계를 만들어 런던에서 특허를 냈다. 미국 특허는 이듬해 4월에 나왔다. 그해 4월, 그는 스테이트가의 건물 3층을 빌려 건판을 만들어 팔기 시작했다. 첫 장비 가운데 하나가 중고 엔진이었다. 값은 125달러였다. 그는 나중에 이렇게 적었다. &ldquo;1마력이면 충분했는데 그것은 2마력이었다. 그래도 장사가 그만큼 커질지 모른다고 생각했다. 해 볼 만한 일이었고, 그래서 샀다.&rdquo;</p>
-    <p>그해 은행 서기로 일하던 그는 건판을 사러 오는 사진가들을 만났다. 사업가 헨리 스트롱이 그에게 돈을 넣었다. 1881년 1월 1일 두 사람은 이스트먼 건판 회사를 세웠다. 그해 말, 그는 은행을 그만두었다.</p>
+    <p>그는 은행 서기 자리를 유지한 채 건판을 만들어 팔았다. 사업가 헨리 스트롱이 그에게 돈을 넣었다. 1881년 1월 1일 두 사람은 이스트먼 건판 회사를 세웠다. 그해 말, 그는 은행을 그만두었다.</p>
 
     <h2><span class="num">04</span>1884 — 1892, 건판에서 카메라로</h2>
     <p>유리판은 무겁고 잘 깨졌다. 그는 유제를 종이에 바르고, 그 종이를 롤에 감아 쓰는 방법을 연구했다. 1884년 회사는 이스트먼 건판·필름 회사로 이름을 바꾸고 주주 14명을 두었다. 1885년 필름 롤 특허를 받았고, 이어서 그 롤을 넣을 카메라를 만들었다.</p>
@@ -62,7 +62,7 @@ STORY = {
 
     <h2><span class="num">05</span>1892 — 1932, 마지막까지</h2>
     <p>그는 평생 1억 달러를 기부했다. 대부분 이름을 밝히지 않고 &lsquo;스미스 씨&rsquo;라는 가명을 썼다. 1918년 로체스터대학교에 이스트먼 음악학교를 세웠고, 1921년에는 의학·치의학 학교를 세웠다. 1922년 로체스터 필하모닉 오케스트라를 만들었다. 그가 살던 저택은 1949년 조지 이스트먼 사진박물관이 됐다.</p>
-    <p>1925년 4월 그는 회장직에서 물러나고 이사회 의장으로 남았다. 말년 2년 동안 그는 척추 질환으로 심한 통증을 겪었다. 1932년 3월 14일, 77세의 그는 스스로 목숨을 끊었고, 곁에 이렇게 적힌 쪽지가 남아 있었다. &ldquo;친구들에게. 내 일은 끝났다. 무엇을 기다리겠는가.&rdquo;</p>
+    <p>1925년 4월 그는 사장직에서 물러나 이사회 의장으로 남았다. 말년 2년 동안 그는 척추 질환으로 심한 통증을 겪었다. 1932년 3월 14일, 77세의 그는 스스로 목숨을 끊었고, 곁에 이렇게 적힌 쪽지가 남아 있었다. &ldquo;친구들에게. 내 일은 끝났다. 무엇을 기다리겠는가.&rdquo;</p>
     <p>그가 만든 카메라는 사진을 취미로 바꿔 놓았다. 사진을 찍는 일과 현상하는 일이 분리되면서, 사진기는 기록 도구가 아니라 일상의 물건이 됐다. 그가 1880년 봄에 빌린 3층 방의 임대료는 기록으로 남아 있지 않다. 남아 있는 것은 그해에 만들어진 건판과, 그가 산 125달러짜리 중고 엔진뿐이다."""
     ,
     'quote_text_html': """우리가 하던 일은<br>단순히 건판을 만드는 것이 아니었다.<br>사진을 일상이 되게 하는 일,<br>카메라를 연필처럼 편하게 만드는 일이었다.""",
@@ -119,7 +119,7 @@ STORY_EN = {
     'article_html': """<h2><span class="num">01</span>1854 — 1874, from Waterville to the bank</h2>
     <p>George Eastman was born on 12 July 1854 on a farm in Waterville, New York, the youngest of 3 children. His father, George Washington Eastman, ran a commercial college in Rochester, and the family moved there in 1860. On 27 April 1862 his father died of a brain disorder. His mother, Maria, took in boarders to keep the household going.</p>
     <p>He left school at 14 because the family needed the money. His first job was as a messenger boy at an insurance company, at $3 a week. A year later he became an office boy at another insurance firm at $5 a week, and in the evenings he studied accounting at home. In 1874, after 5 years in insurance, he was hired as a junior clerk at the Rochester Savings Bank, where his pay more than tripled, to over $15 a week.</p>
-    <p>He had no qualifications to show. By his own later account, he understood photography as a way of holding a face still with machinery and chemistry, and he taught himself how that worked.</p>
+    <p>He had almost no formal education beyond that, and much of what he learned he taught himself.</p>
 
     <h2><span class="num">02</span>1878 — 1879, a photographic outfit</h2>
     <p>In 1878, at 24, he planned a holiday to Santo Domingo. A co-worker suggested he record the trip, so he bought a wet-plate photographic outfit. The camera was about the size of a microwave oven, and it came with a heavy tripod, a tent for coating glass plates, chemicals, tanks, plate holders and a jug of water. He described the whole thing as &ldquo;a pack-horse load&rdquo;. Learning to use it cost $5.</p>
@@ -128,7 +128,7 @@ STORY_EN = {
     <h2><span class="num">03</span>1879 — 1880, his mother's kitchen</h2>
     <p>Because he worked at the bank by day, the experiments happened at night, in his mother's kitchen. His mother later said that some nights he was so tired he could not undress, and slept on a blanket on the floor beside the kitchen stove. That went on for 3 years.</p>
     <p>In 1879 he built a machine that spread emulsion evenly over a glass plate and took out a patent on it in London; the American patent followed in April 1880. That April he leased the third floor on State Street and began making plates for sale. One of his first purchases was a second-hand engine for $125. He wrote later: &ldquo;I really needed only a one horse-power. This was a two horse-power, but I thought perhaps business would grow up to it. It was worth a chance, so I took it.&rdquo;</p>
-    <p>Still a bank clerk, he met the photographers who came to buy plates. The businessman Henry Strong put money into the venture. On 1 January 1881 the two formed the Eastman Dry Plate Company, and late that year Eastman resigned from the bank.</p>
+    <p>He kept the bank job while the plates sold. The businessman Henry Strong put money into the venture. On 1 January 1881 the two formed the Eastman Dry Plate Company, and late that year Eastman resigned from the bank.</p>
 
     <h2><span class="num">04</span>1884 — 1892, from plates to a camera</h2>
     <p>Glass plates were heavy and broke. He worked on coating emulsion onto paper and winding the paper into a roll. In 1884 the firm became the Eastman Dry Plate and Film Company, with 14 shareowners. He patented a film roll in 1885 and then built a camera to use it.</p>
