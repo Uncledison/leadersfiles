@@ -47,8 +47,7 @@ STORY = {
 
     <h2><span class="num">02</span>1951 — 1958, MIT의 가장 젊은 자리</h2>
     <p>1951년 MIT가 그를 수학과 강사로 데려갔다. 그는 게임이론에서 미분기하로 옮겨 가, 모든 리만 다양체가 유클리드 공간의 부분다양체로 매장될 수 있다는 문제를 풀었다. 지금 &lsquo;내시 매장 정리&rsquo;라 불리는 결과다.</p>
-    <p>1957년 그는 엘살바도르에서 온 앨리샤 라르데와 결혼했다. MIT 물리학을 전공한 사람이었다. 1958년 그는 MIT에서 종신직을 받았다. 나이 30세였다. 같은 해 아들 존 찰스 마틴 내시가 태어났다.</p>
-    <p>그리고 그 무렵, 첫 징후가 나타났다. 그는 강의 도중에 말을 이상하게 잇거나, 지나치게 경계하고 의심하는 모습을 보였다.</p>
+    <p>1957년 그는 엘살바도르에서 온 앨리샤 라르데와 결혼했다. MIT 물리학을 전공한 사람이었다. 1958년 그는 MIT에서 종신직을 받았다. 나이 30세였다. 이듬해 아내가 임신해 있던 때에 첫 징후가 나타났다. 그는 강의 도중에 말을 이상하게 잇거나, 지나치게 경계하고 의심하는 모습을 보였다. 아들 존 찰스 마틴 내시는 1959년에 태어났다.</p>
 
     <h2><span class="num">03</span>1959, 진단</h2>
     <p>1959년 4월, 그는 매클린 병원에 1개월 동안 입원했다. 피해망상과 환청, 사람들과의 관계가 끊기는 증세를 근거로 조현병 진단이 내려졌다. 그해 봄, 그는 MIT 자리에서 물러났다. 30세의 수학자가 10년 안에 세운 이론은 그 분야의 교과서에 이미 들어가 있었다.</p>
@@ -121,8 +120,7 @@ STORY_EN = {
 
     <h2><span class="num">02</span>1951 — 1958, the youngest seat at MIT</h2>
     <p>In 1951 MIT hired him as an instructor in mathematics. He moved from game theory to differential geometry, and proved that any Riemannian manifold can be isometrically embedded in Euclidean space &mdash; the result now known as the Nash embedding theorem.</p>
-    <p>In 1957 he married Alicia Lardé, who had come from El Salvador and had studied physics at MIT. In 1958 he was given tenure at MIT, aged 30. That year their son John Charles Martin Nash was born.</p>
-    <p>Around then the first signs appeared. In lectures he would string ideas together oddly, and he grew watchful and suspicious.</p>
+    <p>In 1957 he married Alicia Lardé, who had come from El Salvador and had studied physics at MIT. In 1958 he was given tenure at MIT, aged 30. Their son John Charles Martin Nash was born in 1959. The first signs appeared while Alicia was pregnant: in lectures he would string ideas together oddly, and he grew watchful and suspicious.</p>
 
     <h2><span class="num">03</span>1959, the diagnosis</h2>
     <p>In April 1959 he was admitted to McLean Hospital for a month. On the basis of paranoid and persecutory delusions, hallucinations and a growing withdrawal from people, he was diagnosed with schizophrenia. That spring he resigned his post at MIT. The work he had done in the previous decade was already in the textbooks.</p>
