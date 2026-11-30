@@ -13,7 +13,7 @@ STORY = {
     'years': """1931 — 2021""",
     'category': """lead""",
     'title': """1976, 소웨토 6주 전에 보낸 경고 편지""",
-    'title_html': """1976, 소웨토 6주 전에<br>보낸 경고 편지""",
+    'title_html': """1976, 6주 전에<br>보낸 경고 편지""",
     'now_label': """Tutu · 1976""",
     'event_date_note': '',
     'eyebrow': """데스먼드 투투 스토리""",
