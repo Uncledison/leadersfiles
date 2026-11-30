@@ -46,7 +46,7 @@ STORY = {
 
     <h2><span class="num">02</span>1905 — 1909, 학교와 의병</h2>
     <p>교육과 계몽만으로는 나라를 되찾을 수 없다고 판단한 그는 1907년 블라디보스토크로 망명해 무장 항쟁에 들어갔다. 의병 부대에서 중장 자리를 맡았고, 일본군을 상대로 여러 차례 공격을 이끌었다. 천주교 당국은 그가 정치에 나서는 것을 달가워하지 않았고, 그는 영성체를 거부당한 뒤 망명길에 올랐던 것으로 전해진다.</p>
-    <p>그가 교육 사업을 하던 시절, 함경북도에서 붙잡힌 죄수 몇 명이 그의 집에 와 있었고, 그는 그들에게서 일본인의 사정과 생각을 배웠다. 이 경험은 나중에 그의 판단에 영향을 줬다. 그는 일본인 대다수가 이토 히로부미의 정책을 좋아하지 않는다고 믿었다.</p>
+    <p>그는 교육 사업을 하던 시절 일본인 포로들과 이야기를 나누었고, 그 경험으로 일본인 대다수가 이토 히로부미의 정책을 좋아하지 않는다고 믿게 됐다.</p>
     <p>1909년, 동지들과 함께 왼손 약지의 첫 마디를 잘라 태극기 위에 손도장을 찍었다. 하얼빈에서 거사를 이루겠다는 서약이었다. 그가 남긴 글씨 옆에는 언제나 &lsquo;대한국인&rsquo;이라는 서명과 함께, 약지 끝이 없는 왼손 자국이 찍혀 있다.</p>
 
     <h2><span class="num">03</span>1909.10.26, 하얼빈 역</h2>
@@ -122,7 +122,7 @@ STORY_EN = {
 
     <h2><span class="num">02</span>1905 — 1909, schools and a resistance army</h2>
     <p>Concluding that education alone would not recover the country, he went into exile in Vladivostok in 1907 and joined the armed resistance. He was made a lieutenant general in a resistance army and led several attacks on Japanese forces. The Catholic authorities disapproved of his political activity; he is said to have been refused communion before he left.</p>
-    <p>During his years of school-building, several prisoners captured in North Hamgyong had been held at his house, and from them he learned about Japanese people and their thinking. That experience shaped his judgement later: he believed most Japanese did not support Itō Hirobumi's policy.</p>
+    <p>During his years of school-building he talked with Japanese prisoners, and that experience shaped his judgement later: he believed most Japanese did not support Itō Hirobumi's policy.</p>
     <p>In 1909 he and his comrades cut off the first joint of their left ring fingers and pressed the bleeding hands onto a Korean flag as an oath to act at Harbin. Beside the calligraphy he left behind, there is always the signature 'Great Korean' and the print of a left hand missing the tip of its ring finger.</p>
 
     <h2><span class="num">03</span>26 October 1909, Harbin station</h2>
