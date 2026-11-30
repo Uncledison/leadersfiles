@@ -244,6 +244,16 @@ LINEUP = [
     "name": "캐서린 존슨",
     "years": "1918 — 2020",
     "hook": "손으로 다시 계산한 궤도, 우주인은 그 숫자를 믿었다"
+   },
+   {
+    "name": "스티븐 호킹",
+    "years": "1942 — 2018",
+    "hook": "2년이라던 진단, 55년의 계산"
+   },
+   {
+    "name": "장기려",
+    "years": "1911 — 1995",
+    "hook": "진료비를 먼저 묻지 않은 병원"
    }
   ]
  },
@@ -347,6 +357,21 @@ LINEUP = [
     "name": "프리다 칼로",
     "years": "1907 — 1954",
     "hook": "침대 위 거울로 자화상을 그리다"
+   },
+   {
+    "name": "한용운",
+    "years": "1879 — 1944",
+    "hook": "1919, 태화관에서 만세를 선창하다"
+   },
+   {
+    "name": "로자 파크스",
+    "years": "1913 — 2005",
+    "hook": "버스에서 일어나지 않은 42세"
+   },
+   {
+    "name": "에멜라인 팽크허스트",
+    "years": "1858 — 1928",
+    "hook": "병들면 풀려나고 나으면 다시 잡힌 법"
    }
   ]
  }
@@ -411,7 +436,9 @@ LEADERS_EN = [
    {"name": "Alan Turing", "years": "1912 — 1954", "hook": "A calculation that shortened a war, and a love that made him a criminal", "story": "turing-1952"},
    {"name": "Woo Jang-choon", "years": "1898 — 1959", "hook": "He would not change his name, and came home to a country with no seed", "story": "woo-1950"},
    {"name": "John Nash", "years": "1928 — 2015", "hook": "A diagnosis at 30, and some 30 years of silence", "story": "nash-1959"},
-   {"name": "Katherine Johnson", "years": "1918 — 2020", "hook": "She recalculated the orbit by hand, and the astronaut trusted it", "story": "johnson-1962"}
+   {"name": "Katherine Johnson", "years": "1918 — 2020", "hook": "She recalculated the orbit by hand, and the astronaut trusted it", "story": "johnson-1962"},
+   {"name": "Stephen Hawking", "years": "1942 — 2018", "hook": "2 years to live, and 55 years of calculation", "story": "hawking-1963"},
+   {"name": "Jang Ki-ryo", "years": "1911 — 1995", "hook": "A hospital that did not ask for the fee first", "story": "jangkiryo-1951"}
   ]
  },
  {
@@ -437,7 +464,10 @@ LEADERS_EN = [
    {"name": "Vincent van Gogh", "years": "1853 — 1890", "hook": "In the year he cut off his ear he painted the stars", "story": "vangogh-1889"},
    {"name": "Philip Jaisohn", "years": "1864 — 1951", "hook": "He lost his family, fled abroad, and made a newspaper in Hangul", "story": "seo-1896"},
    {"name": "Theodore Roosevelt", "years": "1858 — 1919", "hook": "He lost his wife and his mother in one day, and went to a ranch", "story": "theodore-1884"},
-   {"name": "Frida Kahlo", "years": "1907 — 1954", "hook": "A mirror above the bed, and a self-portrait", "story": "kahlo-1925"}
+   {"name": "Frida Kahlo", "years": "1907 — 1954", "hook": "A mirror above the bed, and a self-portrait", "story": "kahlo-1925"},
+   {"name": "Han Yong-un", "years": "1879 — 1944", "hook": "1919, the cry at Taehwa-gwan", "story": "hanyongun-1919"},
+   {"name": "Rosa Parks", "years": "1913 — 2005", "hook": "The 42-year-old who would not stand up", "story": "parks-1955"},
+   {"name": "Emmeline Pankhurst", "years": "1858 — 1928", "hook": "Released while ill, caught again when well", "story": "pankhurst-1913"}
   ]
  }
 ]
