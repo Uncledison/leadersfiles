@@ -90,6 +90,21 @@ LINEUP = [
     "name": "유일한",
     "years": "1895 — 1971",
     "hook": "9세에 떠나, 전 재산을 남기고 떠나다"
+   },
+   {
+    "name": "스티브 잡스",
+    "years": "1955 — 2011",
+    "hook": "30세에 쫓겨난 회사로 42세에 돌아오다"
+   },
+   {
+    "name": "잉바르 캄프라드",
+    "years": "1926 — 2018",
+    "hook": "끊긴 가구를 납작한 상자로 뚫다"
+   },
+   {
+    "name": "안도 모모후쿠",
+    "years": "1910 — 2007",
+    "hook": "47세의 파산, 오두막의 1년, 마법의 라멘"
    }
   ]
  },
@@ -184,6 +199,16 @@ LINEUP = [
     "name": "석주명",
     "years": "1908 — 1950",
     "hook": "나비 75만 마리로 844개 이름을 지우다"
+   },
+   {
+    "name": "리제 마이트너",
+    "years": "1878 — 1968",
+    "hook": "핵분열을 계산하고 노벨상에서 빠지다"
+   },
+   {
+    "name": "이그나츠 제멜바이스",
+    "years": "1818 — 1865",
+    "hook": "18%를 2%로 만든 손, 믿지 않은 의학계"
    }
   ]
  },
@@ -300,7 +325,10 @@ LEADERS_EN = [
    {"name": "Est&eacute;e Lauder", "years": "1908 — 2004", "hook": "A refused cream, 80 lipsticks and a line outside the store", "story": "lauder-1948"},
    {"name": "Coco Chanel", "years": "1883 — 1971", "hook": "An orphanage seamstress who took off the corset", "story": "chanel-1926"},
    {"name": "Akio Morita", "years": "1921 — 1999", "hook": "A rice cooker that failed on the third floor of a burned-out store", "story": "morita-1946"},
-   {"name": "Ilhan New", "years": "1895 — 1971", "hook": "Left at 9, and left everything behind at the end", "story": "yuhan-1926"}
+   {"name": "Ilhan New", "years": "1895 — 1971", "hook": "Left at 9, and left everything behind at the end", "story": "yuhan-1926"},
+   {"name": "Steve Jobs", "years": "1955 — 2011", "hook": "Fired at 30 from the company he founded, back at 42", "story": "jobs-1985"},
+   {"name": "Ingvar Kamprad", "years": "1926 — 2018", "hook": "Cut off from suppliers, he turned furniture into flat boxes", "story": "kamprad-1956"},
+   {"name": "Momofuku Ando", "years": "1910 — 2007", "hook": "Bankrupt at 47, a year in a shed, the magic ramen", "story": "ando-1958"}
   ]
  },
  {
@@ -324,7 +352,9 @@ LEADERS_EN = [
    {"name": "Alexander Fleming", "years": "1881 — 1955", "hook": "A mould nobody believed in, for 10 years", "story": "fleming-1928"},
    {"name": "Rosalind Franklin", "years": "1920 — 1958", "hook": "Her 51st photograph, a paper without her name", "story": "franklin-1952"},
    {"name": "Ada Lovelace", "years": "1815 — 1852", "hook": "In 1843 she wrote that a machine could work on music", "story": "lovelace-1843"},
-   {"name": "Seok Joo-myung", "years": "1908 — 1950", "hook": "750,000 butterflies, 844 names erased", "story": "seok-1940"}
+   {"name": "Seok Joo-myung", "years": "1908 — 1950", "hook": "750,000 butterflies, 844 names erased", "story": "seok-1940"},
+   {"name": "Lise Meitner", "years": "1878 — 1968", "hook": "She calculated fission and was left out of the prize", "story": "meitner-1938"},
+   {"name": "Ignaz Semmelweis", "years": "1818 — 1865", "hook": "He cut deaths from 18 to 2 per cent, and medicine refused him", "story": "semmelweis-1847"}
   ]
  },
  {
