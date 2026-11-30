@@ -73,11 +73,11 @@ STORY = {
     'share_text': """오늘의 용기 한 줄 — 그녀가 지친 것은 몸이 아니라 항복이었다. (로자 파크스, 1955) · LEADERS FILES""",
     'sources_html': """<li>Wikipedia, &lsquo;Rosa Parks&rsquo; — 1913년 2월 4일 출생, 1932년 결혼, 1943년 NAACP 서기, 1955년 12월 1일 체포와 블레이크, 12월 5일 벌금 10달러와 비용 4달러, 381일 보이콧, 1956년 1월 해고, 1957년 8월 디트로이트 이주, 2005년 10월 24일 사망. https://en.wikipedia.org/wiki/Rosa_Parks</li>
       <li>Rosa Parks, &lsquo;My Story&rsquo;(1992) 및 &lsquo;The Montgomery Bus Boycott, 1955&ndash;1956&rsquo; 구술 — &lsquo;You may do that&rsquo;, 경찰관과의 대화, &lsquo;나는 항복하는 데 지쳐 있었다&rsquo;. https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/arrest-rosa-parks-1-december-1955</li>
-      <li>Library of Congress, Rosa Parks Papers — 1956년 11월 초상 사진의 원본 기록. https://www.loc.gov/resource/ppmsca.38464/</li>
+      <li>Library of Congress, Rosa Parks Papers — 1956년 11월 초상 사진의 원본 기록. https://commons.wikimedia.org/wiki/File:Rosa_Parks,_November_1956_(cropped).jpg</li>
       <li>Jeanne Theoharis, 《The Rebellious Life of Mrs. Rosa Parks》(2013) — 해고와 협박, 재정적 어려움, MIA 내부의 갈등과 1957년 이주. (본문 서술의 바탕)</li>
       <li>Douglas Brinkley, 《Rosa Parks》(2000) — 1943년 블레이크와의 첫 충돌, 12월 1일의 경위, 재판 풍경. (본문 서술의 바탕)</li>
       <li>미국 국회, &lsquo;Rosa Parks lies in state in the Capitol Rotunda&rsquo;(2005) — 여성 최초의 로툰다 안치. https://www.senate.gov/artandhistory/history/minute/Rosa_Parks.htm</li>
-      <li>Henry Ford Museum, &lsquo;Rosa Parks Bus&rsquo; — 2857호 버스 소장. https://www.thehenryford.org/collections-and-research/digital-collections/artifact/12376/</li>""",
+      <li>Henry Ford Museum, &lsquo;Rosa Parks Bus&rsquo; — 2857호 버스 소장. https://www.thehenryford.org/visit/venues/henry-ford-museum-of-american-innovation/with-liberty-and-justice-for-all</li>""",
     'fine': """체포 시각과 정류장 위치는 기록마다 조금 다릅니다. 이 글은 1955년 12월 1일 오후 5시에 퇴근해 5시 30분쯤 버스에 탔고, 엠파이어 극장 앞 3번째 정류장에서 일이 벌어졌다는 서술을 따랐습니다. 재판은 5분 만에 끝났다는 기록과 30분이 걸렸다는 기록이 함께 전합니다. 체포 직전의 대화는 파크스 본인의 구술을 옮겼고, 인용문의 &lsquo;나는 42세였다&rsquo; 부분은 지면상 생략했습니다. 그녀가 NAACP를 대신해 계획적으로 행동했다는 이야기는 사실이 아니라는 것이 브링클리와 테오하리스의 공통된 판단입니다. 인물 초상은 1956년 11월 촬영된 공개 사진을 바탕으로 만든 에디토리얼 이미지입니다.""",
     'timeline': [
         {"k": "1단계", "name": "터스키기", "year": "1913 — 1943", "sub": ["파인 레벨", "결혼", "NAACP"], "title": "목화밭에서 지부 서기로", "body": "1913년 터스키기에서 태어나 파인 레벨에서 자랐고, 1932년 레이먼드 파크스와 결혼했으며, 1943년 12월 NAACP 서기가 됐습니다."},
@@ -145,11 +145,11 @@ STORY_EN = {
     'share_text': """One line of courage for today — she was not tired; she was tired of giving in. (Rosa Parks, 1955) · LEADERS FILES""",
     'sources_html': """<li>Wikipedia, &lsquo;Rosa Parks&rsquo; — born 4 February 1913; married 1932; NAACP secretary 1943; arrest on 1 December 1955 and Blake; fined $10 plus $4 on 5 December; the 381-day boycott; fired January 1956; moved to Detroit August 1957; died 24 October 2005. https://en.wikipedia.org/wiki/Rosa_Parks</li>
       <li>Rosa Parks, &lsquo;My Story&rsquo; (1992) and &lsquo;The Montgomery Bus Boycott, 1955&ndash;1956&rsquo; oral history — &lsquo;You may do that&rsquo;, the exchange with the officer, &lsquo;the only tired I was, was tired of giving in&rsquo;. https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/arrest-rosa-parks-1-december-1955</li>
-      <li>Library of Congress, Rosa Parks Papers — source record of the November 1956 portrait. https://www.loc.gov/resource/ppmsca.38464/</li>
+      <li>Library of Congress, Rosa Parks Papers — source record of the November 1956 portrait. https://commons.wikimedia.org/wiki/File:Rosa_Parks,_November_1956_(cropped).jpg</li>
       <li>Jeanne Theoharis, &lsquo;The Rebellious Life of Mrs. Rosa Parks&rsquo; (2013) — the firing and threats, financial hardship, divisions within the MIA and the move in 1957.</li>
       <li>Douglas Brinkley, &lsquo;Rosa Parks&rsquo; (2000) — the 1943 confrontation with Blake, the events of 1 December, the courtroom.</li>
       <li>United States Senate, &lsquo;Rosa Parks lies in state in the Capitol Rotunda&rsquo; (2005) — the first woman to lie in state there. https://www.senate.gov/artandhistory/history/minute/Rosa_Parks.htm</li>
-      <li>Henry Ford Museum, &lsquo;Rosa Parks Bus&rsquo; — bus No. 2857. https://www.thehenryford.org/collections-and-research/digital-collections/artifact/12376/</li>""",
+      <li>Henry Ford Museum, &lsquo;Rosa Parks Bus&rsquo; — bus No. 2857. https://www.thehenryford.org/visit/venues/henry-ford-museum-of-american-innovation/with-liberty-and-justice-for-all</li>""",
     'fine': """The exact time of the arrest and the stop are recorded differently. This article follows the account that she left work at 5 p.m., boarded at about 5.30 and that the arrest came at the third stop in front of the Empire Theater. The trial is recorded as lasting 5 minutes by some and 30 by others. The exchange before the arrest follows Parks's own oral history; the sentence &lsquo;I was forty-two&rsquo; is omitted from the quotation for space. That she was acting for the NAACP as a planned test case is not supported by Brinkley or Theoharis. The portrait is an editorial treatment of a photograph taken in November 1956.""",
     'timeline': [
         {"k": "1", "name": "Tuskegee", "year": "1913 — 1943", "sub": ["Pine Level", "Married", "NAACP"], "title": "From the cotton field to branch secretary", "body": "Born in Tuskegee in 1913 and raised in Pine Level, she married Raymond Parks in 1932 and became secretary of the Montgomery NAACP in December 1943."},
