@@ -135,6 +135,21 @@ LINEUP = [
     "name": "하워드 슐츠",
     "years": "1953 — ",
     "hook": "242명 가운데 217명이 거절한 계획"
+   },
+   {
+    "name": "엔초 페라리",
+    "years": "1898 — 1988",
+    "hook": "2번 불탄 공장에서 49세에 만든 첫 차"
+   },
+   {
+    "name": "필 나이트",
+    "years": "1938 — ",
+    "hook": "50달러 샘플에서 차 트렁크의 신발가게, 그리고 나이키"
+   },
+   {
+    "name": "구인회",
+    "years": "1907 — 1969",
+    "hook": "잘 팔린 크림의 뚜껑이 자꾸 깨져서"
    }
   ]
  },
@@ -289,6 +304,16 @@ LINEUP = [
     "name": "리처드 파인먼",
     "years": "1918 — 1988",
     "hook": "아내를 잃은 뒤 봉해 둔 편지 한 장"
+   },
+   {
+    "name": "바버라 매클린톡",
+    "years": "1902 — 1992",
+    "hook": "아무도 믿지 않은 유전자, 32년 뒤의 노벨상"
+   },
+   {
+    "name": "S. 찬드라세카르",
+    "years": "1910 — 1995",
+    "hook": "24세의 계산을 세계적 권위가 웃어넘겼다"
    }
   ]
  },
@@ -459,7 +484,10 @@ LEADERS_EN = [
    {"name": "Mary Kay Ash", "years": "1918 — 2001", "hook": "Retired at 45; a company opened a month later", "story": "ash-1963"},
    {"name": "Kokichi Mikimoto", "years": "1858 — 1954", "hook": "The year after the red tide, 5 pearls remained", "story": "mikimoto-1893"},
    {"name": "James Dyson", "years": "1947 — ", "hook": "5,126 failures, then prototype 5,127", "story": "dyson-1983"},
-   {"name": "Howard Schultz", "years": "1953 — ", "hook": "242 people, and 217 who said no", "story": "schultz-1987"}
+   {"name": "Howard Schultz", "years": "1953 — ", "hook": "242 people, and 217 who said no", "story": "schultz-1987"},
+   {"name": "Enzo Ferrari", "years": "1898 — 1988", "hook": "At 49, the first car with his name, in a factory that burned twice", "story": "ferrari-1947"},
+   {"name": "Phil Knight", "years": "1938 — ", "hook": "From a 50-dollar sample order and a car trunk to Nike", "story": "knight-1964"},
+   {"name": "Koo In-hwoi", "years": "1907 — 1969", "hook": "The lids on his best-selling cream kept cracking", "story": "kooinhwoi-1947"}
   ]
  },
  {
@@ -495,7 +523,9 @@ LEADERS_EN = [
    {"name": "Grace Hopper", "years": "1906 — 1992", "hook": "She taught English to a machine of arithmetic", "story": "hopper-1952"},
    {"name": "Katalin Karikó", "years": "1955 — ", "hook": "The mRNA that stayed after the demotion", "story": "kariko-1995"},
    {"name": "Jonas Salk", "years": "1914 — 1995", "hook": "7 years of doubt, and a vaccine without a patent", "story": "salk-1955"},
-   {"name": "Richard Feynman", "years": "1918 — 1988", "hook": "One sealed letter after his wife died", "story": "feynman-1945"}
+   {"name": "Richard Feynman", "years": "1918 — 1988", "hook": "One sealed letter after his wife died", "story": "feynman-1945"},
+   {"name": "Barbara McClintock", "years": "1902 — 1992", "hook": "Genes nobody believed, and a Nobel Prize 32 years later", "story": "mcclintock-1951"},
+   {"name": "Subrahmanyan Chandrasekhar", "years": "1910 — 1995", "hook": "The greatest authority laughed at a 24-year-old's calculation", "story": "chandrasekhar-1935"}
   ]
  },
  {
