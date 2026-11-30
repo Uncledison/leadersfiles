@@ -105,6 +105,21 @@ LINEUP = [
     "name": "안도 모모후쿠",
     "years": "1910 — 2007",
     "hook": "47세의 파산, 오두막의 1년, 마법의 라멘"
+   },
+   {
+    "name": "샘 월턴",
+    "years": "1918 — 1992",
+    "hook": "갱신 조항이 없던 계약서, 220마일 밖에서 다시"
+   },
+   {
+    "name": "조지 이스트먼",
+    "years": "1854 — 1932",
+    "hook": "은행원이 밤마다 어머니 부엌에서 실험한 것"
+   },
+   {
+    "name": "메리 케이 애시",
+    "years": "1918 — 2001",
+    "hook": "45세의 퇴직, 1개월 뒤의 창업"
    }
   ]
  },
@@ -219,6 +234,16 @@ LINEUP = [
     "name": "우장춘",
     "years": "1898 — 1959",
     "hook": "이름을 바꾸지 않은 채 씨앗 없던 나라로"
+   },
+   {
+    "name": "존 내시",
+    "years": "1928 — 2015",
+    "hook": "30세의 진단, 30여 년의 침묵"
+   },
+   {
+    "name": "캐서린 존슨",
+    "years": "1918 — 2020",
+    "hook": "손으로 다시 계산한 궤도, 우주인은 그 숫자를 믿었다"
    }
   ]
  },
@@ -353,7 +378,10 @@ LEADERS_EN = [
    {"name": "Ilhan New", "years": "1895 — 1971", "hook": "Left at 9, and left everything behind at the end", "story": "yuhan-1926"},
    {"name": "Steve Jobs", "years": "1955 — 2011", "hook": "Fired at 30 from the company he founded, back at 42", "story": "jobs-1985"},
    {"name": "Ingvar Kamprad", "years": "1926 — 2018", "hook": "Cut off from suppliers, he turned furniture into flat boxes", "story": "kamprad-1956"},
-   {"name": "Momofuku Ando", "years": "1910 — 2007", "hook": "Bankrupt at 47, a year in a shed, the magic ramen", "story": "ando-1958"}
+   {"name": "Momofuku Ando", "years": "1910 — 2007", "hook": "Bankrupt at 47, a year in a shed, the magic ramen", "story": "ando-1958"},
+   {"name": "Sam Walton", "years": "1918 — 1992", "hook": "A lease with no renewal clause, and a new start 220 miles away", "story": "walton-1950"},
+   {"name": "George Eastman", "years": "1854 — 1932", "hook": "What a bank clerk was making in his mother's kitchen at night", "story": "eastman-1880"},
+   {"name": "Mary Kay Ash", "years": "1918 — 2001", "hook": "Retired at 45; a company opened a month later", "story": "ash-1963"}
   ]
  },
  {
@@ -381,7 +409,9 @@ LEADERS_EN = [
    {"name": "Lise Meitner", "years": "1878 — 1968", "hook": "She calculated fission and was left out of the prize", "story": "meitner-1938"},
    {"name": "Ignaz Semmelweis", "years": "1818 — 1865", "hook": "He cut deaths from 18 to 2 per cent, and medicine refused him", "story": "semmelweis-1847"},
    {"name": "Alan Turing", "years": "1912 — 1954", "hook": "A calculation that shortened a war, and a love that made him a criminal", "story": "turing-1952"},
-   {"name": "Woo Jang-choon", "years": "1898 — 1959", "hook": "He would not change his name, and came home to a country with no seed", "story": "woo-1950"}
+   {"name": "Woo Jang-choon", "years": "1898 — 1959", "hook": "He would not change his name, and came home to a country with no seed", "story": "woo-1950"},
+   {"name": "John Nash", "years": "1928 — 2015", "hook": "A diagnosis at 30, and some 30 years of silence", "story": "nash-1959"},
+   {"name": "Katherine Johnson", "years": "1918 — 2020", "hook": "She recalculated the orbit by hand, and the astronaut trusted it", "story": "johnson-1962"}
   ]
  },
  {
