@@ -209,6 +209,16 @@ LINEUP = [
     "name": "이그나츠 제멜바이스",
     "years": "1818 — 1865",
     "hook": "18%를 2%로 만든 손, 믿지 않은 의학계"
+   },
+   {
+    "name": "앨런 튜링",
+    "years": "1912 — 1954",
+    "hook": "전쟁을 2년 줄인 계산, 유죄가 된 사랑"
+   },
+   {
+    "name": "우장춘",
+    "years": "1898 — 1959",
+    "hook": "이름을 바꾸지 않은 채 씨앗 없던 나라로"
    }
   ]
  },
@@ -297,6 +307,21 @@ LINEUP = [
     "name": "빈센트 반 고흐",
     "years": "1853 — 1890",
     "hook": "귀를 자른 해에 별을 그리다"
+   },
+   {
+    "name": "서재필",
+    "years": "1864 — 1951",
+    "hook": "가족을 잃고 망명했다가 한글 신문을 만들다"
+   },
+   {
+    "name": "시어도어 루스벨트",
+    "years": "1858 — 1919",
+    "hook": "같은 날 아내와 어머니를 잃고 목장으로"
+   },
+   {
+    "name": "프리다 칼로",
+    "years": "1907 — 1954",
+    "hook": "침대 위 거울로 자화상을 그리다"
    }
   ]
  }
@@ -354,7 +379,9 @@ LEADERS_EN = [
    {"name": "Ada Lovelace", "years": "1815 — 1852", "hook": "In 1843 she wrote that a machine could work on music", "story": "lovelace-1843"},
    {"name": "Seok Joo-myung", "years": "1908 — 1950", "hook": "750,000 butterflies, 844 names erased", "story": "seok-1940"},
    {"name": "Lise Meitner", "years": "1878 — 1968", "hook": "She calculated fission and was left out of the prize", "story": "meitner-1938"},
-   {"name": "Ignaz Semmelweis", "years": "1818 — 1865", "hook": "He cut deaths from 18 to 2 per cent, and medicine refused him", "story": "semmelweis-1847"}
+   {"name": "Ignaz Semmelweis", "years": "1818 — 1865", "hook": "He cut deaths from 18 to 2 per cent, and medicine refused him", "story": "semmelweis-1847"},
+   {"name": "Alan Turing", "years": "1912 — 1954", "hook": "A calculation that shortened a war, and a love that made him a criminal", "story": "turing-1952"},
+   {"name": "Woo Jang-choon", "years": "1898 — 1959", "hook": "He would not change his name, and came home to a country with no seed", "story": "woo-1950"}
   ]
  },
  {
@@ -377,7 +404,10 @@ LEADERS_EN = [
    {"name": "Ahn Chang-ho", "years": "1878 — 1938", "hook": "He founded the Young Korean Academy and taught through prison", "story": "ahn-1938"},
    {"name": "Kim Koo", "years": "1876 — 1949", "hook": "The man who asked to be a gatekeeper became chairman", "story": "kimkoo-1919"},
    {"name": "Ludwig van Beethoven", "years": "1770 — 1827", "hook": "After the testament, on to the Ninth", "story": "beethoven-1802"},
-   {"name": "Vincent van Gogh", "years": "1853 — 1890", "hook": "In the year he cut off his ear he painted the stars", "story": "vangogh-1889"}
+   {"name": "Vincent van Gogh", "years": "1853 — 1890", "hook": "In the year he cut off his ear he painted the stars", "story": "vangogh-1889"},
+   {"name": "Philip Jaisohn", "years": "1864 — 1951", "hook": "He lost his family, fled abroad, and made a newspaper in Hangul", "story": "seo-1896"},
+   {"name": "Theodore Roosevelt", "years": "1858 — 1919", "hook": "He lost his wife and his mother in one day, and went to a ranch", "story": "theodore-1884"},
+   {"name": "Frida Kahlo", "years": "1907 — 1954", "hook": "A mirror above the bed, and a self-portrait", "story": "kahlo-1925"}
   ]
  }
 ]
