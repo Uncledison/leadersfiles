@@ -374,6 +374,16 @@ LINEUP = [
     "name": "제임스 클러크 맥스웰",
     "years": "1831 — 1879",
     "hook": "자리가 사라진 해에 계산한 빛의 속도"
+   },
+   {
+    "name": "굴리엘모 마르코니",
+    "years": "1874 — 1937",
+    "hook": "답장 없는 편지, 세관에서 부순 장비"
+   },
+   {
+    "name": "찰스 배비지",
+    "years": "1791 — 1871",
+    "hook": "정부가 멈춘 기계를 28년 더 그렸다"
    }
   ]
  },
@@ -547,6 +557,21 @@ LINEUP = [
     "name": "플로렌스 나이팅게일",
     "years": "1820 — 1910",
     "hook": "4,077명의 죽음을 그림 한 장으로"
+   },
+   {
+    "name": "수전 B. 앤서니",
+    "years": "1820 — 1906",
+    "hook": "100달러 벌금을 끝내 내지 않았다"
+   },
+   {
+    "name": "주시경",
+    "years": "1876 — 1914",
+    "hook": "보따리 하나로 20여 학교를 다녔다"
+   },
+   {
+    "name": "찰리 채플린",
+    "years": "1889 — 1977",
+    "hook": "재입국 허가 취소, 20년 뒤 12분의 박수"
    }
   ]
  }
@@ -637,7 +662,9 @@ LEADERS_EN = [
    {"name": "Benjamin W. Lee", "years": "1935 — 1977", "hook": "Refused a transfer to physics, he left the Standard Model a calculation", "story": "benjaminlee-1955"},
    {"name": "Robert H. Goddard", "years": "1882 — 1945", "hook": "8 lines mocked in 1920, 41 feet in 1926", "story": "goddard-1926"},
    {"name": "Alfred Wegener", "years": "1880 — 1930", "hook": "He said the continents move, and was right 30 years later", "story": "wegener-1912"},
-   {"name": "James Clerk Maxwell", "years": "1831 — 1879", "hook": "The speed of light, worked out the year his chair vanished", "story": "maxwell-1860"}
+   {"name": "James Clerk Maxwell", "years": "1831 — 1879", "hook": "The speed of light, worked out the year his chair vanished", "story": "maxwell-1860"},
+   {"name": "Guglielmo Marconi", "years": "1874 — 1937", "hook": "A letter unanswered, equipment smashed at customs", "story": "marconi-1896"},
+   {"name": "Charles Babbage", "years": "1791 — 1871", "hook": "He drew the machine for 28 years after the state stopped", "story": "babbage-1842"}
   ]
  },
  {
@@ -677,7 +704,10 @@ LEADERS_EN = [
    {"name": "Harriet Tubman", "years": "1822 — 1913", "hook": "13 times back at night, about 70 people brought out", "story": "tubman-1849"},
    {"name": "Bang Jeong-hwan", "years": "1899 — 1931", "hook": "A magazine with 18 subscribers became Children's Day", "story": "bangjeonghwan-1923"},
    {"name": "Lee Hoe-yeong", "years": "1867 — 1932", "hook": "The school 6 brothers bought with everything they had", "story": "leehoyoung-1910"},
-   {"name": "Florence Nightingale", "years": "1820 — 1910", "hook": "4,077 deaths drawn as one picture", "story": "nightingale-1858"}
+   {"name": "Florence Nightingale", "years": "1820 — 1910", "hook": "4,077 deaths drawn as one picture", "story": "nightingale-1858"},
+   {"name": "Susan B. Anthony", "years": "1820 — 1906", "hook": "The $100 fine she never paid", "story": "anthony-1872"},
+   {"name": "Ju Si-gyeong", "years": "1876 — 1914", "hook": "Some 20 schools, one cloth bundle", "story": "ju-1911"},
+   {"name": "Charlie Chaplin", "years": "1889 — 1977", "hook": "Re-entry revoked, a 12-minute ovation 20 years later", "story": "chaplin-1952"}
   ]
  }
 ]
