@@ -57,7 +57,7 @@ STORY = {
 
     <h2><span class="num">03</span>1895, 금고가 비었을 때</h2>
     <p>1893년 공황 뒤 미국 재무부의 금 준비금이 바닥나고 있었다. 모건은 유럽 은행들과 함께 정부에 금을 사들이는 방안을 냈지만, 정부는 일반 국민에게 직접 공채를 파는 쪽을 택했다. 준비금은 계속 줄었다. 모건은 그로버 클리블랜드 대통령과의 면담을 요구했고, 조치가 없으면 정부가 그날 채무불이행에 빠질 수 있다고 말했다.</p>
-    <p>그는 남북전쟁 때의 낡은 법조항을 찾아냈다. 정부가 금을 직접 사들이고 30년 만기 공채를 발행할 수 있게 하는 조항이었다. 모건과 로스차일드가는 3,500,000온스의 금을 재무부에 넘기고 공채를 인수했다. 브리태니커는 이 신디케이트의 규모를 62,000,000달러로 적는다. 재무부는 살아났지만, 클리블랜드는 민주당의 대중파에게 등을 돌리게 됐고 정치 생명을 잃었다.</p>
+    <p>그는 남북전쟁 때의 낡은 법조항을 찾아냈다. 정부가 금을 직접 사들이고 30년 만기 공채를 발행할 수 있게 하는 조항이었다. 모건과 로스차일드가는 3,500,000온스의 금을 재무부에 넘기고 공채를 인수했다. 브리태니커는 이 신디케이트의 규모를 62,000,000달러로 적는다. 재무부는 살아났지만, 민주당의 농민·대중파가 클리블랜드에게 등을 돌렸고 그의 정치 생명은 끝났다.</p>
 
     <h2><span class="num">04</span>1901 — 1904, 10억 달러 회사</h2>
     <p>1901년 모건은 앤드루 카네기의 제철 사업을 사들여 여러 철강·석탄·광산·해운 회사와 합쳤다. 미국철강은 자본금 14억 달러로 세워진 세계 첫 10억 달러 기업이었다. 1902년에는 국제수확기회사를 만들었고, 대서양 항로 회사들을 합친 국제상선회사도 세웠다. 그 회사의 자회사 화이트스타가 타이타닉을 소유했다.</p>
@@ -69,7 +69,7 @@ STORY = {
     <p>모건은 70세였고, 버지니아에서 주교들을 접대하다 급히 뉴욕으로 돌아왔다. 그는 매디슨가와 36번가 모퉁이의 새 도서관을 사령부로 삼았다. 그가 앉은 서쪽 방의 작은 탁자에는 카드 한 벌이 놓였다. 그는 카드를 섞으며 은행가들이 가져온 안을 듣고 &ldquo;아니, 그건 안 되겠어&rdquo;라고 짧게 말했다. 부하들은 밤낮으로 장부를 펼쳐 어느 신탁이 살 만하고 어느 곳이 죽어야 하는지를 가렸다.</p>
     <p>11월 3일 일요일 밤 9시 30분, 50명이 넘는 은행가와 철강 관계자가 도서관에 모였다. 테네시석탄철도 주식을 담보로 막대한 차입을 한 무어앤슐레이의 문제를 풀고, 남은 신탁들을 살리기 위한 자리였다. 모건은 신탁회사 사장들에게 25,000,000달러를 더 내라고 요구했다. 새벽 3시, 보고를 마친 벤저민 스트롱이 나가려 했지만 문이 잠겨 있었다. 모건이 열쇠를 주머니에 넣은 뒤였다.</p>
     <p>새벽 4시 15분, 모건이 25,000,000달러 차입안을 들고 방에 들어왔다. 변호사가 소리 내어 읽고 종이를 탁자에 놓았다. &ldquo;자, 여러분.&rdquo; 아무도 움직이지 않았다. 모건이 유니언트러스트의 에드워드 킹에게 다가가 탁자로 데려가며 말했다. &ldquo;여기가 서명할 자리입니다, 킹. 펜은 여기 있습니다.&rdquo; 킹이 서명했고, 나머지 사장들이 따라 서명했다. 4시 45분, 청동문이 열렸다.</p>
-    <p>11월 5일 두 신탁은 예금자들에게 전액을 지급하겠다고 발표했고, 11월 7일 공황은 끝났다. 1912년 12월 그는 하원 은행통화위원회의 푸조 소위에 나가 증언했다. 이듬해 3월 31일 그는 로마에서 잠든 채 75세로 죽었다. 그가 남긴 재산은 약 80,000,000달러로 추정됐다. 어느 재벌의 아들보다 적은 액수였고, 그는 그 사실을 개의치 않는 사람이었다.</p>""",
+    <p>11월 5일 두 신탁은 예금자들에게 전액을 지급하겠다고 발표했고, 11월 7일 공황은 끝났다. 1912년 12월 그는 하원 은행통화위원회의 푸조 소위에 나가 증언했다. 이듬해 3월 31일 그는 로마에서 잠든 채 75세로 죽었다. 그가 남긴 재산은 약 80,000,000달러로 추정됐다. 그가 모은 그림과 책은 메트로폴리탄 미술관과 모건 도서관에 남았다.</p>""",
     'quote_text_html': """여기가 서명할<br>자리입니다, 킹.<br>펜은 여기<br>있습니다.""",
     'quote_en': """&ldquo;There's the place, King,<br>and here's the pen.&rdquo;""",
     'quote_caption': """— <b>J. P. 모건</b> · 1907년 11월 4일 새벽, 도서관에서""",
@@ -140,7 +140,7 @@ STORY_EN = {
 
     <h2><span class="num">03</span>1895, when the vault ran dry</h2>
     <p>After the Panic of 1893 the gold reserve of the U.S. Treasury was running out. Morgan proposed that the government buy gold from his bank and European banks, but it chose instead to sell bonds directly to the public. The reserve kept falling. Morgan demanded a meeting with President Grover Cleveland and told him the government could default that day if nothing were done.</p>
-    <p>He found an old Civil War statute that allowed the government to buy gold directly and issue 30-year bonds. Morgan and the Rothschilds supplied 3,500,000 ounces of gold to the Treasury in exchange for the bonds. Britannica puts the syndicate at $62,000,000. The Treasury was saved, but Cleveland lost the populist wing of his party and with it his political career.</p>
+    <p>He found an old Civil War statute that allowed the government to buy gold directly and issue 30-year bonds. Morgan and the Rothschilds supplied 3,500,000 ounces of gold to the Treasury in exchange for the bonds. Britannica puts the syndicate at $62,000,000. The Treasury was saved, but the populist wing of Cleveland's party turned against him and his political career was over.</p>
 
     <h2><span class="num">04</span>1901 — 1904, the billion-dollar company</h2>
     <p>In 1901 Morgan bought Andrew Carnegie's steel business and merged it with steel, coal, mining and shipping firms. U.S. Steel was capitalised at $1.4 billion, the world's first billion-dollar company. In 1902 he formed International Harvester, and he also assembled International Mercantile Marine out of Atlantic shipping lines. Its subsidiary White Star owned the Titanic.</p>
@@ -152,7 +152,7 @@ STORY_EN = {
     <p>Morgan was 70. He had been in Virginia entertaining a group of Episcopal bishops and took an overnight train back to New York. He made the new library at Madison Avenue and 36th Street his headquarters. At a small table in the West Room he laid out a game of solitaire, listened to the plans the bankers brought him, and said briefly, &ldquo;No, that won't work.&rdquo; His men worked day and night through the accounts to decide which trusts could be saved and which had to be let go.</p>
     <p>At 9:30 on the evening of Sunday 3 November, more than 50 bankers and steel men gathered in the library. They were there to settle the fate of Moore &amp; Schley, a brokerage that had borrowed heavily against Tennessee Coal, Iron and Railroad stock, and to save the remaining trusts. Morgan asked the trust company presidents for another $25,000,000. At 3 in the morning Benjamin Strong finished a report and went to the front doors; they were locked. Morgan had the key in his pocket.</p>
     <p>At 4:15 Morgan came in with a statement providing for a $25,000,000 loan. A lawyer read it aloud and laid it on the table. &ldquo;There you are, gentlemen.&rdquo; No one moved. Morgan went over to Edward King of the Union Trust, drew him to the table and said: &ldquo;There's the place, King, and here's the pen.&rdquo; King signed, and the other presidents followed. At 4:45 the bronze doors opened.</p>
-    <p>On 5 November the 2 trusts announced that they would pay their depositors in full, and by 7 November the panic was over. In December 1912 Morgan testified before the Pujo Committee of the House Banking and Currency Committee. On 31 March 1913 he died in his sleep in Rome, aged 75. His fortune was estimated at about $80 million, less than that of some of his rivals' sons, and he was not a man to mind.</p>""",
+    <p>On 5 November the 2 trusts announced that they would pay their depositors in full, and by 7 November the panic was over. In December 1912 Morgan testified before the Pujo Committee of the House Banking and Currency Committee. On 31 March 1913 he died in his sleep in Rome, aged 75. His fortune was estimated at about $80 million. The art and books he collected went to the Metropolitan Museum and the Morgan Library.</p>""",
     'quote_text_html': """&ldquo;There's the place, King,<br>and here's the pen.&rdquo;""",
     'quote_caption': """— <b>J. P. Morgan</b> · in his library, before dawn on 4 November 1907""",
     'takeaway_line_html': """At 4:45 a.m.<br>the door opened""",

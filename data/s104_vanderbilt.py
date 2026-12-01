@@ -67,7 +67,7 @@ STORY = {
     <p>1868년 12월 6일 그는 뉴욕타임스에 편지를 보내 이리철도와의 거래를 부인했다. &ldquo;나는 이리철도회사와 어떤 거래도 하지 않았고, 그 회사에 주식을 판 적도, 보너스를 받은 적도 없다.&rdquo; 훗날 역사가들은 그 문장이 형식적으로는 맞지만, 드류에게 주식을 팔고 60일 만기 콜을 받은 사실을 숨긴 변명이었다고 본다. 이듬해 그는 남은 이리 주식 50,000주를 조금씩 팔다가 하루에 몰아 넘겨 회사를 거의 파산 직전까지 몰았다.</p>
 
     <h2><span class="num">05</span>1869 — 1877, 42번가의 역</h2>
-    <p>이리에서 진 그해, 그는 42번가에 그랜드 센트럴 역을 짓기 시작했다. 1871년 완공된 이 역은 맨해튼 한가운데로 들어오는 유일한 증기 철도의 종점이 됐다. 그는 4번가의 선로를 지하로 내렸고, 그 길은 훗날 파크가가 됐다. 1870년에는 뉴욕센트럴과 허드슨강 철도를 합쳐 미국 역사상 첫 거대 기업 가운데 하나를 만들었다.</p>
+    <p>이리에서 진 이듬해, 그는 42번가에 그랜드 센트럴 역을 짓기 시작했다. 1871년 완공된 이 역은 맨해튼 한가운데로 들어오는 유일한 증기 철도의 종점이 됐다. 그는 4번가의 선로를 지하로 내렸고, 그 길은 훗날 파크가가 됐다. 1870년에는 뉴욕센트럴과 허드슨강 철도를 합쳐 미국 역사상 첫 거대 기업 가운데 하나를 만들었다.</p>
     <p>1869년 8월 21일 그는 온타리오주 런던에서 사촌 프랭크 암스트롱 크로퍼드와 재혼했다. 둘째 아내의 권유로 그는 1873년 감리교 주교 홀랜드 매카이어에게 1,000,000달러를 주어 내슈빌에 밴더빌트 대학을 세웠다. 그때까지 미국에서 가장 큰 단일 기부였다.</p>
     <p>1877년 1월 4일, 그는 워싱턴플레이스 10번지 자택에서 82세로 죽었다. 8개월 가까이 방에 갇혀 지내다 여러 지병이 겹쳐 숨을 거뒀다. 재산은 105,000,000달러로 추정됐고, 그 가운데 95퍼센트를 장남 윌리엄과 그 아들들에게 남겼다. 딸들과 다른 아들은 유산을 두고 소송을 냈고, 윌리엄은 돈을 더 주어 합의했다.</p>""",
     'quote_text_html': """내가 직접<br>벌할 힘을 가진 사람을<br>소송으로<br>끌고 가는 것은<br>내 방식이 아니다.<br>법은, 내게<br>수단이 있을 때<br>너무 느리다.""",
@@ -150,7 +150,7 @@ STORY_EN = {
     <p>On 6 December 1868 he wrote to The New York Times denying any dealing with the Erie company: &ldquo;I have no dealings with the Erie Railway Company, nor have I ever sold that Company any stock or received from them any bonus.&rdquo; Historians have called the denial lame but literally accurate: he had sold his stock to Drew and taken a 60-day call rather than a bonus. The next year he sold his remaining 50,000 Erie shares in small lots and then delivered the whole block in a single day, nearly forcing the company into bankruptcy.</p>
 
     <h2><span class="num">05</span>1869 — 1877, the station on 42nd Street</h2>
-    <p>In the year he lost the Erie fight he began building Grand Central Depot on 42nd Street. Finished in 1871, it became the terminus of the only steam railroad entering the centre of Manhattan. He sank the tracks on 4th Avenue into a cut that became Park Avenue. In 1870 he combined the New York Central and the Hudson River Railroad into one of the first giant corporations in American history.</p>
+    <p>The year after he lost the Erie fight he began building Grand Central Depot on 42nd Street. Finished in 1871, it became the terminus of the only steam railroad entering the centre of Manhattan. He sank the tracks on 4th Avenue into a cut that became Park Avenue. In 1870 he combined the New York Central and the Hudson River Railroad into one of the first giant corporations in American history.</p>
     <p>On 21 August 1869 he married a cousin, Frank Armstrong Crawford, in London, Ontario. At her urging he gave $1,000,000 to Bishop Holland McTyeire to found Vanderbilt University in Nashville in 1873, the largest single charitable gift in America to that date.</p>
     <p>He died at 10 Washington Place on 4 January 1877, aged 82, after nearly 8 months confined to his rooms. His estate was estimated at $105,000,000, and he left 95 per cent of it to his eldest son William and William's sons. His daughters and his other son contested the will, and William settled with them by giving them more.</p>""",
     'quote_text_html': """&ldquo;It is not according to my mode<br>of doing things to bring a suit<br>against a man that I have<br>the power in my own hands<br>to punish&hellip; The law, as I view it,<br>goes too slow for me when I have<br>the remedy in my own hands.&rdquo;""",
