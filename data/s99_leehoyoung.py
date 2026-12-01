@@ -22,7 +22,7 @@ STORY = {
     'minutes': """18분""",
     'sources_count': 9,
     'img': """leehoyoung""",
-    'alt': """이회영의 흑백 에디토리얼 초상, 털모자와 목을 감은 검은 두루마기, 짧은 콧수염, 오른쪽에서 금빛 빛이 어깨에 비친다(1910년대 공개 사진 기반)""",
+    'alt': """이회영의 흑백 에디토리얼 초상, 털모자와 목을 감은 검은 두루마기, 짧은 콧수염, 오른쪽에서 금빛 빛이 어깨에 비친다(1920년대 공개 사진 기반)""",
     'tl_head': """저동의 명문가에서<br>다롄의 감옥까지""",
     'tl_hint': """단계를 눌러보세요""",
     'filebox': [
@@ -88,7 +88,7 @@ STORY = {
       <li>(사)우당이회영기념사업회, &lsquo;사상과 교훈&rsquo; — 자유·평등 사상, 노비 해방과 적서 차별 시정, 아나키즘과 지방분권 구상, 이상재의 추모사. http://www.leehoeyeong.or.kr/woodang-life-and-thoughts/thoughts-and-lessons</li>
       <li>경향신문, &lsquo;이회영, 끝없는 애국의 길&rsquo; (2010.09.05) — 헤이그 밀사 파견의 경위, 상동교회 학감, 40만 원과 오늘 값, 신흥무관학교와 김산, 대련 수상서와 뤼순감옥. https://www.khan.co.kr/article/201009051750102</li>
       <li>한국독립운동사연구소, 한시준, &lsquo;신흥무관학교와 한국독립운동&rsquo; (2011) — 1911년 6월 설립, 1920년까지 약 3,500명, 노블리스 오블리주와 독립전쟁론. https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001610971</li>""",
-    'fine': """재산 규모는 &lsquo;40만 원&rsquo;으로 여러 기관이 일치하지만, 우리역사넷은 &lsquo;40만 냥&rsquo;으로도 적습니다. 본문은 원 단위를 쓰고 오늘 값 600억 원은 서울역사박물관과 연합뉴스의 환산을 따랐습니다. 이 환산은 기관마다 600억에서 2조 원까지 차이가 납니다. 학교 이름도 시기에 따라 다릅니다. 1911년 개교할 때는 신흥강습소였고, 신흥무관학교라는 이름은 3·1운동 이후에 널리 쓰였습니다. 본문은 개교 당시의 이름을 쓰고 신흥무관학교로 통칭되는 점을 밝혔습니다. 사망 경위는 고문 치사로 보는 것이 통설이지만, 일본 당국은 자살로 발표했고, 재판 없이 교수형에 처했다는 기록도 있습니다. 본문은 고문 뒤 옥사로 적고 당국의 발표를 함께 적었습니다. 초상은 1910년대 공개 사진을 바탕으로 만든 에디토리얼 이미지입니다.""",
+    'fine': """재산 규모는 &lsquo;40만 원&rsquo;으로 여러 기관이 일치하지만, 우리역사넷은 &lsquo;40만 냥&rsquo;으로도 적습니다. 본문은 원 단위를 쓰고 오늘 값 600억 원은 서울역사박물관과 연합뉴스의 환산을 따랐습니다. 이 환산은 기관마다 600억에서 2조 원까지 차이가 납니다. 학교 이름도 시기에 따라 다릅니다. 1911년 개교할 때는 신흥강습소였고, 신흥무관학교라는 이름은 3·1운동 이후에 널리 쓰였습니다. 본문은 개교 당시의 이름을 쓰고 신흥무관학교로 통칭되는 점을 밝혔습니다. 사망 경위는 고문 치사로 보는 것이 통설이지만, 일본 당국은 자살로 발표했고, 재판 없이 교수형에 처했다는 기록도 있습니다. 본문은 고문 뒤 옥사로 적고 당국의 발표를 함께 적었습니다. 초상은 1920년대에 촬영된 공개 사진을 바탕으로 만든 에디토리얼 이미지입니다.""",
     'timeline': [
         {"k": "1단계", "name": "저동", "year": "1867 — 1905", "sub": ["이조판서의 아들", "노비 해방", "을사늑약"], "title": "명문가의 넷째", "body": "1867년 명문가에서 태어나 종들을 풀어 주고 신식 결혼을 했으며, 1905년 을사늑약에 반대해 조약 철회와 암살을 모의했습니다."},
         {"k": "2단계", "name": "서전서숙", "year": "1906 — 1910", "sub": ["간도 용정", "신민회", "헤이그 밀사"], "title": "학교의 예고편", "body": "1906년 용정에 서전서숙을 세웠고, 1907년 신민회 중앙위원이 되어 헤이그 밀사 파견을 관철시켰습니다."},
@@ -109,7 +109,7 @@ STORY_EN = {
     'desc': """In December 1910 six brothers of a leading Seoul family sold everything they owned for 400,000 won, crossed the Yalu with some 50 relatives, and used the money to found a school. In 10 years it produced 3,500 officers for the independence armies. On 17 November 1932 Lee Hoe-yeong died in a prison at Dalian, aged 65.""",
     'card_desc': """A school bought with a family fortune trained 3,500 soldiers.""",
     'minutes': """18 min read""",
-    'alt': """Black-and-white editorial portrait of Lee Hoe-yeong, a fur winter cap and a dark traditional Korean coat wrapped at the neck, a short moustache, gold light falling on his shoulder from the right (from a photograph of the 1910s)""",
+    'alt': """Black-and-white editorial portrait of Lee Hoe-yeong, a fur winter cap and a dark traditional Korean coat wrapped at the neck, a short moustache, gold light falling on his shoulder from the right (from a photograph of the 1920s)""",
     'tl_head': """From a house in Jeo-dong<br>to a prison at Dalian""",
     'filebox_title': """Case file""",
     'filebox': [
@@ -173,7 +173,7 @@ STORY_EN = {
       <li>Udang Lee Hoe-yeong Memorial Society, &lsquo;Thought and lessons&rsquo; — liberty and equality, the freeing of slaves, anarchism and local government, and Yi Sang-jae's tribute. http://www.leehoeyeong.or.kr/woodang-life-and-thoughts/thoughts-and-lessons</li>
       <li>Kyunghyang Shinmun, &lsquo;Lee Hoe-yeong, the endless road of patriotism&rsquo; (5 September 2010) — how the Hague mission was arranged, his post at the Sangdong church, 400,000 won, the school and Kim San, the Dalian police station and Lushun prison. https://www.khan.co.kr/article/201009051750102</li>
       <li>Han Si-jun, &lsquo;Sinheung Military School and the Korean independence movement&rsquo;, Journal of Korean Independence Movement Studies (2011) — founded June 1911, about 3,500 graduates by 1920, noblesse oblige and the strategy of an independence war. https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001610971</li>""",
-    'fine': """The size of the fortune is given as 400,000 won by several institutions, while Our History Net also gives 400,000 nyang. This article uses won, and takes the figure of some 60 billion won today from the Seoul Museum of History and Yonhap; conversions range from 60 billion to 2 trillion won. The name of the school also changed: it opened in 1911 as the Sinheung study hall, and the name Sinheung Military School came into general use after the 1 March 1919 movement. This article uses the name it had at its opening and notes the later one. Death is generally understood to have followed torture, though the Japanese authorities announced suicide and one account records an execution without trial; the article gives torture and adds the official announcement. The portrait is an editorial image made from a photograph of the 1910s.""",
+    'fine': """The size of the fortune is given as 400,000 won by several institutions, while Our History Net also gives 400,000 nyang. This article uses won, and takes the figure of some 60 billion won today from the Seoul Museum of History and Yonhap; conversions range from 60 billion to 2 trillion won. The name of the school also changed: it opened in 1911 as the Sinheung study hall, and the name Sinheung Military School came into general use after the 1 March 1919 movement. This article uses the name it had at its opening and notes the later one. Death is generally understood to have followed torture, though the Japanese authorities announced suicide and one account records an execution without trial; the article gives torture and adds the official announcement. The portrait is an editorial image made from a photograph taken in the 1920s.""",
     'timeline': [
         {"k": "1", "name": "Jeo-dong", "year": "1867 — 1905", "sub": ["A minister's son", "Slaves freed", "The 1905 treaty"], "title": "The fourth son", "body": "Born in 1867 into a great house, he freed its slaves and married in a church, and in 1905 fought the treaty that took Korea's diplomacy."},
         {"k": "2", "name": "Seojeon", "year": "1906 — 1910", "sub": ["Longjing", "Sinminhoe", "The Hague"], "title": "The rehearsal", "body": "He founded a school at Longjing in 1906, joined the Sinminhoe in 1907 and pushed through the mission to The Hague."},

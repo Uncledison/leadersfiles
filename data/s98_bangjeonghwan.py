@@ -22,7 +22,7 @@ STORY = {
     'minutes': """17분""",
     'sources_count': 8,
     'img': """bangjeonghwan""",
-    'alt': """방정환의 흑백 에디토리얼 초상, 챙 넓은 중절모와 두꺼운 외투, 넥타이 차림에 오른쪽에서 금빛 빛이 모자와 어깨에 비친다(1930년대 공개 사진 기반)""",
+    'alt': """방정환의 흑백 에디토리얼 초상, 챙 넓은 중절모와 두꺼운 외투, 넥타이 차림에 오른쪽에서 금빛 빛이 모자와 어깨에 비친다(1938년 이전 공개 사진 기반)""",
     'tl_head': """야주개의 상인 집에서<br>망우리 묘소까지""",
     'tl_hint': """단계를 눌러보세요""",
     'filebox': [
@@ -88,7 +88,7 @@ STORY = {
       <li>국립한글박물관 웹진, &lsquo;한평생 어린이에게 위로와 희망을 전했던 소파 방정환&rsquo; — 1923년 색동회와 『어린이』, 첫 어린이날 기념식, 1949년 5월 5일 제정, 1975년 법정공휴일. https://www.hangeul.go.kr/webzine/202205/sub2_2.html</li>
       <li>한국역대인물 종합정보시스템, &lsquo;방정환&rsquo; — 1920년 도요대학, 1921년 천도교소년회, 1922년 어린이의 날, 1923년 『어린이』와 기념식, 1928년 세계아동예술전람회. http://people.aks.ac.kr/front/dirSer/ppl/pplView.aks?pplId=PPL_7HIL_A1899_1_0004934</li>
       <li>위키백과, &lsquo;어린이날&rsquo; — 1922년 제정과 1923년 첫 기념식, 날짜 변경과 부활의 경과. https://ko.wikipedia.org/wiki/어린이날</li>""",
-    'fine': """나이는 자료마다 표기가 다릅니다. 1931년에서 1899년을 빼면 32이 되지만, 1899년 11월 9일생이 1931년 7월 23일에 죽었으므로 만 나이로는 31세입니다. 백과사전 본문에는 세는나이로 33세라고 적힌 곳도 있습니다. 본문은 만 31세로 적었습니다. 첫 어린이날도 두 가지로 갈립니다. 1922년 5월 1일 천도교소년회가 &lsquo;어린이의 날&rsquo;을 제정했다는 기록과, 1923년 5월 1일 색동회와 조선소년운동협회가 첫 기념식을 열었다는 기록이 함께 있습니다. 본문은 제정 1922년, 첫 기념식 1923년으로 나누어 적었습니다. 마지막 말은 여러 전기에서 전하는 것으로, 육성 기록은 남아 있지 않습니다. 초상은 1930년대 공개 사진을 바탕으로 만든 에디토리얼 이미지입니다.""",
+    'fine': """나이는 자료마다 표기가 다릅니다. 1931년에서 1899년을 빼면 32이 되지만, 1899년 11월 9일생이 1931년 7월 23일에 죽었으므로 만 나이로는 31세입니다. 백과사전 본문에는 세는나이로 33세라고 적힌 곳도 있습니다. 본문은 만 31세로 적었습니다. 첫 어린이날도 두 가지로 갈립니다. 1922년 5월 1일 천도교소년회가 &lsquo;어린이의 날&rsquo;을 제정했다는 기록과, 1923년 5월 1일 색동회와 조선소년운동협회가 첫 기념식을 열었다는 기록이 함께 있습니다. 본문은 제정 1922년, 첫 기념식 1923년으로 나누어 적었습니다. 마지막 말은 여러 전기에서 전하는 것으로, 육성 기록은 남아 있지 않습니다. 초상은 1938년 이전에 공개된 사진을 바탕으로 만든 에디토리얼 이미지입니다.""",
     'timeline': [
         {"k": "1단계", "name": "야주개", "year": "1899 — 1917", "sub": ["보성소학교", "소년입지회", "등단"], "title": "상인 집의 막내", "body": "1899년 종로 야주개에서 태어나 보성소학교에 다녔고, 집안이 기울자 1908년 소년입지회를 만들었고, 1917년 등단했습니다."},
         {"k": "2단계", "name": "독립신문", "year": "1917 — 1920", "sub": ["손병희의 사위", "3·1운동", "도쿄 유학"], "title": "등사기와 우물", "body": "1917년 천도교 교주의 사위가 됐고, 1919년 조선독립신문 2호를 찍어 돌리다 체포됐다가 풀려났고, 1920년 도쿄로 갔습니다."},
@@ -109,7 +109,7 @@ STORY_EN = {
     'desc': """On 20 March 1923 a 23-year-old started a magazine for children. He offered it free, and 18 people signed up. Two months later, on 1 May, he created Children's Day and had 120,000 leaflets handed out. He died on 23 July 1931, aged 31.""",
     'card_desc': """The word for &ldquo;child&rdquo; in Korean was his to give.""",
     'minutes': """17 min read""",
-    'alt': """Black-and-white editorial portrait of Bang Jeong-hwan, a wide-brimmed fedora, a heavy overcoat and a tie, gold light falling on the hat and shoulder from the right (from a photograph published in the 1930s)""",
+    'alt': """Black-and-white editorial portrait of Bang Jeong-hwan, a wide-brimmed fedora, a heavy overcoat and a tie, gold light falling on the hat and shoulder from the right (from a photograph published no later than 1938)""",
     'tl_head': """From a merchant's house<br>to the grave at Manguri""",
     'filebox_title': """Case file""",
     'filebox': [
@@ -173,7 +173,7 @@ STORY_EN = {
       <li>National Hangeul Museum webzine, &lsquo;Sopa Bang Jeong-hwan&rsquo; — Saekdonghoe and Eorini in 1923, the first Children's Day, the date of 5 May in 1949 and the public holiday of 1975. https://www.hangeul.go.kr/webzine/202205/sub2_2.html</li>
       <li>Korean Historical Figures Database, &lsquo;Bang Jeong-hwan&rsquo; — Toyo University in 1920, the boys' society of 1921, Children's Day in 1922, Eorini and the ceremony of 1923, the exhibition of 1928. http://people.aks.ac.kr/front/dirSer/ppl/pplView.aks?pplId=PPL_7HIL_A1899_1_0004934</li>
       <li>Wikipedia (Korean), &lsquo;Children's Day&rsquo; — the proclamation of 1922 and the first ceremony of 1923, the changes of date and the revival. https://ko.wikipedia.org/wiki/어린이날</li>""",
-    'fine': """The age is given differently in different sources. Subtracting 1899 from 1931 gives 32, but as he was born on 9 November 1899 and died on 23 July 1931 he was 31 by the Western count, and some encyclopedias give 33 by the old Korean count. This article uses 31. The first Children's Day is also split in the sources: one set records the proclamation of Children's Day by the Cheondogyo Boys' Society on 1 May 1922, another the first ceremony held by Saekdonghoe and the Korean Boys' Movement Association on 1 May 1923. This article separates the proclamation of 1922 from the first ceremony of 1923. His last words are reported in several biographies; no recording of them survives. The portrait is an editorial image made from a photograph published in the 1930s.""",
+    'fine': """The age is given differently in different sources. Subtracting 1899 from 1931 gives 32, but as he was born on 9 November 1899 and died on 23 July 1931 he was 31 by the Western count, and some encyclopedias give 33 by the old Korean count. This article uses 31. The first Children's Day is also split in the sources: one set records the proclamation of Children's Day by the Cheondogyo Boys' Society on 1 May 1922, another the first ceremony held by Saekdonghoe and the Korean Boys' Movement Association on 1 May 1923. This article separates the proclamation of 1922 from the first ceremony of 1923. His last words are reported in several biographies; no recording of them survives. The portrait is an editorial image made from a photograph published no later than 1938.""",
     'timeline': [
         {"k": "1", "name": "Jajugae", "year": "1899 — 1917", "sub": ["Boseong", "Boys' society", "First byline"], "title": "The youngest in a merchant's house", "body": "Born in Jongno in 1899, he went to Boseong Primary, formed a boys' society in 1908 when the family lost its money, and published his first piece in 1917."},
         {"k": "2", "name": "The presses", "year": "1917 — 1920", "sub": ["Son Byeong-hui's son-in-law", "1 March 1919", "Tokyo"], "title": "The duplicator in the well", "body": "He married into the family of the Cheondogyo leader in 1917, printed issue no. 2 of Korean Independence News in 1919 and was released after a week, then left for Tokyo in 1920."},
