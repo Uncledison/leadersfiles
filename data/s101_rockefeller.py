@@ -55,7 +55,7 @@ STORY = {
     <p>1855년 8월, 그는 취업을 시작했다. 클리블랜드의 상공업체 가운데 신용등급이 높은 곳을 골라 목록을 만들고, 철도와 은행, 도매상들을 찾았다. 작은 가게는 가지 않았다. 각 회사에서 그는 사장을 만나 달라고 했고, 사장이 없으면 사환에게 곧바로 말했다. &ldquo;부기를 할 줄 알고, 일자리를 구하고 있습니다.&rdquo;</p>
     <p>그는 하루 8시에 하숙집을 나서 검은 정장과 높은 칼라, 검은 넥타이를 갖춰 입고 하루 종일 걸었다. 6일씩 6주였다. 발이 아플 만큼 같은 거리를 걸었고, 아무도 소년을 원하지 않았다. 목록의 끝에 닿으면 그는 다시 맨 위부터 시작했다. 어떤 회사는 3번까지 찾아갔다. 그는 훗날 &ldquo;나는 매일 내 사업을 했다. 일자리를 구하는 사업이었다. 그것에 하루를 다 썼다&rdquo;고 회고했다.</p>
     <p>9월 26일 아침, 그는 머윈가의 휴이트앤터틀에 들어갔다. 곡물과 축산물 위탁 판매상이었다. 젊은 파트너 헨리 터틀이 장부를 볼 사람이 필요하다며 점심 뒤에 다시 오라고 했다. 그는 계단을 내려와 모퉁이를 돌자마자 거리에서 뛰었다. 오후에 다시 찾아가 필체를 본 시니어 파트너 아이작 휴이트가 말했다. &ldquo;기회를 주지.&rdquo; 그는 코트를 벗고 바로 일을 시작했다. 급료 이야기는 없었다.</p>
-    <p>3개월 동안 그는 급료 없이 일했고, 1855년 마지막 날에 그 3개월 치로 50달러를 받았다. 하루 50센트가 조금 넘는 돈이었다. 곧 월급이 오른 뒤에도 그는 모든 수입과 지출, 기부를 장부에 적었다. 16세에 수입의 6퍼센트를 기부했고, 20세에는 10퍼센트를 넘겼다. 그는 9월 26일을 &lsquo;잡 데이&rsquo;라 부르며 해마다 생일보다 성대하게 기념했다. &ldquo;내 장래가 모두 그날에 달려 있었던 것 같습니다. 나는 가끔 &lsquo;그 일자리를 얻지 못했다면 어떻게 되었을까&rsquo; 하고 물을 때마다 떨립니다.&rdquo;</p>
+    <p>3개월 동안 그는 급료 없이 일했고, 그 3개월 치로 50달러를 받았다. 하루 50센트가 조금 넘는 돈이었다. 곧 월급이 오른 뒤에도 그는 모든 수입과 지출, 기부를 장부에 적었다. 16세에 수입의 6퍼센트를 기부했고, 20세에는 10퍼센트를 넘겼다. 그는 9월 26일을 &lsquo;잡 데이&rsquo;라 부르며 해마다 생일보다 성대하게 기념했다. &ldquo;내 장래가 모두 그날에 달려 있었던 것 같습니다. 나는 가끔 &lsquo;그 일자리를 얻지 못했다면 어떻게 되었을까&rsquo; 하고 물을 때마다 떨립니다.&rdquo;</p>
 
     <h2><span class="num">03</span>1859 — 1870, 장부에서 유전으로</h2>
     <p>1859년 그는 모리스 클라크, 조지 가드너와 함께 곡물 위탁상을 열었다. 자본금은 4,000달러였다. 그는 800달러를 모아 두었고, 아버지에게 1,000달러를 연 10퍼센트로 빌렸다. 첫해 이익은 4,400달러, 둘째 해에는 17,000달러였다. 남북전쟁이 시작되자 북군의 식량과 물자 주문이 밀려들었다.</p>
@@ -74,7 +74,7 @@ STORY = {
     <p>1937년 5월 23일, 그는 플로리다주 오먼드비치에서 97세로 죽었다. 사망 직전까지 그의 전 재산 기부액은 5억 3,000만 달러로 추정됐다. 장부 사환으로 시작한 소년이 남긴 마지막 문장은 첫 직장에서 배운 것이었다. &ldquo;나는 일하고, 아끼고, 나누도록 훈련받았습니다.&rdquo;</p>""",
     'quote_text_html': """내 장래가 모두<br>그날에 달려 있었던<br>것 같습니다.<br>나는 가끔<br>&lsquo;그 일자리를<br>얻지 못했다면<br>어떻게 되었을까&rsquo; 하고<br>물을 때마다 떨립니다.""",
     'quote_en': """&ldquo;All my future seemed to hinge on that day; and I often tremble when I ask myself the question: &lsquo;What if I had not got the job?&rsquo;&rdquo;""",
-    'quote_caption': """— <b>존 D. 록펠러</b> · 회고록(1936)에 전하는 말""",
+    'quote_caption': """— <b>존 D. 록펠러</b> · 『우연한 회고』(1909)에 전하는 말""",
     'takeaway_line_html': """그는 같은 거리를<br>6주 동안 다시 걸었다""",
     'takeaway_sub': """1855년 9월 26일, 16세의 록펠러가 클리블랜드의 휴이트앤터틀에서 장부 사환 자리를 얻었다. 그 전 6주 동안 그는 매일 거절당했고, 목록의 끝에 닿으면 다시 맨 위부터 걸었다. 그는 평생 그날을 생일보다 크게 기념했다.""",
     'share_title': """1855, 6주 동안의 노크 · LEADERS FILES""",
@@ -140,7 +140,7 @@ STORY_EN = {
     <p>In August 1855 he began looking for work. He made a list of Cleveland's businesses with the highest credit ratings and went to the railroads, the banks and the wholesale merchants. He did not go to small shops. At each firm he asked for the top man, and when the man was unavailable he told the assistant: &ldquo;I understand bookkeeping, and I'd like to get work.&rdquo;</p>
     <p>He left his boarding house at 8 each morning in a dark suit, high collar and black tie, and walked all day. It went on 6 days a week for 6 consecutive weeks; his feet ached from the streets, and no one wanted a boy. When he reached the end of his list he started again at the top. Some firms he visited 3 times. &ldquo;I was working every day at my business &mdash; the business of looking for work,&rdquo; he said. &ldquo;I put in my full time at this every day.&rdquo;</p>
     <p>On the morning of 26 September he walked into Hewitt &amp; Tuttle on Merwin Street, commission merchants and produce shippers. The junior partner, Henry Tuttle, needed help with the books and asked him to come back after lunch. He walked out with restraint, and once around the corner he ran down the street. That afternoon the senior partner, Isaac Hewitt, looked at his handwriting and said: &ldquo;We'll give you a chance.&rdquo; He took off his coat and started work. Wages were not mentioned.</p>
-    <p>He worked 3 months without pay and on the last day of 1855 received $50 for the quarter, a little over 50 cents a day. When his wages rose he still wrote down every receipt, every expense and every donation. At 16 he gave 6 per cent of his earnings to charity; by 20 it was more than 10 per cent. He called 26 September &ldquo;Job Day&rdquo; and celebrated it more heartily than his birthday. &ldquo;All my future seemed to hinge on that day,&rdquo; he said, &ldquo;and I often tremble when I ask myself the question: &lsquo;What if I had not got the job?&rsquo;&rdquo;</p>
+    <p>He worked 3 months without pay and received $50 for the quarter, a little over 50 cents a day. When his wages rose he still wrote down every receipt, every expense and every donation. At 16 he gave 6 per cent of his earnings to charity; by 20 it was more than 10 per cent. He called 26 September &ldquo;Job Day&rdquo; and celebrated it more heartily than his birthday. &ldquo;All my future seemed to hinge on that day,&rdquo; he said, &ldquo;and I often tremble when I ask myself the question: &lsquo;What if I had not got the job?&rsquo;&rdquo;</p>
 
     <h2><span class="num">03</span>1859 — 1870, from ledger to oil</h2>
     <p>In 1859 he went into the produce commission business with Maurice Clark and George Gardner. The capital was $4,000. He had saved $800 and borrowed $1,000 from his father at 10 per cent. The firm made $4,400 in its first year and $17,000 in its second, and when the Civil War began the orders of the Union Army poured in.</p>
@@ -158,7 +158,7 @@ STORY_EN = {
     <p>He never drank or smoked, taught Sunday school at his Baptist church, and served at times as its janitor. He took the elevated train to his office even after his fortune grew, and he became known for handing out dimes to adults and nickels to children.</p>
     <p>He died at Ormond Beach, Florida, on 23 May 1937, aged 97. His lifetime giving was estimated at $530 million. The last line he left behind was what the first job had taught him: &ldquo;I was trained to work, to save, and to give.&rdquo;</p>""",
     'quote_text_html': """&ldquo;All my future seemed<br>to hinge on that day;<br>and I often tremble<br>when I ask myself<br>the question:<br>&lsquo;What if I had not<br>got the job?&rsquo;&rdquo;""",
-    'quote_caption': """— <b>John D. Rockefeller</b> · as recalled in Random Reminiscences of Men and Events (1936)""",
+    'quote_caption': """— <b>John D. Rockefeller</b> · as recalled in Random Reminiscences of Men and Events (1909)""",
     'takeaway_line_html': """He walked the same<br>streets again for 6 weeks""",
     'takeaway_sub': """On 26 September 1855, a 16-year-old Rockefeller was hired as an assistant bookkeeper at Hewitt & Tuttle in Cleveland. For the six weeks before, he was turned away every day, and when he reached the end of his list he started again at the top. He celebrated that day more than his birthday for the rest of his life.""",
     'share_title': """1855, six weeks of knocking · LEADERS FILES""",
