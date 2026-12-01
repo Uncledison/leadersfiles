@@ -75,7 +75,7 @@ STORY = {
       <li>Chief Marketer, &lsquo;The Cutting Edge&rsquo; (2005년 4월 1일) — 페인터의 조언, MIT 자문과 &lsquo;기술 교육을 받았더라면&rsquo; 발언, 1901년 니커슨 합류, 5달러 가격. https://www.chiefmarketer.com/the-cutting-edge/</li>
       <li>Wikipedia, &lsquo;King C. Gillette&rsquo; — 1855년 1월 5일 출생, 1871년 시카고 대화재, 1891년 크라운 코크, 스티븐 포터와 니커슨, 1901년 9월 28일 설립과 1902년 7월 사명 변경, 1903년 51개·168장, 1904년 9만 884개·12만 3,648장, 1906년 30만 달러, 1908년 공장, 1915년 45만 개·7,000만 장, 1917년 미군 공급, 1932년 사망, 2005년 570억 달러. https://en.wikipedia.org/wiki/King_C._Gillette</li>
       <li>미국 특허 제775,134호, &lsquo;Safety Razor&rsquo; (1904년 11월 15일 등록) — 얇은 강판 날을 끼우는 면도기 구조. https://patents.google.com/patent/US775134A/en</li>
-      <li>Smithsonian Institution 관련 자료로 전해지는 1917년 미군 야전 면도 세트 공급 — 회사가 정부 예산으로 병사들에게 면도기를 공급한 사실. https://en.wikipedia.org/wiki/King_C._Gillette</li>
+      <li>Wikipedia, &lsquo;King C. Gillette&rsquo;에 정리된 1917년 미군 야전 면도 세트 공급 — 회사가 정부 예산으로 병사들에게 면도기를 공급한 사실. https://en.wikipedia.org/wiki/King_C._Gillette</li>
       <li>Wikipedia, &lsquo;Safety razor&rsquo; — 19세기 중반의 안전면도기와 캄페 형제의 forged blade, 질레트 이전의 시도. https://en.wikipedia.org/wiki/Safety_razor</li>""",
     'fine': """6년은 1895년의 착상에서 1901년 회사 설립까지, 또는 1903년 생산 시작까지로 셀 수 있습니다. 이 글은 착상에서 회사 설립까지를 6년으로 썼습니다. MIT의 조언과 &lsquo;기술 교육을 받았더라면&rsquo;이라는 말은 그 자신의 회고로 전해지며, 원문 인터뷰는 확인되지 않아 &lsquo;널리 인용되는 회고&rsquo;로 적었습니다. 면도기를 싸게 팔고 날로 버는 방식은 질레트가 처음 만든 것이 아니라 경쟁사들이 먼저 쓰던 것이고, 회사도 그 방식을 받아들였습니다. 1917년 미군 공급 규모는 자료마다 달라 수치를 쓰지 않았습니다. 초상은 1890년대 말 공개 사진을 바탕으로 만든 에디토리얼 이미지입니다.""",
     'timeline': [
