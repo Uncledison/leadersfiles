@@ -150,6 +150,26 @@ LINEUP = [
     "name": "구인회",
     "years": "1907 — 1969",
     "hook": "잘 팔린 크림의 뚜껑이 자꾸 깨져서"
+   },
+   {
+    "name": "도요다 기이치로",
+    "years": "1894 — 1952",
+    "hook": "엔진 주물 500개를 버리고 만든 첫 승용차"
+   },
+   {
+    "name": "C. J. 워커 부인",
+    "years": "1867 — 1919",
+    "hook": "세탁부에서 2만 명의 판매원을 둔 회사까지"
+   },
+   {
+    "name": "킹 질레트",
+    "years": "1855 — 1932",
+    "hook": "만들 수 없다던 면도날, 첫해 판매 51개"
+   },
+   {
+    "name": "헨리 하인즈",
+    "years": "1844 — 1919",
+    "hook": "파산 두 달 뒤, 이름을 뺀 회사로 다시"
    }
   ]
  },
@@ -319,6 +339,11 @@ LINEUP = [
     "name": "이휘소",
     "years": "1935 — 1977",
     "hook": "물리학과로 못 간 학생이 표준모형의 계산을 남겼다"
+   },
+   {
+    "name": "로버트 고다드",
+    "years": "1882 — 1945",
+    "hook": "조롱받은 논문 8줄, 6년 뒤 41피트"
    }
   ]
  },
@@ -512,7 +537,11 @@ LEADERS_EN = [
    {"name": "Howard Schultz", "years": "1953 — ", "hook": "242 people, and 217 who said no", "story": "schultz-1987"},
    {"name": "Enzo Ferrari", "years": "1898 — 1988", "hook": "At 49, the first car with his name, in a factory that burned twice", "story": "ferrari-1947"},
    {"name": "Phil Knight", "years": "1938 — ", "hook": "From a 50-dollar sample order and a car trunk to Nike", "story": "knight-1964"},
-   {"name": "Koo In-hwoi", "years": "1907 — 1969", "hook": "The lids on his best-selling cream kept cracking", "story": "kooinhwoi-1947"}
+   {"name": "Koo In-hwoi", "years": "1907 — 1969", "hook": "The lids on his best-selling cream kept cracking", "story": "kooinhwoi-1947"},
+   {"name": "Kiichiro Toyoda", "years": "1894 — 1952", "hook": "500 engine blocks thrown away before the first car", "story": "toyoda-1934"},
+   {"name": "Madam C. J. Walker", "years": "1867 — 1919", "hook": "From the washtub to a company with 20,000 agents", "story": "walker-1906"},
+   {"name": "King C. Gillette", "years": "1855 — 1932", "hook": "A blade they said could not be made; 51 sold the first year", "story": "gillette-1903"},
+   {"name": "Henry J. Heinz", "years": "1844 — 1919", "hook": "Two months after bankruptcy, a company without his name", "story": "heinz-1876"}
   ]
  },
  {
@@ -551,7 +580,8 @@ LEADERS_EN = [
    {"name": "Richard Feynman", "years": "1918 — 1988", "hook": "One sealed letter after his wife died", "story": "feynman-1945"},
    {"name": "Barbara McClintock", "years": "1902 — 1992", "hook": "Genes nobody believed, and a Nobel Prize 32 years later", "story": "mcclintock-1951"},
    {"name": "Subrahmanyan Chandrasekhar", "years": "1910 — 1995", "hook": "The greatest authority laughed at a 24-year-old's calculation", "story": "chandrasekhar-1935"},
-   {"name": "Benjamin W. Lee", "years": "1935 — 1977", "hook": "Refused a transfer to physics, he left the Standard Model a calculation", "story": "benjaminlee-1955"}
+   {"name": "Benjamin W. Lee", "years": "1935 — 1977", "hook": "Refused a transfer to physics, he left the Standard Model a calculation", "story": "benjaminlee-1955"},
+   {"name": "Robert H. Goddard", "years": "1882 — 1945", "hook": "8 lines mocked in 1920, 41 feet in 1926", "story": "goddard-1926"}
   ]
  },
  {
