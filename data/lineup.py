@@ -344,6 +344,11 @@ LINEUP = [
     "name": "로버트 고다드",
     "years": "1882 — 1945",
     "hook": "조롱받은 논문 8줄, 6년 뒤 41피트"
+   },
+   {
+    "name": "알프레드 베게너",
+    "years": "1880 — 1930",
+    "hook": "대륙이 움직인다고 했다가 30년 뒤에 옳았던 사람"
    }
   ]
  },
@@ -497,6 +502,26 @@ LINEUP = [
     "name": "안중근",
     "years": "1879 — 1910",
     "hook": "사형 선고 뒤에 쓴 동양평화론"
+   },
+   {
+    "name": "해리엇 터브먼",
+    "years": "1822 — 1913",
+    "hook": "밤에 13번 돌아가 70명을 데리고 나왔다"
+   },
+   {
+    "name": "방정환",
+    "years": "1899 — 1931",
+    "hook": "신청자 18명이던 잡지가 어린이날이 됐다"
+   },
+   {
+    "name": "이회영",
+    "years": "1867 — 1932",
+    "hook": "6형제가 전 재산을 팔아 세운 학교"
+   },
+   {
+    "name": "플로렌스 나이팅게일",
+    "years": "1820 — 1910",
+    "hook": "4,077명의 죽음을 그림 한 장으로"
    }
   ]
  }
@@ -581,7 +606,8 @@ LEADERS_EN = [
    {"name": "Barbara McClintock", "years": "1902 — 1992", "hook": "Genes nobody believed, and a Nobel Prize 32 years later", "story": "mcclintock-1951"},
    {"name": "Subrahmanyan Chandrasekhar", "years": "1910 — 1995", "hook": "The greatest authority laughed at a 24-year-old's calculation", "story": "chandrasekhar-1935"},
    {"name": "Benjamin W. Lee", "years": "1935 — 1977", "hook": "Refused a transfer to physics, he left the Standard Model a calculation", "story": "benjaminlee-1955"},
-   {"name": "Robert H. Goddard", "years": "1882 — 1945", "hook": "8 lines mocked in 1920, 41 feet in 1926", "story": "goddard-1926"}
+   {"name": "Robert H. Goddard", "years": "1882 — 1945", "hook": "8 lines mocked in 1920, 41 feet in 1926", "story": "goddard-1926"},
+   {"name": "Alfred Wegener", "years": "1880 — 1930", "hook": "He said the continents move, and was right 30 years later", "story": "wegener-1912"}
   ]
  },
  {
@@ -617,7 +643,11 @@ LEADERS_EN = [
    {"name": "Audrey Hepburn", "years": "1929 — 1993", "hook": "A hungry winter took the ballet; the face it left took the screen", "story": "hepburn-1944"},
    {"name": "Malala Yousafzai", "years": "1997 — ", "hook": "A bullet crossed a 15-year-old's head, and she spoke at the UN", "story": "malala-2012"},
    {"name": "Desmond Tutu", "years": "1931 — 2021", "hook": "He wrote that the violence was coming, six weeks early", "story": "tutu-1976"},
-   {"name": "An Jung-geun", "years": "1879 — 1910", "hook": "The peace treatise he began after the death sentence", "story": "anjunggeun-1910"}
+   {"name": "An Jung-geun", "years": "1879 — 1910", "hook": "The peace treatise he began after the death sentence", "story": "anjunggeun-1910"},
+   {"name": "Harriet Tubman", "years": "1822 — 1913", "hook": "13 times back at night, about 70 people brought out", "story": "tubman-1849"},
+   {"name": "Bang Jeong-hwan", "years": "1899 — 1931", "hook": "A magazine with 18 subscribers became Children's Day", "story": "bangjeonghwan-1923"},
+   {"name": "Lee Hoe-yeong", "years": "1867 — 1932", "hook": "The school 6 brothers bought with everything they had", "story": "leehoyoung-1910"},
+   {"name": "Florence Nightingale", "years": "1820 — 1910", "hook": "4,077 deaths drawn as one picture", "story": "nightingale-1858"}
   ]
  }
 ]
