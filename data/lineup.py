@@ -170,6 +170,26 @@ LINEUP = [
     "name": "헨리 하인즈",
     "years": "1844 — 1919",
     "hook": "파산 두 달 뒤, 이름을 뺀 회사로 다시"
+   },
+   {
+    "name": "존 D. 록펠러",
+    "years": "1839 — 1937",
+    "hook": "6주 동안 같은 거리를 다시 걸은 16세"
+   },
+   {
+    "name": "J. P. 모건",
+    "years": "1837 — 1913",
+    "hook": "새벽 4시 45분, 서명이 끝나야 열린 문"
+   },
+   {
+    "name": "시부사와 에이이치",
+    "years": "1840 — 1931",
+    "hook": "관청을 나온 해에 세운 일본 첫 은행"
+   },
+   {
+    "name": "코넬리어스 밴더빌트",
+    "years": "1794 — 1877",
+    "hook": "물을 탄 주식에 진 74세가 지은 역"
    }
   ]
  },
@@ -349,6 +369,11 @@ LINEUP = [
     "name": "알프레드 베게너",
     "years": "1880 — 1930",
     "hook": "대륙이 움직인다고 했다가 30년 뒤에 옳았던 사람"
+   },
+   {
+    "name": "제임스 클러크 맥스웰",
+    "years": "1831 — 1879",
+    "hook": "자리가 사라진 해에 계산한 빛의 속도"
    }
   ]
  },
@@ -566,7 +591,11 @@ LEADERS_EN = [
    {"name": "Kiichiro Toyoda", "years": "1894 — 1952", "hook": "500 engine blocks thrown away before the first car", "story": "toyoda-1934"},
    {"name": "Madam C. J. Walker", "years": "1867 — 1919", "hook": "From the washtub to a company with 20,000 agents", "story": "walker-1906"},
    {"name": "King C. Gillette", "years": "1855 — 1932", "hook": "A blade they said could not be made; 51 sold the first year", "story": "gillette-1903"},
-   {"name": "Henry J. Heinz", "years": "1844 — 1919", "hook": "Two months after bankruptcy, a company without his name", "story": "heinz-1876"}
+   {"name": "Henry J. Heinz", "years": "1844 — 1919", "hook": "Two months after bankruptcy, a company without his name", "story": "heinz-1876"},
+   {"name": "John D. Rockefeller", "years": "1839 — 1937", "hook": "A 16-year-old who walked the same streets for 6 weeks", "story": "rockefeller-1855"},
+   {"name": "J. P. Morgan", "years": "1837 — 1913", "hook": "A door that opened at 4:45, after the signatures", "story": "morgan-1907"},
+   {"name": "Shibusawa Eiichi", "years": "1840 — 1931", "hook": "Japan's first bank, founded the year he left office", "story": "shibusawa-1873"},
+   {"name": "Cornelius Vanderbilt", "years": "1794 — 1877", "hook": "The station a 74-year-old built after watered stock beat him", "story": "vanderbilt-1868"}
   ]
  },
  {
@@ -607,7 +636,8 @@ LEADERS_EN = [
    {"name": "Subrahmanyan Chandrasekhar", "years": "1910 — 1995", "hook": "The greatest authority laughed at a 24-year-old's calculation", "story": "chandrasekhar-1935"},
    {"name": "Benjamin W. Lee", "years": "1935 — 1977", "hook": "Refused a transfer to physics, he left the Standard Model a calculation", "story": "benjaminlee-1955"},
    {"name": "Robert H. Goddard", "years": "1882 — 1945", "hook": "8 lines mocked in 1920, 41 feet in 1926", "story": "goddard-1926"},
-   {"name": "Alfred Wegener", "years": "1880 — 1930", "hook": "He said the continents move, and was right 30 years later", "story": "wegener-1912"}
+   {"name": "Alfred Wegener", "years": "1880 — 1930", "hook": "He said the continents move, and was right 30 years later", "story": "wegener-1912"},
+   {"name": "James Clerk Maxwell", "years": "1831 — 1879", "hook": "The speed of light, worked out the year his chair vanished", "story": "maxwell-1860"}
   ]
  },
  {
