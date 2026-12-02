@@ -64,7 +64,7 @@ STORY = {
     <h2><span class="num">03</span>1796, 8살의 팔</h2>
     <p>1796년 5월 14일, 그는 버클리 근처에서 우두를 앓은 짜는아가씨 세라 넬름스의 손에서 고름을 조금 떠 왔다. 넬름스는 블로섬이라는 소에게서 우두를 옮은 사람이었다. 제너는 정원사의 아들 제임스 피프스의 팔을 2군데 긁어 피가 나게 하고 그 고름을 발랐다. 아이는 며칠 열이 났지만 천연두가 앓는 것과 같은 발진은 생기지 않았다.</p>
     <p>7월 1일, 그는 같은 아이에게 천연두 환자의 고름을 넣었다. 당시의 표준 예방법인 인두법이었다. 아이는 아무 증상도 보이지 않았다. 그가 한 일은 우두를 접종한 것이 아니었다. 우두를 앓은 사람이 천연두에 걸리지 않는다는 것을, 한 아이의 몸에서 직접 확인한 것이었다.</p>
-    <p>그는 이듬해 다시 실험을 했다. 그리고 1798년 「우두의 원인과 효과에 관한 연구」를 펴냈다. 책에는 피프스를 포함해 23건의 사례가 실렸고, 그중에는 생후 11개월 된 자기 아들 로버트도 있었다. 책은 70쪽 남짓의 얇은 팸플릿이었다.</p>
+    <p>그는 이듬해 다시 실험을 했다. 그리고 1798년 「우두의 원인과 효과에 관한 연구」를 펴냈다. 책에는 피프스를 포함해 23건의 사례가 실렸고, 그중에는 생후 11개월 된 자기 아들 로버트도 있었다. 책은 얇은 팸플릿이었다.</p>
 
     <h2><span class="num">04</span>1798 — 1807, 조롱과 2번의 지급</h2>
     <p>왕립학회는 그의 첫 논문을 싣지 않았다. 의학계는 오랫동안 그의 결과를 검토했고, 일부는 받아들이지 않았다. 1802년 화가 제임스 길레이는 우두를 맞은 사람 몸에서 소의 머리가 자라나는 그림을 그렸다. 그 그림은 백신 반대론의 표지가 됐고, 지금도 가장 유명한 의학 풍자화로 남아 있다.</p>
@@ -152,7 +152,7 @@ STORY_EN = {
     <h2><span class="num">03</span>1796, the arm of an 8-year-old</h2>
     <p>On 14 May 1796 he took a little matter from the hand of Sarah Nelmes, a milkmaid near Berkeley who had caught cowpox. She had it from a cow called Blossom. Jenner scratched the arm of James Phipps, his gardener&rsquo;s son, in 2 places until it bled, and put the matter in. The boy ran a fever for a few days, but never developed the rash of smallpox.</p>
     <p>On 1 July he inoculated the same boy with matter from a smallpox patient, the standard preventive of the day. The boy showed nothing. What Jenner had done was not to invent inoculation with cowpox. He had confirmed, in one child&rsquo;s body, that cowpox protected against smallpox.</p>
-    <p>He repeated the work the next year, and in 1798 published &lsquo;An Inquiry into the Causes and Effects of the Variolae Vaccinae&rsquo;. The book set out 23 cases, Phipps among them, and one of the 23 was his own son Robert, then 11 months old. It was a pamphlet of about 70 pages.</p>
+    <p>He repeated the work the next year, and in 1798 published &lsquo;An Inquiry into the Causes and Effects of the Variolae Vaccinae&rsquo;. The book set out 23 cases, Phipps among them, and one of the 23 was his own son Robert, then 11 months old. It was a pamphlet.</p>
 
     <h2><span class="num">04</span>1798 — 1807, ridicule and 2 grants</h2>
     <p>The Royal Society did not publish his first paper. The medical establishment deliberated for a long time, and some of it would not accept the results. In 1802 the caricaturist James Gillray drew patients sprouting cow heads from the places where they had been vaccinated. The print became the emblem of the opposition, and it is still the most famous medical caricature ever made.</p>

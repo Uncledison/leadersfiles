@@ -12,12 +12,12 @@ STORY = {
     'person_short': """볼리바르""",
     'years': """1783 — 1830""",
     'category': """lead""",
-    'title': """1819, 안데스 41일""",
-    'title_html': """1819,<br>안데스 41일""",
+    'title': """1819, 안데스 40일""",
+    'title_html': """1819,<br>안데스 40일""",
     'now_label': """Bolívar · 1819""",
     'event_date_note': '',
     'eyebrow': """시몬 볼리바르 스토리""",
-    'desc': """1819년 5월 27일, 시몬 볼리바르는 2,000명 남짓을 데리고 안데스로 들어갔다. 2번 공화국을 잃고 2번 망명했던 사람이었다. 41일 뒤 그는 산을 넘어 내려왔고, 8월 7일 보야카에서 왕당파 군대를 꺾었다. 그해 12월 콜롬비아 공화국이 섰다.""",
+    'desc': """1819년 5월 27일, 시몬 볼리바르는 2,000명이 넘는 병력을 데리고 안데스로 들어갔다. 2번 공화국을 잃고 2번 망명했던 사람이었다. 40일 만에 그는 산을 넘어 내려왔고, 8월 7일 보야카에서 왕당파 군대를 꺾었다. 그해 12월 콜롬비아 공화국이 섰다.""",
     'card_desc': """2번의 망명 끝에, 그는 산을 넘었다.""",
     'minutes': """14분""",
     'sources_count': 8,
@@ -48,7 +48,7 @@ STORY = {
         ('아이티의 페티옹을 만남', '1816.01.02'),
         ('앙고스투라 함락', '1817.07.17'),
         ('앙고스투라 의회, 대통령 선출', '1819.02.16'),
-        ('안데스 출발, 병력 2,000명 남짓', '1819.05.27'),
+        ('안데스 출발, 병력 2,000명 이상', '1819.05.27'),
         ('피스바 고원을 넘어 내려옴', '1819.07.06'),
         ('보야카 전투', '1819.08.07'),
         ('보고타 입성', '1819.08.10'),
@@ -63,7 +63,7 @@ STORY = {
         ('사망', '산타마르타 · 1830.12.17 · 향년 47세'),
     ],
     'filebox_title': """사건 파일""",
-    'lead_html': """<span class="hl">1819년 5월 27일, 시몬 볼리바르는 2,000명 남짓한 병력을 이끌고 안데스로 들어갔다.</span> 우기가 시작되는 계절이었고, 그는 이미 2번 공화국을 잃고 2번 조국을 떠났다. 41일 뒤인 7월 6일 그의 부대는 피스바 고원을 넘어 내려왔고, 8월 7일 보야카에서 왕당파 군대를 꺾었다. 그해 12월, 콜롬비아 공화국이 섰다.""",
+    'lead_html': """<span class="hl">1819년 5월 27일, 시몬 볼리바르는 2,000명이 넘는 병력을 이끌고 안데스로 들어갔다.</span> 우기가 시작되는 계절이었고, 그는 이미 2번 공화국을 잃고 2번 조국을 떠났다. 40일 만인 7월 6일 그의 부대는 피스바 고원을 넘어 내려왔고, 8월 7일 보야카에서 왕당파 군대를 꺾었다. 그해 12월, 콜롬비아 공화국이 섰다.""",
     'article_html': """<h2><span class="num">01</span>1783 — 1805, 카라카스의 고아</h2>
     <p>시몬 호세 안토니오 데 라 산티시마 트리니다드 볼리바르는 1783년 7월 24일 카라카스에서 태어났다. 아버지 후안 비센테 볼리바르는 베네수엘라에서 가장 부유한 크리오요 가문 가운데 하나였고, 그는 4남매의 막내였다. 아버지는 1786년 1월 19일 결핵으로, 어머니는 1792년 7월 6일 같은 병으로 죽었다. 그는 노예 히폴리타의 손에서 자랐고, 훗날 그녀를 어머니이자 아버지 같은 사람으로 기억했다.</p>
     <p>소년기의 그는 다루기 어려운 아이였다. 삼촌의 후견 아래에서 공부를 미루다가, 1795년에는 누나의 집으로 달아나기도 했다. 법원이 그를 삼촌에게 돌려보낸 뒤 스승 시몬 로드리게스가 그를 맡았고, 로드리게스는 루소와 계몽주의를 가르쳤다. 1799년 그는 스페인으로 떠나 마드리드에서 교육을 마쳤다.</p>
@@ -79,10 +79,10 @@ STORY = {
     <p>2번째 공화국은 1년을 넘기지 못했다. 남부 평원의 기병대를 이끄는 보베스가 1814년 2월부터 밀고 올라왔고, 7월 16일 카라카스가 함락됐다. 볼리바르는 도시의 금과 은을 거두어 20,000명의 시민을 동쪽으로 피난시켰다. 그 피난길에서 그는 여러 번 패했고, 9월에는 동료들에게 배신당해 섬에서 쫓겨났다.</p>
     <p>1815년 5월 14일 그는 자메이카 킹스턴에 닿았다. 스페인 장군 모리요가 8,000명을 이끌고 카르타헤나를 포위해 함락시킨 뒤였다. 그는 그해 9월 &lsquo;자메이카 서한&rsquo;을 써서 아메리카의 미래를 설계했고, 12월에는 아이티로 갔다. 아이티 대통령 알렉상드르 페티옹은 그가 점령지의 노예를 모두 해방하겠다고 약속하자 돈과 무기를 주었다.</p>
 
-    <h2><span class="num">04</span>1819, 안데스 41일</h2>
+    <h2><span class="num">04</span>1819, 안데스 40일</h2>
     <p>1817년 7월 17일 오리노코 강의 앙고스투라가 그의 손에 들어왔다. 그는 이 도시를 임시 수도로 삼아 군대를 다시 만들었다. 1819년 2월 15일 앙고스투라 의회가 열렸고, 이틀 뒤 그는 대통령으로 선출됐다. 그해 5월, 우기가 시작되자 그는 참모들을 모아 뜻밖의 계획을 말했다. 베네수엘라의 왕당파를 뒤로 두고, 안데스를 넘어 누에바 그라나다를 먼저 해방하겠다는 것이었다.</p>
-    <p>5월 27일 그는 2,000명 남짓한 병력으로 출발했다. 6월 4일 카사나레 지방에 들어갔고, 6월 22일 안데스 동쪽 산맥에 닿았다. 그때부터가 문제였다. 비가 쏟아지는 고갯길이었고, 병사들은 얇은 옷과 굶주린 배로 얼어붙은 고원을 걸었다. 말과 소가 미끄러져 죽었고, 살아남은 이들은 한 걸음씩 내려놓으며 걸었다.</p>
-    <p>7월 6일, 그는 피스바 고원을 넘어 내려왔다. 41일이 걸린 산 넘기였다. 내려온 부대는 그가 데리고 온 부대의 절반도 되지 않았다고 전해진다. 그러나 그 아래에는 왕당파가 예상하지 못한 곳이 있었다. 7월 25일 가메사에서 첫 승리를 거두고, 8월 7일 보야카에서 왕당파 군대를 꺾었다. 8월 10일 그는 보고타에 들어갔고, 부왕은 급히 도시를 버렸다.</p>
+    <p>5월 27일 그는 2,000명이 넘는 병력으로 출발했다. 6월 4일 카사나레 지방에 들어갔고, 6월 22일 안데스 동쪽 산맥에 닿았다. 그때부터가 문제였다. 비가 쏟아지는 고갯길이었고, 병사들은 얇은 옷과 굶주린 배로 얼어붙은 고원을 걸었다. 말과 소가 미끄러져 죽었고, 살아남은 이들은 한 걸음씩 내려놓으며 걸었다.</p>
+    <p>7월 6일, 그는 피스바 고원을 넘어 내려왔다. 40일이 걸린 산 넘기였다. 내려온 부대는 그가 데리고 온 부대의 절반도 되지 않았다고 전해진다. 그러나 그 아래에는 왕당파가 예상하지 못한 곳이 있었다. 7월 25일 가메사에서 첫 승리를 거두고, 8월 7일 보야카에서 왕당파 군대를 꺾었다. 8월 10일 그는 보고타에 들어갔고, 부왕은 급히 도시를 버렸다.</p>
 
     <h2><span class="num">05</span>1819 — 1830, 다섯 나라와 마지막 편지</h2>
     <p>1819년 12월 17일 앙고스투라 의회는 베네수엘라와 누에바 그라나다를 합친 콜롬비아 공화국을 선포하고 그를 대통령으로 뽑았다. 그 뒤 6년 동안 그의 군대는 카라보보(1821)와 피친차(1822), 후닌과 아야쿠초(1824)에서 이겼고, 1825년 8월 6일 어퍼페루가 볼리비아라는 이름의 나라가 됐다. 오늘의 베네수엘라와 콜롬비아, 에콰도르, 파나마, 페루, 볼리비아가 그의 이름 아래에서 한때 한 나라였다.</p>
@@ -92,9 +92,9 @@ STORY = {
     'quote_en': """&ldquo;We will fight nature itself if it opposes us, and force it to obey.&rdquo;""",
     'quote_caption': """— <b>시몬 볼리바르</b> · 1812년 3월 26일 카라카스 지진 직후, 호세 도밍고 디아스가 전하는 말""",
     'takeaway_line_html': """2번 잃고<br>3번째에<br>산을 넘었다""",
-    'takeaway_sub': """1812년과 1814년 2번 공화국을 잃고 2번 망명한 뒤, 1819년 5월 27일 2,000명 남짓을 이끌고 안데스로 들어가 41일 만에 넘었다. 8월 7일 보야카에서 이겼고, 그해 12월 콜롬비아 공화국이 섰다.""",
-    'share_title': """1819, 안데스 41일 · LEADERS FILES""",
-    'share_text': """오늘의 용기 한 줄 — 2번 공화국을 잃고 2번 조국을 떠난 뒤, 시몬 볼리바르는 1819년 5월 27일 2,000명 남짓을 이끌고 안데스로 들어갔다. 41일 만에 산을 넘어 8월 7일 보야카에서 이겼다. (시몬 볼리바르, 1819) · LEADERS FILES""",
+    'takeaway_sub': """1812년과 1814년 2번 공화국을 잃고 2번 망명한 뒤, 1819년 5월 27일 2,000명이 넘는 병력을 이끌고 안데스로 들어가 40일 만에 넘었다. 8월 7일 보야카에서 이겼고, 그해 12월 콜롬비아 공화국이 섰다.""",
+    'share_title': """1819, 안데스 40일 · LEADERS FILES""",
+    'share_text': """오늘의 용기 한 줄 — 2번 공화국을 잃고 2번 조국을 떠난 뒤, 시몬 볼리바르는 1819년 5월 27일 2,000명이 넘는 병력을 이끌고 안데스로 들어갔다. 40일 만에 산을 넘어 8월 7일 보야카에서 이겼다. (시몬 볼리바르, 1819) · LEADERS FILES""",
     'sources_html': """<li>Wikipedia(영문), &lsquo;Simón Bolívar&rsquo; — 1783년 7월 24일 카라카스 출생, 부모의 사망, 1802년 결혼과 1803년 아내 사망, 1805년 로마의 맹세, 1810년 최고평의회와 런던 사절단, 1811년 독립 선언, 1812년 지진과 푸에르토 카베요 함락, 1814년 제2공화국 붕괴, 1815년 자메이카 서한과 아이티, 1819년 안데스 횡단과 보야카, 1830년 12월 17일 사망. https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar</li>
       <li>Wikipedia(영문), &lsquo;Simón Bolívar&rsquo; · &lsquo;Jamaica, Haiti, Venezuela, and New Granada&rsquo; 절 — 1815년 5월 14일 킹스턴 도착, 9월의 자메이카 서한, 1816년 1월 2일 페티옹과의 면담과 노예 해방 약속, 1817년 7월 17일 앙고스투라 함락. https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar</li>
       <li>Wikipedia(영문), &lsquo;Simón Bolívar&rsquo; · &lsquo;Gran Colombia&rsquo; 절 — 1819년 2월 15일 앙고스투라 의회와 2월 16일 대통령 선출, 5월 27일 2,000명 이상의 출발, 6월 4일 카사나레 진입, 6월 22일 안데스 동부 산맥 도착, 7월 6일 피스바 지역 하산, 8월 7일 보야카 전투, 8월 10일 보고타 입성, 12월 17일 콜롬비아 공화국 선포. https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar</li>
@@ -103,12 +103,12 @@ STORY = {
       <li>Díaz, José Domingo, &lsquo;Recuerdos sobre la rebelión de Caracas&rsquo;(1829) — 1812년 지진 현장 기록. 위키백과가 &lsquo;자연과도 싸우겠다&rsquo;는 말의 출처로 인용한다. https://archive.org/details/recuerdossobrela00diaz</li>
       <li>Library of Congress, &lsquo;Simón Bolívar&rsquo; — 남미 독립 전쟁 자료와 초상 판화, 연대기 목록. https://www.loc.gov/item/2021667924/</li>
       <li>초상 원판: Wikimedia Commons, &lsquo;Simón Bolívar, 1825&rsquo; — 호세 힐 데 카스트로가 그린 1825년 초상, 퍼블릭 도메인. https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar,_1825.jpg</li>""",
-    'fine': """생몰년과 1819년 행군의 주요 날짜(5월 27일 출발, 6월 4일 카사나레, 6월 22일 안데스 동부 산맥, 7월 6일 하산, 8월 7일 보야카)는 영문 위키백과가 제시하는 값을 따랐습니다. &lsquo;41일&rsquo;은 5월 27일부터 7월 6일까지의 날짜 차이입니다. 로마의 맹세는 위키백과 본문이 8월 18일, 연표가 8월 15일로 적어 날짜 없이 &lsquo;1805년 8월&rsquo;로만 썼습니다. 안데스 횡단 중 사상자 수는 자료마다 달라 수치를 쓰지 않고 &lsquo;절반도 되지 않았다고 전해진다&rsquo;로 적었습니다. &lsquo;자연과도 싸우겠다&rsquo;는 말은 왕당파 역사가 호세 도밍고 디아스가 남긴 목격 기록을 린치의 전기가 인용한 것으로, 본인 발언의 직접 기록은 아닙니다. 마지막 글은 유언으로 전해지는 문장을 옮긴 것입니다. 초상은 1825년 공개 초상화를 바탕으로 만든 에디토리얼 이미지입니다.""",
+    'fine': """생몰년과 1819년 행군의 주요 날짜(5월 27일 출발, 6월 4일 카사나레, 6월 22일 안데스 동부 산맥, 7월 6일 하산, 8월 7일 보야카)는 영문 위키백과가 제시하는 값을 따랐습니다. &lsquo;40일&rsquo;은 5월 27일부터 7월 6일까지의 날짜 차이입니다. 로마의 맹세는 위키백과 본문이 8월 18일, 연표가 8월 15일로 적어 날짜 없이 &lsquo;1805년 8월&rsquo;로만 썼습니다. 안데스 횡단 중 사상자 수는 자료마다 달라 수치를 쓰지 않고 &lsquo;절반도 되지 않았다고 전해진다&rsquo;로 적었습니다. &lsquo;자연과도 싸우겠다&rsquo;는 말은 왕당파 역사가 호세 도밍고 디아스가 남긴 목격 기록을 린치의 전기가 인용한 것으로, 본인 발언의 직접 기록은 아닙니다. 마지막 글은 유언으로 전해지는 문장을 옮긴 것입니다. 초상은 1825년 공개 초상화를 바탕으로 만든 에디토리얼 이미지입니다.""",
     'timeline': [
         {"k": "1단계", "name": "카라카스의 고아", "year": "1783 — 1805", "sub": ["1786년", "1792년", "1805년 로마"], "title": "카라카스의 고아", "body": "1783년 카라카스에서 태어나 3세에 아버지를, 9세에 어머니를 잃고, 1805년 로마에서 스페인 지배를 끝내겠다고 맹세했습니다."},
         {"k": "2단계", "name": "첫 공화국과 지진", "year": "1810 — 1812", "sub": ["1811년 7월 5일", "1812년 3월 26일", "푸에르토 카베요"], "title": "첫 공화국과 지진", "body": "1811년 독립을 선언했지만 1812년 지진으로 지지가 무너졌고, 6월 푸에르토 카베요가 함락되며 첫 공화국이 끝났습니다."},
         {"k": "3단계", "name": "2번의 공화국", "year": "1813 — 1816", "sub": ["카르타헤나", "해방자", "자메이카"], "title": "2번의 공화국", "body": "1813년 카라카스에 입성해 해방자 칭호를 받았으나 1814년 2번째 공화국도 잃고, 1815년 자메이카와 아이티로 망명했습니다."},
-        {"k": "4단계", "name": "안데스 41일", "year": "1819", "sub": ["5월 27일", "2,000명", "8월 7일"], "title": "안데스 41일", "body": "5월 27일 2,000명 남짓으로 출발해 7월 6일 피스바 고원을 넘었고, 8월 7일 보야카에서 이겨 8월 10일 보고타에 들어갔습니다."},
+        {"k": "4단계", "name": "안데스 40일", "year": "1819", "sub": ["5월 27일", "2,000명", "8월 7일"], "title": "안데스 40일", "body": "5월 27일 2,000명이 넘는 병력으로 출발해 7월 6일 피스바 고원을 넘었고, 8월 7일 보야카에서 이겨 8월 10일 보고타에 들어갔습니다."},
         {"k": "5단계", "name": "다섯 나라", "year": "1819 — 1830", "sub": ["6개국", "1828년", "1830년"], "title": "다섯 나라", "body": "1819년 콜롬비아 공화국을 세우고 1825년까지 오늘의 6개 나라를 독립시켰으나, 1828년 암살 시도를 겪고 1830년 47세로 죽었습니다."},
     ],
 }
@@ -118,10 +118,10 @@ STORY_EN = {
     'alt_name': """Simón Bolívar""",
     'person': """Simón Bolívar""",
     'person_short': """Bolívar""",
-    'title': """1819, forty-one days in the Andes""",
-    'title_html': """1819, 41 days<br>in the Andes""",
+    'title': """1819, forty days in the Andes""",
+    'title_html': """1819, 40 days<br>in the Andes""",
     'eyebrow': """The Simón Bolívar story""",
-    'desc': """On 27 May 1819 Simón Bolívar led some 2,000 men into the Andes. He had already lost 2 republics and gone into exile twice. Forty-one days later he came down out of the mountains and on 7 August broke the royalist army at Boyacá. In December that year the Republic of Colombia was founded.""",
+    'desc': """On 27 May 1819 Simón Bolívar led more than 2,000 men into the Andes. He had already lost 2 republics and gone into exile twice. Forty days later he came down out of the mountains and on 7 August broke the royalist army at Boyacá. In December that year the Republic of Colombia was founded.""",
     'card_desc': """After 2 exiles, he crossed the mountains.""",
     'minutes': """14 min read""",
     'alt': """Sepia editorial portrait of Simón Bolívar, a high forehead and dark curly hair swept up, long sideburns and a thin moustache, a scarlet uniform heavy with gold embroidery and gold epaulettes, gold light on his cheekbone and epaulette from the right against a dark ground (from an 1825 public portrait)""",
@@ -150,7 +150,7 @@ STORY_EN = {
         ('Meets Pétion in Haiti', '2 January 1816'),
         ('Angostura falls', '17 July 1817'),
         ('The congress elects him president', '16 February 1819'),
-        ('Marches into the Andes with some 2,000 men', '27 May 1819'),
+        ('Marches into the Andes with more than 2,000 men', '27 May 1819'),
         ('Descends from the Pisba moors', '6 July 1819'),
         ('Battle of Boyacá', '7 August 1819'),
         ('Enters Bogotá', '10 August 1819'),
@@ -164,7 +164,7 @@ STORY_EN = {
         ('His resignation accepted', '27 April 1830'),
         ('Dies', 'Santa Marta · 17 December 1830 · aged 47'),
     ],
-    'lead_html': """<span class="hl">On 27 May 1819 Simón Bolívar led some 2,000 men into the Andes.</span> The rains were beginning, and he had already lost 2 republics and left his country twice. Forty-one days later, on 6 July, his force came down from the Pisba moors, and on 7 August it broke the royalist army at Boyacá. In December that year the Republic of Colombia was founded.""",
+    'lead_html': """<span class="hl">On 27 May 1819 Simón Bolívar led more than 2,000 men into the Andes.</span> The rains were beginning, and he had already lost 2 republics and left his country twice. Forty days later, on 6 July, his force came down from the Pisba moors, and on 7 August it broke the royalist army at Boyacá. In December that year the Republic of Colombia was founded.""",
     'article_html': """<h2><span class="num">01</span>1783 — 1805, an orphan of Caracas</h2>
     <p>Simón José Antonio de la Santísima Trinidad Bolívar was born in Caracas on 24 July 1783. His father Juan Vicente came of one of the richest criollo families in Venezuela, and Simón was the youngest of 4 children. His father died of tuberculosis on 19 January 1786 and his mother of the same disease on 6 July 1792. He was raised by an enslaved woman, Hipólita, whom he later remembered as both a mother and a father.</p>
     <p>As a boy he was hard to manage. Under his uncle&rsquo;s guardianship he neglected his studies, and in 1795 he ran away to his sister&apos;s house. After the court returned him, his teacher Simón Rodríguez took him in hand and taught him Rousseau and the Enlightenment. In 1799 he sailed for Spain and finished his education in Madrid.</p>
@@ -180,10 +180,10 @@ STORY_EN = {
     <p>The second republic did not last a year. From February 1814 Boves came up out of the southern plains with his cavalry, and on 16 July Caracas fell. Bolívar gathered the city&rsquo;s gold and silver and led 20,000 of its people east. He was beaten several times on that road, and in September his own officers turned on him and drove him off an island.</p>
     <p>On 14 May 1815 he reached Kingston in Jamaica, after the Spanish general Morillo had landed with 8,000 men and taken Cartagena. In September he wrote the Jamaica Letter, setting out his vision for the Americas, and in December he went to Haiti. Its president, Alexandre Pétion, gave him money and arms after Bolívar promised to free every enslaved person in the territory he took.</p>
 
-    <h2><span class="num">04</span>1819, forty-one days in the Andes</h2>
+    <h2><span class="num">04</span>1819, forty days in the Andes</h2>
     <p>On 17 July 1817 Angostura on the Orinoco fell to him. He made it his provisional capital and rebuilt an army there. On 15 February 1819 its congress met, and 2 days later it elected him president. In May, as the rains began, he gathered his officers and told them an unexpected plan: leave the royalists of Venezuela behind and cross the Andes to free New Granada first.</p>
-    <p>On 27 May he set out with some 2,000 men. On 4 June he entered Casanare, and on 22 June the force reached the eastern range of the Andes. From there it was hard going. The pass was under rain, the men marched up a frozen moor in thin clothes and on empty stomachs, horses and cattle slipped and died, and the survivors took one step at a time.</p>
-    <p>On 6 July he came down from the Pisba moors. The crossing had taken 41 days, and it is said that fewer than half the men who set out came down with him. But below lay ground the royalists had not expected to defend. On 25 July he won a first action at Gámeza, and on 7 August he broke the royalist army at Boyacá. On 10 August he entered Bogotá, and the viceroy fled the city.</p>
+    <p>On 27 May he set out with more than 2,000 men. On 4 June he entered Casanare, and on 22 June the force reached the eastern range of the Andes. From there it was hard going. The pass was under rain, the men marched up a frozen moor in thin clothes and on empty stomachs, horses and cattle slipped and died, and the survivors took one step at a time.</p>
+    <p>On 6 July he came down from the Pisba moors. The crossing had taken 40 days, and it is said that fewer than half the men who set out came down with him. But below lay ground the royalists had not expected to defend. On 25 July he won a first action at Gámeza, and on 7 August he broke the royalist army at Boyacá. On 10 August he entered Bogotá, and the viceroy fled the city.</p>
 
     <h2><span class="num">05</span>1819 — 1830, six countries and a last letter</h2>
     <p>On 17 December 1819 the congress at Angostura proclaimed the Republic of Colombia, joining Venezuela and New Granada, and elected him president. Over the next 6 years his armies won at Carabobo in 1821, at Pichincha in 1822, and at Junín and Ayacucho in 1824, and on 6 August 1825 Upper Peru became the nation of Bolivia. The Venezuela, Colombia, Ecuador, Panama, Peru and Bolivia of today were for a while one country under his name.</p>
@@ -193,9 +193,9 @@ STORY_EN = {
     'quote_en': """""",
     'quote_caption': """— <b>Simón Bolívar</b> · reported by José Domingo Díaz after the Caracas earthquake of 26 March 1812""",
     'takeaway_line_html': """Twice lost,<br>he crossed the mountains<br>the third time""",
-    'takeaway_sub': """After losing 2 republics and going into exile twice, on 27 May 1819 he led some 2,000 men into the Andes and came down 41 days later. On 7 August he won at Boyacá, and in December the Republic of Colombia was founded.""",
-    'share_title': """1819, 41 days in the Andes · LEADERS FILES""",
-    'share_text': """One line of courage for today — after losing 2 republics and leaving his country twice, Simón Bolívar led some 2,000 men into the Andes on 27 May 1819. He came down 41 days later and won at Boyacá on 7 August. (Simón Bolívar, 1819) · LEADERS FILES""",
+    'takeaway_sub': """After losing 2 republics and going into exile twice, on 27 May 1819 he led more than 2,000 men into the Andes and came down 40 days later. On 7 August he won at Boyacá, and in December the Republic of Colombia was founded.""",
+    'share_title': """1819, 40 days in the Andes · LEADERS FILES""",
+    'share_text': """One line of courage for today — after losing 2 republics and leaving his country twice, Simón Bolívar led more than 2,000 men into the Andes on 27 May 1819. He came down 40 days later and won at Boyacá on 7 August. (Simón Bolívar, 1819) · LEADERS FILES""",
     'sources_html': """<li>Wikipedia, &lsquo;Simón Bolívar&rsquo; — born in Caracas on 24 July 1783, the deaths of his parents, his marriage of 1802 and his wife&rsquo;s death in 1803, the oath in Rome in 1805, the junta of 1810 and the London mission, the declaration of 1811, the earthquake of 1812 and the fall of Puerto Cabello, the collapse of 1814, the Jamaica Letter and Haiti in 1815, the Andes crossing and Boyacá in 1819, and his death on 17 December 1830. https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar</li>
       <li>Wikipedia, &lsquo;Simón Bolívar&rsquo;, &lsquo;Jamaica, Haiti, Venezuela, and New Granada&rsquo; — his arrival at Kingston on 14 May 1815, the Jamaica Letter of September, the meeting with Pétion on 2 January 1816 and the promise to free the enslaved, and the fall of Angostura on 17 July 1817. https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar</li>
       <li>Wikipedia, &lsquo;Simón Bolívar&rsquo;, &lsquo;Gran Colombia&rsquo; — the congress of 15 February 1819 and his election on 16 February, the march of 27 May with more than 2,000 soldiers, Casanare on 4 June, the eastern range on 22 June, the descent from the Pisba moors on 6 July, Boyacá on 7 August, Bogotá on 10 August and the republic proclaimed on 17 December. https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar</li>
@@ -204,12 +204,12 @@ STORY_EN = {
       <li>Díaz, José Domingo, &lsquo;Recuerdos sobre la rebelión de Caracas&rsquo; (1829) — an eyewitness account of the earthquake of 1812, cited by Wikipedia as the source of the remark about fighting nature. https://archive.org/details/recuerdossobrela00diaz</li>
       <li>Library of Congress, &lsquo;Simón Bolívar&rsquo; — materials on the wars of independence and portrait prints, with a chronology. https://www.loc.gov/item/2021667924/</li>
       <li>Portrait source: Wikimedia Commons, &lsquo;Simón Bolívar, 1825&rsquo; — the 1825 portrait by José Gil de Castro, public domain. https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar,_1825.jpg</li>""",
-    'fine': """The dates of the 1819 march — departure on 27 May, Casanare on 4 June, the eastern range on 22 June, the descent on 6 July, Boyacá on 7 August — follow the English Wikipedia. The figure of 41 days is the interval from 27 May to 6 July. The oath in Rome is given as 18 August in the text of the entry and 15 August in its chronology, so the article says only August 1805. Casualty figures for the crossing differ between accounts, so no number is given and the article says only that fewer than half are said to have come down. The remark about fighting nature was recorded by the royalist historian José Domingo Díaz and quoted in Lynch&rsquo;s biography; it is not a record in Bolívar&rsquo;s own hand. The closing words are the proclamation traditionally given as his last. The portrait is an editorial image made from an 1825 public portrait.""",
+    'fine': """The dates of the 1819 march — departure on 27 May, Casanare on 4 June, the eastern range on 22 June, the descent on 6 July, Boyacá on 7 August — follow the English Wikipedia. The figure of 40 days is the interval from 27 May to 6 July. The oath in Rome is given as 18 August in the text of the entry and 15 August in its chronology, so the article says only August 1805. Casualty figures for the crossing differ between accounts, so no number is given and the article says only that fewer than half are said to have come down. The remark about fighting nature was recorded by the royalist historian José Domingo Díaz and quoted in Lynch&rsquo;s biography; it is not a record in Bolívar&rsquo;s own hand. The closing words are the proclamation traditionally given as his last. The portrait is an editorial image made from an 1825 public portrait.""",
     'timeline': [
         {"k": "1", "name": "An orphan of Caracas", "year": "1783 — 1805", "sub": ["1786", "1792", "Rome, 1805"], "title": "An orphan of Caracas", "body": "Born in Caracas in 1783, he lost his father at 3 and his mother at 9, and in 1805 in Rome swore to end Spanish rule."},
         {"k": "2", "name": "The first republic and the earthquake", "year": "1810 — 1812", "sub": ["5 July 1811", "26 March 1812", "Puerto Cabello"], "title": "The first republic and the earthquake", "body": "Independence was declared in 1811, but the earthquake of 1812 broke its support and the fall of Puerto Cabello ended the first republic."},
         {"k": "3", "name": "2 republics, 2 exiles", "year": "1813 — 1816", "sub": ["Cartagena", "El Libertador", "Jamaica"], "title": "2 republics, 2 exiles", "body": "He entered Caracas in 1813 and was named El Libertador, lost a second republic in 1814, and went into exile in Jamaica and Haiti in 1815."},
-        {"k": "4", "name": "41 days in the Andes", "year": "1819", "sub": ["27 May", "2,000 men", "7 August"], "title": "41 days in the Andes", "body": "He set out on 27 May with some 2,000 men, came down from the Pisba moors on 6 July and won at Boyacá on 7 August, entering Bogotá on 10 August."},
+        {"k": "4", "name": "40 days in the Andes", "year": "1819", "sub": ["27 May", "2,000 men", "7 August"], "title": "40 days in the Andes", "body": "He set out on 27 May with more than 2,000 men, came down from the Pisba moors on 6 July and won at Boyacá on 7 August, entering Bogotá on 10 August."},
         {"k": "5", "name": "Six countries", "year": "1819 — 1830", "sub": ["6 nations", "1828", "1830"], "title": "Six countries", "body": "He founded the Republic of Colombia in 1819 and freed what are now 6 nations by 1825, survived an attempt on his life in 1828 and died in 1830 at 47."},
     ],
 }
