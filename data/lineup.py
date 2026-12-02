@@ -205,7 +205,17 @@ LINEUP = [
     "name": "릴리안 길브레스",
     "years": "1878 — 1972",
     "hook": "남편의 전화가 끊긴 뒤 11명의 아이와 회사를 떠안았다"
-   }
+   },
+   {
+    "name": "윌리스 캐리어",
+    "years": "1876 — 1950",
+    "hook": "종이가 늘어난 여름, 물을 뿌려 공기를 말렸다"
+   },
+   {
+    "name": "페르디난트 포르쉐",
+    "years": "1875 — 1951",
+    "hook": "55세, 생명보험을 담보로 아무도 주문하지 않은 차를 그렸다"
+   },
   ]
  },
  {
@@ -414,7 +424,17 @@ LINEUP = [
     "name": "에드윈 허블",
     "years": "1889 — 1953",
     "hook": "판 위의 N 하나를 지우고 VAR!이라고 적었다"
-   }
+   },
+   {
+    "name": "알렉산더 폰 훔볼트",
+    "years": "1769 — 1859",
+    "hook": "정상 377미터 아래에서 산을 재기 시작했다"
+   },
+   {
+    "name": "앙리 베크렐",
+    "years": "1852 — 1908",
+    "hook": "흐린 이틀, 서랍 속 감광판이 자기 가설을 뒤집었다"
+   },
   ]
  },
  {
@@ -622,7 +642,12 @@ LINEUP = [
     "name": "마리안 앤더슨",
     "years": "1897 — 1993",
     "hook": "닫힌 문 앞 계단에서 75,000명 앞에 섰다"
-   }
+   },
+   {
+    "name": "조지 마셜",
+    "years": "1880 — 1959",
+    "hook": "950단어로 17개국에 133억 달러를 보냈다"
+   },
   ]
  }
 ]
@@ -674,6 +699,9 @@ LEADERS_EN = [
    {"name": "William Boeing", "years": "1881 — 1956", "hook": "Told the parts would take months, he built a factory", "story": "boeing-1916"},
    {"name": "Joseph Pulitzer", "years": "1847 — 1911", "hook": "A paper losing $40,000 a year, taken from 15,000 copies to 600,000", "story": "pulitzer-1883"},
    {"name": "Lillian Gilbreth", "years": "1878 — 1972", "hook": "She took the call when it went dead, then the firm", "story": "gilbreth-1924"}
+,
+   {"name": "Willis Carrier", "years": "1876 — 1950", "hook": "The summer the paper swelled, he dried the air with water", "story": "carrier-1902"},
+   {"name": "Ferdinand Porsche", "years": "1875 — 1951", "hook": "At 55 he drew a car nobody had ordered, against his life insurance", "story": "porsche-1931"}
   ]
  },
  {
@@ -721,6 +749,9 @@ LEADERS_EN = [
    {"name": "Robert Koch", "years": "1843 — 1910", "hook": "A laboratory made by dividing half a consulting room with a curtain", "story": "koch-1882"},
    {"name": "Rachel Carson", "years": "1907 — 1964", "hook": "Hiding metastatic cancer, she wrote about a spring without birds", "story": "carson-1962"},
    {"name": "Edwin Hubble", "years": "1889 — 1953", "hook": "He crossed out an N and wrote VAR!", "story": "hubble-1924"}
+,
+   {"name": "Alexander von Humboldt", "years": "1769 — 1859", "hook": "377 metres below the summit, he began to measure", "story": "humboldt-1802"},
+   {"name": "Henri Becquerel", "years": "1852 — 1908", "hook": "2 overcast days: a drawer of plates overturned his own theory", "story": "becquerel-1896"}
   ]
  },
  {
@@ -768,6 +799,8 @@ LEADERS_EN = [
    {"name": "Clara Barton", "years": "1821 — 1912", "hook": "A clause that turned a wartime cross toward disasters", "story": "barton-1881"},
    {"name": "Shin Chae-ho", "years": "1880 — 1936", "hook": "6,400 characters that called the people the base camp", "story": "shin-1923"},
    {"name": "Marian Anderson", "years": "1897 — 1993", "hook": "75,000 came to the steps when the door closed", "story": "anderson-1939"}
+,
+   {"name": "George C. Marshall", "years": "1880 — 1959", "hook": "950 words that sent 13.3 billion dollars to 17 countries", "story": "marshall-1947"}
   ]
  }
 ]
