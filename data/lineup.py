@@ -190,6 +190,16 @@ LINEUP = [
     "name": "코넬리어스 밴더빌트",
     "years": "1794 — 1877",
     "hook": "물을 탄 주식에 진 74세가 지은 역"
+   },
+   {
+    "name": "윌리엄 보잉",
+    "years": "1881 — 1956",
+    "hook": "부품을 몇 달 기다리라는 말에 공장을 세웠다"
+   },
+   {
+    "name": "조지프 퓰리처",
+    "years": "1847 — 1911",
+    "hook": "연 4만 달러를 잃던 신문을 15,000부에서 60만 부로"
    }
   ]
  },
@@ -384,6 +394,21 @@ LINEUP = [
     "name": "찰스 배비지",
     "years": "1791 — 1871",
     "hook": "정부가 멈춘 기계를 28년 더 그렸다"
+   },
+   {
+    "name": "로베르트 코흐",
+    "years": "1843 — 1910",
+    "hook": "진찰실 절반을 커튼으로 가른 실험실"
+   },
+   {
+    "name": "레이첼 카슨",
+    "years": "1907 — 1964",
+    "hook": "전이된 암을 숨기고 새가 없는 봄을 썼다"
+   },
+   {
+    "name": "에드윈 허블",
+    "years": "1889 — 1953",
+    "hook": "판 위의 N 하나를 지우고 VAR!이라고 적었다"
    }
   ]
  },
@@ -620,7 +645,9 @@ LEADERS_EN = [
    {"name": "John D. Rockefeller", "years": "1839 — 1937", "hook": "A 16-year-old who walked the same streets for 6 weeks", "story": "rockefeller-1855"},
    {"name": "J. P. Morgan", "years": "1837 — 1913", "hook": "A door that opened at 4:45, after the signatures", "story": "morgan-1907"},
    {"name": "Shibusawa Eiichi", "years": "1840 — 1931", "hook": "Japan's first bank, founded the year he left office", "story": "shibusawa-1873"},
-   {"name": "Cornelius Vanderbilt", "years": "1794 — 1877", "hook": "The station a 74-year-old built after watered stock beat him", "story": "vanderbilt-1868"}
+   {"name": "Cornelius Vanderbilt", "years": "1794 — 1877", "hook": "The station a 74-year-old built after watered stock beat him", "story": "vanderbilt-1868"},
+   {"name": "William Boeing", "years": "1881 — 1956", "hook": "Told the parts would take months, he built a factory", "story": "boeing-1916"},
+   {"name": "Joseph Pulitzer", "years": "1847 — 1911", "hook": "A paper losing $40,000 a year, taken from 15,000 copies to 600,000", "story": "pulitzer-1883"}
   ]
  },
  {
@@ -664,7 +691,10 @@ LEADERS_EN = [
    {"name": "Alfred Wegener", "years": "1880 — 1930", "hook": "He said the continents move, and was right 30 years later", "story": "wegener-1912"},
    {"name": "James Clerk Maxwell", "years": "1831 — 1879", "hook": "The speed of light, worked out the year his chair vanished", "story": "maxwell-1860"},
    {"name": "Guglielmo Marconi", "years": "1874 — 1937", "hook": "A letter unanswered, equipment smashed at customs", "story": "marconi-1896"},
-   {"name": "Charles Babbage", "years": "1791 — 1871", "hook": "He drew the machine for 28 years after the state stopped", "story": "babbage-1842"}
+   {"name": "Charles Babbage", "years": "1791 — 1871", "hook": "He drew the machine for 28 years after the state stopped", "story": "babbage-1842"},
+   {"name": "Robert Koch", "years": "1843 — 1910", "hook": "A laboratory made by dividing half a consulting room with a curtain", "story": "koch-1882"},
+   {"name": "Rachel Carson", "years": "1907 — 1964", "hook": "Hiding metastatic cancer, she wrote about a spring without birds", "story": "carson-1962"},
+   {"name": "Edwin Hubble", "years": "1889 — 1953", "hook": "He crossed out an N and wrote VAR!", "story": "hubble-1924"}
   ]
  },
  {
