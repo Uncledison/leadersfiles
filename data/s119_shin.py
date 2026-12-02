@@ -59,7 +59,7 @@ STORY = {
     'article_html': """<h2><span class="num">01</span>1880 — 1905, 성균관의 아이</h2>
     <p>신채호는 1880년 12월 8일 충청도 공주목 정생면 익동 도라산리, 지금의 대전 중구 어남동에서 태어났다. 아버지 신광식과 어머니 밀양 박씨 사이의 둘째 아들이었다. 집안은 세조 때의 재상 신숙주의 후손이었지만 오래전에 몰락해, 11대조 때부터 관직에 오르지 못했다.</p>
     <p>아버지는 그가 어릴 때 죽었다. 할아버지 신성우를 따라 충북 청주 낭성면 귀래리 고두미 마을로 옮겨 할아버지의 서당에서 한학을 배웠다. 9세에 &lsquo;자치통감&rsquo;을 읽고 14세에 사서삼경을 다 마쳐 신동이라는 말을 들었다. &lsquo;삼국지연의&rsquo;와 &lsquo;수호전&rsquo;을 되풀이해 읽었고, 한시를 지을 만큼 한문 실력이 좋았다.</p>
-    <p>1895년 15세에 집안의 뜻에 따라 풍양 조씨와 혼인했다. 1898년 성균관에 들어갔고, 독립협회 활동에 참여했다가 투옥되기도 했다. 1904년 일본이 황무지 개간권을 요구하자 성균관 유생들이 성토문을 지었을 때 그도 연명했다.</p>
+    <p>1895년, 집안의 뜻에 따라 풍양 조씨와 혼인했다. 1898년 성균관에 들어갔고, 독립협회 활동에 참여했다가 투옥되기도 했다. 1904년 일본이 황무지 개간권을 요구하자 성균관 유생들이 성토문을 지었을 때 그도 연명했다.</p>
     <p>1905년 그는 성균관 박사에 임명됐지만 다음 날 사직하고 단발했다. 곧장 낙향해 계몽운동을 시작하려 했고, 그를 알아본 장지연의 권유로 황성신문 논설위원이 되어 다시 상경했다. 그해 11월 장지연이 &lsquo;시일야방성대곡&rsquo;을 발표할 때 그는 집필을 도왔고, 장지연이 투옥되자 대신 신문을 이끌었다.</p>
 
     <h2><span class="num">02</span>1905 — 1910, 신문의 논설</h2>
@@ -156,7 +156,7 @@ STORY_EN = {
     'article_html': """<h2><span class="num">01</span>1880 — 1905, the boy of Sungkyunkwan</h2>
     <p>Shin Chae-ho was born on 8 December 1880 at Dorasan-ri in Chungcheong, in what is now the Eonam-dong area of Daejeon. He was the second son of Shin Gwang-sik and a woman of the Miryang Park clan. The family were descendants of the 15th-century minister Shin Suk-ju, but had long since fallen, and for 11 generations no one had held office.</p>
     <p>His father died when he was small. He moved with his grandfather Shin Seong-u to the village of Godumi in North Chungcheong and learned the Chinese classics in his grandfather&rsquo;s school. At 9 he read the Zizhi Tongjian, and by 14 he had finished the Four Books and the Three Classics and was being called a prodigy. He read Romance of the Three Kingdoms and Water Margin over and over and could compose Chinese verse.</p>
-    <p>At 15 he was married, by arrangement, to a woman of the Pungyang Cho clan. He entered Sungkyunkwan in 1898 and joined the Independence Club, for which he was jailed. In 1904, when Japan demanded the right to open wasteland, he signed the scholars&rsquo; protest drawn up by the Confucian students of Sungkyunkwan.</p>
+    <p>In 1895 he was married, by arrangement, to a woman of the Pungyang Cho clan. He entered Sungkyunkwan in 1898 and joined the Independence Club, for which he was jailed. In 1904, when Japan demanded the right to open wasteland, he signed the scholars&rsquo; protest drawn up by the Confucian students of Sungkyunkwan.</p>
     <p>In 1905 he was appointed a doctor of Sungkyunkwan and resigned the next day, cut off his topknot and left the capital to begin a campaign of enlightenment. Jang Ji-yeon, who recognised him, brought him back as an editorial writer on the Hwangsong Sinmun. That November, when Jang published his famous protest against the Japanese protectorate treaty, Shin helped write it; when Jang was jailed, Shin ran the paper in his place.</p>
 
     <h2><span class="num">02</span>1905 — 1910, editorials</h2>

@@ -40,7 +40,7 @@ STORY = {
         ('프랭클린, 소아마비로 다리를 잃음', '1921.08'),
         ('&lsquo;마이 데이&rsquo; 연재 시작', '1935.12.31'),
         ('미국혁명의 딸들(DAR) 탈퇴', '1939.02'),
-        ('태평양 전선 시찰', '1943.08 — 09'),
+        ('태평양 전선 시찰', '1943'),
         ('프랭클린 루스벨트 사망', '1945.04.12'),
         ('유엔 미국 대표단 임명', '1945.12'),
         ('유엔 인권위원회 초대 의장', '1946.04.29'),
@@ -69,7 +69,7 @@ STORY = {
     <h2><span class="num">03</span>1933 — 1945, 영부인이 만든 자리</h2>
     <p>1933년 3월 4일 프랭클린이 대통령이 됐을 때, 그녀는 영부인이라는 자리가 집안일과 접대만 하는 곳이라는 것을 알고 우울해했다. 그녀는 취임 직후 기자회견을 열었다. 여기자만 부를 수 있는 회견이었고, 미국 영부인으로는 처음이었다. 1935년 12월 31일부터는 &lsquo;마이 데이&rsquo;라는 일간 칼럼을 전국 신문에 연재하기 시작했다. 그녀는 이 칼럼을 1962년 죽을 때까지 썼다.</p>
     <p>1933년 봄, 제1차 세계대전 참전 용사들이 보너스 지급을 요구하며 워싱턴에 모였을 때 후버 행정부는 군대를 보냈다. 그녀는 진흙투성이 야영지로 찾아가 이야기를 듣고 함께 군가를 불렀다. 참전 용사 한 명이 그 뒤 이렇게 말했다. &ldquo;후버는 군대를 보냈고, 루스벨트는 부인을 보냈다.&rdquo;</p>
-    <p>1939년 2월, 미국혁명의 딸들(DAR)이 워싱턴의 컨스티튜션홀에서 흑인 가수 마리안 앤더슨의 공연을 거절하자 그녀는 탈퇴했다. 항의 편지에 이렇게 썼다. &ldquo;위대한 예술가에게 홀을 내주지 않은 태도에 전적으로 동의할 수 없습니다. 당신들은 계몽된 방식으로 앞장설 기회를 얻었지만, 제가 보기에 그 단체는 실패했습니다.&rdquo; 1943년 8월에는 태평양 전선으로 가서 군 병원과 기지를 돌았다.</p>
+    <p>1939년 2월, 미국혁명의 딸들(DAR)이 워싱턴의 컨스티튜션홀에서 흑인 가수 마리안 앤더슨의 공연을 거절하자 그녀는 탈퇴했다. 항의 편지에 이렇게 썼다. &ldquo;위대한 예술가에게 홀을 내주지 않은 태도에 전적으로 동의할 수 없습니다. 당신들은 계몽된 방식으로 앞장설 기회를 얻었지만, 제가 보기에 그 단체는 실패했습니다.&rdquo; 1943년에는 태평양 전선으로 가서 군 병원과 기지를 돌았다.</p>
     <p>1945년 4월 12일 프랭클린이 죽었다. 그녀는 대통령 부인으로서 12년을 보냈고, 그 자리에서 기자회견과 일간 칼럼과 라디오 방송을 처음으로 시작한 사람이었다.</p>
 
     <h2><span class="num">04</span>1945 — 1948, 2년의 초안</h2>
@@ -135,7 +135,7 @@ STORY_EN = {
         ('Franklin loses the use of his legs to polio', 'August 1921'),
         ('Begins the daily column &lsquo;My Day&rsquo;', '31 December 1935'),
         ('Resigns from the DAR', 'February 1939'),
-        ('Tours the Pacific theatres', 'August — September 1943'),
+        ('Tours the Pacific theatres', '1943'),
         ('Franklin Roosevelt dies', '12 April 1945'),
         ('Appointed to the US delegation to the UN', 'December 1945'),
         ('First chair of the UN Commission on Human Rights', '29 April 1946'),
@@ -163,7 +163,7 @@ STORY_EN = {
     <h2><span class="num">03</span>1933 — 1945, the role she made</h2>
     <p>When Franklin was inaugurated on 4 March 1933 she knew the role of first lady was meant for hostessing, and she was depressed by it. She held a press conference almost at once, open only to women reporters, the first by an American first lady. From 31 December 1935 she wrote a daily column, &lsquo;My Day&rsquo;, syndicated across the country, and kept writing it until she died in 1962.</p>
     <p>In the spring of 1933, when veterans of the First World War marched on Washington for their bonus and the Hoover administration sent the army, she went to their muddy camp, listened and sang army songs with them. One of the marchers said afterwards: &ldquo;Hoover sent the Army. Roosevelt sent his wife.&rdquo;</p>
-    <p>In February 1939, when the Daughters of the American Revolution refused to let the Black singer Marian Anderson perform in Constitution Hall in Washington, she resigned from the organisation. &ldquo;I am in complete disagreement with the attitude taken in refusing Constitution Hall to a great artist,&rdquo; she wrote. &ldquo;You had an opportunity to lead in an enlightened way and it seems to me that your organization has failed.&rdquo; In August 1943 she went to the Pacific to visit hospitals and bases.</p>
+    <p>In February 1939, when the Daughters of the American Revolution refused to let the Black singer Marian Anderson perform in Constitution Hall in Washington, she resigned from the organisation. &ldquo;I am in complete disagreement with the attitude taken in refusing Constitution Hall to a great artist,&rdquo; she wrote. &ldquo;You had an opportunity to lead in an enlightened way and it seems to me that your organization has failed.&rdquo; In 1943 she went to the Pacific to visit hospitals and bases.</p>
     <p>Franklin died on 12 April 1945. She had spent 12 years as the president&rsquo;s wife, and in that role she had given the first press conferences, written the first daily column and hosted the first weekly radio programme.</p>
 
     <h2><span class="num">04</span>1945 — 1948, two years of drafting</h2>
