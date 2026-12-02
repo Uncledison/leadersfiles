@@ -200,6 +200,11 @@ LINEUP = [
     "name": "조지프 퓰리처",
     "years": "1847 — 1911",
     "hook": "연 4만 달러를 잃던 신문을 15,000부에서 60만 부로"
+   },
+   {
+    "name": "릴리안 길브레스",
+    "years": "1878 — 1972",
+    "hook": "남편의 전화가 끊긴 뒤 11명의 아이와 회사를 떠안았다"
    }
   ]
  },
@@ -597,6 +602,26 @@ LINEUP = [
     "name": "찰리 채플린",
     "years": "1889 — 1977",
     "hook": "재입국 허가 취소, 20년 뒤 12분의 박수"
+   },
+   {
+    "name": "엘리너 루스벨트",
+    "years": "1884 — 1962",
+    "hook": "조약도 법도 아닌 문서에 48표를 모았다"
+   },
+   {
+    "name": "클라라 바턴",
+    "years": "1821 — 1912",
+    "hook": "전쟁만 돕던 적십자에 재난을 더한 조항"
+   },
+   {
+    "name": "신채호",
+    "years": "1880 — 1936",
+    "hook": "6,400자 끝에 민중을 혁명의 대본영이라 불렀다"
+   },
+   {
+    "name": "마리안 앤더슨",
+    "years": "1897 — 1993",
+    "hook": "닫힌 문 앞 계단에서 75,000명 앞에 섰다"
    }
   ]
  }
@@ -647,7 +672,8 @@ LEADERS_EN = [
    {"name": "Shibusawa Eiichi", "years": "1840 — 1931", "hook": "Japan's first bank, founded the year he left office", "story": "shibusawa-1873"},
    {"name": "Cornelius Vanderbilt", "years": "1794 — 1877", "hook": "The station a 74-year-old built after watered stock beat him", "story": "vanderbilt-1868"},
    {"name": "William Boeing", "years": "1881 — 1956", "hook": "Told the parts would take months, he built a factory", "story": "boeing-1916"},
-   {"name": "Joseph Pulitzer", "years": "1847 — 1911", "hook": "A paper losing $40,000 a year, taken from 15,000 copies to 600,000", "story": "pulitzer-1883"}
+   {"name": "Joseph Pulitzer", "years": "1847 — 1911", "hook": "A paper losing $40,000 a year, taken from 15,000 copies to 600,000", "story": "pulitzer-1883"},
+   {"name": "Lillian Gilbreth", "years": "1878 — 1972", "hook": "She took the call when it went dead, then the firm", "story": "gilbreth-1924"}
   ]
  },
  {
@@ -737,7 +763,11 @@ LEADERS_EN = [
    {"name": "Florence Nightingale", "years": "1820 — 1910", "hook": "4,077 deaths drawn as one picture", "story": "nightingale-1858"},
    {"name": "Susan B. Anthony", "years": "1820 — 1906", "hook": "The $100 fine she never paid", "story": "anthony-1872"},
    {"name": "Ju Si-gyeong", "years": "1876 — 1914", "hook": "Some 20 schools, one cloth bundle", "story": "ju-1911"},
-   {"name": "Charlie Chaplin", "years": "1889 — 1977", "hook": "Re-entry revoked, a 12-minute ovation 20 years later", "story": "chaplin-1952"}
+   {"name": "Charlie Chaplin", "years": "1889 — 1977", "hook": "Re-entry revoked, a 12-minute ovation 20 years later", "story": "chaplin-1952"},
+   {"name": "Eleanor Roosevelt", "years": "1884 — 1962", "hook": "48 votes for a document that was neither treaty nor law", "story": "eleanor-1948"},
+   {"name": "Clara Barton", "years": "1821 — 1912", "hook": "A clause that turned a wartime cross toward disasters", "story": "barton-1881"},
+   {"name": "Shin Chae-ho", "years": "1880 — 1936", "hook": "6,400 characters that called the people the base camp", "story": "shin-1923"},
+   {"name": "Marian Anderson", "years": "1897 — 1993", "hook": "75,000 came to the steps when the door closed", "story": "anderson-1939"}
   ]
  }
 ]
