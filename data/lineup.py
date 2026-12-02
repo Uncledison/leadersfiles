@@ -216,6 +216,11 @@ LINEUP = [
     "years": "1875 — 1951",
     "hook": "55세, 생명보험을 담보로 아무도 주문하지 않은 차를 그렸다"
    },
+   {
+    "name": "앙드레 시트로엥",
+    "years": "1878 — 1935",
+    "hook": "신차를 내놓은 4월과 회사를 잃은 12월 사이, 8개월"
+   },
   ]
  },
  {
@@ -435,6 +440,16 @@ LINEUP = [
     "years": "1852 — 1908",
     "hook": "흐린 이틀, 서랍 속 감광판이 자기 가설을 뒤집었다"
    },
+   {
+    "name": "에드워드 제너",
+    "years": "1749 — 1823",
+    "hook": "8살의 팔에 두 번 그은 상처, 그리고 23건의 증명"
+   },
+   {
+    "name": "헤디 라마르",
+    "years": "1914 — 2000",
+    "hook": "가장 유명한 얼굴이 88개 주파수로 특허를 냈다"
+   },
   ]
  },
  {
@@ -648,6 +663,16 @@ LINEUP = [
     "years": "1880 — 1959",
     "hook": "950단어로 17개국에 133억 달러를 보냈다"
    },
+   {
+    "name": "시몬 볼리바르",
+    "years": "1783 — 1830",
+    "hook": "두 번의 망명 끝에 안데스를 넘어 6개국을 독립시켰다"
+   },
+   {
+    "name": "프랭크 로이드 라이트",
+    "years": "1867 — 1959",
+    "hook": "집을 잃고 의뢰가 끊긴 뒤, 69세에 개울 위에 집을 지었다"
+   },
   ]
  }
 ]
@@ -701,7 +726,8 @@ LEADERS_EN = [
    {"name": "Lillian Gilbreth", "years": "1878 — 1972", "hook": "She took the call when it went dead, then the firm", "story": "gilbreth-1924"}
 ,
    {"name": "Willis Carrier", "years": "1876 — 1950", "hook": "The summer the paper swelled, he dried the air with water", "story": "carrier-1902"},
-   {"name": "Ferdinand Porsche", "years": "1875 — 1951", "hook": "At 55 he drew a car nobody had ordered, against his life insurance", "story": "porsche-1931"}
+   {"name": "Ferdinand Porsche", "years": "1875 — 1951", "hook": "At 55 he drew a car nobody had ordered, against his life insurance", "story": "porsche-1931"},
+   {"name": "André Citroën", "years": "1878 — 1935", "hook": "Eight months between the car in April and the company lost in December", "story": "citroen-1934"}
   ]
  },
  {
@@ -751,7 +777,9 @@ LEADERS_EN = [
    {"name": "Edwin Hubble", "years": "1889 — 1953", "hook": "He crossed out an N and wrote VAR!", "story": "hubble-1924"}
 ,
    {"name": "Alexander von Humboldt", "years": "1769 — 1859", "hook": "377 metres below the summit, he began to measure", "story": "humboldt-1802"},
-   {"name": "Henri Becquerel", "years": "1852 — 1908", "hook": "2 overcast days: a drawer of plates overturned his own theory", "story": "becquerel-1896"}
+   {"name": "Henri Becquerel", "years": "1852 — 1908", "hook": "2 overcast days: a drawer of plates overturned his own theory", "story": "becquerel-1896"},
+   {"name": "Edward Jenner", "years": "1749 — 1823", "hook": "2 cuts in an 8-year-old&rsquo;s arm, and 23 cases to prove it", "story": "jenner-1796"},
+   {"name": "Hedy Lamarr", "years": "1914 — 2000", "hook": "The most famous face in Hollywood patented 88 frequencies", "story": "lamarr-1942"}
   ]
  },
  {
@@ -800,7 +828,9 @@ LEADERS_EN = [
    {"name": "Shin Chae-ho", "years": "1880 — 1936", "hook": "6,400 characters that called the people the base camp", "story": "shin-1923"},
    {"name": "Marian Anderson", "years": "1897 — 1993", "hook": "75,000 came to the steps when the door closed", "story": "anderson-1939"}
 ,
-   {"name": "George C. Marshall", "years": "1880 — 1959", "hook": "950 words that sent 13.3 billion dollars to 17 countries", "story": "marshall-1947"}
+   {"name": "George C. Marshall", "years": "1880 — 1959", "hook": "950 words that sent 13.3 billion dollars to 17 countries", "story": "marshall-1947"},
+   {"name": "Simón Bolívar", "years": "1783 — 1830", "hook": "After 2 exiles he crossed the Andes and freed 6 nations", "story": "bolivar-1819"},
+   {"name": "Frank Lloyd Wright", "years": "1867 — 1959", "hook": "He lost his house and his work, then built over a waterfall at 69", "story": "flwright-1937"}
   ]
  }
 ]
