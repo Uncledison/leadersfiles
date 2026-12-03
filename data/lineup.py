@@ -221,6 +221,16 @@ LINEUP = [
     "years": "1878 — 1935",
     "hook": "신차를 내놓은 4월과 회사를 잃은 12월 사이, 8개월"
    },
+   {
+    "name": "토머스 J. 왓슨",
+    "years": "1874 — 1956",
+    "hook": "감옥에 갈 수도 있던 40세, 사장 자리 대신 총무를 받았다"
+   },
+   {
+    "name": "에드윈 H. 랜드",
+    "years": "1909 — 1991",
+    "hook": "매출이 200만 달러 아래로 떨어진 해, 1분짜리 사진"
+   },
   ]
  },
  {
@@ -450,6 +460,16 @@ LINEUP = [
     "years": "1914 — 2000",
     "hook": "가장 유명한 얼굴이 88개 주파수로 특허를 냈다"
    },
+   {
+    "name": "리타 레비몬탈치니",
+    "years": "1909 — 2012",
+    "hook": "대학에서 쫓겨난 해, 침실에 현미경을 놓았다"
+   },
+   {
+    "name": "존 바딘",
+    "years": "1908 — 1991",
+    "hook": "트랜지스터를 만든 뒤 쫓겨나 46년 된 문제를 풀었다"
+   },
   ]
  },
  {
@@ -673,6 +693,11 @@ LINEUP = [
     "years": "1867 — 1959",
     "hook": "집을 잃고 의뢰가 끊긴 뒤, 69세에 개울 위에 집을 지었다"
    },
+   {
+    "name": "마리아 몬테소리",
+    "years": "1870 — 1952",
+    "hook": "정부가 문을 닫은 학교를 76세에 다시 세웠다"
+   },
   ]
  }
 ]
@@ -727,7 +752,9 @@ LEADERS_EN = [
 ,
    {"name": "Willis Carrier", "years": "1876 — 1950", "hook": "The summer the paper swelled, he dried the air with water", "story": "carrier-1902"},
    {"name": "Ferdinand Porsche", "years": "1875 — 1951", "hook": "At 55 he drew a car nobody had ordered, against his life insurance", "story": "porsche-1931"},
-   {"name": "André Citroën", "years": "1878 — 1935", "hook": "Eight months between the car in April and the company lost in December", "story": "citroen-1934"}
+   {"name": "André Citroën", "years": "1878 — 1935", "hook": "Eight months between the car in April and the company lost in December", "story": "citroen-1934"},
+   {"name": "Thomas J. Watson", "years": "1874 — 1956", "hook": "At 40 and facing prison, he was given the manager&rsquo;s job, not the president&rsquo;s", "story": "watson-1914"},
+   {"name": "Edwin H. Land", "years": "1909 — 1991", "hook": "In the year sales fell below $2 million, a photograph in a minute", "story": "land-1948"}
   ]
  },
  {
@@ -779,7 +806,9 @@ LEADERS_EN = [
    {"name": "Alexander von Humboldt", "years": "1769 — 1859", "hook": "377 metres below the summit, he began to measure", "story": "humboldt-1802"},
    {"name": "Henri Becquerel", "years": "1852 — 1908", "hook": "2 overcast days: a drawer of plates overturned his own theory", "story": "becquerel-1896"},
    {"name": "Edward Jenner", "years": "1749 — 1823", "hook": "2 cuts in an 8-year-old&rsquo;s arm, and 23 cases to prove it", "story": "jenner-1796"},
-   {"name": "Hedy Lamarr", "years": "1914 — 2000", "hook": "The most famous face in Hollywood patented 88 frequencies", "story": "lamarr-1942"}
+   {"name": "Hedy Lamarr", "years": "1914 — 2000", "hook": "The most famous face in Hollywood patented 88 frequencies", "story": "lamarr-1942"},
+   {"name": "Rita Levi-Montalcini", "years": "1909 — 2012", "hook": "Driven out of her university, she put a microscope in her bedroom", "story": "levimontalcini-1938"},
+   {"name": "John Bardeen", "years": "1908 — 1991", "hook": "After the transistor, pushed aside, he solved a 46-year-old question", "story": "bardeen-1957"}
   ]
  },
  {
@@ -830,7 +859,8 @@ LEADERS_EN = [
 ,
    {"name": "George C. Marshall", "years": "1880 — 1959", "hook": "950 words that sent 13.3 billion dollars to 17 countries", "story": "marshall-1947"},
    {"name": "Simón Bolívar", "years": "1783 — 1830", "hook": "After 2 exiles he crossed the Andes and freed 6 nations", "story": "bolivar-1819"},
-   {"name": "Frank Lloyd Wright", "years": "1867 — 1959", "hook": "He lost his house and his work, then built over a waterfall at 69", "story": "flwright-1937"}
+   {"name": "Frank Lloyd Wright", "years": "1867 — 1959", "hook": "He lost his house and his work, then built over a waterfall at 69", "story": "flwright-1937"},
+   {"name": "Maria Montessori", "years": "1870 — 1952", "hook": "At 76 she reopened the schools the state had closed", "story": "montessori-1936"}
   ]
  }
 ]
