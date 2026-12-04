@@ -241,6 +241,11 @@ LINEUP = [
     "years": "1833 — 1896",
     "hook": "동생이 죽은 작업장 폭발, 3년 뒤 다이너마이트"
    },
+   {
+    "name": "칼 벤츠",
+    "years": "1844 — 1929",
+    "hook": "공구를 압류당한 회사, 지분 5%로 나온 회사, 3번째 공장에서 첫 차"
+   },
   ]
  },
  {
@@ -490,6 +495,11 @@ LINEUP = [
     "years": "1901 — 1994",
     "hook": "DNA를 틀리게 그린 해, 그는 52세였다"
    },
+   {
+    "name": "빌헬름 뢴트겐",
+    "years": "1845 — 1923",
+    "hook": "누명으로 퇴학당한 학생이 첫 노벨 물리학상을 받았다"
+   },
   ]
  },
  {
@@ -723,6 +733,21 @@ LINEUP = [
     "years": "1875 — 1965",
     "hook": "신학원 원장이 38세에 강을 14일 거슬러 올라갔다"
    },
+   {
+    "name": "한나 아렌트",
+    "years": "1906 — 1975",
+    "hook": "유리 상자 안의 남자를 &lsquo;평범하다&rsquo;고 쓴 사람"
+   },
+   {
+    "name": "손기정",
+    "years": "1912 — 2002",
+    "hook": "일장기를 달고 우승하고, 월계수로 그 깃발을 가렸다"
+   },
+   {
+    "name": "마더 테레사",
+    "years": "1910 — 1997",
+    "hook": "포위된 도시에 휴전을 중재하고 아이 37명을 데리고 나왔다"
+   },
   ]
  }
 ]
@@ -781,7 +806,8 @@ LEADERS_EN = [
    {"name": "Thomas J. Watson", "years": "1874 — 1956", "hook": "At 40 and facing prison, he was given the manager&rsquo;s job, not the president&rsquo;s", "story": "watson-1914"},
    {"name": "Edwin H. Land", "years": "1909 — 1991", "hook": "In the year sales fell below $2 million, a photograph in a minute", "story": "land-1948"},
    {"name": "Arthur Guinness", "years": "1725 — 1803", "hook": "At 34 he leased an abandoned brewery for 9,000 years", "story": "guinness-1759"},
-   {"name": "Alfred Nobel", "years": "1833 — 1896", "hook": "Dynamite, 3 years after the shed that killed his brother", "story": "nobel-1864"}
+   {"name": "Alfred Nobel", "years": "1833 — 1896", "hook": "Dynamite, 3 years after the shed that killed his brother", "story": "nobel-1864"},
+   {"name": "Carl Benz", "years": "1844 — 1929", "hook": "Two companies lost, and the first car built in the third", "story": "benz-1886"}
   ]
  },
  {
@@ -837,7 +863,8 @@ LEADERS_EN = [
    {"name": "Rita Levi-Montalcini", "years": "1909 — 2012", "hook": "Driven out of her university, she put a microscope in her bedroom", "story": "levimontalcini-1938"},
    {"name": "John Bardeen", "years": "1908 — 1991", "hook": "After the transistor, pushed aside, he solved a 46-year-old question", "story": "bardeen-1957"},
    {"name": "Max Planck", "years": "1858 — 1947", "hook": "In 1900 he gave up the physics he believed to match the data", "story": "planck-1900"},
-   {"name": "Linus Pauling", "years": "1901 — 1994", "hook": "The year he drew DNA wrong, he was 52", "story": "pauling-1953"}
+   {"name": "Linus Pauling", "years": "1901 — 1994", "hook": "The year he drew DNA wrong, he was 52", "story": "pauling-1953"},
+   {"name": "Wilhelm R&ouml;ntgen", "years": "1845 — 1923", "hook": "Expelled from school, he took the first Nobel in physics", "story": "roentgen-1895"}
   ]
  },
  {
@@ -890,7 +917,10 @@ LEADERS_EN = [
    {"name": "Simón Bolívar", "years": "1783 — 1830", "hook": "After 2 exiles he crossed the Andes and freed 6 nations", "story": "bolivar-1819"},
    {"name": "Frank Lloyd Wright", "years": "1867 — 1959", "hook": "He lost his house and his work, then built over a waterfall at 69", "story": "flwright-1937"},
    {"name": "Maria Montessori", "years": "1870 — 1952", "hook": "At 76 she reopened the schools the state had closed", "story": "montessori-1936"},
-   {"name": "Albert Schweitzer", "years": "1875 — 1965", "hook": "At 38 he went 14 days upriver to build a hospital", "story": "schweitzer-1913"}
+   {"name": "Albert Schweitzer", "years": "1875 — 1965", "hook": "At 38 he went 14 days upriver to build a hospital", "story": "schweitzer-1913"},
+   {"name": "Hannah Arendt", "years": "1906 — 1975", "hook": "She called the man in the glass box ordinary", "story": "arendt-1961"},
+   {"name": "Sohn Kee-chung", "years": "1912 — 2002", "hook": "He won under the Japanese flag and covered it with laurel", "story": "son-1936"},
+   {"name": "Mother Teresa", "years": "1910 — 1997", "hook": "She brokered a ceasefire and carried 37 children out", "story": "teresa-1982"}
   ]
  }
 ]
