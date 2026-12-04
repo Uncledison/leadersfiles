@@ -231,6 +231,16 @@ LINEUP = [
     "years": "1909 — 1991",
     "hook": "매출이 200만 달러 아래로 떨어진 해, 1분짜리 사진"
    },
+   {
+    "name": "아서 기네스",
+    "years": "1725 — 1803",
+    "hook": "34세에 버려진 양조장을 9,000년 빌렸다"
+   },
+   {
+    "name": "알프레드 노벨",
+    "years": "1833 — 1896",
+    "hook": "동생이 죽은 작업장 폭발, 3년 뒤 다이너마이트"
+   },
   ]
  },
  {
@@ -470,6 +480,16 @@ LINEUP = [
     "years": "1908 — 1991",
     "hook": "트랜지스터를 만든 뒤 쫓겨나 46년 된 문제를 풀었다"
    },
+   {
+    "name": "막스 플랑크",
+    "years": "1858 — 1947",
+    "hook": "실험값을 맞추려고 1900년 자기 물리학을 버렸다"
+   },
+   {
+    "name": "라이너스 폴링",
+    "years": "1901 — 1994",
+    "hook": "DNA를 틀리게 그린 해, 그는 52세였다"
+   },
   ]
  },
  {
@@ -698,6 +718,11 @@ LINEUP = [
     "years": "1870 — 1952",
     "hook": "정부가 문을 닫은 학교를 76세에 다시 세웠다"
    },
+   {
+    "name": "알베르트 슈바이처",
+    "years": "1875 — 1965",
+    "hook": "신학원 원장이 38세에 강을 14일 거슬러 올라갔다"
+   },
   ]
  }
 ]
@@ -754,7 +779,9 @@ LEADERS_EN = [
    {"name": "Ferdinand Porsche", "years": "1875 — 1951", "hook": "At 55 he drew a car nobody had ordered, against his life insurance", "story": "porsche-1931"},
    {"name": "André Citroën", "years": "1878 — 1935", "hook": "Eight months between the car in April and the company lost in December", "story": "citroen-1934"},
    {"name": "Thomas J. Watson", "years": "1874 — 1956", "hook": "At 40 and facing prison, he was given the manager&rsquo;s job, not the president&rsquo;s", "story": "watson-1914"},
-   {"name": "Edwin H. Land", "years": "1909 — 1991", "hook": "In the year sales fell below $2 million, a photograph in a minute", "story": "land-1948"}
+   {"name": "Edwin H. Land", "years": "1909 — 1991", "hook": "In the year sales fell below $2 million, a photograph in a minute", "story": "land-1948"},
+   {"name": "Arthur Guinness", "years": "1725 — 1803", "hook": "At 34 he leased an abandoned brewery for 9,000 years", "story": "guinness-1759"},
+   {"name": "Alfred Nobel", "years": "1833 — 1896", "hook": "Dynamite, 3 years after the shed that killed his brother", "story": "nobel-1864"}
   ]
  },
  {
@@ -808,7 +835,9 @@ LEADERS_EN = [
    {"name": "Edward Jenner", "years": "1749 — 1823", "hook": "2 cuts in an 8-year-old&rsquo;s arm, and 23 cases to prove it", "story": "jenner-1796"},
    {"name": "Hedy Lamarr", "years": "1914 — 2000", "hook": "The most famous face in Hollywood patented 88 frequencies", "story": "lamarr-1942"},
    {"name": "Rita Levi-Montalcini", "years": "1909 — 2012", "hook": "Driven out of her university, she put a microscope in her bedroom", "story": "levimontalcini-1938"},
-   {"name": "John Bardeen", "years": "1908 — 1991", "hook": "After the transistor, pushed aside, he solved a 46-year-old question", "story": "bardeen-1957"}
+   {"name": "John Bardeen", "years": "1908 — 1991", "hook": "After the transistor, pushed aside, he solved a 46-year-old question", "story": "bardeen-1957"},
+   {"name": "Max Planck", "years": "1858 — 1947", "hook": "In 1900 he gave up the physics he believed to match the data", "story": "planck-1900"},
+   {"name": "Linus Pauling", "years": "1901 — 1994", "hook": "The year he drew DNA wrong, he was 52", "story": "pauling-1953"}
   ]
  },
  {
@@ -860,7 +889,8 @@ LEADERS_EN = [
    {"name": "George C. Marshall", "years": "1880 — 1959", "hook": "950 words that sent 13.3 billion dollars to 17 countries", "story": "marshall-1947"},
    {"name": "Simón Bolívar", "years": "1783 — 1830", "hook": "After 2 exiles he crossed the Andes and freed 6 nations", "story": "bolivar-1819"},
    {"name": "Frank Lloyd Wright", "years": "1867 — 1959", "hook": "He lost his house and his work, then built over a waterfall at 69", "story": "flwright-1937"},
-   {"name": "Maria Montessori", "years": "1870 — 1952", "hook": "At 76 she reopened the schools the state had closed", "story": "montessori-1936"}
+   {"name": "Maria Montessori", "years": "1870 — 1952", "hook": "At 76 she reopened the schools the state had closed", "story": "montessori-1936"},
+   {"name": "Albert Schweitzer", "years": "1875 — 1965", "hook": "At 38 he went 14 days upriver to build a hospital", "story": "schweitzer-1913"}
   ]
  }
 ]
