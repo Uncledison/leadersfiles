@@ -256,6 +256,16 @@ LINEUP = [
     "years": "1905 — 1957",
     "hook": "재산도 어머니도 잃은 해, 침대에서 옷 그림을 그렸다"
    },
+   {
+    "name": "존 로지 베어드",
+    "years": "1888 — 1946",
+    "hook": "모자 상자와 뜨개 바늘로 만든 화면, 1,000볼트 감전과 퇴거"
+   },
+   {
+    "name": "이브 생 로랑",
+    "years": "1936 — 2008",
+    "hook": "병실로 온 해고 통지, 1년 뒤 세운 자기 하우스"
+   },
   ]
  },
  {
@@ -520,6 +530,11 @@ LINEUP = [
     "years": "1885 — 1962",
     "hook": "어선으로 국경을 넘고 폭격기 폭탄창에 누워 영국으로 갔다"
    },
+   {
+    "name": "J. 로버트 오펜하이머",
+    "years": "1904 — 1967",
+    "hook": "폭탄을 만든 정부가 9년 뒤 그를 심문대에 세웠다"
+   },
   ]
  },
  {
@@ -773,6 +788,16 @@ LINEUP = [
     "years": "1905 — 1961",
     "hook": "만우절 장난으로 시작한 사무총장직, 돌아오지 않은 휴전 비행기"
    },
+   {
+    "name": "빌리 브란트",
+    "years": "1913 — 1992",
+    "hook": "나치를 피해 바꾼 이름, 바르샤바에서 꿇은 무릎"
+   },
+   {
+    "name": "조지 오웰",
+    "years": "1903 — 1950",
+    "hook": "목을 지나간 총알, 죽어가며 끝낸 마지막 소설"
+   },
   ]
  }
 ]
@@ -834,7 +859,9 @@ LEADERS_EN = [
    {"name": "Alfred Nobel", "years": "1833 — 1896", "hook": "Dynamite, 3 years after the shed that killed his brother", "story": "nobel-1864"},
    {"name": "Carl Benz", "years": "1844 — 1929", "hook": "Two companies lost, and the first car built in the third", "story": "benz-1886"},
    {"name": "George Westinghouse", "years": "1846 — 1914", "hook": "A brake that stops the train when the line breaks, and 360 patents", "story": "westinghouse-1907"},
-   {"name": "Christian Dior", "years": "1905 — 1957", "hook": "In the year he lost everything, he drew clothes from his bed", "story": "dior-1947"}
+   {"name": "Christian Dior", "years": "1905 — 1957", "hook": "In the year he lost everything, he drew clothes from his bed", "story": "dior-1947"},
+   {"name": "John Logie Baird", "years": "1888 — 1946", "hook": "A picture made from a hatbox, a 1,000-volt shock and an eviction", "story": "baird-1926"},
+   {"name": "Yves Saint Laurent", "years": "1936 — 2008", "hook": "The dismissal that reached a hospital bed, and the house a year later", "story": "saintlaurent-1961"}
   ]
  },
  {
@@ -893,7 +920,8 @@ LEADERS_EN = [
    {"name": "Linus Pauling", "years": "1901 — 1994", "hook": "The year he drew DNA wrong, he was 52", "story": "pauling-1953"},
    {"name": "Wilhelm R&ouml;ntgen", "years": "1845 — 1923", "hook": "Expelled from school, he took the first Nobel in physics", "story": "roentgen-1895"},
    {"name": "Enrico Fermi", "years": "1901 — 1954", "hook": "After a Nobel Prize that was wrong, the first chain reaction in a squash court", "story": "fermi-1942"},
-   {"name": "Niels Bohr", "years": "1885 — 1962", "hook": "He crossed by fishing boat and flew out in a bomber&rsquo;s bomb bay", "story": "bohr-1943"}
+   {"name": "Niels Bohr", "years": "1885 — 1962", "hook": "He crossed by fishing boat and flew out in a bomber&rsquo;s bomb bay", "story": "bohr-1943"},
+   {"name": "J. Robert Oppenheimer", "years": "1904 — 1967", "hook": "The government whose bomb he built put him in the witness chair", "story": "oppenheimer-1954"}
   ]
  },
  {
@@ -950,7 +978,9 @@ LEADERS_EN = [
    {"name": "Hannah Arendt", "years": "1906 — 1975", "hook": "She called the man in the glass box ordinary", "story": "arendt-1961"},
    {"name": "Sohn Kee-chung", "years": "1912 — 2002", "hook": "He won under the Japanese flag and covered it with laurel", "story": "son-1936"},
    {"name": "Mother Teresa", "years": "1910 — 1997", "hook": "She brokered a ceasefire and carried 37 children out", "story": "teresa-1982"},
-   {"name": "Dag Hammarskj&ouml;ld", "years": "1905 — 1961", "hook": "An April Fool&rsquo;s joke at 47, and a ceasefire flight that never landed", "story": "hammarskjold-1961"}
+   {"name": "Dag Hammarskj&ouml;ld", "years": "1905 — 1961", "hook": "An April Fool&rsquo;s joke at 47, and a ceasefire flight that never landed", "story": "hammarskjold-1961"},
+   {"name": "Willy Brandt", "years": "1913 — 1992", "hook": "A name changed to escape the Nazis, and a knee in Warsaw", "story": "brandt-1970"},
+   {"name": "George Orwell", "years": "1903 — 1950", "hook": "A bullet through the throat, and a last novel finished while dying", "story": "orwell-1937"}
   ]
  }
 ]
