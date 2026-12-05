@@ -246,6 +246,16 @@ LINEUP = [
     "years": "1844 — 1929",
     "hook": "공구를 압류당한 회사, 지분 5%로 나온 회사, 3번째 공장에서 첫 차"
    },
+   {
+    "name": "조지 웨스팅하우스",
+    "years": "1846 — 1914",
+    "hook": "공기관이 끊어지면 멈추는 브레이크, 1907년 회사를 잃어도 특허는 계속"
+   },
+   {
+    "name": "크리스티안 디올",
+    "years": "1905 — 1957",
+    "hook": "재산도 어머니도 잃은 해, 침대에서 옷 그림을 그렸다"
+   },
   ]
  },
  {
@@ -500,6 +510,16 @@ LINEUP = [
     "years": "1845 — 1923",
     "hook": "누명으로 퇴학당한 학생이 첫 노벨 물리학상을 받았다"
    },
+   {
+    "name": "엔리코 페르미",
+    "years": "1901 — 1954",
+    "hook": "틀린 노벨상 뒤에 스쿼시 코트에서 처음 불을 붙였다"
+   },
+   {
+    "name": "닐스 보어",
+    "years": "1885 — 1962",
+    "hook": "어선으로 국경을 넘고 폭격기 폭탄창에 누워 영국으로 갔다"
+   },
   ]
  },
  {
@@ -748,6 +768,11 @@ LINEUP = [
     "years": "1910 — 1997",
     "hook": "포위된 도시에 휴전을 중재하고 아이 37명을 데리고 나왔다"
    },
+   {
+    "name": "다그 함마르셸드",
+    "years": "1905 — 1961",
+    "hook": "만우절 장난으로 시작한 사무총장직, 돌아오지 않은 휴전 비행기"
+   },
   ]
  }
 ]
@@ -807,7 +832,9 @@ LEADERS_EN = [
    {"name": "Edwin H. Land", "years": "1909 — 1991", "hook": "In the year sales fell below $2 million, a photograph in a minute", "story": "land-1948"},
    {"name": "Arthur Guinness", "years": "1725 — 1803", "hook": "At 34 he leased an abandoned brewery for 9,000 years", "story": "guinness-1759"},
    {"name": "Alfred Nobel", "years": "1833 — 1896", "hook": "Dynamite, 3 years after the shed that killed his brother", "story": "nobel-1864"},
-   {"name": "Carl Benz", "years": "1844 — 1929", "hook": "Two companies lost, and the first car built in the third", "story": "benz-1886"}
+   {"name": "Carl Benz", "years": "1844 — 1929", "hook": "Two companies lost, and the first car built in the third", "story": "benz-1886"},
+   {"name": "George Westinghouse", "years": "1846 — 1914", "hook": "A brake that stops the train when the line breaks, and 360 patents", "story": "westinghouse-1907"},
+   {"name": "Christian Dior", "years": "1905 — 1957", "hook": "In the year he lost everything, he drew clothes from his bed", "story": "dior-1947"}
   ]
  },
  {
@@ -864,7 +891,9 @@ LEADERS_EN = [
    {"name": "John Bardeen", "years": "1908 — 1991", "hook": "After the transistor, pushed aside, he solved a 46-year-old question", "story": "bardeen-1957"},
    {"name": "Max Planck", "years": "1858 — 1947", "hook": "In 1900 he gave up the physics he believed to match the data", "story": "planck-1900"},
    {"name": "Linus Pauling", "years": "1901 — 1994", "hook": "The year he drew DNA wrong, he was 52", "story": "pauling-1953"},
-   {"name": "Wilhelm R&ouml;ntgen", "years": "1845 — 1923", "hook": "Expelled from school, he took the first Nobel in physics", "story": "roentgen-1895"}
+   {"name": "Wilhelm R&ouml;ntgen", "years": "1845 — 1923", "hook": "Expelled from school, he took the first Nobel in physics", "story": "roentgen-1895"},
+   {"name": "Enrico Fermi", "years": "1901 — 1954", "hook": "After a Nobel Prize that was wrong, the first chain reaction in a squash court", "story": "fermi-1942"},
+   {"name": "Niels Bohr", "years": "1885 — 1962", "hook": "He crossed by fishing boat and flew out in a bomber&rsquo;s bomb bay", "story": "bohr-1943"}
   ]
  },
  {
@@ -920,7 +949,8 @@ LEADERS_EN = [
    {"name": "Albert Schweitzer", "years": "1875 — 1965", "hook": "At 38 he went 14 days upriver to build a hospital", "story": "schweitzer-1913"},
    {"name": "Hannah Arendt", "years": "1906 — 1975", "hook": "She called the man in the glass box ordinary", "story": "arendt-1961"},
    {"name": "Sohn Kee-chung", "years": "1912 — 2002", "hook": "He won under the Japanese flag and covered it with laurel", "story": "son-1936"},
-   {"name": "Mother Teresa", "years": "1910 — 1997", "hook": "She brokered a ceasefire and carried 37 children out", "story": "teresa-1982"}
+   {"name": "Mother Teresa", "years": "1910 — 1997", "hook": "She brokered a ceasefire and carried 37 children out", "story": "teresa-1982"},
+   {"name": "Dag Hammarskj&ouml;ld", "years": "1905 — 1961", "hook": "An April Fool&rsquo;s joke at 47, and a ceasefire flight that never landed", "story": "hammarskjold-1961"}
   ]
  }
 ]
