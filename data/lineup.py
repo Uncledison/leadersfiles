@@ -266,6 +266,11 @@ LINEUP = [
     "years": "1936 — 2008",
     "hook": "병실로 온 해고 통지, 1년 뒤 세운 자기 하우스"
    },
+   {
+    "name": "뤼미에르 형제",
+    "years": "1862 — 1954",
+    "hook": "&lsquo;영화는 미래가 없는 발명&rsquo;이라 말한 두 형제가 연 어두운 방"
+   },
   ]
  },
  {
@@ -535,6 +540,16 @@ LINEUP = [
     "years": "1904 — 1967",
     "hook": "폭탄을 만든 정부가 9년 뒤 그를 심문대에 세웠다"
    },
+   {
+    "name": "윌리엄 톰슨",
+    "years": "1824 — 1907",
+    "hook": "바다 밑에서 2번 끊긴 선, 3번째 시도에 오른 교수"
+   },
+   {
+    "name": "루트비히 볼츠만",
+    "years": "1844 — 1906",
+    "hook": "눈에 보이지 않는 입자를 세어 남은 식, 그리고 혼자 남은 사람"
+   },
   ]
  },
  {
@@ -798,6 +813,16 @@ LINEUP = [
     "years": "1903 — 1950",
     "hook": "목을 지나간 총알, 죽어가며 끝낸 마지막 소설"
    },
+   {
+    "name": "프리드쇼프 난센",
+    "years": "1861 — 1930",
+    "hook": "북극점을 포기한 결단이 50개국이 인정한 여권이 되기까지"
+   },
+   {
+    "name": "장 모네",
+    "years": "1888 — 1979",
+    "hook": "한 번도 선거에 나가지 않은 사람이 쓴 한 장의 초안"
+   },
   ]
  }
 ]
@@ -861,7 +886,8 @@ LEADERS_EN = [
    {"name": "George Westinghouse", "years": "1846 — 1914", "hook": "A brake that stops the train when the line breaks, and 360 patents", "story": "westinghouse-1907"},
    {"name": "Christian Dior", "years": "1905 — 1957", "hook": "In the year he lost everything, he drew clothes from his bed", "story": "dior-1947"},
    {"name": "John Logie Baird", "years": "1888 — 1946", "hook": "A picture made from a hatbox, a 1,000-volt shock and an eviction", "story": "baird-1926"},
-   {"name": "Yves Saint Laurent", "years": "1936 — 2008", "hook": "The dismissal that reached a hospital bed, and the house a year later", "story": "saintlaurent-1961"}
+   {"name": "Yves Saint Laurent", "years": "1936 — 2008", "hook": "The dismissal that reached a hospital bed, and the house a year later", "story": "saintlaurent-1961"},
+   {"name": "Auguste and Louis Lumière", "years": "1862 — 1954", "hook": "&lsquo;An invention without any future&rsquo;: the brothers who opened the dark room", "story": "lumiere-1895"}
   ]
  },
  {
@@ -921,7 +947,9 @@ LEADERS_EN = [
    {"name": "Wilhelm R&ouml;ntgen", "years": "1845 — 1923", "hook": "Expelled from school, he took the first Nobel in physics", "story": "roentgen-1895"},
    {"name": "Enrico Fermi", "years": "1901 — 1954", "hook": "After a Nobel Prize that was wrong, the first chain reaction in a squash court", "story": "fermi-1942"},
    {"name": "Niels Bohr", "years": "1885 — 1962", "hook": "He crossed by fishing boat and flew out in a bomber&rsquo;s bomb bay", "story": "bohr-1943"},
-   {"name": "J. Robert Oppenheimer", "years": "1904 — 1967", "hook": "The government whose bomb he built put him in the witness chair", "story": "oppenheimer-1954"}
+   {"name": "J. Robert Oppenheimer", "years": "1904 — 1967", "hook": "The government whose bomb he built put him in the witness chair", "story": "oppenheimer-1954"},
+   {"name": "William Thomson, Lord Kelvin", "years": "1824 — 1907", "hook": "A line broken twice on the seabed, and a third attempt", "story": "kelvin-1866"},
+   {"name": "Ludwig Boltzmann", "years": "1844 — 1906", "hook": "He counted what could not be seen, and was left alone with the formula", "story": "boltzmann-1877"}
   ]
  },
  {
@@ -980,7 +1008,9 @@ LEADERS_EN = [
    {"name": "Mother Teresa", "years": "1910 — 1997", "hook": "She brokered a ceasefire and carried 37 children out", "story": "teresa-1982"},
    {"name": "Dag Hammarskj&ouml;ld", "years": "1905 — 1961", "hook": "An April Fool&rsquo;s joke at 47, and a ceasefire flight that never landed", "story": "hammarskjold-1961"},
    {"name": "Willy Brandt", "years": "1913 — 1992", "hook": "A name changed to escape the Nazis, and a knee in Warsaw", "story": "brandt-1970"},
-   {"name": "George Orwell", "years": "1903 — 1950", "hook": "A bullet through the throat, and a last novel finished while dying", "story": "orwell-1937"}
+   {"name": "George Orwell", "years": "1903 — 1950", "hook": "A bullet through the throat, and a last novel finished while dying", "story": "orwell-1937"},
+   {"name": "Fridtjof Nansen", "years": "1861 — 1930", "hook": "Giving up the pole, and making a passport 50 countries accepted", "story": "nansen-1895"},
+   {"name": "Jean Monnet", "years": "1888 — 1979", "hook": "One page of draft, by a man who never stood for election", "story": "monnet-1950"}
   ]
  }
 ]
