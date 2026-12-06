@@ -111,6 +111,10 @@ def en_view(st):
     view = {k: v for k, v in st.items() if k not in ("_en",)}
     view.update(st["_en"])
     view["_source"] = st["_source"]
+    # 한국어 원고와 같게, 영문 원고의 평문 필드도 엔티티를 복원해 둔다(이스케이프 중복 방지).
+    for key in ("desc", "card_desc", "alt_name", "person", "person_short", "title", "alt"):
+        if key in view:
+            view[key] = html.unescape(view[key])
     if not view.get("quote_en"):
         view["quote_en"] = ""
     return view

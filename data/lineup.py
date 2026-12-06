@@ -271,6 +271,16 @@ LINEUP = [
     "years": "1862 — 1954",
     "hook": "“영화는 미래가 없는 발명”이라 말한 두 형제가 연 어두운 방"
    },
+   {
+    "name": "구스타브 에펠",
+    "years": "1832 — 1923",
+    "hook": "이름을 회사에서 뗀 61세, 70세에 풍동을 세우다"
+   },
+   {
+    "name": "토머스 쿡",
+    "years": "1808 — 1892",
+    "hook": "15마일을 걸으며 떠올린 1실링짜리 기차"
+   },
   ]
  },
  {
@@ -550,6 +560,11 @@ LINEUP = [
     "years": "1844 — 1906",
     "hook": "눈에 보이지 않는 입자를 세어 남은 식, 그리고 혼자 남은 사람"
    },
+   {
+    "name": "카를 란트슈타이너",
+    "years": "1868 — 1943",
+    "hook": "수혈이 도박이던 시대에 찾아낸 세 무리의 피"
+   },
   ]
  },
  {
@@ -786,7 +801,7 @@ LINEUP = [
    {
     "name": "한나 아렌트",
     "years": "1906 — 1975",
-    "hook": "유리 상자 안의 남자를 &lsquo;평범하다&rsquo;고 쓴 사람"
+    "hook": "유리 상자 안의 남자를 ‘평범하다’고 쓴 사람"
    },
    {
     "name": "손기정",
@@ -823,6 +838,16 @@ LINEUP = [
     "years": "1888 — 1979",
     "hook": "한 번도 선거에 나가지 않은 사람이 쓴 한 장의 초안"
    },
+   {
+    "name": "제인 애덤스",
+    "years": "1860 — 1935",
+    "hook": "쓸모없다 여긴 8년 뒤 연 29세의 빈 집"
+   },
+   {
+    "name": "찰스 디킨스",
+    "years": "1812 — 1870",
+    "hook": "주당 6실링의 소년이 24세에 40,000부를 팔았다"
+   },
   ]
  }
 ]
@@ -847,7 +872,7 @@ LEADERS_EN = [
    {"name": "Walt Disney", "years": "1901 — 1966", "hook": "The mouse drawn on a train, after losing the rights and the staff", "story": "disney-1928"},
    {"name": "Ray Kroc", "years": "1902 — 1984", "hook": "A salesman until 52, then a shop of his own", "story": "kroc-1955"},
    {"name": "Colonel Sanders", "years": "1890 — 1980", "hook": "At 66 on $105 a month, a pressure cooker in the car", "story": "sanders-1956"},
-   {"name": "Est&eacute;e Lauder", "years": "1908 — 2004", "hook": "A refused cream, 80 lipsticks and a line outside the store", "story": "lauder-1948"},
+   {"name": "Estée Lauder", "years": "1908 — 2004", "hook": "A refused cream, 80 lipsticks and a line outside the store", "story": "lauder-1948"},
    {"name": "Coco Chanel", "years": "1883 — 1971", "hook": "An orphanage seamstress who took off the corset", "story": "chanel-1926"},
    {"name": "Akio Morita", "years": "1921 — 1999", "hook": "A rice cooker that failed on the third floor of a burned-out store", "story": "morita-1946"},
    {"name": "Ilhan New", "years": "1895 — 1971", "hook": "Left at 9, and left everything behind at the end", "story": "yuhan-1926"},
@@ -878,7 +903,7 @@ LEADERS_EN = [
    {"name": "Willis Carrier", "years": "1876 — 1950", "hook": "The summer the paper swelled, he dried the air with water", "story": "carrier-1902"},
    {"name": "Ferdinand Porsche", "years": "1875 — 1951", "hook": "At 55 he drew a car nobody had ordered, against his life insurance", "story": "porsche-1931"},
    {"name": "André Citroën", "years": "1878 — 1935", "hook": "Eight months between the car in April and the company lost in December", "story": "citroen-1934"},
-   {"name": "Thomas J. Watson", "years": "1874 — 1956", "hook": "At 40 and facing prison, he was given the manager&rsquo;s job, not the president&rsquo;s", "story": "watson-1914"},
+   {"name": "Thomas J. Watson", "years": "1874 — 1956", "hook": "At 40 and facing prison, he was given the manager’s job, not the president’s", "story": "watson-1914"},
    {"name": "Edwin H. Land", "years": "1909 — 1991", "hook": "In the year sales fell below $2 million, a photograph in a minute", "story": "land-1948"},
    {"name": "Arthur Guinness", "years": "1725 — 1803", "hook": "At 34 he leased an abandoned brewery for 9,000 years", "story": "guinness-1759"},
    {"name": "Alfred Nobel", "years": "1833 — 1896", "hook": "Dynamite, 3 years after the shed that killed his brother", "story": "nobel-1864"},
@@ -887,7 +912,9 @@ LEADERS_EN = [
    {"name": "Christian Dior", "years": "1905 — 1957", "hook": "In the year he lost everything, he drew clothes from his bed", "story": "dior-1947"},
    {"name": "John Logie Baird", "years": "1888 — 1946", "hook": "A picture made from a hatbox, a 1,000-volt shock and an eviction", "story": "baird-1926"},
    {"name": "Yves Saint Laurent", "years": "1936 — 2008", "hook": "The dismissal that reached a hospital bed, and the house a year later", "story": "saintlaurent-1961"},
-   {"name": "Auguste and Louis Lumière", "years": "1862 — 1954", "hook": "\u201cAn invention without any future\u201d: the brothers who opened the dark room", "story": "lumiere-1895"}
+   {"name": "Auguste and Louis Lumière", "years": "1862 — 1954", "hook": "\u201cAn invention without any future\u201d: the brothers who opened the dark room", "story": "lumiere-1895"},
+   {"name": "Gustave Eiffel", "years": "1832 — 1923", "hook": "He took his name off his company at 61, and built a wind tunnel at 70", "story": "eiffel-1893"},
+   {"name": "Thomas Cook", "years": "1808 — 1892", "hook": "A 15-mile walk, and a train that cost one shilling", "story": "cook-1841"}
   ]
  },
  {
@@ -938,18 +965,19 @@ LEADERS_EN = [
 ,
    {"name": "Alexander von Humboldt", "years": "1769 — 1859", "hook": "377 metres below the summit, he began to measure", "story": "humboldt-1802"},
    {"name": "Henri Becquerel", "years": "1852 — 1908", "hook": "2 overcast days: a drawer of plates overturned his own theory", "story": "becquerel-1896"},
-   {"name": "Edward Jenner", "years": "1749 — 1823", "hook": "2 cuts in an 8-year-old&rsquo;s arm, and 23 cases to prove it", "story": "jenner-1796"},
+   {"name": "Edward Jenner", "years": "1749 — 1823", "hook": "2 cuts in an 8-year-old’s arm, and 23 cases to prove it", "story": "jenner-1796"},
    {"name": "Hedy Lamarr", "years": "1914 — 2000", "hook": "The most famous face in Hollywood patented 88 frequencies", "story": "lamarr-1942"},
    {"name": "Rita Levi-Montalcini", "years": "1909 — 2012", "hook": "Driven out of her university, she put a microscope in her bedroom", "story": "levimontalcini-1938"},
    {"name": "John Bardeen", "years": "1908 — 1991", "hook": "After the transistor, pushed aside, he solved a 46-year-old question", "story": "bardeen-1957"},
    {"name": "Max Planck", "years": "1858 — 1947", "hook": "In 1900 he gave up the physics he believed to match the data", "story": "planck-1900"},
    {"name": "Linus Pauling", "years": "1901 — 1994", "hook": "The year he drew DNA wrong, he was 52", "story": "pauling-1953"},
-   {"name": "Wilhelm R&ouml;ntgen", "years": "1845 — 1923", "hook": "Expelled from school, he took the first Nobel in physics", "story": "roentgen-1895"},
+   {"name": "Wilhelm Röntgen", "years": "1845 — 1923", "hook": "Expelled from school, he took the first Nobel in physics", "story": "roentgen-1895"},
    {"name": "Enrico Fermi", "years": "1901 — 1954", "hook": "After a Nobel Prize that was wrong, the first chain reaction in a squash court", "story": "fermi-1942"},
-   {"name": "Niels Bohr", "years": "1885 — 1962", "hook": "He crossed by fishing boat and flew out in a bomber&rsquo;s bomb bay", "story": "bohr-1943"},
+   {"name": "Niels Bohr", "years": "1885 — 1962", "hook": "He crossed by fishing boat and flew out in a bomber’s bomb bay", "story": "bohr-1943"},
    {"name": "J. Robert Oppenheimer", "years": "1904 — 1967", "hook": "The government whose bomb he built put him in the witness chair", "story": "oppenheimer-1954"},
    {"name": "William Thomson, Lord Kelvin", "years": "1824 — 1907", "hook": "A line broken twice on the seabed, and a third attempt", "story": "kelvin-1866"},
-   {"name": "Ludwig Boltzmann", "years": "1844 — 1906", "hook": "He counted what could not be seen, and was left alone with the formula", "story": "boltzmann-1877"}
+   {"name": "Ludwig Boltzmann", "years": "1844 — 1906", "hook": "He counted what could not be seen, and was left alone with the formula", "story": "boltzmann-1877"},
+   {"name": "Karl Landsteiner", "years": "1868 — 1943", "hook": "When transfusion was a gamble, he found the 3 groups in blood", "story": "landsteiner-1901"}
   ]
  },
  {
@@ -1006,11 +1034,13 @@ LEADERS_EN = [
    {"name": "Hannah Arendt", "years": "1906 — 1975", "hook": "She called the man in the glass box ordinary", "story": "arendt-1961"},
    {"name": "Sohn Kee-chung", "years": "1912 — 2002", "hook": "He won under the Japanese flag and covered it with laurel", "story": "son-1936"},
    {"name": "Mother Teresa", "years": "1910 — 1997", "hook": "She brokered a ceasefire and carried 37 children out", "story": "teresa-1982"},
-   {"name": "Dag Hammarskj&ouml;ld", "years": "1905 — 1961", "hook": "An April Fool&rsquo;s joke at 47, and a ceasefire flight that never landed", "story": "hammarskjold-1961"},
+   {"name": "Dag Hammarskjöld", "years": "1905 — 1961", "hook": "An April Fool’s joke at 47, and a ceasefire flight that never landed", "story": "hammarskjold-1961"},
    {"name": "Willy Brandt", "years": "1913 — 1992", "hook": "A name changed to escape the Nazis, and a knee in Warsaw", "story": "brandt-1970"},
    {"name": "George Orwell", "years": "1903 — 1950", "hook": "A bullet through the throat, and a last novel finished while dying", "story": "orwell-1937"},
    {"name": "Fridtjof Nansen", "years": "1861 — 1930", "hook": "Giving up the pole, and making a passport 50 countries accepted", "story": "nansen-1895"},
-   {"name": "Jean Monnet", "years": "1888 — 1979", "hook": "One page of draft, by a man who never stood for election", "story": "monnet-1950"}
+   {"name": "Jean Monnet", "years": "1888 — 1979", "hook": "One page of draft, by a man who never stood for election", "story": "monnet-1950"},
+   {"name": "Jane Addams", "years": "1860 — 1935", "hook": "At 29, after 8 years she called useless, she opened one house", "story": "addams-1889"},
+   {"name": "Charles Dickens", "years": "1812 — 1870", "hook": "6 shillings a week at 12; 40,000 copies at 24", "story": "dickens-1824"}
   ]
  }
 ]

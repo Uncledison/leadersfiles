@@ -79,7 +79,7 @@ export const STORIES = [
    "title": "1858, He Won the Votes and Lost the Seat",
    "eyebrow": "Lincoln story",
    "category": "Leadership & Adversity",
-   "desc": "In 1858 Lincoln led the statewide vote in Illinois, but the legislature's ballot went 54 to 46 against him. 17 days after the defeat he wrote: &ldquo;The cause of civil liberty must not be surrendered at the end of 1 defeat, or even, 100.&rdquo;",
+   "desc": "In 1858 Lincoln led the statewide vote in Illinois, but the legislature's ballot went 54 to 46 against him. 17 days after the defeat he wrote: “The cause of civil liberty must not be surrendered at the end of 1 defeat, or even, 100.”",
    "lead": "On 2 November 1858 the Republicans of Illinois led in the statewide vote. The Senate seat went to the Democrat Stephen Douglas anyway. The senator was chosen not by the voters but by the state legislature.",
    "highlight": [
     "16 June 1858, the state house in Springfield. The Illinois Republican convention nominated Lincoln for the United States Senate. It was the first time a party formally nominated a Senate candidate at a convention, because the seat was normally chosen by the legislature.",
