@@ -281,6 +281,16 @@ LINEUP = [
     "years": "1808 — 1892",
     "hook": "15마일을 걸으며 떠올린 1실링짜리 기차"
    },
+   {
+    "name": "루이 비통",
+    "years": "1821 — 1892",
+    "hook": "13세에 470킬로미터를 걸어 파리에 닿은 소년"
+   },
+   {
+    "name": "고트프리트 다임러",
+    "years": "1834 — 1900",
+    "hook": "위조범으로 신고된 정원에서 엔진을 만들다"
+   },
   ]
  },
  {
@@ -565,6 +575,11 @@ LINEUP = [
     "years": "1868 — 1943",
     "hook": "수혈이 도박이던 시대에 찾아낸 세 무리의 피"
    },
+   {
+    "name": "루이 브라유",
+    "years": "1809 — 1852",
+    "hook": "3세에 눈을 잃고 16세에 6개의 점을 남겼다"
+   },
   ]
  },
  {
@@ -848,6 +863,16 @@ LINEUP = [
     "years": "1812 — 1870",
     "hook": "주당 6실링의 소년이 24세에 40,000부를 팔았다"
    },
+   {
+    "name": "빅토르 위고",
+    "years": "1802 — 1885",
+    "hook": "딸을 잃고 가명의 여권으로 19년을 망명했다"
+   },
+   {
+    "name": "주세페 가리발디",
+    "years": "1807 — 1882",
+    "hook": "사형 선고를 받고 14년 만에 돌아와 왕국을 세웠다"
+   },
   ]
  }
 ]
@@ -914,7 +939,9 @@ LEADERS_EN = [
    {"name": "Yves Saint Laurent", "years": "1936 — 2008", "hook": "The dismissal that reached a hospital bed, and the house a year later", "story": "saintlaurent-1961"},
    {"name": "Auguste and Louis Lumière", "years": "1862 — 1954", "hook": "\u201cAn invention without any future\u201d: the brothers who opened the dark room", "story": "lumiere-1895"},
    {"name": "Gustave Eiffel", "years": "1832 — 1923", "hook": "He took his name off his company at 61, and built a wind tunnel at 70", "story": "eiffel-1893"},
-   {"name": "Thomas Cook", "years": "1808 — 1892", "hook": "A 15-mile walk, and a train that cost one shilling", "story": "cook-1841"}
+   {"name": "Thomas Cook", "years": "1808 — 1892", "hook": "A 15-mile walk, and a train that cost one shilling", "story": "cook-1841"},
+   {"name": "Louis Vuitton", "years": "1821 — 1892", "hook": "At 13 he walked 470 kilometres to Paris", "story": "vuitton-1835"},
+   {"name": "Gottlieb Daimler", "years": "1834 — 1900", "hook": "An engine in a garden the neighbours reported as a counterfeiter&rsquo;s", "story": "daimler-1882"}
   ]
  },
  {
@@ -977,7 +1004,8 @@ LEADERS_EN = [
    {"name": "J. Robert Oppenheimer", "years": "1904 — 1967", "hook": "The government whose bomb he built put him in the witness chair", "story": "oppenheimer-1954"},
    {"name": "William Thomson, Lord Kelvin", "years": "1824 — 1907", "hook": "A line broken twice on the seabed, and a third attempt", "story": "kelvin-1866"},
    {"name": "Ludwig Boltzmann", "years": "1844 — 1906", "hook": "He counted what could not be seen, and was left alone with the formula", "story": "boltzmann-1877"},
-   {"name": "Karl Landsteiner", "years": "1868 — 1943", "hook": "When transfusion was a gamble, he found the 3 groups in blood", "story": "landsteiner-1901"}
+   {"name": "Karl Landsteiner", "years": "1868 — 1943", "hook": "When transfusion was a gamble, he found the 3 groups in blood", "story": "landsteiner-1901"},
+   {"name": "Louis Braille", "years": "1809 — 1852", "hook": "Blinded at 3, he left 6 dots behind at 16", "story": "braille-1812"}
   ]
  },
  {
@@ -1040,7 +1068,9 @@ LEADERS_EN = [
    {"name": "Fridtjof Nansen", "years": "1861 — 1930", "hook": "Giving up the pole, and making a passport 50 countries accepted", "story": "nansen-1895"},
    {"name": "Jean Monnet", "years": "1888 — 1979", "hook": "One page of draft, by a man who never stood for election", "story": "monnet-1950"},
    {"name": "Jane Addams", "years": "1860 — 1935", "hook": "At 29, after 8 years she called useless, she opened one house", "story": "addams-1889"},
-   {"name": "Charles Dickens", "years": "1812 — 1870", "hook": "6 shillings a week at 12; 40,000 copies at 24", "story": "dickens-1824"}
+   {"name": "Charles Dickens", "years": "1812 — 1870", "hook": "6 shillings a week at 12; 40,000 copies at 24", "story": "dickens-1824"},
+   {"name": "Victor Hugo", "years": "1802 — 1885", "hook": "He lost his daughter, then left Paris on a false passport for 19 years", "story": "hugo-1843"},
+   {"name": "Giuseppe Garibaldi", "years": "1807 — 1882", "hook": "Sentenced to death at 26; 14 years later he came back and took a kingdom", "story": "garibaldi-1834"}
   ]
  }
 ]
