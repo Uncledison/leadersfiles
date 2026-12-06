@@ -269,7 +269,7 @@ LINEUP = [
    {
     "name": "뤼미에르 형제",
     "years": "1862 — 1954",
-    "hook": "&lsquo;영화는 미래가 없는 발명&rsquo;이라 말한 두 형제가 연 어두운 방"
+    "hook": "“영화는 미래가 없는 발명”이라 말한 두 형제가 연 어두운 방"
    },
   ]
  },
@@ -887,7 +887,7 @@ LEADERS_EN = [
    {"name": "Christian Dior", "years": "1905 — 1957", "hook": "In the year he lost everything, he drew clothes from his bed", "story": "dior-1947"},
    {"name": "John Logie Baird", "years": "1888 — 1946", "hook": "A picture made from a hatbox, a 1,000-volt shock and an eviction", "story": "baird-1926"},
    {"name": "Yves Saint Laurent", "years": "1936 — 2008", "hook": "The dismissal that reached a hospital bed, and the house a year later", "story": "saintlaurent-1961"},
-   {"name": "Auguste and Louis Lumière", "years": "1862 — 1954", "hook": "&lsquo;An invention without any future&rsquo;: the brothers who opened the dark room", "story": "lumiere-1895"}
+   {"name": "Auguste and Louis Lumière", "years": "1862 — 1954", "hook": "\u201cAn invention without any future\u201d: the brothers who opened the dark room", "story": "lumiere-1895"}
   ]
  },
  {
