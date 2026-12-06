@@ -291,6 +291,16 @@ LINEUP = [
     "years": "1834 — 1900",
     "hook": "위조범으로 신고된 정원에서 엔진을 만들다"
    },
+   {
+    "name": "로알드 아문센",
+    "years": "1872 — 1928",
+    "hook": "얼음에 갇힌 2년이 13년 뒤 남극점을 만들었다"
+   },
+   {
+    "name": "조르주 멜리에스",
+    "years": "1861 — 1938",
+    "hook": "필름 400편이 녹아내린 뒤 기차역에서 장난감을 팔다"
+   },
   ]
  },
  {
@@ -579,6 +589,16 @@ LINEUP = [
     "name": "루이 브라유",
     "years": "1809 — 1852",
     "hook": "3세에 눈을 잃고 16세에 6개의 점을 남겼다"
+   },
+   {
+    "name": "카를 프리드리히 가우스",
+    "years": "1777 — 1855",
+    "hook": "24세의 계산이 하늘에서 잃어버린 별을 찾았다"
+   },
+   {
+    "name": "레온하르트 오일러",
+    "years": "1707 — 1783",
+    "hook": "왼쪽 눈을 잃은 뒤 1주일에 논문 1편을 썼다"
    },
   ]
  },
@@ -873,6 +893,11 @@ LINEUP = [
     "years": "1807 — 1882",
     "hook": "사형 선고를 받고 14년 만에 돌아와 왕국을 세웠다"
    },
+   {
+    "name": "표도르 도스토옙스키",
+    "years": "1821 — 1881",
+    "hook": "사형장에서 산 사람이 감옥에서 소설을 얻었다"
+   },
   ]
  }
 ]
@@ -941,7 +966,9 @@ LEADERS_EN = [
    {"name": "Gustave Eiffel", "years": "1832 — 1923", "hook": "He took his name off his company at 61, and built a wind tunnel at 70", "story": "eiffel-1893"},
    {"name": "Thomas Cook", "years": "1808 — 1892", "hook": "A 15-mile walk, and a train that cost one shilling", "story": "cook-1841"},
    {"name": "Louis Vuitton", "years": "1821 — 1892", "hook": "At 13 he walked 470 kilometres to Paris", "story": "vuitton-1835"},
-   {"name": "Gottlieb Daimler", "years": "1834 — 1900", "hook": "An engine in a garden the neighbours reported as a counterfeiter&rsquo;s", "story": "daimler-1882"}
+   {"name": "Gottlieb Daimler", "years": "1834 — 1900", "hook": "An engine in a garden the neighbours reported as a counterfeiter&rsquo;s", "story": "daimler-1882"},
+   {"name": "Roald Amundsen", "years": "1872 — 1928", "hook": "2 years in the ice made a South Pole 13 years later", "story": "amundsen-1898"},
+   {"name": "Georges Méliès", "years": "1861 — 1938", "hook": "With 400 prints melted, he sold toys in a station", "story": "melies-1925"}
   ]
  },
  {
@@ -1005,7 +1032,9 @@ LEADERS_EN = [
    {"name": "William Thomson, Lord Kelvin", "years": "1824 — 1907", "hook": "A line broken twice on the seabed, and a third attempt", "story": "kelvin-1866"},
    {"name": "Ludwig Boltzmann", "years": "1844 — 1906", "hook": "He counted what could not be seen, and was left alone with the formula", "story": "boltzmann-1877"},
    {"name": "Karl Landsteiner", "years": "1868 — 1943", "hook": "When transfusion was a gamble, he found the 3 groups in blood", "story": "landsteiner-1901"},
-   {"name": "Louis Braille", "years": "1809 — 1852", "hook": "Blinded at 3, he left 6 dots behind at 16", "story": "braille-1812"}
+   {"name": "Louis Braille", "years": "1809 — 1852", "hook": "Blinded at 3, he left 6 dots behind at 16", "story": "braille-1812"},
+   {"name": "Carl Friedrich Gauss", "years": "1777 — 1855", "hook": "A calculation at 24 found a star the sky had lost", "story": "gauss-1801"},
+   {"name": "Leonhard Euler", "years": "1707 — 1783", "hook": "With his last eye gone, he wrote a paper a week", "story": "euler-1766"}
   ]
  },
  {
@@ -1070,7 +1099,8 @@ LEADERS_EN = [
    {"name": "Jane Addams", "years": "1860 — 1935", "hook": "At 29, after 8 years she called useless, she opened one house", "story": "addams-1889"},
    {"name": "Charles Dickens", "years": "1812 — 1870", "hook": "6 shillings a week at 12; 40,000 copies at 24", "story": "dickens-1824"},
    {"name": "Victor Hugo", "years": "1802 — 1885", "hook": "He lost his daughter, then left Paris on a false passport for 19 years", "story": "hugo-1843"},
-   {"name": "Giuseppe Garibaldi", "years": "1807 — 1882", "hook": "Sentenced to death at 26; 14 years later he came back and took a kingdom", "story": "garibaldi-1834"}
+   {"name": "Giuseppe Garibaldi", "years": "1807 — 1882", "hook": "Sentenced to death at 26; 14 years later he came back and took a kingdom", "story": "garibaldi-1834"},
+   {"name": "Fyodor Dostoevsky", "years": "1821 — 1881", "hook": "A man who walked off the scaffold took a novel out of prison", "story": "dostoevsky-1849"}
   ]
  }
 ]
