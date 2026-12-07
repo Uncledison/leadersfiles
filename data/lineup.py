@@ -316,6 +316,11 @@ LINEUP = [
     "years": "1929 — 2019",
     "hook": "해고된 사람이 만든 펀드를 아무도 사지 않았다"
    },
+   {
+    "name": "헤르만 홀러리스",
+    "years": "1860 — 1929",
+    "hook": "윤년에 태어난 기술자가 8년 걸리던 인구조사를 6년으로 줄였다"
+   },
   ]
  },
  {
@@ -635,6 +640,16 @@ LINEUP = [
     "years": "1822 — 1884",
     "hook": "28,000그루를 세었지만 35년 동안 잊혔다"
    },
+   {
+    "name": "클로드 섀넌",
+    "years": "1916 — 2001",
+    "hook": "잡음을 막연한 방해에서 계산되는 숫자로 바꾼 1948년의 논문"
+   },
+   {
+    "name": "스리니바사 라마누잔",
+    "years": "1887 — 1920",
+    "hook": "졸업장 없는 서기가 보낸 수학 9장이 케임브리지를 이겼다"
+   },
   ]
  },
  {
@@ -948,6 +963,16 @@ LINEUP = [
     "years": "1906 — 1945",
     "hook": "마지막 예배를 마치고 다음 날 새벽 교수대에 올랐다"
    },
+   {
+    "name": "야누시 코르차크",
+    "years": "1878 — 1942",
+    "hook": "혼자 살 수 있었지만 아이들의 줄 맨 앞에 섰다"
+   },
+   {
+    "name": "아스트리드 린드그렌",
+    "years": "1907 — 2002",
+    "hook": "거절당한 원고가 100개가 넘는 언어로 번역됐다"
+   },
   ]
  }
 ]
@@ -1021,7 +1046,8 @@ LEADERS_EN = [
    {"name": "Georges Méliès", "years": "1861 — 1938", "hook": "With 400 prints melted, he sold toys in a station", "story": "melies-1925"},
    {"name": "Amelia Earhart", "years": "1897 — 1937", "hook": "Called baggage, she crossed that ocean alone 4 years later", "story": "earhart-1932"},
    {"name": "Julius Rosenwald", "years": "1862 — 1932", "hook": "He kept his name off 5,388 schools and left them anyway", "story": "rosenwald-1917"},
-   {"name": "John C. Bogle", "years": "1929 — 2019", "hook": "He built a fund nobody would buy, and it changed investing", "story": "bogle-1975"}
+   {"name": "John C. Bogle", "years": "1929 — 2019", "hook": "He built a fund nobody would buy, and it changed investing", "story": "bogle-1975"},
+   {"name": "Herman Hollerith", "years": "1860 — 1929", "hook": "A leap-day engineer cut an 8-year census to 6", "story": "hollerith-1890"}
   ]
  },
  {
@@ -1091,7 +1117,9 @@ LEADERS_EN = [
    {"name": "Joseph Lister", "years": "1827 — 1912", "hook": "A ward at 46% became a ward at 15%", "story": "lister-1865"},
    {"name": "Emmy Noether", "years": "1882 — 1935", "hook": "4 years of lectures under a borrowed name left physics one law", "story": "noether-1918"},
    {"name": "Paul Ehrlich", "years": "1854 — 1915", "hook": "The 606th compound killed the spirochaete", "story": "ehrlich-1909"},
-   {"name": "Gregor Mendel", "years": "1822 — 1884", "hook": "He counted 28,000 plants, and was ignored for 35 years", "story": "mendel-1865"}
+   {"name": "Gregor Mendel", "years": "1822 — 1884", "hook": "He counted 28,000 plants, and was ignored for 35 years", "story": "mendel-1865"},
+   {"name": "Claude Shannon", "years": "1916 — 2001", "hook": "The 1948 paper that turned noise from a fog into a number", "story": "shannon-1948"},
+   {"name": "Srinivasa Ramanujan", "years": "1887 — 1920", "hook": "9 pages of mathematics from a clerk with no degree beat Cambridge", "story": "ramanujan-1914"}
   ]
  },
  {
@@ -1160,7 +1188,9 @@ LEADERS_EN = [
    {"name": "Fyodor Dostoevsky", "years": "1821 — 1881", "hook": "A man who walked off the scaffold took a novel out of prison", "story": "dostoevsky-1849"},
    {"name": "Oskar Schindler", "years": "1908 — 1974", "hook": "He spent his whole fortune to buy 1,200 names", "story": "schindler-1944"},
    {"name": "Mary Seacole", "years": "1805 — 1881", "hook": "Refused 3 times, she paid her own way to the war", "story": "seacole-1855"},
-   {"name": "Dietrich Bonhoeffer", "years": "1906 — 1945", "hook": "He finished his last service, and was hanged at dawn", "story": "bonhoeffer-1945"}
+   {"name": "Dietrich Bonhoeffer", "years": "1906 — 1945", "hook": "He finished his last service, and was hanged at dawn", "story": "bonhoeffer-1945"},
+   {"name": "Janusz Korczak", "years": "1878 — 1942", "hook": "He could have lived, and stepped to the front of their line", "story": "korczak-1942"},
+   {"name": "Astrid Lindgren", "years": "1907 — 2002", "hook": "A rejected manuscript translated into more than 100 languages", "story": "lindgren-1945"}
   ]
  }
 ]
