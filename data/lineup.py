@@ -301,6 +301,16 @@ LINEUP = [
     "years": "1861 — 1938",
     "hook": "필름 400편이 녹아내린 뒤 기차역에서 장난감을 팔다"
    },
+   {
+    "name": "아멜리아 에어하트",
+    "years": "1897 — 1937",
+    "hook": "짐이라고 불린 사람이 4년 뒤 혼자 대서양을 건넜다"
+   },
+   {
+    "name": "줄리어스 로젠월드",
+    "years": "1862 — 1932",
+    "hook": "이름을 새기지 않은 사람이 5,388개의 학교를 남겼다"
+   },
   ]
  },
  {
@@ -600,6 +610,16 @@ LINEUP = [
     "years": "1707 — 1783",
     "hook": "왼쪽 눈을 잃은 뒤 1주일에 논문 1편을 썼다"
    },
+   {
+    "name": "조지프 리스터",
+    "years": "1827 — 1912",
+    "hook": "46%의 병동을 15%의 병동으로 바꾼 석탄산"
+   },
+   {
+    "name": "에미 뇌터",
+    "years": "1882 — 1935",
+    "hook": "남의 이름으로 4년을 강의하고 물리학의 법칙을 남겼다"
+   },
   ]
  },
  {
@@ -898,6 +918,11 @@ LINEUP = [
     "years": "1821 — 1881",
     "hook": "사형장에서 산 사람이 감옥에서 소설을 얻었다"
    },
+   {
+    "name": "오스카 쉰들러",
+    "years": "1908 — 1974",
+    "hook": "재산을 다 써서 1,200개의 이름을 샀다"
+   },
   ]
  }
 ]
@@ -968,7 +993,9 @@ LEADERS_EN = [
    {"name": "Louis Vuitton", "years": "1821 — 1892", "hook": "At 13 he walked 470 kilometres to Paris", "story": "vuitton-1835"},
    {"name": "Gottlieb Daimler", "years": "1834 — 1900", "hook": "An engine in a garden the neighbours reported as a counterfeiter&rsquo;s", "story": "daimler-1882"},
    {"name": "Roald Amundsen", "years": "1872 — 1928", "hook": "2 years in the ice made a South Pole 13 years later", "story": "amundsen-1898"},
-   {"name": "Georges Méliès", "years": "1861 — 1938", "hook": "With 400 prints melted, he sold toys in a station", "story": "melies-1925"}
+   {"name": "Georges Méliès", "years": "1861 — 1938", "hook": "With 400 prints melted, he sold toys in a station", "story": "melies-1925"},
+   {"name": "Amelia Earhart", "years": "1897 — 1937", "hook": "Called baggage, she crossed that ocean alone 4 years later", "story": "earhart-1932"},
+   {"name": "Julius Rosenwald", "years": "1862 — 1932", "hook": "He kept his name off 5,388 schools and left them anyway", "story": "rosenwald-1917"}
   ]
  },
  {
@@ -1034,7 +1061,9 @@ LEADERS_EN = [
    {"name": "Karl Landsteiner", "years": "1868 — 1943", "hook": "When transfusion was a gamble, he found the 3 groups in blood", "story": "landsteiner-1901"},
    {"name": "Louis Braille", "years": "1809 — 1852", "hook": "Blinded at 3, he left 6 dots behind at 16", "story": "braille-1812"},
    {"name": "Carl Friedrich Gauss", "years": "1777 — 1855", "hook": "A calculation at 24 found a star the sky had lost", "story": "gauss-1801"},
-   {"name": "Leonhard Euler", "years": "1707 — 1783", "hook": "With his last eye gone, he wrote a paper a week", "story": "euler-1766"}
+   {"name": "Leonhard Euler", "years": "1707 — 1783", "hook": "With his last eye gone, he wrote a paper a week", "story": "euler-1766"},
+   {"name": "Joseph Lister", "years": "1827 — 1912", "hook": "A ward at 46% became a ward at 15%", "story": "lister-1865"},
+   {"name": "Emmy Noether", "years": "1882 — 1935", "hook": "4 years of lectures under a borrowed name left physics one law", "story": "noether-1918"}
   ]
  },
  {
@@ -1100,7 +1129,8 @@ LEADERS_EN = [
    {"name": "Charles Dickens", "years": "1812 — 1870", "hook": "6 shillings a week at 12; 40,000 copies at 24", "story": "dickens-1824"},
    {"name": "Victor Hugo", "years": "1802 — 1885", "hook": "He lost his daughter, then left Paris on a false passport for 19 years", "story": "hugo-1843"},
    {"name": "Giuseppe Garibaldi", "years": "1807 — 1882", "hook": "Sentenced to death at 26; 14 years later he came back and took a kingdom", "story": "garibaldi-1834"},
-   {"name": "Fyodor Dostoevsky", "years": "1821 — 1881", "hook": "A man who walked off the scaffold took a novel out of prison", "story": "dostoevsky-1849"}
+   {"name": "Fyodor Dostoevsky", "years": "1821 — 1881", "hook": "A man who walked off the scaffold took a novel out of prison", "story": "dostoevsky-1849"},
+   {"name": "Oskar Schindler", "years": "1908 — 1974", "hook": "He spent his whole fortune to buy 1,200 names", "story": "schindler-1944"}
   ]
  }
 ]
