@@ -331,6 +331,16 @@ LINEUP = [
     "years": "1858 — 1947",
     "hook": "아무도 가게를 열지 않던 거리에서 시작해 80대에 모든 것을 잃었다"
    },
+   {
+    "name": "윌 키스 켈로그",
+    "years": "1860 — 1951",
+    "hook": "눈이 나빠 바보라 불린 소년이 45세에 형의 회사를 나와 아침을 바꿨다"
+   },
+   {
+    "name": "클라렌스 버즈아이",
+    "years": "1886 — 1956",
+    "hook": "회사가 파산한 해에 상자째 얼리는 방식을 만들어 다시 일어섰다"
+   },
   ]
  },
  {
@@ -665,6 +675,16 @@ LINEUP = [
     "years": "1823 — 1913",
     "hook": "불탄 배에서 표본을 잃고 8년을 더 모아 다윈의 책을 앞당겼다"
    },
+   {
+    "name": "이렌 졸리오퀴리",
+    "years": "1897 — 1956",
+    "hook": "2번 놓친 발견을 3번째 실험에서 잡은 노벨 화학상 부부"
+   },
+   {
+    "name": "도러시 호지킨",
+    "years": "1910 — 1994",
+    "hook": "굳은 손으로 지렛대를 달아 페니실린과 B12의 구조를 그렸다"
+   },
   ]
  },
  {
@@ -998,6 +1018,11 @@ LINEUP = [
     "years": "1864 — 1922",
     "hook": "미친 척하고 정신병원에서 10일을 버틴 23세 기자"
    },
+   {
+    "name": "안드레이 사하로프",
+    "years": "1921 — 1989",
+    "hook": "핵폭탄을 만든 물리학자가 노벨평화상을 받고 유배됐다"
+   },
   ]
  }
 ]
@@ -1075,6 +1100,9 @@ LEADERS_EN = [
    {"name": "Herman Hollerith", "years": "1860 — 1929", "hook": "A leap-day engineer cut an 8-year census to 6", "story": "hollerith-1890"},
    {"name": "John Wanamaker", "years": "1838 — 1922", "hook": "A brickmaker&rsquo;s son opened Philadelphia&rsquo;s first department store in an abandoned depot", "story": "wanamaker-1876"},
    {"name": "Harry Gordon Selfridge", "years": "1858 — 1947", "hook": "He built a store where nobody saw one, and lost everything in his eighties", "story": "selfridge-1909"}
+,
+   {"name": "Will Keith Kellogg", "years": "1860 — 1951", "hook": "Called dull for bad eyesight, he left his brother and started a company at 45", "story": "kellogg-1906"},
+   {"name": "Clarence Birdseye", "years": "1886 — 1956", "hook": "In the year he went bankrupt he built the other way to freeze fish", "story": "birdseye-1924"}
   ]
  },
  {
@@ -1148,6 +1176,9 @@ LEADERS_EN = [
    {"name": "Claude Shannon", "years": "1916 — 2001", "hook": "The 1948 paper that turned noise from a fog into a number", "story": "shannon-1948"},
    {"name": "Srinivasa Ramanujan", "years": "1887 — 1920", "hook": "9 pages of mathematics from a clerk with no degree beat Cambridge", "story": "ramanujan-1914"},
    {"name": "Alfred Russel Wallace", "years": "1823 — 1913", "hook": "He lost his specimens in a fire at sea, collected 8 more years, and hurried Darwin", "story": "wallace-1858"}
+,
+   {"name": "Irène Joliot-Curie", "years": "1897 — 1956", "hook": "A discovery missed twice and caught on the 3rd experiment", "story": "joliotcurie-1934"},
+   {"name": "Dorothy Hodgkin", "years": "1910 — 1994", "hook": "With stiff hands she built a lever and mapped penicillin and B12", "story": "hodgkin-1964"}
   ]
  },
  {
@@ -1221,6 +1252,8 @@ LEADERS_EN = [
    {"name": "Astrid Lindgren", "years": "1907 — 2002", "hook": "A rejected manuscript translated into more than 100 languages", "story": "lindgren-1945"},
    {"name": "Leo Tolstoy", "years": "1828 — 1910", "hook": "The count who walked out of his own house at 82", "story": "tolstoy-1910"},
    {"name": "Nellie Bly", "years": "1864 — 1922", "hook": "A 23-year-old faked madness to spend 10 days in an asylum", "story": "bly-1887"}
+,
+   {"name": "Andrei Sakharov", "years": "1921 — 1989", "hook": "The man who built the bomb took the peace prize, then 6 years of exile", "story": "sakharov-1975"}
   ]
  }
 ]
