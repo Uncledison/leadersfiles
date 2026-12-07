@@ -311,6 +311,11 @@ LINEUP = [
     "years": "1862 — 1932",
     "hook": "이름을 새기지 않은 사람이 5,388개의 학교를 남겼다"
    },
+   {
+    "name": "존 보글",
+    "years": "1929 — 2019",
+    "hook": "해고된 사람이 만든 펀드를 아무도 사지 않았다"
+   },
   ]
  },
  {
@@ -620,6 +625,16 @@ LINEUP = [
     "years": "1882 — 1935",
     "hook": "남의 이름으로 4년을 강의하고 물리학의 법칙을 남겼다"
    },
+   {
+    "name": "파울 에를리히",
+    "years": "1854 — 1915",
+    "hook": "606번째 화합물이 매독균을 죽였다"
+   },
+   {
+    "name": "그레고어 멘델",
+    "years": "1822 — 1884",
+    "hook": "28,000그루를 세었지만 35년 동안 잊혔다"
+   },
   ]
  },
  {
@@ -923,6 +938,16 @@ LINEUP = [
     "years": "1908 — 1974",
     "hook": "재산을 다 써서 1,200개의 이름을 샀다"
    },
+   {
+    "name": "메리 시콜",
+    "years": "1805 — 1881",
+    "hook": "세 번 거절당하고도 자기 돈으로 배를 탔다"
+   },
+   {
+    "name": "디트리히 본회퍼",
+    "years": "1906 — 1945",
+    "hook": "마지막 예배를 마치고 다음 날 새벽 교수대에 올랐다"
+   },
   ]
  }
 ]
@@ -995,7 +1020,8 @@ LEADERS_EN = [
    {"name": "Roald Amundsen", "years": "1872 — 1928", "hook": "2 years in the ice made a South Pole 13 years later", "story": "amundsen-1898"},
    {"name": "Georges Méliès", "years": "1861 — 1938", "hook": "With 400 prints melted, he sold toys in a station", "story": "melies-1925"},
    {"name": "Amelia Earhart", "years": "1897 — 1937", "hook": "Called baggage, she crossed that ocean alone 4 years later", "story": "earhart-1932"},
-   {"name": "Julius Rosenwald", "years": "1862 — 1932", "hook": "He kept his name off 5,388 schools and left them anyway", "story": "rosenwald-1917"}
+   {"name": "Julius Rosenwald", "years": "1862 — 1932", "hook": "He kept his name off 5,388 schools and left them anyway", "story": "rosenwald-1917"},
+   {"name": "John C. Bogle", "years": "1929 — 2019", "hook": "He built a fund nobody would buy, and it changed investing", "story": "bogle-1975"}
   ]
  },
  {
@@ -1063,7 +1089,9 @@ LEADERS_EN = [
    {"name": "Carl Friedrich Gauss", "years": "1777 — 1855", "hook": "A calculation at 24 found a star the sky had lost", "story": "gauss-1801"},
    {"name": "Leonhard Euler", "years": "1707 — 1783", "hook": "With his last eye gone, he wrote a paper a week", "story": "euler-1766"},
    {"name": "Joseph Lister", "years": "1827 — 1912", "hook": "A ward at 46% became a ward at 15%", "story": "lister-1865"},
-   {"name": "Emmy Noether", "years": "1882 — 1935", "hook": "4 years of lectures under a borrowed name left physics one law", "story": "noether-1918"}
+   {"name": "Emmy Noether", "years": "1882 — 1935", "hook": "4 years of lectures under a borrowed name left physics one law", "story": "noether-1918"},
+   {"name": "Paul Ehrlich", "years": "1854 — 1915", "hook": "The 606th compound killed the spirochaete", "story": "ehrlich-1909"},
+   {"name": "Gregor Mendel", "years": "1822 — 1884", "hook": "He counted 28,000 plants, and was ignored for 35 years", "story": "mendel-1865"}
   ]
  },
  {
@@ -1130,7 +1158,9 @@ LEADERS_EN = [
    {"name": "Victor Hugo", "years": "1802 — 1885", "hook": "He lost his daughter, then left Paris on a false passport for 19 years", "story": "hugo-1843"},
    {"name": "Giuseppe Garibaldi", "years": "1807 — 1882", "hook": "Sentenced to death at 26; 14 years later he came back and took a kingdom", "story": "garibaldi-1834"},
    {"name": "Fyodor Dostoevsky", "years": "1821 — 1881", "hook": "A man who walked off the scaffold took a novel out of prison", "story": "dostoevsky-1849"},
-   {"name": "Oskar Schindler", "years": "1908 — 1974", "hook": "He spent his whole fortune to buy 1,200 names", "story": "schindler-1944"}
+   {"name": "Oskar Schindler", "years": "1908 — 1974", "hook": "He spent his whole fortune to buy 1,200 names", "story": "schindler-1944"},
+   {"name": "Mary Seacole", "years": "1805 — 1881", "hook": "Refused 3 times, she paid her own way to the war", "story": "seacole-1855"},
+   {"name": "Dietrich Bonhoeffer", "years": "1906 — 1945", "hook": "He finished his last service, and was hanged at dawn", "story": "bonhoeffer-1945"}
   ]
  }
 ]
