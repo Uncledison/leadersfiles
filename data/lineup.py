@@ -321,6 +321,16 @@ LINEUP = [
     "years": "1860 — 1929",
     "hook": "윤년에 태어난 기술자가 8년 걸리던 인구조사를 6년으로 줄였다"
    },
+   {
+    "name": "존 워너메이커",
+    "years": "1838 — 1922",
+    "hook": "벽돌공의 아들이 버려진 기차역에서 필라델피아 첫 백화점을 열었다"
+   },
+   {
+    "name": "해리 고든 셀프리지",
+    "years": "1858 — 1947",
+    "hook": "아무도 가게를 열지 않던 거리에서 시작해 80대에 모든 것을 잃었다"
+   },
   ]
  },
  {
@@ -650,6 +660,11 @@ LINEUP = [
     "years": "1887 — 1920",
     "hook": "졸업장 없는 서기가 보낸 수학 9장이 케임브리지를 이겼다"
    },
+   {
+    "name": "알프레드 러셀 월리스",
+    "years": "1823 — 1913",
+    "hook": "불탄 배에서 표본을 잃고 8년을 더 모아 다윈의 책을 앞당겼다"
+   },
   ]
  },
  {
@@ -973,6 +988,16 @@ LINEUP = [
     "years": "1907 — 2002",
     "hook": "거절당한 원고가 100개가 넘는 언어로 번역됐다"
    },
+   {
+    "name": "레프 톨스토이",
+    "years": "1828 — 1910",
+    "hook": "82살에 자기 집을 나선 백작"
+   },
+   {
+    "name": "넬리 블라이",
+    "years": "1864 — 1922",
+    "hook": "미친 척하고 정신병원에서 10일을 버틴 23세 기자"
+   },
   ]
  }
 ]
@@ -1047,7 +1072,9 @@ LEADERS_EN = [
    {"name": "Amelia Earhart", "years": "1897 — 1937", "hook": "Called baggage, she crossed that ocean alone 4 years later", "story": "earhart-1932"},
    {"name": "Julius Rosenwald", "years": "1862 — 1932", "hook": "He kept his name off 5,388 schools and left them anyway", "story": "rosenwald-1917"},
    {"name": "John C. Bogle", "years": "1929 — 2019", "hook": "He built a fund nobody would buy, and it changed investing", "story": "bogle-1975"},
-   {"name": "Herman Hollerith", "years": "1860 — 1929", "hook": "A leap-day engineer cut an 8-year census to 6", "story": "hollerith-1890"}
+   {"name": "Herman Hollerith", "years": "1860 — 1929", "hook": "A leap-day engineer cut an 8-year census to 6", "story": "hollerith-1890"},
+   {"name": "John Wanamaker", "years": "1838 — 1922", "hook": "A brickmaker&rsquo;s son opened Philadelphia&rsquo;s first department store in an abandoned depot", "story": "wanamaker-1876"},
+   {"name": "Harry Gordon Selfridge", "years": "1858 — 1947", "hook": "He built a store where nobody saw one, and lost everything in his eighties", "story": "selfridge-1909"}
   ]
  },
  {
@@ -1119,7 +1146,8 @@ LEADERS_EN = [
    {"name": "Paul Ehrlich", "years": "1854 — 1915", "hook": "The 606th compound killed the spirochaete", "story": "ehrlich-1909"},
    {"name": "Gregor Mendel", "years": "1822 — 1884", "hook": "He counted 28,000 plants, and was ignored for 35 years", "story": "mendel-1865"},
    {"name": "Claude Shannon", "years": "1916 — 2001", "hook": "The 1948 paper that turned noise from a fog into a number", "story": "shannon-1948"},
-   {"name": "Srinivasa Ramanujan", "years": "1887 — 1920", "hook": "9 pages of mathematics from a clerk with no degree beat Cambridge", "story": "ramanujan-1914"}
+   {"name": "Srinivasa Ramanujan", "years": "1887 — 1920", "hook": "9 pages of mathematics from a clerk with no degree beat Cambridge", "story": "ramanujan-1914"},
+   {"name": "Alfred Russel Wallace", "years": "1823 — 1913", "hook": "He lost his specimens in a fire at sea, collected 8 more years, and hurried Darwin", "story": "wallace-1858"}
   ]
  },
  {
@@ -1190,7 +1218,9 @@ LEADERS_EN = [
    {"name": "Mary Seacole", "years": "1805 — 1881", "hook": "Refused 3 times, she paid her own way to the war", "story": "seacole-1855"},
    {"name": "Dietrich Bonhoeffer", "years": "1906 — 1945", "hook": "He finished his last service, and was hanged at dawn", "story": "bonhoeffer-1945"},
    {"name": "Janusz Korczak", "years": "1878 — 1942", "hook": "He could have lived, and stepped to the front of their line", "story": "korczak-1942"},
-   {"name": "Astrid Lindgren", "years": "1907 — 2002", "hook": "A rejected manuscript translated into more than 100 languages", "story": "lindgren-1945"}
+   {"name": "Astrid Lindgren", "years": "1907 — 2002", "hook": "A rejected manuscript translated into more than 100 languages", "story": "lindgren-1945"},
+   {"name": "Leo Tolstoy", "years": "1828 — 1910", "hook": "The count who walked out of his own house at 82", "story": "tolstoy-1910"},
+   {"name": "Nellie Bly", "years": "1864 — 1922", "hook": "A 23-year-old faked madness to spend 10 days in an asylum", "story": "bly-1887"}
   ]
  }
 ]
