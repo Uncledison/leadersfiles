@@ -341,6 +341,11 @@ LINEUP = [
     "years": "1886 — 1956",
     "hook": "회사가 파산한 해에 상자째 얼리는 방식을 만들어 다시 일어섰다"
    },
+   {
+    "name": "피터 쿠퍼",
+    "years": "1791 — 1883",
+    "hook": "말에게 진 기관차가 30년 뒤 무료 학교가 됐다"
+   },
   ]
  },
  {
@@ -685,6 +690,16 @@ LINEUP = [
     "years": "1910 — 1994",
     "hook": "굳은 손으로 지렛대를 달아 페니실린과 B12의 구조를 그렸다"
    },
+   {
+    "name": "우젠슝",
+    "years": "1912 — 1997",
+    "hook": "노벨상이 건너뛴 실험을 18명이 23번 추천했다"
+   },
+   {
+    "name": "프레더릭 밴팅",
+    "years": "1891 — 1941",
+    "hook": "환자가 없어 문을 닫은 의사가 32세에 노벨상을 받았다"
+   },
   ]
  },
  {
@@ -1023,6 +1038,16 @@ LINEUP = [
     "years": "1921 — 1989",
     "hook": "핵폭탄을 만든 물리학자가 노벨평화상을 받고 유배됐다"
    },
+   {
+    "name": "알베르 카뮈",
+    "years": "1913 — 1960",
+    "hook": "폐병으로 축구를 잃은 소년이 44세에 노벨상을 받았다"
+   },
+   {
+    "name": "라울 발렌베리",
+    "years": "1912 — 1947?",
+    "hook": "보호여권 한 장과 32개 건물로 사람을 구한 외교관"
+   },
   ]
  }
 ]
@@ -1102,7 +1127,8 @@ LEADERS_EN = [
    {"name": "Harry Gordon Selfridge", "years": "1858 — 1947", "hook": "He built a store where nobody saw one, and lost everything in his eighties", "story": "selfridge-1909"}
 ,
    {"name": "Will Keith Kellogg", "years": "1860 — 1951", "hook": "Called dull for bad eyesight, he left his brother and started a company at 45", "story": "kellogg-1906"},
-   {"name": "Clarence Birdseye", "years": "1886 — 1956", "hook": "In the year he went bankrupt he built the other way to freeze fish", "story": "birdseye-1924"}
+   {"name": "Clarence Birdseye", "years": "1886 — 1956", "hook": "In the year he went bankrupt he built the other way to freeze fish", "story": "birdseye-1924"},
+   {"name": "Peter Cooper", "years": "1791 — 1883", "hook": "A locomotive that lost to a horse became a free school 30 years later", "story": "cooper-1830"}
   ]
  },
  {
@@ -1178,7 +1204,9 @@ LEADERS_EN = [
    {"name": "Alfred Russel Wallace", "years": "1823 — 1913", "hook": "He lost his specimens in a fire at sea, collected 8 more years, and hurried Darwin", "story": "wallace-1858"}
 ,
    {"name": "Irène Joliot-Curie", "years": "1897 — 1956", "hook": "A discovery missed twice and caught on the 3rd experiment", "story": "joliotcurie-1934"},
-   {"name": "Dorothy Hodgkin", "years": "1910 — 1994", "hook": "With stiff hands she built a lever and mapped penicillin and B12", "story": "hodgkin-1964"}
+   {"name": "Dorothy Hodgkin", "years": "1910 — 1994", "hook": "With stiff hands she built a lever and mapped penicillin and B12", "story": "hodgkin-1964"},
+   {"name": "Chien-Shiung Wu", "years": "1912 — 1997", "hook": "The experiment the Nobel passed over, nominated 23 times by 18 physicists", "story": "wu-1956"},
+   {"name": "Frederick Banting", "years": "1891 — 1941", "hook": "A doctor whose practice failed won the Nobel Prize at 32", "story": "banting-1921"}
   ]
  },
  {
@@ -1253,7 +1281,9 @@ LEADERS_EN = [
    {"name": "Leo Tolstoy", "years": "1828 — 1910", "hook": "The count who walked out of his own house at 82", "story": "tolstoy-1910"},
    {"name": "Nellie Bly", "years": "1864 — 1922", "hook": "A 23-year-old faked madness to spend 10 days in an asylum", "story": "bly-1887"}
 ,
-   {"name": "Andrei Sakharov", "years": "1921 — 1989", "hook": "The man who built the bomb took the peace prize, then 6 years of exile", "story": "sakharov-1975"}
+   {"name": "Andrei Sakharov", "years": "1921 — 1989", "hook": "The man who built the bomb took the peace prize, then 6 years of exile", "story": "sakharov-1975"},
+   {"name": "Albert Camus", "years": "1913 — 1960", "hook": "A boy who lost football to tuberculosis won the Nobel Prize at 44", "story": "camus-1957"},
+   {"name": "Raoul Wallenberg", "years": "1912 — 1947?", "hook": "A diplomat who saved people with a pass and 32 buildings", "story": "wallenberg-1944"}
   ]
  }
 ]
