@@ -346,6 +346,16 @@ LINEUP = [
     "years": "1791 — 1883",
     "hook": "말에게 진 기관차가 30년 뒤 무료 학교가 됐다"
    },
+   {
+    "name": "롤런드 허시 메이시",
+    "years": "1822 — 1877",
+    "hook": "가게 4곳이 문을 닫은 뒤 연 6번가 가게, 첫날 매출 $11.08"
+   },
+   {
+    "name": "헨리 로이스",
+    "years": "1863 — 1933",
+    "hook": "신문팔이 소년이 40세에 뜯어고친 차가 롤스로이스가 됐다"
+   },
   ]
  },
  {
@@ -700,6 +710,11 @@ LINEUP = [
     "years": "1891 — 1941",
     "hook": "환자가 없어 문을 닫은 의사가 32세에 노벨상을 받았다"
    },
+   {
+    "name": "존 스노",
+    "years": "1813 — 1858",
+    "hook": "죽은 사람의 주소를 지도에 찍어 펌프 하나를 지목했다"
+   },
   ]
  },
  {
@@ -1048,6 +1063,16 @@ LINEUP = [
     "years": "1912 — 1947?",
     "hook": "보호여권 한 장과 32개 건물로 사람을 구한 외교관"
    },
+   {
+    "name": "프레데리크 쇼팽",
+    "years": "1810 — 1849",
+    "hook": "20세에 조국을 떠나 39세에 심장으로 돌아왔다"
+   },
+   {
+    "name": "존 밀턴",
+    "years": "1608 — 1674",
+    "hook": "43세에 시력을 잃고 58세에 구술로 실낙원을 끝냈다"
+   },
   ]
  }
 ]
@@ -1128,7 +1153,9 @@ LEADERS_EN = [
 ,
    {"name": "Will Keith Kellogg", "years": "1860 — 1951", "hook": "Called dull for bad eyesight, he left his brother and started a company at 45", "story": "kellogg-1906"},
    {"name": "Clarence Birdseye", "years": "1886 — 1956", "hook": "In the year he went bankrupt he built the other way to freeze fish", "story": "birdseye-1924"},
-   {"name": "Peter Cooper", "years": "1791 — 1883", "hook": "A locomotive that lost to a horse became a free school 30 years later", "story": "cooper-1830"}
+   {"name": "Peter Cooper", "years": "1791 — 1883", "hook": "A locomotive that lost to a horse became a free school 30 years later", "story": "cooper-1830"},
+   {"name": "Rowland Hussey Macy", "years": "1822 — 1877", "hook": "4 stores closed; the shop on Sixth Avenue took $11.08 on its first day", "story": "macy-1858"},
+   {"name": "Henry Royce", "years": "1863 — 1933", "hook": "A newspaper boy&rsquo;s rebuilt car became Rolls-Royce at 40", "story": "royce-1903"}
   ]
  },
  {
@@ -1206,7 +1233,8 @@ LEADERS_EN = [
    {"name": "Irène Joliot-Curie", "years": "1897 — 1956", "hook": "A discovery missed twice and caught on the 3rd experiment", "story": "joliotcurie-1934"},
    {"name": "Dorothy Hodgkin", "years": "1910 — 1994", "hook": "With stiff hands she built a lever and mapped penicillin and B12", "story": "hodgkin-1964"},
    {"name": "Chien-Shiung Wu", "years": "1912 — 1997", "hook": "The experiment the Nobel passed over, nominated 23 times by 18 physicists", "story": "wu-1956"},
-   {"name": "Frederick Banting", "years": "1891 — 1941", "hook": "A doctor whose practice failed won the Nobel Prize at 32", "story": "banting-1921"}
+   {"name": "Frederick Banting", "years": "1891 — 1941", "hook": "A doctor whose practice failed won the Nobel Prize at 32", "story": "banting-1921"},
+   {"name": "John Snow", "years": "1813 — 1858", "hook": "He mapped the addresses of the dead and named one pump", "story": "snow-1854"}
   ]
  },
  {
@@ -1283,7 +1311,9 @@ LEADERS_EN = [
 ,
    {"name": "Andrei Sakharov", "years": "1921 — 1989", "hook": "The man who built the bomb took the peace prize, then 6 years of exile", "story": "sakharov-1975"},
    {"name": "Albert Camus", "years": "1913 — 1960", "hook": "A boy who lost football to tuberculosis won the Nobel Prize at 44", "story": "camus-1957"},
-   {"name": "Raoul Wallenberg", "years": "1912 — 1947?", "hook": "A diplomat who saved people with a pass and 32 buildings", "story": "wallenberg-1944"}
+   {"name": "Raoul Wallenberg", "years": "1912 — 1947?", "hook": "A diplomat who saved people with a pass and 32 buildings", "story": "wallenberg-1944"},
+   {"name": "Frédéric Chopin", "years": "1810 — 1849", "hook": "Left his country at 20 and came back at 39 as a heart", "story": "chopin-1830"},
+   {"name": "John Milton", "years": "1608 — 1674", "hook": "Blind at 43, he dictated Paradise Lost at 58", "story": "milton-1667"}
   ]
  }
 ]
