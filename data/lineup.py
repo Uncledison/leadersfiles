@@ -381,6 +381,16 @@ LINEUP = [
     "years": "1861 — 1932",
     "hook": "공황에 광고값이 떨어지자 빚을 내 150만 달러어치를 샀다"
    },
+   {
+    "name": "아이작 메릿 싱어",
+    "years": "1811 — 1875",
+    "hook": "무일푼 배우가 40달러와 11일로 재봉틀을 만들다"
+   },
+   {
+    "name": "엘리샤 그레이브스 오티스",
+    "years": "1811 — 1861",
+    "hook": "사업이 무너질 때마다 기계를 만들던 정비공, 밧줄을 자르다"
+   },
   ]
  },
  {
@@ -765,6 +775,16 @@ LINEUP = [
     "years": "1896 — 1957",
     "hook": "봉급 10분의 1로 13년을 일하고 노벨상을 받았다"
    },
+   {
+    "name": "윌리엄 하비",
+    "years": "1578 — 1657",
+    "hook": "1,400년 학설을 72쪽 계산으로 뒤집다"
+   },
+   {
+    "name": "에르빈 슈뢰딩거",
+    "years": "1887 — 1961",
+    "hook": "요양원에서 쓴 방정식이 양자역학의 언어가 되다"
+   },
   ]
  },
  {
@@ -1148,6 +1168,11 @@ LINEUP = [
     "years": "1861 — 1896",
     "hook": "소설 두 편으로 식민 통치를 고발하고 35세에 총살됐다"
    },
+   {
+    "name": "베니토 후아레스",
+    "years": "1806 — 1872",
+    "hook": "12세까지 스페인어를 몰랐던 소년, 대통령이 되다"
+   },
   ]
  }
 ]
@@ -1236,7 +1261,9 @@ LEADERS_EN = [
    {"name": "Frank W. Woolworth", "years": "1852 — 1919", "hook": "Told he could not sell, he built 1,000 five-and-dime stores", "story": "woolworth-1879"},
    {"name": "Thomas Lipton", "years": "1848 — 1931", "hook": "5 America&rsquo;s Cup defeats, and a cup for the best of all losers", "story": "lipton-1930"},
    {"name": "William Wrigley Jr.", "years": "1861 — 1932", "hook": "In a panic he borrowed $250,000 for $1.5 million of advertising", "story": "wrigley-1907"}
-  ]
+,
+   {"name": "Isaac Merritt Singer", "years": "1811 — 1875", "hook": "A penniless actor built a sewing machine with $40 and 11 days", "story": "singer-1851"},
+   {"name": "Elisha Graves Otis", "years": "1811 — 1861", "hook": "His businesses kept failing; then he cut an elevator rope in public", "story": "otis-1854"}  ]
  },
  {
   "id": "sci",
@@ -1320,7 +1347,9 @@ LEADERS_EN = [
    {"name": "Charles Lyell", "years": "1797 — 1875", "hook": "Failing eyes turned a lawyer into the man who aged the earth", "story": "lyell-1830"},
    {"name": "Florence R. Sabin", "years": "1871 — 1953", "hook": "The first woman professor at a US medical school rebuilt a state&rsquo;s health at 73", "story": "sabin-1945"},
    {"name": "Gerty Cori", "years": "1896 — 1957", "hook": "One tenth of a salary for 13 years, and then the Nobel Prize", "story": "cori-1947"}
-  ]
+,
+   {"name": "William Harvey", "years": "1578 — 1657", "hook": "He overturned 1,400 years with 72 pages of arithmetic", "story": "harvey-1628"},
+   {"name": "Erwin Schr\u00f6dinger", "years": "1887 — 1961", "hook": "An equation written in a sanatorium became the language of quantum mechanics", "story": "schrodinger-1926"}  ]
  },
  {
   "id": "lead",
@@ -1404,6 +1433,7 @@ LEADERS_EN = [
    {"name": "\u00c9mile Zola", "years": "1840 — 1902", "hook": "A year in prison risked for one open letter", "story": "zola-1898"},
    {"name": "Joseph Conrad", "years": "1857 — 1924", "hook": "Orphaned at 11, he learned English in his twenties and rewrote its prose", "story": "conrad-1874"},
    {"name": "Jos\u00e9 Rizal", "years": "1861 — 1896", "hook": "Two novels indicted a colony, and he was shot for them at 35", "story": "rizal-1896"}
-  ]
+,
+   {"name": "Benito Ju\u00e1rez", "years": "1806 — 1872", "hook": "Orphaned at 3, no Spanish at 12, president at 51", "story": "juarez-1867"}  ]
  }
 ]
