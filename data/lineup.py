@@ -376,6 +376,11 @@ LINEUP = [
     "years": "1848 — 1931",
     "hook": "아메리카스컵에 5번 도전해 5번 지고, 그 패배로 차를 팔았다"
    },
+   {
+    "name": "윌리엄 리글리 주니어",
+    "years": "1861 — 1932",
+    "hook": "공황에 광고값이 떨어지자 빚을 내 150만 달러어치를 샀다"
+   },
   ]
  },
  {
@@ -750,6 +755,16 @@ LINEUP = [
     "years": "1797 — 1875",
     "hook": "시력이 나빠 법을 버리고, 지구의 나이를 수억 년으로 늘렸다"
    },
+   {
+    "name": "플로렌스 R. 사빈",
+    "years": "1871 — 1953",
+    "hook": "미국 의과대학 첫 여성 정교수가 73세에 주의 보건을 다시 짰다"
+   },
+   {
+    "name": "게르티 코리",
+    "years": "1896 — 1957",
+    "hook": "봉급 10분의 1로 13년을 일하고 노벨상을 받았다"
+   },
   ]
  },
  {
@@ -1123,6 +1138,16 @@ LINEUP = [
     "years": "1840 — 1902",
     "hook": "징역 1년을 각오하고 대통령에게 '나는 고발한다'를 썼다"
    },
+   {
+    "name": "조셉 콘래드",
+    "years": "1857 — 1924",
+    "hook": "11세에 고아가 되어 20대에 영어를 배운 작가"
+   },
+   {
+    "name": "호세 리잘",
+    "years": "1861 — 1896",
+    "hook": "소설 두 편으로 식민 통치를 고발하고 35세에 총살됐다"
+   },
   ]
  }
 ]
@@ -1209,7 +1234,8 @@ LEADERS_EN = [
    {"name": "Richard Warren Sears", "years": "1863 — 1914", "hook": "A refused crate of watches sold at $14, and $5,000 in 6 months", "story": "sears-1886"},
    {"name": "Amadeo Giannini", "years": "1870 — 1949", "hook": "A plank across 2 barrels, and loans on a handshake", "story": "giannini-1906"},
    {"name": "Frank W. Woolworth", "years": "1852 — 1919", "hook": "Told he could not sell, he built 1,000 five-and-dime stores", "story": "woolworth-1879"},
-   {"name": "Thomas Lipton", "years": "1848 — 1931", "hook": "5 America&rsquo;s Cup defeats, and a cup for the best of all losers", "story": "lipton-1930"}
+   {"name": "Thomas Lipton", "years": "1848 — 1931", "hook": "5 America&rsquo;s Cup defeats, and a cup for the best of all losers", "story": "lipton-1930"},
+   {"name": "William Wrigley Jr.", "years": "1861 — 1932", "hook": "In a panic he borrowed $250,000 for $1.5 million of advertising", "story": "wrigley-1907"}
   ]
  },
  {
@@ -1291,7 +1317,9 @@ LEADERS_EN = [
    {"name": "John Snow", "years": "1813 — 1858", "hook": "He mapped the addresses of the dead and named one pump", "story": "snow-1854"},
    {"name": "Joseph Henry", "years": "1797 — 1878", "hook": "He found it first and never took a patent", "story": "henry-1831"},
    {"name": "George Boole", "years": "1815 — 1864", "hook": "A shoemaker&rsquo;s son turned logic into 0 and 1", "story": "boole-1854"},
-   {"name": "Charles Lyell", "years": "1797 — 1875", "hook": "Failing eyes turned a lawyer into the man who aged the earth", "story": "lyell-1830"}
+   {"name": "Charles Lyell", "years": "1797 — 1875", "hook": "Failing eyes turned a lawyer into the man who aged the earth", "story": "lyell-1830"},
+   {"name": "Florence R. Sabin", "years": "1871 — 1953", "hook": "The first woman professor at a US medical school rebuilt a state&rsquo;s health at 73", "story": "sabin-1945"},
+   {"name": "Gerty Cori", "years": "1896 — 1957", "hook": "One tenth of a salary for 13 years, and then the Nobel Prize", "story": "cori-1947"}
   ]
  },
  {
@@ -1373,7 +1401,9 @@ LEADERS_EN = [
    {"name": "John Milton", "years": "1608 — 1674", "hook": "Blind at 43, he dictated Paradise Lost at 58", "story": "milton-1667"},
    {"name": "Sojourner Truth", "years": "1797? — 1883", "hook": "Born enslaved, she won her son back and spoke without reading", "story": "truth-1851"},
    {"name": "Ida B. Wells", "years": "1862 — 1931", "hook": "Dragged from a train, she left lynching on the record in numbers", "story": "wells-1892"},
-   {"name": "\u00c9mile Zola", "years": "1840 — 1902", "hook": "A year in prison risked for one open letter", "story": "zola-1898"}
+   {"name": "\u00c9mile Zola", "years": "1840 — 1902", "hook": "A year in prison risked for one open letter", "story": "zola-1898"},
+   {"name": "Joseph Conrad", "years": "1857 — 1924", "hook": "Orphaned at 11, he learned English in his twenties and rewrote its prose", "story": "conrad-1874"},
+   {"name": "Jos\u00e9 Rizal", "years": "1861 — 1896", "hook": "Two novels indicted a colony, and he was shot for them at 35", "story": "rizal-1896"}
   ]
  }
 ]
