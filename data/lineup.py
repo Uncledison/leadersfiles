@@ -366,6 +366,16 @@ LINEUP = [
     "years": "1870 — 1949",
     "hook": "대지진 뒤 통나무 두 개에 판자를 얹고 악수로 대출했다"
    },
+   {
+    "name": "프랭크 W. 울워스",
+    "years": "1852 — 1919",
+    "hook": "5전 가게가 몇 주 만에 문을 닫았고, 34년 뒤 586개 점이 됐다"
+   },
+   {
+    "name": "토머스 리프턴",
+    "years": "1848 — 1931",
+    "hook": "아메리카스컵에 5번 도전해 5번 지고, 그 패배로 차를 팔았다"
+   },
   ]
  },
  {
@@ -735,6 +745,11 @@ LINEUP = [
     "years": "1815 — 1864",
     "hook": "구두수선공의 아들이 논리를 0과 1의 대수로 바꿨다"
    },
+   {
+    "name": "찰스 라이엘",
+    "years": "1797 — 1875",
+    "hook": "시력이 나빠 법을 버리고, 지구의 나이를 수억 년으로 늘렸다"
+   },
   ]
  },
  {
@@ -1098,6 +1113,16 @@ LINEUP = [
     "years": "1797? — 1883",
     "hook": "노예로 태어나 소송으로 아들을 되찾고, 글을 모른 채 연설했다"
    },
+   {
+    "name": "아이다 B. 웰스",
+    "years": "1862 — 1931",
+    "hook": "기차에서 끌려 나오고 신문사를 잃고도 린치를 숫자로 남겼다"
+   },
+   {
+    "name": "에밀 졸라",
+    "years": "1840 — 1902",
+    "hook": "징역 1년을 각오하고 대통령에게 '나는 고발한다'를 썼다"
+   },
   ]
  }
 ]
@@ -1182,7 +1207,9 @@ LEADERS_EN = [
    {"name": "Rowland Hussey Macy", "years": "1822 — 1877", "hook": "4 stores closed; the shop on Sixth Avenue took $11.08 on its first day", "story": "macy-1858"},
    {"name": "Henry Royce", "years": "1863 — 1933", "hook": "A newspaper boy&rsquo;s rebuilt car became Rolls-Royce at 40", "story": "royce-1903"},
    {"name": "Richard Warren Sears", "years": "1863 — 1914", "hook": "A refused crate of watches sold at $14, and $5,000 in 6 months", "story": "sears-1886"},
-   {"name": "Amadeo Giannini", "years": "1870 — 1949", "hook": "A plank across 2 barrels, and loans on a handshake", "story": "giannini-1906"}
+   {"name": "Amadeo Giannini", "years": "1870 — 1949", "hook": "A plank across 2 barrels, and loans on a handshake", "story": "giannini-1906"},
+   {"name": "Frank W. Woolworth", "years": "1852 — 1919", "hook": "Told he could not sell, he built 1,000 five-and-dime stores", "story": "woolworth-1879"},
+   {"name": "Thomas Lipton", "years": "1848 — 1931", "hook": "5 America&rsquo;s Cup defeats, and a cup for the best of all losers", "story": "lipton-1930"}
   ]
  },
  {
@@ -1263,7 +1290,8 @@ LEADERS_EN = [
    {"name": "Frederick Banting", "years": "1891 — 1941", "hook": "A doctor whose practice failed won the Nobel Prize at 32", "story": "banting-1921"},
    {"name": "John Snow", "years": "1813 — 1858", "hook": "He mapped the addresses of the dead and named one pump", "story": "snow-1854"},
    {"name": "Joseph Henry", "years": "1797 — 1878", "hook": "He found it first and never took a patent", "story": "henry-1831"},
-   {"name": "George Boole", "years": "1815 — 1864", "hook": "A shoemaker&rsquo;s son turned logic into 0 and 1", "story": "boole-1854"}
+   {"name": "George Boole", "years": "1815 — 1864", "hook": "A shoemaker&rsquo;s son turned logic into 0 and 1", "story": "boole-1854"},
+   {"name": "Charles Lyell", "years": "1797 — 1875", "hook": "Failing eyes turned a lawyer into the man who aged the earth", "story": "lyell-1830"}
   ]
  },
  {
@@ -1343,7 +1371,9 @@ LEADERS_EN = [
    {"name": "Raoul Wallenberg", "years": "1912 — 1947?", "hook": "A diplomat who saved people with a pass and 32 buildings", "story": "wallenberg-1944"},
    {"name": "Frédéric Chopin", "years": "1810 — 1849", "hook": "Left his country at 20 and came back at 39 as a heart", "story": "chopin-1830"},
    {"name": "John Milton", "years": "1608 — 1674", "hook": "Blind at 43, he dictated Paradise Lost at 58", "story": "milton-1667"},
-   {"name": "Sojourner Truth", "years": "1797? — 1883", "hook": "Born enslaved, she won her son back and spoke without reading", "story": "truth-1851"}
+   {"name": "Sojourner Truth", "years": "1797? — 1883", "hook": "Born enslaved, she won her son back and spoke without reading", "story": "truth-1851"},
+   {"name": "Ida B. Wells", "years": "1862 — 1931", "hook": "Dragged from a train, she left lynching on the record in numbers", "story": "wells-1892"},
+   {"name": "\u00c9mile Zola", "years": "1840 — 1902", "hook": "A year in prison risked for one open letter", "story": "zola-1898"}
   ]
  }
 ]
