@@ -391,6 +391,16 @@ LINEUP = [
     "years": "1811 — 1861",
     "hook": "사업이 무너질 때마다 기계를 만들던 정비공, 밧줄을 자르다"
    },
+   {
+    "name": "제임스 루이스 크래프트",
+    "years": "1874 — 1953",
+    "hook": "동업자에게 버려진 65달러로 마차를 빌려 치즈를 팔다"
+   },
+   {
+    "name": "에르네스트 솔베이",
+    "years": "1838 — 1922",
+    "hook": "흉막염으로 대학을 놓친 청년, 가스 공장에서 소다회를 바꾸다"
+   },
   ]
  },
  {
@@ -785,6 +795,11 @@ LINEUP = [
     "years": "1887 — 1961",
     "hook": "요양원에서 쓴 방정식이 양자역학의 언어가 되다"
    },
+   {
+    "name": "에밀 폰 베링",
+    "years": "1854 — 1917",
+    "hook": "13남매의 가난한 교사 아들, 디프테리아 항독소를 만들다"
+   },
   ]
  },
  {
@@ -1173,6 +1188,16 @@ LINEUP = [
     "years": "1806 — 1872",
     "hook": "12세까지 스페인어를 몰랐던 소년, 대통령이 되다"
    },
+   {
+    "name": "콘라트 아데나워",
+    "years": "1876 — 1967",
+    "hook": "해임과 2번의 수감 끝에, 73세에 초대 총리가 되다"
+   },
+   {
+    "name": "토마시 가리그 마사리크",
+    "years": "1850 — 1937",
+    "hook": "마부의 아들에서 자물쇠공 견습을 거쳐 초대 대통령이 되다"
+   },
   ]
  }
 ]
@@ -1263,7 +1288,9 @@ LEADERS_EN = [
    {"name": "William Wrigley Jr.", "years": "1861 — 1932", "hook": "In a panic he borrowed $250,000 for $1.5 million of advertising", "story": "wrigley-1907"}
 ,
    {"name": "Isaac Merritt Singer", "years": "1811 — 1875", "hook": "A penniless actor built a sewing machine with $40 and 11 days", "story": "singer-1851"},
-   {"name": "Elisha Graves Otis", "years": "1811 — 1861", "hook": "His businesses kept failing; then he cut an elevator rope in public", "story": "otis-1854"}  ]
+   {"name": "Elisha Graves Otis", "years": "1811 — 1861", "hook": "His businesses kept failing; then he cut an elevator rope in public", "story": "otis-1854"},
+   {"name": "James L. Kraft", "years": "1874 — 1953", "hook": "Left with $65 by his partners, he rented a wagon and sold cheese", "story": "kraft-1903"},
+   {"name": "Ernest Solvay", "years": "1838 — 1922", "hook": "Pleurisy closed the university; at a gasworks he remade soda", "story": "solvay-1861"}  ]
  },
  {
   "id": "sci",
@@ -1349,7 +1376,8 @@ LEADERS_EN = [
    {"name": "Gerty Cori", "years": "1896 — 1957", "hook": "One tenth of a salary for 13 years, and then the Nobel Prize", "story": "cori-1947"}
 ,
    {"name": "William Harvey", "years": "1578 — 1657", "hook": "He overturned 1,400 years with 72 pages of arithmetic", "story": "harvey-1628"},
-   {"name": "Erwin Schr\u00f6dinger", "years": "1887 — 1961", "hook": "An equation written in a sanatorium became the language of quantum mechanics", "story": "schrodinger-1926"}  ]
+   {"name": "Erwin Schr\u00f6dinger", "years": "1887 — 1961", "hook": "An equation written in a sanatorium became the language of quantum mechanics", "story": "schrodinger-1926"},
+   {"name": "Emil von Behring", "years": "1854 — 1917", "hook": "A schoolmaster&rsquo;s son, one of 13, made the diphtheria antitoxin", "story": "behring-1901"}  ]
  },
  {
   "id": "lead",
@@ -1434,6 +1462,8 @@ LEADERS_EN = [
    {"name": "Joseph Conrad", "years": "1857 — 1924", "hook": "Orphaned at 11, he learned English in his twenties and rewrote its prose", "story": "conrad-1874"},
    {"name": "Jos\u00e9 Rizal", "years": "1861 — 1896", "hook": "Two novels indicted a colony, and he was shot for them at 35", "story": "rizal-1896"}
 ,
-   {"name": "Benito Ju\u00e1rez", "years": "1806 — 1872", "hook": "Orphaned at 3, no Spanish at 12, president at 51", "story": "juarez-1867"}  ]
+   {"name": "Benito Ju\u00e1rez", "years": "1806 — 1872", "hook": "Orphaned at 3, no Spanish at 12, president at 51", "story": "juarez-1867"},
+   {"name": "Konrad Adenauer", "years": "1876 — 1967", "hook": "Dismissed and imprisoned twice, chancellor at 73", "story": "adenauer-1949"},
+   {"name": "Tom\u00e1\u0161 Garrigue Masaryk", "years": "1850 — 1937", "hook": "A carter&rsquo;s son and locksmith&rsquo;s apprentice became a president at 68", "story": "masaryk-1918"}  ]
  }
 ]
