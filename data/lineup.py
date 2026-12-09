@@ -401,6 +401,16 @@ LINEUP = [
     "years": "1838 — 1922",
     "hook": "흉막염으로 대학을 놓친 청년, 가스 공장에서 소다회를 바꾸다"
    },
+   {
+    "name": "로버트 보쉬",
+    "years": "1861 — 1942",
+    "hook": "25세의 뒷골목 작업장이 세계의 점화장치가 되다"
+   },
+   {
+    "name": "월터 크라이슬러",
+    "years": "1875 — 1940",
+    "hook": "44세에 밀려나 50세에 자기 이름의 회사를 세우다"
+   },
   ]
  },
  {
@@ -800,6 +810,16 @@ LINEUP = [
     "years": "1854 — 1917",
     "hook": "13남매의 가난한 교사 아들, 디프테리아 항독소를 만들다"
    },
+   {
+    "name": "하인리히 헤르츠",
+    "years": "1857 — 1894",
+    "hook": "쓸모없다던 파동이 라디오가 되다"
+   },
+   {
+    "name": "니콜라우스 오토",
+    "years": "1832 — 1891",
+    "hook": "3분 만에 부서진 엔진을 15년 뒤 완성하다"
+   },
   ]
  },
  {
@@ -1198,6 +1218,11 @@ LINEUP = [
     "years": "1850 — 1937",
     "hook": "마부의 아들에서 자물쇠공 견습을 거쳐 초대 대통령이 되다"
    },
+   {
+    "name": "알시데 데 가스페리",
+    "years": "1881 — 1954",
+    "hook": "감옥과 도서관 14년 끝에 64세에 총리가 되다"
+   },
   ]
  }
 ]
@@ -1290,7 +1315,9 @@ LEADERS_EN = [
    {"name": "Isaac Merritt Singer", "years": "1811 — 1875", "hook": "A penniless actor built a sewing machine with $40 and 11 days", "story": "singer-1851"},
    {"name": "Elisha Graves Otis", "years": "1811 — 1861", "hook": "His businesses kept failing; then he cut an elevator rope in public", "story": "otis-1854"},
    {"name": "James L. Kraft", "years": "1874 — 1953", "hook": "Left with $65 by his partners, he rented a wagon and sold cheese", "story": "kraft-1903"},
-   {"name": "Ernest Solvay", "years": "1838 — 1922", "hook": "Pleurisy closed the university; at a gasworks he remade soda", "story": "solvay-1861"}  ]
+   {"name": "Ernest Solvay", "years": "1838 — 1922", "hook": "Pleurisy closed the university; at a gasworks he remade soda", "story": "solvay-1861"},
+   {"name": "Robert Bosch", "years": "1861 — 1942", "hook": "A backyard workshop at 25 became the world&rsquo;s ignition", "story": "bosch-1886"},
+   {"name": "Walter Chrysler", "years": "1875 — 1940", "hook": "Pushed out at 44, he founded a company in his own name at 50", "story": "chrysler-1925"}  ]
  },
  {
   "id": "sci",
@@ -1377,7 +1404,9 @@ LEADERS_EN = [
 ,
    {"name": "William Harvey", "years": "1578 — 1657", "hook": "He overturned 1,400 years with 72 pages of arithmetic", "story": "harvey-1628"},
    {"name": "Erwin Schr\u00f6dinger", "years": "1887 — 1961", "hook": "An equation written in a sanatorium became the language of quantum mechanics", "story": "schrodinger-1926"},
-   {"name": "Emil von Behring", "years": "1854 — 1917", "hook": "A schoolmaster&rsquo;s son, one of 13, made the diphtheria antitoxin", "story": "behring-1901"}  ]
+   {"name": "Emil von Behring", "years": "1854 — 1917", "hook": "A schoolmaster&rsquo;s son, one of 13, made the diphtheria antitoxin", "story": "behring-1901"},
+   {"name": "Heinrich Hertz", "years": "1857 — 1894", "hook": "The waves he called useless became radio", "story": "hertz-1887"},
+   {"name": "Nicolaus Otto", "years": "1832 — 1891", "hook": "An engine that broke in 3 minutes, finished 15 years later", "story": "otto-1876"}  ]
  },
  {
   "id": "lead",
@@ -1464,6 +1493,7 @@ LEADERS_EN = [
 ,
    {"name": "Benito Ju\u00e1rez", "years": "1806 — 1872", "hook": "Orphaned at 3, no Spanish at 12, president at 51", "story": "juarez-1867"},
    {"name": "Konrad Adenauer", "years": "1876 — 1967", "hook": "Dismissed and imprisoned twice, chancellor at 73", "story": "adenauer-1949"},
-   {"name": "Tom\u00e1\u0161 Garrigue Masaryk", "years": "1850 — 1937", "hook": "A carter&rsquo;s son and locksmith&rsquo;s apprentice became a president at 68", "story": "masaryk-1918"}  ]
+   {"name": "Tom\u00e1\u0161 Garrigue Masaryk", "years": "1850 — 1937", "hook": "A carter&rsquo;s son and locksmith&rsquo;s apprentice became a president at 68", "story": "masaryk-1918"},
+   {"name": "Alcide De Gasperi", "years": "1881 — 1954", "hook": "After prison and 14 years in a library, prime minister at 64", "story": "degasperi-1945"}  ]
  }
 ]
