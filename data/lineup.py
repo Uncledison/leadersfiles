@@ -411,6 +411,11 @@ LINEUP = [
     "years": "1875 — 1940",
     "hook": "44세에 밀려나 50세에 자기 이름의 회사를 세우다"
    },
+   {
+    "name": "찰스 다우",
+    "years": "1851 — 1902",
+    "hook": "마을 학교 1칸만 다닌 소년이 11개 종목의 평균을 만들다"
+   },
   ]
  },
  {
@@ -820,6 +825,16 @@ LINEUP = [
     "years": "1832 — 1891",
     "hook": "3분 만에 부서진 엔진을 15년 뒤 완성하다"
    },
+   {
+    "name": "조지프 스완",
+    "years": "1828 — 1914",
+    "hook": "19년의 실패 끝에 700명 앞에서 전구를 켜다"
+   },
+   {
+    "name": "세실리아 페인",
+    "years": "1900 — 1979",
+    "hook": "별은 수소라는 결론을 '거의 사실이 아닐 것'이라고 적어야 했다"
+   },
   ]
  },
  {
@@ -1223,6 +1238,16 @@ LINEUP = [
     "years": "1881 — 1954",
     "hook": "감옥과 도서관 14년 끝에 64세에 총리가 되다"
    },
+   {
+    "name": "샤를 드 골",
+    "years": "1890 — 1970",
+    "hook": "항복한 나라를 떠나 런던에서 4분의 방송을 하다"
+   },
+   {
+    "name": "클레멘트 애틀리",
+    "years": "1883 — 1967",
+    "hook": "52석까지 줄었던 당을 393석으로 이끌다"
+   },
   ]
  }
 ]
@@ -1317,7 +1342,8 @@ LEADERS_EN = [
    {"name": "James L. Kraft", "years": "1874 — 1953", "hook": "Left with $65 by his partners, he rented a wagon and sold cheese", "story": "kraft-1903"},
    {"name": "Ernest Solvay", "years": "1838 — 1922", "hook": "Pleurisy closed the university; at a gasworks he remade soda", "story": "solvay-1861"},
    {"name": "Robert Bosch", "years": "1861 — 1942", "hook": "A backyard workshop at 25 became the world&rsquo;s ignition", "story": "bosch-1886"},
-   {"name": "Walter Chrysler", "years": "1875 — 1940", "hook": "Pushed out at 44, he founded a company in his own name at 50", "story": "chrysler-1925"}  ]
+   {"name": "Walter Chrysler", "years": "1875 — 1940", "hook": "Pushed out at 44, he founded a company in his own name at 50", "story": "chrysler-1925"},
+   {"name": "Charles Dow", "years": "1851 — 1902", "hook": "1 room of village schooling, and an average of 11 stocks", "story": "dow-1889"}  ]
  },
  {
   "id": "sci",
@@ -1406,7 +1432,9 @@ LEADERS_EN = [
    {"name": "Erwin Schr\u00f6dinger", "years": "1887 — 1961", "hook": "An equation written in a sanatorium became the language of quantum mechanics", "story": "schrodinger-1926"},
    {"name": "Emil von Behring", "years": "1854 — 1917", "hook": "A schoolmaster&rsquo;s son, one of 13, made the diphtheria antitoxin", "story": "behring-1901"},
    {"name": "Heinrich Hertz", "years": "1857 — 1894", "hook": "The waves he called useless became radio", "story": "hertz-1887"},
-   {"name": "Nicolaus Otto", "years": "1832 — 1891", "hook": "An engine that broke in 3 minutes, finished 15 years later", "story": "otto-1876"}  ]
+   {"name": "Nicolaus Otto", "years": "1832 — 1891", "hook": "An engine that broke in 3 minutes, finished 15 years later", "story": "otto-1876"},
+   {"name": "Joseph Swan", "years": "1828 — 1914", "hook": "19 years of failing before 700 people saw the lamp", "story": "swan-1879"},
+   {"name": "Cecilia Payne", "years": "1900 — 1979", "hook": "She had to write that her own result was &lsquo;almost certainly not real&rsquo;", "story": "payne-1925"}  ]
  },
  {
   "id": "lead",
@@ -1494,6 +1522,8 @@ LEADERS_EN = [
    {"name": "Benito Ju\u00e1rez", "years": "1806 — 1872", "hook": "Orphaned at 3, no Spanish at 12, president at 51", "story": "juarez-1867"},
    {"name": "Konrad Adenauer", "years": "1876 — 1967", "hook": "Dismissed and imprisoned twice, chancellor at 73", "story": "adenauer-1949"},
    {"name": "Tom\u00e1\u0161 Garrigue Masaryk", "years": "1850 — 1937", "hook": "A carter&rsquo;s son and locksmith&rsquo;s apprentice became a president at 68", "story": "masaryk-1918"},
-   {"name": "Alcide De Gasperi", "years": "1881 — 1954", "hook": "After prison and 14 years in a library, prime minister at 64", "story": "degasperi-1945"}  ]
+   {"name": "Alcide De Gasperi", "years": "1881 — 1954", "hook": "After prison and 14 years in a library, prime minister at 64", "story": "degasperi-1945"},
+   {"name": "Charles de Gaulle", "years": "1890 — 1970", "hook": "He left a surrendered country and spoke for 4 minutes", "story": "degaulle-1940"},
+   {"name": "Clement Attlee", "years": "1883 — 1967", "hook": "52 seats to 393, led by the quiet man", "story": "attlee-1945"}  ]
  }
 ]
