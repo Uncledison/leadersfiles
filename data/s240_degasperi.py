@@ -43,7 +43,7 @@ STORY = {
         ('바티칸 도서관의 목록 정리원이 되다', '1929'),
         ('재건을 위한 구상을 발표하고 기독교민주당을 세우다', '1943.01'),
         ('기독교민주당의 첫 사무총장이 되다', '1944'),
-        ('파리 정부의 외무장관이 되다', '1945'),
+        ('페루초 파리 내각의 외무장관이 되다', '1945'),
         ('총리가 되다', '1945.12'),
         ('공화국 국민투표에서 54퍼센트가 공화국을 선택하다', '1946.06'),
         ('오스트리아와 남티롤 자치 협정을 맺다', '1946.09'),
@@ -58,7 +58,7 @@ STORY = {
         ('발수간에서 73세로 죽다', '1954.08.19'),
     ],
     'filebox_title': """사건 파일""",
-    'lead_html': """<span class="hl">1945년 12월, 전쟁에 진 나라의 총리가 된 사람은 3년 전까지 바티칸 도서관에서 책 목록을 정리하던 64세의 사서였다.</span> 그는 파시즘 시대에 감옥에 갇혔고, 나온 뒤에는 일자리도 없어 14년 동안 남의 책을 정리하며 살았다. 그가 맡은 나라는 정부도, 평화조약도, 신뢰도 없는 상태였다. 그는 공산당과 사회당을 포함한 내각을 꾸려 1946년 공화국을 세우고, 1947년 평화조약에 서명하고, 1948년 선거에서 승리했다. 8년 동안 8번의 내각을 이끌었고, 죽을 때 남은 재산이 거의 없어 국장으로 장례를 치렀다.""",
+    'lead_html': """<span class="hl">1945년 12월, 전쟁에 진 나라의 총리가 된 사람은 3년 전까지 바티칸 도서관에서 책 목록을 정리하던 64세의 사서였다.</span> 그는 파시즘 시대에 감옥에 갇혔고, 나온 뒤에는 일자리도 없어 14년 동안 남의 책을 정리하며 살았다. 그가 맡은 나라는 정부도, 평화조약도, 신뢰도 없는 상태였다. 그는 공산당과 사회당을 포함한 내각을 꾸려 1946년 공화국을 세우고, 1947년 평화조약을 맺고, 1948년 선거에서 승리했다. 8년 동안 8번의 내각을 이끌었고, 죽을 때 남은 재산이 거의 없어 국장으로 장례를 치렀다.""",
     'article_html': """<h2><span class="num">01</span>1881 — 1914, 티롤의 소년</h2>
     <p>알시데 아메데오 프란체스코 데 가스페리는 1881년 4월 3일 피에베 테시노에서 태어났다. 오늘날 이탈리아 트렌티노알토아디제 주의 산골이지만, 당시에는 500년 넘게 오스트리아-헝가리에 속한 티롤의 땅이었다. 아버지는 가난한 지방 경찰관이었다.</p>
     <p>그는 1896년부터 사회기독교 운동에 참여했고, 1900년 빈 대학의 문학과 철학부에 들어가 가톨릭 학생 운동을 이끄는 데 중요한 역할을 했다. 1891년 교황 레오 13세가 낸 회칙 『새로운 것들』에서 큰 영향을 받았다. 1904년 이탈리아어 대학을 요구하는 학생 시위에 참여했다가 인스브루크에서 다른 학생들과 함께 체포됐고, 20일 만에 풀려났다. 1905년 문헌학 학위를 받았다.</p>
@@ -77,7 +77,7 @@ STORY = {
 
     <h2><span class="num">04</span>1943 — 1948, 공화국의 총리</h2>
     <p>1945년 12월 그는 파리의 뒤를 이어 총리가 됐다. 파시스트가 아니면서 정치 경험이 있는 사람이 거의 없었고, 좌파와 우파 사이에서 그만큼 온건한 사람도 드물었기 때문이다. 그는 이탈리아 공산당과 사회당을 포함한 연립 내각을 이끌었고, 공산당 지도자 팔미로 톨리아티가 부총리가 됐다.</p>
-    <p>그는 연합국과 맺을 평화조약의 조건을 완화하려 했고, 유럽부흥계획, 곧 마셜 플랜을 통해 경제 원조를 확보했다. 공산당은 마셜 플랜에 반대했지만 그는 밀어붙였다. 1946년 6월 국민투표에서 54퍼센트가 공화국을 택했고, 그는 1946년 6월 12일부터 28일까지 임시 국가원수를 지냈다. 같은 해 9월 오스트리아와 협정을 맺어 고향 남티롤을 자치 지역으로 만들었다. 1947년 2월에는 파리 평화회의에서 이탈리아 대표단을 이끌며 제재에 강하게 반발했지만, 이탈리아의 주권을 지키는 양보를 얻어냈다.</p>
+    <p>그는 연합국과 맺을 평화조약의 조건을 완화하려 했고, 유럽부흥계획, 곧 마셜 플랜을 통해 경제 원조를 확보했다. 공산당은 마셜 플랜에 반대했지만 그는 밀어붙였다. 1946년 6월 국민투표에서 54퍼센트가 공화국을 택했고, 그는 1946년 6월 12일부터 28일까지 임시 국가원수를 지냈다. 같은 해 9월 오스트리아와 협정을 맺어 고향 남티롤을 자치 지역으로 만들었다. 1946년 여름 파리 평화회의에서 그는 이탈리아 대표단을 이끌며 제재에 강하게 반발했지만, 이탈리아의 주권을 지키는 양보를 얻어냈고, 조약은 1947년 2월에 조인됐다.</p>
     <p>1947년 1월 그는 미국을 방문해 10일 동안 언론의 주목을 받았고, 수출입은행에서 1억 달러 차관을 얻어냈다. 금액은 크지 않았지만 정치적으로는 이탈리아 정부에 대한 신임 투표처럼 보였다. 그해 5월 공산당과 사회당을 뺀 새 내각을 꾸렸고, 1948년 4월 총선에서 기독교민주당은 48.5퍼센트를 얻어 양원 모두에서 다수를 차지했다. 그는 단독 정부를 꾸릴 수 있었지만 자유당과 공화당과 사회민주당을 포함한 중도 연립을 택했다.</p>
 
     <h2><span class="num">05</span>1948 — 1954, 마지막</h2>
@@ -154,7 +154,7 @@ STORY_EN = {
         ('Elected president of the Common Assembly', '1954'),
         ('Dies at Sella di Valsugana at 73', '19 August 1954'),
     ],
-    'lead_html': """<span class="hl">In December 1945 the prime minister of a defeated country was a 64-year-old librarian who had been cataloguing books at the Vatican Library until 3 years before.</span> He had been imprisoned under Fascism, and after his release, with no job, he spent 14 years arranging other people&rsquo;s books. The country he took over had no settled government, no peace treaty and little confidence. He formed a cabinet that included the Communists and Socialists, made Italy a republic in 1946, signed the peace treaty in 1947 and won the election of 1948. In 8 years he led 8 cabinets, and died with so little of his own that he was given a state funeral.""",
+    'lead_html': """<span class="hl">In December 1945 the prime minister of a defeated country was a 64-year-old librarian who had been cataloguing books at the Vatican Library until 3 years before.</span> He had been imprisoned under Fascism, and after his release, with no job, he spent 14 years arranging other people&rsquo;s books. The country he took over had no settled government, no peace treaty and little confidence. He formed a cabinet that included the Communists and Socialists, made Italy a republic in 1946, made peace with the Allies in 1947 and won the election of 1948. In 8 years he led 8 cabinets, and died with so little of his own that he was given a state funeral.""",
     'article_html': """<h2><span class="num">01</span>1881 &mdash; 1914, a boy in the Tyrol</h2>
     <p>Alcide Amedeo Francesco De Gasperi was born on 3 April 1881 at Pieve Tesino. Today it is in the Italian region of Trentino-Alto Adige; then it was part of the Tyrol, which had belonged to Austria-Hungary for more than 500 years. His father was a local policeman of limited means.</p>
     <p>From 1896 he was active in the Social Christian movement, and in 1900 he entered the faculty of literature and philosophy at Vienna, where he played an important part in the beginnings of the Christian student movement. He was much influenced by Pope Leo XIII&rsquo;s encyclical Rerum novarum of 1891. In 1904 he joined student demonstrations for an Italian-language university and was imprisoned with other students at Innsbruck, then released after 20 days. In 1905 he took a degree in philology.</p>
@@ -173,7 +173,7 @@ STORY_EN = {
 
     <h2><span class="num">04</span>1943 &mdash; 1948, prime minister of the republic</h2>
     <p>In December 1945 he succeeded Parri as prime minister. Few people had political experience without having been Fascists, and few were as moderate between left and right. He led a coalition that included the Italian Communist Party and the Socialist Party, with the Communist leader Palmiro Togliatti as deputy prime minister.</p>
-    <p>He tried to soften the terms of the Allied peace treaty and secured aid through the European Recovery Program, the Marshall Plan, which the Communists opposed. In the referendum of 2 June 1946, 54 per cent voted for a republic, and he served as provisional head of state from 12 to 28 June 1946. In September 1946 he signed an agreement with Austria making his native South Tyrol an autonomous region. In February 1947 he led the Italian delegation at the Paris peace conference, attacking the sanctions but winning concessions that protected Italian sovereignty.</p>
+    <p>He tried to soften the terms of the Allied peace treaty and secured aid through the European Recovery Program, the Marshall Plan, which the Communists opposed. In the referendum of 2 June 1946, 54 per cent voted for a republic, and he served as provisional head of state from 12 to 28 June 1946. In September 1946 he signed an agreement with Austria making his native South Tyrol an autonomous region. At the Paris peace conference in the summer of 1946 he led the Italian delegation, attacking the sanctions but winning concessions that protected Italian sovereignty; the treaty was signed in February 1947.</p>
     <p>In January 1947 he visited the United States for 10 days, a tour that was a media success, and secured a loan of 100 million dollars from the Export-Import Bank. The sum was modest; politically it looked like a vote of confidence in his government. In May 1947 he formed a cabinet without the Communists and the left Socialists, and in the general election of April 1948 Christian Democracy won 48.5 per cent and majorities in both chambers. He could have governed alone, but chose a centrist coalition with the Liberals, Republicans and Social Democrats.</p>
 
     <h2><span class="num">05</span>1948 &mdash; 1954, the last years</h2>
@@ -199,7 +199,7 @@ STORY_EN = {
         {"k": "1", "name": "A boy in the Tyrol", "year": "1881 — 1914", "sub": ["3 April 1881", "1904", "1911"], "title": "A boy in the Tyrol", "body": "Born the son of a policeman in Austrian Tyrol, he studies in Vienna, edits Catholic papers and enters the Reichsrat."},
         {"k": "2", "name": "Fascism and prison", "year": "1919 — 1928", "sub": ["1919", "November 1926", "March 1927"], "title": "Fascism and prison", "body": "He founds the People&rsquo;s Party, becomes its anti-Fascist secretary, and is arrested and sentenced to 4 years."},
         {"k": "3", "name": "14 years in the library", "year": "1929 — 1943", "sub": ["1929", "January 1943"], "title": "14 years in the library", "body": "He catalogues books in the Vatican Library and, during the war, founds Christian Democracy."},
-        {"k": "4", "name": "Prime minister of the republic", "year": "1943 — 1948", "sub": ["December 1945", "June 1946", "April 1948"], "title": "Prime minister of the republic", "body": "At 64 he becomes prime minister, makes Italy a republic, signs the peace treaty and wins the 1948 election."},
+        {"k": "4", "name": "Prime minister of the republic", "year": "1943 — 1948", "sub": ["December 1945", "June 1946", "April 1948"], "title": "Prime minister of the republic", "body": "At 64 he becomes prime minister, makes Italy a republic, makes peace with the Allies and wins the 1948 election."},
         {"k": "5", "name": "The last years", "year": "1948 — 1954", "sub": ["1949", "2 August 1953", "19 August 1954"], "title": "The last years", "body": "He takes Italy into NATO and Europe, resigns in 1953 and dies at 73 with a state funeral."},
     ],
 }
