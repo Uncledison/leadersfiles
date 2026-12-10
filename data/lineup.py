@@ -1289,9 +1289,9 @@ LINEUP = [
     "hook": "공직 자격을 잃었다가 되찾고 유럽의 첫 공동체를 열다"
    },
    {
-    "name": "세자르 차베스",
-    "years": "1927 — 1993",
-    "hook": "땅을 잃은 소년이 400제곱마일 포도밭에서 주먹 대신 걸었다"
+    "name": "에글란타인 젭",
+    "years": "1876 — 1928",
+    "hook": "적국 아이들의 전단으로 체포됐고, 1924년 아동권리선언을 썼다"
    },
    {
     "name": "메리 맥레오드 베순",
@@ -1583,7 +1583,7 @@ LEADERS_EN = [
    {"name": "Clement Attlee", "years": "1883 — 1967", "hook": "52 seats to 393, led by the quiet man", "story": "attlee-1945"},
    {"name": "Booker T. Washington", "years": "1856 — 1915", "hook": "One room and 30 students to more than 100 buildings", "story": "washington-1881"},
    {"name": "Robert Schuman", "years": "1886 — 1963", "hook": "Stripped of office, then he opened Europe", "story": "schuman-1950"},
-   {"name": "Cesar Chavez", "years": "1927 — 1993", "hook": "A boy who lost his land walked instead of striking back", "story": "chavez-1965"},
+   {"name": "Eglantyne Jebb", "years": "1876 — 1928", "hook": "Arrested over a leaflet for enemy children, she wrote the 1924 declaration of children&rsquo;s rights", "story": "jebb-1919"},
    {"name": "Mary McLeod Bethune", "years": "1875 — 1955", "hook": "6 desks made from crates became a college", "story": "bethune-1904"}  ]
  }
 ]
