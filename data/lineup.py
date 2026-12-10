@@ -416,6 +416,16 @@ LINEUP = [
     "years": "1851 — 1902",
     "hook": "마을 학교 1칸만 다닌 소년이 11개 종목의 평균을 만들다"
    },
+   {
+    "name": "사이러스 맥코믹",
+    "years": "1809 — 1884",
+    "hook": "특허를 받고도 7년 동안 거의 팔리지 않았다"
+   },
+   {
+    "name": "밀턴 브래들리",
+    "years": "1836 — 1911",
+    "hook": "링컨이 수염을 기르자 재고를 태워야 했다"
+   },
   ]
  },
  {
@@ -835,6 +845,11 @@ LINEUP = [
     "years": "1900 — 1979",
     "hook": "별은 수소라는 결론을 '거의 사실이 아닐 것'이라고 적어야 했다"
    },
+   {
+    "name": "아서 에딩턴",
+    "years": "1882 — 1944",
+    "hook": "구름 사이 사진 16장으로 1.75각초를 쟀다"
+   },
   ]
  },
  {
@@ -1248,6 +1263,16 @@ LINEUP = [
     "years": "1883 — 1967",
     "hook": "52석까지 줄었던 당을 393석으로 이끌다"
    },
+   {
+    "name": "부커 T. 워싱턴",
+    "years": "1856 — 1915",
+    "hook": "방 한 칸과 학생 30명에서 건물 100동까지"
+   },
+   {
+    "name": "로베르 슈만",
+    "years": "1886 — 1963",
+    "hook": "공직 자격을 잃었다가 되찾고 유럽의 첫 공동체를 열다"
+   },
   ]
  }
 ]
@@ -1343,7 +1368,9 @@ LEADERS_EN = [
    {"name": "Ernest Solvay", "years": "1838 — 1922", "hook": "Pleurisy closed the university; at a gasworks he remade soda", "story": "solvay-1861"},
    {"name": "Robert Bosch", "years": "1861 — 1942", "hook": "A backyard workshop at 25 became the world&rsquo;s ignition", "story": "bosch-1886"},
    {"name": "Walter Chrysler", "years": "1875 — 1940", "hook": "Pushed out at 44, he founded a company in his own name at 50", "story": "chrysler-1925"},
-   {"name": "Charles Dow", "years": "1851 — 1902", "hook": "1 room of village schooling, and an average of 11 stocks", "story": "dow-1889"}  ]
+   {"name": "Charles Dow", "years": "1851 — 1902", "hook": "1 room of village schooling, and an average of 11 stocks", "story": "dow-1889"},
+   {"name": "Cyrus McCormick", "years": "1809 — 1884", "hook": "A patent, then 7 years with almost no sales", "story": "mccormick-1834"},
+   {"name": "Milton Bradley", "years": "1836 — 1911", "hook": "Lincoln grew a beard and he had to burn the stock", "story": "bradley-1860"}  ]
  },
  {
   "id": "sci",
@@ -1434,7 +1461,8 @@ LEADERS_EN = [
    {"name": "Heinrich Hertz", "years": "1857 — 1894", "hook": "The waves he called useless became radio", "story": "hertz-1887"},
    {"name": "Nicolaus Otto", "years": "1832 — 1891", "hook": "An engine that broke in 3 minutes, finished 15 years later", "story": "otto-1876"},
    {"name": "Joseph Swan", "years": "1828 — 1914", "hook": "19 years of failing before 700 people saw the lamp", "story": "swan-1879"},
-   {"name": "Cecilia Payne", "years": "1900 — 1979", "hook": "She had to write that her own result was &lsquo;almost certainly not real&rsquo;", "story": "payne-1925"}  ]
+   {"name": "Cecilia Payne", "years": "1900 — 1979", "hook": "She had to write that her own result was &lsquo;almost certainly not real&rsquo;", "story": "payne-1925"},
+   {"name": "Arthur Eddington", "years": "1882 — 1944", "hook": "16 plates through cloud measured 1.75 seconds of arc", "story": "eddington-1919"}  ]
  },
  {
   "id": "lead",
@@ -1524,6 +1552,8 @@ LEADERS_EN = [
    {"name": "Tom\u00e1\u0161 Garrigue Masaryk", "years": "1850 — 1937", "hook": "A carter&rsquo;s son and locksmith&rsquo;s apprentice became a president at 68", "story": "masaryk-1918"},
    {"name": "Alcide De Gasperi", "years": "1881 — 1954", "hook": "After prison and 14 years in a library, prime minister at 64", "story": "degasperi-1945"},
    {"name": "Charles de Gaulle", "years": "1890 — 1970", "hook": "He left a surrendered country and spoke for 4 minutes", "story": "degaulle-1940"},
-   {"name": "Clement Attlee", "years": "1883 — 1967", "hook": "52 seats to 393, led by the quiet man", "story": "attlee-1945"}  ]
+   {"name": "Clement Attlee", "years": "1883 — 1967", "hook": "52 seats to 393, led by the quiet man", "story": "attlee-1945"},
+   {"name": "Booker T. Washington", "years": "1856 — 1915", "hook": "One room and 30 students to more than 100 buildings", "story": "washington-1881"},
+   {"name": "Robert Schuman", "years": "1886 — 1963", "hook": "Stripped of office, then he opened Europe", "story": "schuman-1950"}  ]
  }
 ]
