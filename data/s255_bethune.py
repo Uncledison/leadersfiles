@@ -66,17 +66,17 @@ STORY = {
     <h2><span class="num">03</span>1904 — 1911, 빈 상자로 만든 책상</h2>
     <p>1904년 10월 그녀는 데이턴비치로 갔다. 관광객이 늘고 사업이 번창하는 곳이라 일자리와 후원자를 찾기 쉬웠다. 월세 11달러의 작은 집을 빌리고, 버려진 상자로 책상과 걸상을 만들었고, 나머지 살림은 기부로 채웠다. 학교 이름은 유색인 소녀를 위한 교육·산업 훈련 학교였다. 처음 학생은 5명의 소녀와 자기 아들 앨버트, 모두 6명이었고 수업료는 50센트였다.</p>
     <p>학교는 도시 쓰레기장과 붙어 있었다. 그녀는 지역 노동자들에게 고구마 파이와 아이스크림을 만들어 팔아 돈을 모았고, 그 돈으로 쓰레기장 땅을 더 샀다. 벽돌 건물 페이스 홀은 인부들에게 수업료를 면제해 주는 조건으로 일부를 대신 지불하며 지었고 1918년에 완성됐다. 학생들은 딱총나무 열매로 잉크를 만들고 탄 나무로 연필을 깎았으며, 가구는 지역 상점에 부탁해 얻었다.</p>
-    <p>1년이 지나자 30명이 넘는 소녀가 다녔고, 2년 뒤에는 250명이 등록했다. 그녀는 검소한 생활을 가르쳤고, 그와 함께 과학과 상업, 고등학교 수준의 수학과 영어와 외국어도 더했다. 학생들은 아침 5시 30분에 일어나 성경을 공부했고 하루는 밤 9시에 끝났다.</p>
+    <p>1년이 지나자 30명이 넘는 소녀가 다녔고, 2년 뒤에는 250명이 등록했다. 그녀는 검소한 생활을 가르쳤고, 그러면서 과학과 상업, 고등학교 수준의 수학과 영어와 외국어도 더했다. 학생들은 아침 5시 30분에 일어나 성경을 공부했고 하루는 밤 9시에 끝났다.</p>
 
     <h2><span class="num">04</span>1911 — 1935, 학교에서 워싱턴으로</h2>
     <p>1911년 그녀는 학생 한 명이 충수염으로 지역 병원에서 치료를 거절당한 일을 겪고 데이턴비치 최초의 흑인 병원을 열었다. 침대 2개로 시작한 맥레오드 병원은 몇 해 만에 20개로 늘었고, 흑인과 백인 의사가 함께 일했으며 1918년 독감 유행 때는 학교 강당까지 병실로 썼다. 1912년 부커 T. 워싱턴이 학교를 찾아와 백인 후원자를 확보하는 방법을 조언했다.</p>
-    <p>1923년 학교는 감리교가 운영하던 쿡먼 학교와 합쳐졌고, 그녀는 흑인 여성이 대학을 이끄는 일이 드물던 시절에 총장이 됐다. 1925년 합병이 마무리되어 데이턴 쿡먼 대학이 됐고, 1931년 이름이 베순-쿡먼 칼리지로 바뀌었다.</p>
+    <p>1923년 학교는 감리교가 운영하던 쿡먼 학교와 합쳐졌고, 그녀는 흑인 여성이 대학을 이끄는 일이 드물던 시절에 총장이 됐다. 1925년 합병이 마무리되어 데이턴 쿡먼 단과대학이 됐고, 1931년 이름이 베순-쿡먼 칼리지로 바뀌었다.</p>
     <p>1924년부터 1928년까지 전국 유색인 여성협회 회장을 지냈고, 1935년에는 28개 단체를 모아 전국 유색인 여성평의회를 세웠다. 같은 해 연방 청년국에서 일을 시작했고, 2년 안에 흑인 담당 부서장이 되어 흑인 여성으로는 처음으로 연방기관의 부서를 맡았다. 1943년 청년국의 최종 보고서는 흑인 청년 30만 명 이상이 그 사업으로 일자리와 직업 훈련을 받았다고 적었다.</p>
 
     <h2><span class="num">05</span>1935 — 1955, 흑인 내각과 유엔</h2>
     <p>1938년 그녀는 흑인 단체 지도자들을 모아 연방 유색인 사무회의를 만들었고, 이것이 루스벨트 행정부에 흑인 문제를 자문하는 &lsquo;흑인 내각&rsquo;이 됐다. 엘리너 루스벨트와 가까운 친구였던 그녀는 백악관에 드나들며 연방 요직 인선과 예산 배분에 영향을 줬다. 1938년 버밍엄의 남부 복지 회의에서 엘리너 루스벨트는 주의 인종 분리법을 무시하고 그녀 옆자리에 앉았다.</p>
     <p>1942년 9월 19일 로스앤젤레스에서 열린 자유선박 부커 T. 워싱턴호 진수식에서 연설했고, 1945년에는 유엔 헌장을 만든 미국 대표단에 참여한 유일한 흑인 여성이었다. 1955년 5월 18일 그녀는 데이턴비치에서 79세로 죽었다.</p>
-    <p>그녀가 세운 학교는 베순-쿡먼 대학으로 남았고, 데이턴비치의 집은 국립 사적으로 지정됐다. 1974년 워싱턴 링컨 공원에 그녀의 동상이 세워졌는데, 공원에 세워진 흑인과 여성 최초의 기념비였다. 빈 상자로 만든 책상에서 시작한 학교가 대학이 되기까지 그녀가 쓴 돈은 거의 없었다. 그녀는 현금이 자기 자원 가운데 가장 작은 부분이었다고 적었다.</p>""",
+    <p>그녀가 세운 학교는 베순-쿡먼 대학으로 남았고, 데이턴비치의 집은 국립 사적으로 지정됐다. 1974년 워싱턴 링컨 공원에 그녀의 동상이 세워졌는데, 워싱턴의 공원에 세워진 흑인과 여성 최초의 기념비였다. 빈 상자로 만든 책상에서 시작한 학교가 대학이 되기까지 그녀가 쓴 돈은 거의 없었다. 그녀는 현금이 자기 자원 가운데 가장 작은 부분이었다고 적었다.</p>""",
     'quote_text_html': """&ldquo;현금은 내 자원 가운데<br>가장 작은 부분이라고 생각했습니다.<br>나에게는 사랑하는 신에 대한 믿음과<br>나 자신에 대한 믿음,<br>그리고 섬기고자 하는 마음이 있었습니다.&rdquo;""",
     'quote_en': """&ldquo;I considered cash money as the smallest part of my resources. I had faith in a loving God, faith in myself, and a desire to serve.&rdquo;""",
     'quote_caption': """— 학교를 세운 초기를 돌아보며 남긴 글""",
@@ -166,7 +166,7 @@ STORY_EN = {
     <h2><span class="num">05</span>1935 &mdash; 1955, the Black Cabinet and the UN</h2>
     <p>In 1938 she gathered Black leaders into the Federal Council of Negro Affairs, which became known as Roosevelt&rsquo;s Black Cabinet and advised the administration on issues facing Black Americans. A close friend of Eleanor Roosevelt, she had unusual access to the White House and influenced appointments and the flow of funds. At the Southern Conference on Human Welfare in Birmingham in 1938, Eleanor Roosevelt asked to sit beside her in defiance of the state&rsquo;s segregation laws.</p>
     <p>On 19 September 1942 she spoke at the Los Angeles launching of the Liberty ship Booker T. Washington, and in 1945 she was the only Black woman on the US delegation that created the United Nations charter. She died in Daytona Beach on 18 May 1955, aged 79.</p>
-    <p>Her school survives as Bethune-Cookman University, and her home in Daytona Beach is a National Historic Site. In 1974 a statue of her was unveiled in Lincoln Park in Washington, the first monument in a public park to honour a Black American and a woman. From desks made of crates to a college, she spent almost no money. Cash, she wrote, was the smallest part of her resources.</p>""",
+    <p>Her school survives as Bethune-Cookman University, and her home in Daytona Beach is a National Historic Site. In 1974 a statue of her was unveiled in Lincoln Park in Washington, the first monument in a public park in Washington to honour a Black American and a woman. From desks made of crates to a college, she spent almost no money. Cash, she wrote, was the smallest part of her resources.</p>""",
     'quote_text_html': """&ldquo;I considered cash money<br>as the smallest part of my resources.<br>I had faith in a loving God,<br>faith in myself,<br>and a desire to serve.&rdquo;""",
     'quote_en': """""",
     'quote_caption': """&mdash; looking back on the school&rsquo;s first years""",

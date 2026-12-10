@@ -56,8 +56,8 @@ STORY = {
     'lead_html': """<span class="hl">1908년 9월 16일, 마차 회사로 백만장자가 된 윌리엄 듀랜트는 제너럴 모터스라는 지주회사를 세웠다.</span> 그해 그는 자동차 회사 13곳과 부품 회사 10곳을 사들였다. 2년 뒤 현금이 바닥나면서 그는 그 회사에서 밀려났다. 6년 뒤 그는 자기가 쫓겨난 회사의 경영권을 다시 샀고, 4년 뒤에 또 잃었다. 그가 마지막으로 일한 곳은 플린트의 볼링장 주방이었다.""",
     'article_html': """<h2><span class="num">01</span>1861 — 1904, 마차의 왕</h2>
     <p>윌리엄 크레이포 듀랜트는 1861년 12월 8일 보스턴에서 태어났다. 어머니 리베카 폴저 듀랜트는 미시간 주지사를 지낸 헨리 H. 크레이포의 딸이었다. 아버지 윌리엄 클라크 듀랜트가 1869년 가족을 떠나자 가족은 미시간 플린트로 옮겨 이모 부부의 집에 살았다. 그는 고등학교를 중퇴해 할아버지의 제재소에서 일했고, 시거 세일즈맨으로 장사를 배웠다.</p>
-    <p>1886년 그는 조시아 댈러스 도트와 함께 플린트 로드 카트 회사를 세웠다. 2,000달러로 시작한 회사는 전 세계에 물건을 파는 200만 달러짜리 회사가 됐고, 1890년까지 듀랜트-도트 마차 회사는 미국의 대표적인 마차 제조사가 됐으며 1900년 무렵에는 미국에서 가장 큰 회사가 됐다.</p>
-    <p>그는 자동차를 좋아하지 않았다. 탄 연료 냄새와 시끄러운 엔진 때문에 위험하다고 봤고, 딸을 차에 태우지도 않았다. 그가 자동차를 사업으로 본 것은 속도가 아니라 사고의 문제 때문이었다. 정부의 규제가 약하다는 민원이 커지자, 규제를 기다리는 대신 더 안전한 차를 만들 회사를 세우는 쪽을 택했다.</p>
+    <p>1886년 그는 조시아 댈러스 도트와 함께 플린트 로드 카트 회사를 세웠다. 2,000달러로 시작한 회사는 전 세계에 물건을 파는 200만 달러짜리 회사가 됐고, 1890년까지 듀랜트-도트 마차 회사는 미국의 대표적인 마차 제조사가 됐으며 1900년 무렵에는 미국에서 가장 큰 마차 회사가 됐다.</p>
+    <p>그는 자동차를 좋아하지 않았다. 탄 연료 냄새와 시끄러운 엔진 때문에 위험하다고 봤고, 딸을 차에 태우지도 않았다. 그가 자동차를 사업으로 삼은 이유는 속도가 아니라 사고의 위험 때문이었다. 정부의 규제가 약하다는 민원이 커지자, 규제를 기다리는 대신 더 안전한 차를 만들 회사를 세우는 쪽을 택했다.</p>
 
     <h2><span class="num">02</span>1904 — 1908, 말보다 빠른 것</h2>
     <p>1904년 11월 1일 그는 판매가 거의 없고 부채가 큰 뷰익 모터 컴퍼니의 경영권을 잡았다. 마차 회사의 자금과 설비를 그대로 끌어다 썼다. 1905년 뉴욕 오토쇼 무렵 뷰익은 생산 라인도 없고 완성차도 몇 대 없었는데 주문은 1,100대를 넘었다. 뷰익은 포드와 캐딜락과 올즈모빌을 앞지르고 미국에서 가장 많이 팔리는 차가 됐다.</p>
@@ -69,7 +69,7 @@ STORY = {
     <p>그는 회사를 잃은 것을 실패한 투자로 정리하지 않았다. 다른 이름으로 같은 구조를 다시 만들 생각을 했고, 그 첫 시도가 윌리엄 H. 리틀의 이름을 딴 소형차였다. 포드 모델 T와 겨루려던 그 차는 마음에 들지 않아 접었다.</p>
 
     <h2><span class="num">04</span>1910 — 1920, 다른 이름으로 돌아오다</h2>
-    <p>1910년 9월 30일 그는 캐나다에서 5만 2,935.25달러를 빌렸다. 보증은 마차 회사를 함께 키운 R. S. 매클로플린이 섰다. 그 돈으로 1911년 루이 셰보레와 손잡고 셰보레 회사를 세웠다. 1914년 셰보레와 의견이 갈리자 그는 동업자의 지분을 사들여 회사를 자기 것으로 만들었다.</p>
+    <p>1910년 9월 30일 그는 캐나다에서 5만 2,935.25달러를 빌렸다. 보증은 캐나다에서 가장 큰 마차 회사를 이끌던 R. S. 매클로플린이 섰다. 그 돈으로 1911년 루이 셰보레와 손잡고 셰보레 회사를 세웠다. 1914년 셰보레와 의견이 갈리자 그는 동업자의 지분을 사들여 회사를 자기 것으로 만들었다.</p>
     <p>그는 셰보레의 판매 실적으로 제너럴 모터스 주식을 사 모았다. 1916년 경영권을 되찾았고 1920년까지 사장으로 일했다. 1919년에는 셰보레를 제너럴 모터스 안으로 들여왔고, 피셔 보디와 프리지데어도 회사에 더했다. 자기가 만든 지주회사 구조가 이번에는 자기를 다시 불러들인 셈이었다.</p>
     <p>1920년 그는 뒤퐁과 매클로플린 쪽 주주들에게 경영권을 넘겼다. 그리고 자기 말을 믿고 주식을 산 친구들에게 2,100만 달러를 돌려줬다. 회사를 두 번째로 잃은 자리에서 그가 남긴 것은 빚을 지운 기록이었다.</p>
 
@@ -148,8 +148,8 @@ STORY_EN = {
     'lead_html': """<span class="hl">On 16 September 1908 William Durant, a millionaire from carriages, founded a holding company called General Motors.</span> That year he bought 13 car companies and 10 parts makers. Two years later, with the cash gone, he was pushed out of the company. Six years after that he bought his way back into the company he had founded, and 4 years later he lost it again. The last place he worked was the kitchen of a bowling alley in Flint.""",
     'article_html': """<h2><span class="num">01</span>1861 &mdash; 1904, the carriage king</h2>
     <p>William Crapo Durant was born in Boston on 8 December 1861. His mother, Rebecca Folger Durant, was a daughter of Henry H. Crapo, a governor of Michigan. When his father, William Clark Durant, abandoned the family in 1869, they moved to Flint, Michigan, and lived in the house of his aunt and her husband. He dropped out of high school to work in his grandfather&rsquo;s lumberyard and learned the trade of selling as a cigar salesman.</p>
-    <p>In 1886 he founded the Flint Road Cart Company with Josiah Dallas Dort. Started with 2,000 dollars, it became a 2-million-dollar business selling around the world; by 1890 the Durant-Dort Carriage Company was a leading maker of horse-drawn vehicles, and by 1900 it was the largest in the United States.</p>
-    <p>He did not like automobiles. The smell of burnt fuel and the noise of the engines made him think them dangerous, and he would not let his daughter ride in one. What turned him toward cars was not speed but safety: as public anger over weak regulation grew, he chose to build a company that would make the new machines safer rather than wait for the government to act.</p>
+    <p>In 1886 he founded the Flint Road Cart Company with Josiah Dallas Dort. Started with 2,000 dollars, it became a 2-million-dollar business selling around the world; by 1890 the Durant-Dort Carriage Company was a leading maker of horse-drawn vehicles, and by 1900 it was the largest carriage maker in the United States.</p>
+    <p>He did not like automobiles. The smell of burnt fuel and the noise of the engines made him think them dangerous, and he would not let his daughter ride in one. What turned him toward cars was not speed but the danger of them: as public anger over weak regulation grew, he chose to build a company that would make the new machines safer rather than wait for the government to act.</p>
 
     <h2><span class="num">02</span>1904 &mdash; 1908, faster than horses</h2>
     <p>On 1 November 1904 he took control of the troubled Buick Motor Company, which had few sales and large debts, and used the money and the manufacturing of his carriage company to set it right. By the New York automobile show of 1905 Buick had no assembly line and only a few cars, yet orders passed 1,100. Buick became the best-selling car in America, ahead of Ford, Cadillac and Oldsmobile.</p>
@@ -161,7 +161,7 @@ STORY_EN = {
     <p>He did not write the loss off as a bad investment. He set out to build another General Motors, beginning with a small car named after its maker, William H. Little. It was meant to take on the Ford Model T, but he was not satisfied with it and dropped it.</p>
 
     <h2><span class="num">04</span>1910 &mdash; 1920, back under another name</h2>
-    <p>On 30 September 1910 he borrowed 52,935.25 dollars in Canada, with R. S. McLaughlin, who had helped build his carriage business, as co-signer. With that money he went into partnership with Louis Chevrolet in 1911 and started the Chevrolet company. When the 2 disagreed in 1914, he bought out his partner and made the company his own.</p>
+    <p>On 30 September 1910 he borrowed 52,935.25 dollars in Canada, with R. S. McLaughlin, head of the largest carriage maker in Canada, as co-signer. With that money he went into partnership with Louis Chevrolet in 1911 and started the Chevrolet company. When the 2 disagreed in 1914, he bought out his partner and made the company his own.</p>
     <p>He used Chevrolet&rsquo;s sales to buy General Motors stock. In 1916 he regained control and led the company until 1920. In 1919 he brought Chevrolet inside General Motors and added Fisher Body and Frigidaire. The holding structure he had invented now carried him back in.</p>
     <p>In 1920 he handed control to the du Pont and McLaughlin shareholders. He then paid back 21 million dollars to the friends who had bought stock on his word. What he left at the point of his second loss was a record of debts settled.</p>
 
