@@ -70,7 +70,7 @@ STORY = {
     <h2><span class="num">03</span>1881 — 1890, 벽돌을 굽는 학교</h2>
     <p>이듬해 그는 옛 농장을 사서 학교의 영구 부지로 삼았다. 돈이 없었기 때문에 학생들이 직접 학교를 지었다. 벽돌을 굽고, 교실과 헛간과 부속 건물을 세우고, 곡식을 기르고 가축을 키웠다. 남학생과 여학생 모두 학문과 함께 기술을 배워야 했다.</p>
     <p>그가 노린 것은 농부와 기술자를 만드는 일이 아니었다. 남부의 흑인 공동체에 돌아가 농업과 기술을 가르칠 교사를 만드는 일이었다. 1881년 한 방에서 시작한 학교가 1880년대에 교실과 기숙사를 갖추고, 1900년에는 그의 가족이 살 집까지 생겼다.</p>
-    <p>벽돌을 굽는 일은 그에게 교육 그 자체였다. 손으로 무언가를 끝까지 만들어 본 사람이 남의 일을 맡길 수 있고, 스스로 세운 벽을 가진 공동체가 남의 허락 없이 서 있을 수 있다는 것이 그의 생각이었다. 1880년대 후반에는 조지 워싱턴 카버를 초빙해 농업과를 맡겼다.</p>
+    <p>벽돌을 굽는 일은 그에게 교육 그 자체였다. 손으로 무언가를 끝까지 만들어 본 사람이 남의 일을 맡길 수 있고, 스스로 세운 벽을 가진 공동체가 남의 허락 없이 서 있을 수 있다는 것이 그의 생각이었다. 1896년에는 조지 워싱턴 카버를 초빙해 농업과를 맡겼다.</p>
 
     <h2><span class="num">04</span>1895 — 1901, 애틀랜타와 백악관</h2>
     <p>1895년 9월 18일 애틀랜타 만국박람회에서 그는 흑인과 백인이 함께 앉은 청중 앞에 섰다. &lsquo;순전히 사회적인 일에서는 우리는 손가락처럼 분리될 수 있지만, 상호 발전에 꼭 필요한 일에서는 하나의 손입니다&rsquo;라는 문장이 그 연설의 핵심이었고, 그것은 전국적인 주목을 받았다. 그는 노동과 기술과 절약으로 경제적 기반을 먼저 세우자는 노선을 대표했다.</p>
@@ -166,7 +166,7 @@ STORY_EN = {
     <h2><span class="num">03</span>1881 &mdash; 1890, a school built of bricks</h2>
     <p>The next year he bought an old plantation as the permanent site. There was no money, so the students built the school themselves. They made bricks, put up classrooms, barns and outbuildings, grew crops and raised livestock. Men and women both learned trades as well as academic subjects.</p>
     <p>His aim was not to produce farmers and tradesmen but teachers of farming and trades who would go back into the rural Black communities of the South. A school that began in one room in 1881 had classrooms and dormitories by the late 1880s, and by 1900 a house for his family on the campus.</p>
-    <p>Brickmaking was the education. A person who has made something from start to finish can direct the work of others, and a community that has built its own walls can stand without asking leave. In the late 1880s he brought George Washington Carver to Tuskegee to head its agriculture department.</p>
+    <p>Brickmaking was the education. A person who has made something from start to finish can direct the work of others, and a community that has built its own walls can stand without asking leave. In 1896 he brought George Washington Carver to Tuskegee to head its agriculture department.</p>
 
     <h2><span class="num">04</span>1895 &mdash; 1901, Atlanta and the White House</h2>
     <p>On 18 September 1895 he spoke at the Atlanta Exposition to an audience of Black and white Southerners. The sentence at its centre was that &lsquo;in all things that are purely social we can be separate as the fingers, yet one as the hand in all things essential to mutual progress&rsquo;. It drew national attention. He stood for building an economic base first, through work, skills and thrift.</p>

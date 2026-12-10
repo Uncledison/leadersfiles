@@ -75,9 +75,9 @@ STORY = {
     <p>그가 만든 것은 기계만이 아니었다. 판매원을 훈련시켜 들에서 기계를 시연하게 했고, 수확철에 고장이 나면 부품을 빨리 대고 현장에서 고쳐 주게 했다. 기계를 산 농부에게는 다음 해에 값을 낼 수 있게 해 주었다. 수확기는 농부가 한 해 수입의 상당 부분을 걸고 사는 물건이었고, 그 위험을 회사가 나눠 가진 것이다.</p>
 
     <h2><span class="num">04</span>1848 — 1861, 갱신이 거절된 특허</h2>
-    <p>1848년 원래 특허가 만료됐다. 그는 갱신을 신청했고, 특허청은 오베드 허시가 몇 달 먼저 비슷한 기계를 특허 냈다며 거절했다. 그가 1831년에 발명했다고 주장했지만 받아들여지지 않았다. 그때까지 그가 특허에서 받은 돈은 2만 4,000달러 남짓이었고 대부분 비용으로 나갔다. 소송은 1865년까지 이어졌고, 링컨과 스탠턴과 수어드까지 변호인으로 불려 나왔다.</p>
+    <p>1848년 원래 특허가 만료됐다. 그는 갱신을 신청했고, 특허청은 오베드 허시가 몇 달 먼저 비슷한 기계를 특허 냈다며 거절했다. 그가 1831년에 발명했다고 주장했지만 받아들여지지 않았다. 그때까지 그가 기계로 받은 돈은 모두 2만 4,000달러 남짓이었고 대부분 비용으로 나갔다. 소송은 1865년까지 이어졌고, 링컨과 스탠턴과 수어드까지 변호인으로 불려 나왔다.</p>
     <p>1851년 런던 만국박람회에서 그는 수확기를 들고 갔다. 처음에는 조롱거리였지만, 그의 기계가 초록빛 밀밭을 베어 내자 평가가 뒤집혔다. 그는 1등상과 협의회 메달을 받았고 프랑스 정부로부터 레지옹 도뇌르 훈장을 받았다. 같은 해 허시와의 소송에서는 졌다.</p>
-    <p>1855년 파리 만국박람회에서는 경쟁자인 존 매니의 수확기가 그의 기계를 이겼다. 그는 매니를 상대로 40만 달러를 요구하는 소송을 냈고, 매니 측 변호인단에는 일리노이의 변호사 에이브러햄 링컨이 있었다. 매니는 연방대법원까지 가서 이겼다. 1856년 그의 공장은 1년에 4,000대가 넘는 수확기를 만들었고, 1861년에는 허시의 특허는 연장됐지만 그의 특허는 연장되지 않았다.</p>
+    <p>1855년 파리 만국박람회 뒤 그는 경쟁자인 존 매니를 상대로 40만 달러를 요구하는 소송을 냈다. 매니 측 변호인단에는 일리노이의 변호사 에이브러햄 링컨이 있었다. 매니는 연방대법원까지 가서 이겼다. 1856년 그의 공장은 1년에 4,000대가 넘는 수확기를 만들었고, 1861년에는 허시의 특허는 연장됐지만 그의 특허는 연장되지 않았다.</p>
 
     <h2><span class="num">05</span>1871 — 1884, 불탄 공장</h2>
     <p>1871년 10월 시카고 대화재로 공장이 전부 타 버렸다. 당시 공장은 1년에 1만 대 가까운 수확기를 만들고 있었다. 화재 이틀 뒤 시카고에 도착한 아내에게 그는 절반이 탄 모자와 절반이 탄 외투를 입은 채로 나갔다. 도시의 은행도 다 탔기 때문에 회수한 돈은 시장 바구니에 담겨 다녔고, 하루에는 2만 4,000달러가 그 안에 들어 있었다.</p>
@@ -86,14 +86,14 @@ STORY = {
     <p>그가 특허를 받은 1834년에 기계는 한 대도 팔리지 않았다. 1834년에 그는 기계를 완성할 때까지 세상에 내놓지 않겠다고 썼다. 완성하는 데 8년이 더 걸렸고, 그 8년 동안 그는 빚을 지고, 공장을 잃고, 아버지의 실패를 되풀이하는 것처럼 보였다. 오늘 곡식을 베는 기계의 계보는 그 8년에서 시작된다.</p>""",
     'quote_text_html': """&ldquo;이 생각은 너무 거대해서,<br>구름 속에 사는 꿈처럼<br>멀고, 닿을 수 없고,<br>높고, 허무맹랑하게 느껴졌다.&rdquo;""",
     'quote_en': """""",
-    'quote_caption': """— 1832년을 회고한 글, 허버트 N. 캐슨 『사이러스 홀 맥코믹』(1909)에 인용""",
+    'quote_caption': """— 1832년을 회고한 후년의 편지, 허버트 N. 캐슨 『사이러스 홀 맥코믹』(1909)에 인용""",
     'takeaway_line_html': """13년 동안<br>한 대도<br>팔리지 않았다""",
     'takeaway_sub': """사이러스 맥코믹은 1809년 버지니아에서 태어나 아버지가 28년 동안 실패한 수확기를 이어받았습니다. 1831년 첫 기계를 만들고 1834년 특허를 받았지만 7년 동안 거의 팔리지 않았고, 1842년에 7대, 1844년에 50대를 팔아 13년 만에 자리를 잡았습니다. 1847년 시카고에 공장을 세웠고, 1848년 특허 갱신이 거절돼 17년 소송을 겪었습니다. 1871년 대화재로 공장이 탔지만 다시 지었고, 1884년 75세로 죽었습니다.""",
     'share_title': """1834, 팔리지 않은 수확기 · LEADERS FILES""",
     'share_text': """오늘의 용기 한 줄 — 1834년 특허를 받은 기계가 1841년까지 거의 팔리지 않았습니다. 맥코믹은 1842년 7대, 1843년 29대, 1844년 50대를 팔아 13년 만에 자리를 잡았고, 1871년 공장이 다 타 버린 뒤에도 2년 만에 다시 세웠습니다. · LEADERS FILES""",
     'sources_html': """<li>Wikipedia(영문), &lsquo;Cyrus McCormick&rsquo; — 1809년 2월 15일 출생과 1884년 5월 13일 사망, 1831년 시연, 1834년 6월 21일 특허, 1833년 광고와 1840~1841년 판매, 1842년 7대·1843년 29대·1844년 50대, 1845년 개량 특허, 1847년 시카고 이주, 1848년 갱신 거절, 1851년 런던 박람회와 소송, 1855년 매니 소송, 1856년 생산량, 1871년 대화재와 1873년 재개, 1884년 사망. https://en.wikipedia.org/wiki/Cyrus_McCormick</li>
       <li>Britannica, &lsquo;Cyrus McCormick&rsquo; — 1809년 2월 15일 출생과 1884년 5월 13일 사망, 1831년 22세의 첫 수확기와 그 결함, 1834년 특허, 1847년 시카고 공장, 1851년 런던 만국박람회 대상, 1855년 파리 만국박람회 훈장. https://www.britannica.com/biography/Cyrus-McCormick</li>
-      <li>Herbert N. Casson, &lsquo;Cyrus Hall McCormick: His Life and Work&rsquo;(1909) — 1833년 9월 28일 『렉싱턴 유니언』 광고와 대당 50달러, 1841년 무판매, 1842년 7대·1843년 29대·1844년 50대, 1848년 무렵까지 받은 돈 약 2만 4,000달러, 1851년 런던 박람회의 1등상과 협의회 메달, 1871년 대화재 당시 공장 생산량과 절반이 탄 모자·외투, 시장 바구니에 담긴 2만 4,000달러, 1832년 회고 필사본. https://www.gutenberg.org/ebooks/41953</li>
+      <li>Herbert N. Casson, &lsquo;Cyrus Hall McCormick: His Life and Work&rsquo;(1909) — 1833년 9월 28일 『렉싱턴 유니언』 광고와 대당 50달러, 1841년 무판매, 1842년 7대·1843년 29대·1844년 50대, 1848년 무렵까지 받은 돈 약 2만 4,000달러, 1851년 런던 박람회의 1등상과 협의회 메달, 1871년 대화재 당시 공장 생산량과 절반이 탄 모자·외투, 시장 바구니에 담긴 2만 4,000달러, 1832년을 회고한 후년의 편지. https://www.gutenberg.org/ebooks/41953</li>
       <li>Daniel Gross, &lsquo;Forbes Greatest Business Stories of All Time&rsquo; 중 &lsquo;Cyrus McCormick&rsquo;s Reaper&rsquo; — 1834년 『메커니크스 매거진』 편집자에게 보낸 편지와 1834년에 쓴 &lsquo;완성 전에는 내놓지 않겠다&rsquo;는 취지의 문장. https://www.stephenhicks.org/wp-content/uploads/2012/01/forbes-mccormick.pdf</li>
       <li>Wikipedia(영문), &lsquo;McCormick reaper&rsquo;·&lsquo;Obed Hussey&rsquo; — 허시와의 특허 분쟁과 1848년 갱신 거절, 1851년과 1855년의 소송 경과. https://en.wikipedia.org/wiki/Obed_Hussey</li>
       <li>Wisconsin Historical Society, &lsquo;Cyrus Hall McCormick Correspondence and Subject File&rsquo; — 맥코믹 문서군의 소장 기록과 서한 연대. https://digital.library.wisc.edu/1711.dl/wiarchives.uw-whs-mcc0001a</li>""",
@@ -101,7 +101,7 @@ STORY = {
 
 출생지는 위키백과가 래파인의 월넛 그로브, 브리태니커가 록브리지 카운티로 적고 있어 카운티로 표기했습니다. 1834년 특허는 앤드루 잭슨 대통령이 서명한 14년짜리 특허였고, 특허증에는 1834년 6월 21일자가 찍혀 있습니다. 1871년 대화재 당시 공장 생산량은 캐슨이 1년에 1만 대 정도로 적었고, 위키백과는 1856년에 4,000대가 넘었다고 적고 있어 두 수치를 해가 다른 값으로 나눠 썼습니다. 매니 소송의 청구액 40만 달러와 링컨의 변호인 참여는 위키백과와 브리태니커의 서술을 따랐습니다.
 
-인용문은 맥코믹이 1832년 여름을 회고해 남긴 필사본에서 가져왔고, 1909년 캐슨의 전기에 실린 문장을 옮겼습니다. 그가 남긴 편지 가운데 &lsquo;완성 전에는 세상에 내놓지 않았다&rsquo;는 취지의 1834년 문장은 포브스의 사업사에 인용된 것을 확인해 본문에 사실로만 반영하고 직접 인용하지 않았습니다. 초상은 위키미디어 공용의 공개 도메인 사진 인쇄본(미국 의회도서관 소장)을 바탕으로 만든 2차적 에디토리얼 이미지입니다.""",
+인용문은 맥코믹이 1832년 여름을 회고해 후년에 쓴 편지에서 가져왔고, 1909년 캐슨의 전기에 실린 문장을 옮겼습니다. 그가 남긴 편지 가운데 &lsquo;완성 전에는 세상에 내놓지 않았다&rsquo;는 취지의 1834년 문장은 포브스의 사업사에 인용된 것을 확인해 본문에 사실로만 반영하고 직접 인용하지 않았습니다. 초상은 위키미디어 공용의 공개 도메인 사진 인쇄본(미국 의회도서관 소장)을 바탕으로 만든 2차적 에디토리얼 이미지입니다.""",
     'timeline': [
         {"k": "1단계", "name": "아버지의 28년", "year": "1809 — 1834", "sub": ["1809.02.15", "1831.07", "1834.06.21"], "title": "아버지의 28년", "body": "아버지가 28년 동안 실패한 수확기를 이어받아 22세에 첫 기계를 만들고, 25세에 특허를 받습니다."},
         {"k": "2단계", "name": "한 대도 팔리지 않은 7년", "year": "1834 — 1841", "sub": ["1833.09.28", "1837", "1841"], "title": "한 대도 팔리지 않은 7년", "body": "신문에 광고를 내고 시연을 해도 기계는 팔리지 않고, 가족의 제철 공장마저 공황으로 무너집니다."},
@@ -176,7 +176,7 @@ STORY_EN = {
     <h2><span class="num">04</span>1848 &mdash; 1861, the patent refused</h2>
     <p>In 1848 his original patent expired. He applied for an extension, and the Patent Office refused: Obed Hussey had patented a similar machine a few months earlier. McCormick claimed he had invented his in 1831, and the claim did not stand. By then he had received about 24,000 dollars in all, most of it eaten by costs. The litigation ran until 1865 and drew in Lincoln, Stanton and Seward.</p>
     <p>At the Great Exhibition in London in 1851 he was mocked at first. Then his machine cut a field of green wheat, and the crowd changed its mind. He took a first prize and a Council Medal, and the French government made him a member of the Legion of Honour. In the same year he lost the court challenge to Hussey.</p>
-    <p>At the Paris Exposition of 1855 the reaper of John Henry Manny beat his. McCormick sued Manny for 400,000 dollars; Manny&rsquo;s lawyers included the Illinois lawyer Abraham Lincoln. Manny won on appeal to the Supreme Court. In 1856 the factory was building more than 4,000 reapers a year, and in 1861 Hussey&rsquo;s patent was extended while McCormick&rsquo;s was not.</p>
+    <p>After the Paris Exposition of 1855 McCormick sued the rival maker John Henry Manny for 400,000 dollars; Manny&rsquo;s lawyers included the Illinois lawyer Abraham Lincoln. Manny won on appeal to the Supreme Court. In 1856 the factory was building more than 4,000 reapers a year, and in 1861 Hussey&rsquo;s patent was extended while McCormick&rsquo;s was not.</p>
 
     <h2><span class="num">05</span>1871 &mdash; 1884, the burnt factory</h2>
     <p>In October 1871 the Great Chicago Fire destroyed the factory, which was then making close to 10,000 harvesters a year. Two days later his wife reached Chicago and found him wearing a half-burned hat and a half-burned overcoat. Every bank in the city had burned, so the money his agents sent was kept in a market basket and carried at night to a private house; on one day there was 24,000 dollars in it.</p>

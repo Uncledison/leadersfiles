@@ -23,7 +23,7 @@ STORY = {
     'sources_count': 6,
     'img': """schuman""",
     'alt': """로베르 슈만의 세피아 에디토리얼 초상, 정수리가 벗겨지고 짧은 짙은 옆머리, 가지런한 작은 콧수염, 높은 흰 칼라와 무늬 있는 넥타이, 두툼한 모직 재킷, 오른쪽을 바라보는 3/4 구도, 오른쪽 위에서 금빛 빛이 비치는 짙은 배경(1929년 사진 기반)""",
-    'tl_head': """세 번 바뀐 국적에서<br>유럽의 첫 공동체까지""",
+    'tl_head': """2번 바뀐 국적에서<br>유럽의 첫 공동체까지""",
     'tl_hint': """단계를 눌러보세요""",
     'filebox': [
         ('룩셈부르크 클라우젠에서 독일 국적을 가진 아들로 태어나다', '1886.06.29'),
@@ -63,7 +63,7 @@ STORY = {
     ],
     'filebox_title': """사건 파일""",
     'lead_html': """<span class="hl">1950년 5월 9일, 프랑스 외무장관 로베르 슈만은 석탄과 철강을 함께 관리하자는 제안을 발표했다.</span> 그가 태어난 룩셈부르크에서도, 그가 변호사를 열었던 메스에서도, 그가 1940년 체포됐던 그 도시에서도 그 제안은 낯설었다. 그는 1944년 해방 뒤 공직 자격을 잃은 사람이었고, 1945년 9월에야 자격을 되찾았다. 그로부터 5년 뒤, 전쟁의 원료였던 석탄과 철강을 프랑스와 독일이 함께 관리하는 기구가 만들어졌다.""",
-    'article_html': """<h2><span class="num">01</span>1886 — 1918, 3번 바뀐 국적</h2>
+    'article_html': """<h2><span class="num">01</span>1886 — 1918, 2번 바뀐 국적</h2>
     <p>로베르 슈만은 1886년 6월 29일 룩셈부르크 클라우젠에서 태어났다. 아버지 장피에르 슈만은 로렌 출신으로 프랑스 시민권을 갖고 태어났지만 1871년 로렌이 독일 제국에 합병되면서 독일 국적이 됐고, 고향 마을에서 멀지 않은 룩셈부르크로 옮겨 살았다. 어머니 외제니 뒤렌은 룩셈부르크 사람이었다. 그래서 그는 독일 국적을 갖고 태어났고, 어린 시절을 룩셈부르크시에서 보냈으며 모국어는 룩셈부르크어였다.</p>
     <p>1896년부터 룩셈부르크 아테네 학교에서 공부했고 1904년 메스의 독일식 김나지움으로 옮겼다. 같은 해부터 베를린, 뮌헨, 본, 스트라스부르에서 법과 경제와 정치철학과 신학과 통계를 공부했고, 스트라스부르에서 최우등으로 법학 학위를 받았다. 1912년 메스에서 변호사를 열었다.</p>
     <p>1914년 전쟁이 터지자 그는 메스에서 독일군의 보조 부대로 소집됐지만 건강을 이유로 병역을 면제받았다. 1915년부터 1918년까지 볼헨 군의 행정청에서 일했다. 전쟁이 끝나고 알자스·로렌이 프랑스로 돌아오자 그는 1918년 프랑스 시민이 됐다. 스스로 고른 것이 아니라 국경이 그를 따라 움직인 셈이었고, 그 경험은 훗날 그의 정치 과제가 됐다.</p>
@@ -87,11 +87,11 @@ STORY = {
     <p>1950년 5월 9일 그는 석탄과 철강 생산을 공동의 기구 아래에 두자는 제안을 발표했다. 선언문은 법률 고문 폴 로이터와 베르나르 클라피에, 그리고 장 모네와 그의 팀이 함께 준비했다. 프랑스와 독일의 석탄과 철강을 함께 관리하면 두 나라 사이의 전쟁이 &lsquo;생각할 수 없을 뿐 아니라 물질적으로 불가능&rsquo;해진다는 것이 요지였다. 서독과 다른 유럽 국가들에 문이 열려 있었다.</p>
     <p>1951년 4월 18일 6개국이 파리 조약에 서명했고, 이듬해 유럽석탄철강공동체가 출범했다. 1957년 로마 조약으로 유럽경제공동체와 유라톰이 만들어졌고, 이 기구들은 훗날 유럽연합으로 이어졌다. 5월 9일은 지금도 유럽의 날이다.</p>
     <p>그는 1955년부터 1956년까지 법무장관을 지냈고, 1958년 유럽의회 의장이 됐다. 의회는 그를 박수로 &lsquo;유럽의 아버지&rsquo;라고 불렀다. 같은 해 아헨에서 카를 대상을 받았다. 1963년 9월 4일 그는 메스 근처에서 77세로 죽었다. 2021년 프란치스코 교황은 그의 영웅적 덕을 인정해 그를 &lsquo;가경자&rsquo;로 선포했다.</p>
-    <p>그가 1940년에 던진 표와 1950년에 던진 제안은 같은 사람의 것이었다. 국경이 사람의 국적을 3번 옮긴 그는 국경을 없애는 일을 평생의 과제로 삼았다. 자격을 되찾은 지 5년이 채 지나기 전에 그는 그 제안을 했고, 1952년에 유럽의 첫 공동체가 문을 열었다.</p>""",
+    <p>그가 1940년에 던진 표와 1950년에 던진 제안은 같은 사람의 것이었다. 국적이 2번 바뀐 집안에서 태어난 그는 국경을 없애는 일을 평생의 과제로 삼았다. 자격을 되찾은 지 5년이 채 지나기 전에 그는 그 제안을 했고, 1952년에 유럽의 첫 공동체가 문을 열었다.</p>""",
     'quote_text_html': """&ldquo;이렇게 만들어진 생산의 연대는<br>프랑스와 독일 사이의 어떤 전쟁도<br>단지 생각할 수 없을 뿐 아니라<br>물질적으로 불가능해진다는 것을<br>분명히 보여 줄 것입니다.&rdquo;""",
     'quote_en': """""",
     'quote_caption': """— 1950년 5월 9일 선언""",
-    'takeaway_line_html': """3번 바뀐 국적,<br>1번 잃은 자격,<br>그리고 석탄과 철강""",
+    'takeaway_line_html': """2번 바뀐 국적,<br>1번 잃은 자격,<br>그리고 석탄과 철강""",
     'takeaway_sub': """로베르 슈만은 1886년 룩셈부르크에서 독일 국적의 아들로 태어나 1918년 프랑스인이 됐습니다. 1940년 메스에서 체포되어 게스타포의 심문을 받고 1942년 탈출했으며, 1944년 해방 뒤에는 공직 자격을 잃었다가 1945년 9월에 되찾았습니다. 1947년 총리, 1948년 외무장관을 지내고 1950년 5월 9일 석탄과 철강의 공동 관리를 제안해 유럽석탄철강공동체를 만들었습니다. 1963년 77세로 죽었습니다.""",
     'share_title': """1950, 석탄과 철강 · LEADERS FILES""",
     'share_text': """오늘의 용기 한 줄 — 해방 뒤 공직 자격을 잃었다가 1945년 9월에 되찾은 사람이, 1950년 5월 9일 석탄과 철강을 함께 관리하자고 제안해 유럽의 첫 공동체를 열었습니다. · LEADERS FILES""",
@@ -107,7 +107,7 @@ STORY = {
 
 인용문은 1950년 5월 9일 선언문의 한 문장을 옮긴 것이고, 영문 원문은 로베르 슈만 재단이 공개한 전문과 대조했습니다. 선언문의 작성자는 슈만 개인이 아니라 폴 로이터, 베르나르 클라피에, 장 모네와 그의 팀이 함께 준비한 것으로 사료에 적혀 있어 그대로 밝혔습니다. 초상은 위키미디어 공용의 공개 도메인 사진(1929년 프레스 사진)을 바탕으로 만든 2차적 에디토리얼 이미지입니다.""",
     'timeline': [
-        {"k": "1단계", "name": "3번 바뀐 국적", "year": "1886 — 1918", "sub": ["1886.06.29", "1912", "1918"], "title": "3번 바뀐 국적", "body": "룩셈부르크에서 독일 국적으로 태어나 메스에서 변호사가 되고, 로렌이 프랑스로 오자 프랑스인이 됩니다."},
+        {"k": "1단계", "name": "2번 바뀐 국적", "year": "1886 — 1918", "sub": ["1886.06.29", "1912", "1918"], "title": "2번 바뀐 국적", "body": "룩셈부르크에서 독일 국적으로 태어나 메스에서 변호사가 되고, 로렌이 프랑스로 오자 프랑스인이 됩니다."},
         {"k": "2단계", "name": "메스의 변호사와 의원", "year": "1919 — 1939", "sub": ["1919", "1920년대", "1940.06"], "title": "메스의 변호사와 의원", "body": "의원이 되어 슈만 법을 통과시키고 철도 비리를 고발하고, 전시 정부에 난민 담당으로 들어갑니다."},
         {"k": "3단계", "name": "체포와 자격 상실", "year": "1940 — 1945", "sub": ["1940.09.14", "1942.08", "1945.09.15"], "title": "체포와 자격 상실", "body": "게스타포에 체포되어 다하우 송치 직전까지 갔다가 탈출하고, 해방 뒤 자격을 잃었다가 되찾습니다."},
         {"k": "4단계", "name": "재무장관에서 외무장관으로", "year": "1945 — 1949", "sub": ["1946.07", "1947.11.24", "1949.05.05"], "title": "재무장관에서 외무장관으로", "body": "파업과 봉기 속에서 총리를 지내고, 유럽평의회와 북대서양조약에 프랑스를 대표해 서명합니다."},
@@ -127,7 +127,7 @@ STORY_EN = {
     'card_desc': """A man stripped of the right to hold office in 1944 declared Europe&rsquo;s first community 6 years later.""",
     'minutes': """37 min read""",
     'alt': """Sepia editorial portrait of Robert Schuman, a bald crown with short dark side hair, a small neat moustache, a high white stiff collar and a patterned tie, a heavy wool jacket, turned three-quarters towards the right, warm gold light from the upper right against a dark ground (after a press photograph of 1929)""",
-    'tl_head': """From 3 changes of nationality<br>to Europe&rsquo;s first community""",
+    'tl_head': """From 2 changes of nationality<br>to Europe&rsquo;s first community""",
     'filebox_title': """Case file""",
     'filebox': [
         ('Born at Clausen, Luxembourg, to a father holding German citizenship', '29 June 1886'),
@@ -190,7 +190,7 @@ STORY_EN = {
     <p>On 9 May 1950 he announced the proposal to place French and German coal and steel production under a common authority. The text was prepared by the legal adviser Paul Reuter and his aide Bernard Clappier, and by Jean Monnet and 2 of his team. Its argument was that if coal and steel were managed together, war between France and Germany would become &lsquo;not merely unthinkable, but materially impossible&rsquo;. The door was open to West Germany and to other European countries.</p>
     <p>On 18 April 1951 six states signed the Treaty of Paris, and the European Coal and Steel Community came into being the next year. The Treaties of Rome of 1957 created the Economic Community and Euratom, and those institutions became the European Union. The ninth of May is still Europe Day.</p>
     <p>He was minister of justice from 1955 to 1956 and in 1958 became president of the European Parliamentary Assembly, which acclaimed him as the &lsquo;Father of Europe&rsquo;. That year he received the Karlspreis at Aachen. He died near Metz on 4 September 1963, aged 77. In 2021 Pope Francis recognised his heroic virtues and declared him venerable.</p>
-    <p>The vote of 1940 and the proposal of 1950 came from the same man. Someone whose nationality had been moved 3 times made the removal of borders his life&rsquo;s work. He made the proposal less than 5 years after recovering the rights he had lost in 1944, and Europe&rsquo;s first community came into being in 1952.</p>""",
+    <p>The vote of 1940 and the proposal of 1950 came from the same man. Someone born into a family whose nationality had moved twice made the removal of borders his life&rsquo;s work. He made the proposal less than 5 years after recovering the rights he had lost in 1944, and Europe&rsquo;s first community came into being in 1952.</p>""",
     'quote_text_html': """&ldquo;The solidarity in production thus established<br>will make it plain that any war between France and Germany<br>becomes not merely unthinkable,<br>but materially impossible.&rdquo;""",
     'quote_en': """""",
     'quote_caption': """&mdash; the declaration of 9 May 1950""",
@@ -210,7 +210,7 @@ The vote for full powers on 10 July 1940 is recorded in Wikipedia and is given a
 
 The quotation is 1 sentence of the declaration, checked against the text published by the Robert Schuman Foundation. The sources record that the text was drafted by Paul Reuter, Bernard Clappier, Jean Monnet and his team rather than by Schuman alone, and the article says so. The portrait is a derivative editorial image made from a public-domain press photograph of 1929 held on Wikimedia Commons.""",
     'timeline': [
-        {"k": "1", "name": "Three nationalities", "year": "1886 — 1918", "sub": ["29 June 1886", "1912", "1918"], "title": "Three nationalities", "body": "Born a German citizen in Luxembourg, he becomes a lawyer at Metz and a French citizen when Lorraine returns."},
+        {"k": "1", "name": "Two nationalities", "year": "1886 — 1918", "sub": ["29 June 1886", "1912", "1918"], "title": "Two nationalities", "body": "Born a German citizen in Luxembourg, he becomes a lawyer at Metz and a French citizen when Lorraine returns."},
         {"k": "2", "name": "The lawyer and the deputy", "year": "1919 — 1939", "sub": ["1919", "1920s", "June 1940"], "title": "The lawyer and the deputy", "body": "He carries the Lex Schuman, exposes the railway corruption and joins the wartime government for refugees."},
         {"k": "3", "name": "Arrest and ineligibility", "year": "1940 — 1945", "sub": ["14 September 1940", "August 1942", "15 September 1945"], "title": "Arrest and ineligibility", "body": "Arrested and interrogated by the Gestapo, he escapes, loses his civic rights and recovers them in 1945."},
         {"k": "4", "name": "Finance to foreign affairs", "year": "1945 — 1949", "sub": ["July 1946", "24 November 1947", "5 May 1949"], "title": "Finance to foreign affairs", "body": "Prime minister through strikes, he signs for France at the Council of Europe and in the North Atlantic Treaty."},

@@ -72,7 +72,7 @@ STORY = {
     <p>게임이 달랐던 것은 성공의 정의였다. 이전의 판게임들은 도덕적 덕을 가르치는 데 목적이 있었지만, 그의 게임에서 성공은 세속적인 성취였다. 전쟁 전후의 미국은 부와 성격의 관계에 관심을 갖고 있었고, 그 관심이 게임의 판 위에 그대로 올라갔다.</p>
 
     <h2><span class="num">04</span>1861 — 1890, 유치원과 두 개의 잡지</h2>
-    <p>1861년 4월 남북전쟁이 터지자 게임 이야기는 뒤로 밀렸다. 그의 인쇄소는 군복과 군사 지도, 그리고 전쟁 장면을 돌려 보는 '미리옵티콘' 같은 물건을 만들었다. 전쟁이 끝난 뒤 회사는 게임으로 돌아왔고, 그는 곧 교육 자료로 눈을 돌렸다.</p>
+    <p>1861년 4월 남북전쟁이 터지자 게임 이야기는 뒤로 밀렸다. 그의 인쇄소는 전쟁 장면을 돌려 보는 '미리옵티콘' 같은 물건을 만들었다. 전쟁이 끝난 뒤 회사는 게임으로 돌아왔고, 그는 곧 교육 자료로 눈을 돌렸다.</p>
     <p>그는 프리드리히 프뢰벨의 유치원 교육을 믿었다. 유치원 교사들을 위한 팸플릿을 쓰고, 『유치원 뉴스』와 『일과 놀이』라는 잡지를 냈다. 두 잡지는 모두 이익을 내지 못했고, 동업자들은 손을 뗐다. 그는 그래도 잡지를 죽을 때까지 계속 냈다. 친구 조지 태플리가 동업자의 지분을 사들여 그가 교육 자료를 계속 만들 수 있게 해 주었다.</p>
     <p>1890년대에 회사는 처음으로 표준화된 수채화 물감 세트를 내놓았다. 그는 6색 체계를 바탕으로 18가지 순수한 스펙트럼 색과 두 단계의 명암을 정리했고, 아이들이 같은 이름의 색을 어디서나 같은 색으로 얻을 수 있게 했다. 같은 시기에 표준 색을 맞춘 크레용 묶음도 처음 나왔고, 이는 훗날 크레욜라의 앞선 형태가 됐다. 그는 색을 가르치는 책을 4권 썼다.</p>
 
@@ -167,7 +167,7 @@ STORY_EN = {
     <p>What was new was the idea of success. Earlier board games taught moral virtue; his game treated life as a contest for achievement, with character as the means. That matched a country increasingly interested in the link between character and wealth, and it put that country on a board.</p>
 
     <h2><span class="num">04</span>1861 &mdash; 1890, kindergarten and 2 magazines</h2>
-    <p>When the Civil War began in April 1861, games were set aside. His shop printed uniforms, maps and a panoramic viewer of war scenes called the Myriopticon. After the war the company returned to games and he turned to educational material.</p>
+    <p>When the Civil War began in April 1861, games were set aside. His shop made items such as the Myriopticon, a panoramic viewer of war scenes. After the war the company returned to games and he turned to educational material.</p>
     <p>He believed in Friedrich Fr&ouml;bel&rsquo;s kindergarten. He wrote pamphlets for kindergarten teachers and published 2 magazines, Kindergarten News (later Kindergarten Review) and Work and Play. Neither made money and his partners withdrew; he kept publishing both until the end of his life. His friend George Tapley bought out the partners&rsquo; shares so that he could go on making educational materials.</p>
     <p>In the 1890s the company introduced the first standardised watercolour sets. He built them on a 6-spectrum system, 18 pure spectrum colours with 2 grades of tints and shades, so that a child could get the same colour under the same name anywhere. The company also issued the first crayon packages with standardised colours, a forerunner of Crayola. He published 4 books on teaching colour.</p>
 
