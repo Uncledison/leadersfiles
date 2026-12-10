@@ -426,6 +426,11 @@ LINEUP = [
     "years": "1836 — 1911",
     "hook": "링컨이 수염을 기르자 재고를 태워야 했다"
    },
+   {
+    "name": "윌리엄 듀랜트",
+    "years": "1861 — 1947",
+    "hook": "마차로 백만장자가 되고 자동차 회사를 2번 세우고 2번 잃었다"
+   },
   ]
  },
  {
@@ -850,6 +855,16 @@ LINEUP = [
     "years": "1882 — 1944",
     "hook": "구름 사이 사진 16장으로 1.75각초를 쟀다"
    },
+   {
+    "name": "에드윈 하워드 암스트롱",
+    "years": "1890 — 1954",
+    "hook": "잡음을 지운 파장이 20년 소송 끝에 그의 이름을 되찾았다"
+   },
+   {
+    "name": "어니스트 러더퍼드",
+    "years": "1871 — 1937",
+    "hook": "화장지에 쏜 포탄이 되돌아온 것 같은 결과로 원자핵을 찾았다"
+   },
   ]
  },
  {
@@ -1273,6 +1288,16 @@ LINEUP = [
     "years": "1886 — 1963",
     "hook": "공직 자격을 잃었다가 되찾고 유럽의 첫 공동체를 열다"
    },
+   {
+    "name": "세자르 차베스",
+    "years": "1927 — 1993",
+    "hook": "땅을 잃은 소년이 400제곱마일 포도밭에서 주먹 대신 걸었다"
+   },
+   {
+    "name": "메리 맥레오드 베순",
+    "years": "1875 — 1955",
+    "hook": "빈 상자로 만든 책상 6개에서 대학을 세웠다"
+   },
   ]
  }
 ]
@@ -1370,7 +1395,8 @@ LEADERS_EN = [
    {"name": "Walter Chrysler", "years": "1875 — 1940", "hook": "Pushed out at 44, he founded a company in his own name at 50", "story": "chrysler-1925"},
    {"name": "Charles Dow", "years": "1851 — 1902", "hook": "1 room of village schooling, and an average of 11 stocks", "story": "dow-1889"},
    {"name": "Cyrus McCormick", "years": "1809 — 1884", "hook": "A patent, then 7 years with almost no sales", "story": "mccormick-1834"},
-   {"name": "Milton Bradley", "years": "1836 — 1911", "hook": "Lincoln grew a beard and he had to burn the stock", "story": "bradley-1860"}  ]
+   {"name": "Milton Bradley", "years": "1836 — 1911", "hook": "Lincoln grew a beard and he had to burn the stock", "story": "bradley-1860"},
+   {"name": "William C. Durant", "years": "1861 — 1947", "hook": "He founded 2 car companies and lost both", "story": "durant-1908"}  ]
  },
  {
   "id": "sci",
@@ -1462,7 +1488,9 @@ LEADERS_EN = [
    {"name": "Nicolaus Otto", "years": "1832 — 1891", "hook": "An engine that broke in 3 minutes, finished 15 years later", "story": "otto-1876"},
    {"name": "Joseph Swan", "years": "1828 — 1914", "hook": "19 years of failing before 700 people saw the lamp", "story": "swan-1879"},
    {"name": "Cecilia Payne", "years": "1900 — 1979", "hook": "She had to write that her own result was &lsquo;almost certainly not real&rsquo;", "story": "payne-1925"},
-   {"name": "Arthur Eddington", "years": "1882 — 1944", "hook": "16 plates through cloud measured 1.75 seconds of arc", "story": "eddington-1919"}  ]
+   {"name": "Arthur Eddington", "years": "1882 — 1944", "hook": "16 plates through cloud measured 1.75 seconds of arc", "story": "eddington-1919"},
+   {"name": "Edwin Howard Armstrong", "years": "1890 — 1954", "hook": "The wave that erased static took 20 years to clear his name", "story": "armstrong-1933"},
+   {"name": "Ernest Rutherford", "years": "1871 — 1937", "hook": "A shell bouncing off tissue paper revealed the nucleus", "story": "rutherford-1911"}  ]
  },
  {
   "id": "lead",
@@ -1554,6 +1582,8 @@ LEADERS_EN = [
    {"name": "Charles de Gaulle", "years": "1890 — 1970", "hook": "He left a surrendered country and spoke for 4 minutes", "story": "degaulle-1940"},
    {"name": "Clement Attlee", "years": "1883 — 1967", "hook": "52 seats to 393, led by the quiet man", "story": "attlee-1945"},
    {"name": "Booker T. Washington", "years": "1856 — 1915", "hook": "One room and 30 students to more than 100 buildings", "story": "washington-1881"},
-   {"name": "Robert Schuman", "years": "1886 — 1963", "hook": "Stripped of office, then he opened Europe", "story": "schuman-1950"}  ]
+   {"name": "Robert Schuman", "years": "1886 — 1963", "hook": "Stripped of office, then he opened Europe", "story": "schuman-1950"},
+   {"name": "Cesar Chavez", "years": "1927 — 1993", "hook": "A boy who lost his land walked instead of striking back", "story": "chavez-1965"},
+   {"name": "Mary McLeod Bethune", "years": "1875 — 1955", "hook": "6 desks made from crates became a college", "story": "bethune-1904"}  ]
  }
 ]
