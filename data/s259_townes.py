@@ -87,7 +87,7 @@ STORY = {
       <li>Pontifical Academy of Sciences, &lsquo;The Laser and How it Happened&rsquo; — 타운스가 직접 쓴 메이저 착상의 경위. https://www.pas.va/</li>""",
     'fine': """연도와 수치는 영문 위키백과의 타운스 항목을 IEEE 구술 인터뷰, IEEE 스펙트럼, 노벨재단 자료로 대조해 썼습니다. 1915년 7월 28일 출생, 1935년 퍼먼, 1937년 듀크, 1939년 캘텍, 벨 연구소, 1948년 컬럼비아, 1950년 교수, 1953년 암모니아 메이저의 24.0기가헤르츠, 1964년 노벨상, 1966~1970년 아폴로 위원회, 은하 중심의 약 300만 태양 질량, 2005년 템플턴상의 150만 달러, 2015년 1월 27일 사망과 99세는 모두 사료에 있습니다.
 
-벤치의 날짜는 사이언스 뉴스가 1951년 4월 26일로 적은 것을 따랐습니다. IEEE 구술 인터뷰에는 날짜 없이 &lsquo;워싱턴의 마지막 회의가 있던 아침&rsquo;으로 나오고, &lsquo;약 15분&rsquo;이라는 표현도 그 인터뷰에서 나온 것입니다. 위원회 활동 기간은 &lsquo;약 1년 반&rsquo;으로 사료에 적힌 대로 썼습니다.
+벤치의 날짜는 사이언스 뉴스가 1951년 4월 26일로 적은 것을 따랐습니다. IEEE 구술 인터뷰에는 날짜 없이 &lsquo;워싱턴의 마지막 회의가 있던 아침&rsquo;으로 나오고, &lsquo;약 15분&rsquo;이라는 표현도 그 인터뷰에서 나온 것입니다. 위원회 활동 기간은 &lsquo;약 1년 반&rsquo;으로 사료에 적힌 대로 썼고, 위원회를 맡은 정확한 해는 사료에 없어 마지막 회의(1951년 4월)에서 1년 반을 거슬러 &lsquo;1949년 무렵&rsquo;으로 적었습니다.
 
 초상은 1960년대 공개 도메인 사진을 바탕으로 만든 2차적 에디토리얼 이미지입니다.""",
     'timeline': [
@@ -174,7 +174,7 @@ STORY_EN = {
       <li>Pontifical Academy of Sciences, &lsquo;The Laser and How it Happened&rsquo; &mdash; Townes&rsquo;s own account of the idea. https://www.pas.va/</li>""",
     'fine': """Dates and figures follow the English Wikipedia article on Townes, checked against the IEEE oral history, IEEE Spectrum and the Nobel Foundation. The birth of 28 July 1915, Furman in 1935, Duke in 1937, Caltech in 1939, Bell, Columbia in 1948 and his professorship in 1950, the ammonia maser of 1953 at 24.0 gigahertz, the Nobel of 1964, the Apollo committee of 1966 to 1970, the 3 million solar masses at the galactic centre, the 1.5 million dollars of the Templeton Prize and his death on 27 January 2015 at 99 are all in the sources.
 
-The date of the bench is given as 26 April 1951 by Science News. The IEEE oral history gives no date, only the morning of the last meeting in Washington, and it is the source of the &lsquo;about 15 minutes&rsquo;. The length of the committee&rsquo;s work is given as about a year and a half in the sources.
+The date of the bench is given as 26 April 1951 by Science News. The IEEE oral history gives no date, only the morning of the last meeting in Washington, and it is the source of the &lsquo;about 15 minutes&rsquo;. The length of the committee&rsquo;s work is given as about a year and a half in the sources; its exact starting year is not, so &lsquo;about 1949&rsquo; counts back from the last meeting in April 1951.
 
 The portrait is a derivative editorial image made from a 1960s public-domain photograph.""",
     'timeline': [
