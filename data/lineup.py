@@ -441,6 +441,11 @@ LINEUP = [
     "years": "1876 — 1958",
     "hook": "눈이 나빠 학교를 그만둔 소년이 손 크랭크를 없앴다"
    },
+   {
+    "name": "프레드릭 튜더",
+    "years": "1783 — 1864",
+    "hook": "농담이라 불린 얼음 배가 4,500달러를 잃었다"
+   },
   ]
  },
  {
@@ -885,6 +890,16 @@ LINEUP = [
     "years": "1915 — 2015",
     "hook": "답 없는 1년 반 끝의 벤치 위 15분"
    },
+   {
+    "name": "제임스 와트",
+    "years": "1736 — 1819",
+    "hook": "열의 4분의 3을 버리던 기관을 풀밭에서 고쳤다"
+   },
+   {
+    "name": "클라이드 톰보",
+    "years": "1906 — 1997",
+    "hook": "우박이 앗아간 대학 대신 삽으로 24피트 구덩이를 팠다"
+   },
   ]
  },
  {
@@ -1323,6 +1338,16 @@ LINEUP = [
     "years": "1891 — 1956",
     "hook": "하인이 없으면 물도 마시지 못하던 소년이 헌법을 썼다"
    },
+   {
+    "name": "존 흄",
+    "years": "1937 — 2020",
+    "hook": "폭탄을 든 사람과 대화한 죗값으로 비난을 받고 협정을 썼다"
+   },
+   {
+    "name": "왕가리 마타이",
+    "years": "1940 — 2011",
+    "hook": "경찰에 맞아 정신을 잃고 12년 뒤 노벨 평화상을 받았다"
+   },
   ]
  }
 ]
@@ -1423,7 +1448,8 @@ LEADERS_EN = [
    {"name": "Milton Bradley", "years": "1836 — 1911", "hook": "Lincoln grew a beard and he had to burn the stock", "story": "bradley-1860"},
    {"name": "William C. Durant", "years": "1861 — 1947", "hook": "He founded 2 car companies and lost both", "story": "durant-1908"},
    {"name": "George Pullman", "years": "1831 — 1897", "hook": "A house mover who put beds on trains", "story": "pullman-1864"},
-   {"name": "Charles F. Kettering", "years": "1876 — 1958", "hook": "A boy whose eyesight ended his studies took the crank off the car", "story": "kettering-1911"}  ]
+   {"name": "Charles F. Kettering", "years": "1876 — 1958", "hook": "A boy whose eyesight ended his studies took the crank off the car", "story": "kettering-1911"},
+   {"name": "Frederic Tudor", "years": "1783 — 1864", "hook": "A voyage the papers called a joke lost 4,500 dollars", "story": "tudor-1806"}  ]
  },
  {
   "id": "sci",
@@ -1519,7 +1545,9 @@ LEADERS_EN = [
    {"name": "Edwin Howard Armstrong", "years": "1890 — 1954", "hook": "The wave that erased static took 20 years to clear his name", "story": "armstrong-1933"},
    {"name": "Ernest Rutherford", "years": "1871 — 1937", "hook": "A shell bouncing off tissue paper revealed the nucleus", "story": "rutherford-1911"},
    {"name": "Douglas Engelbart", "years": "1925 — 2013", "hook": "A wooden box with 2 wheels and 90 minutes on stage", "story": "engelbart-1968"},
-   {"name": "Charles H. Townes", "years": "1915 — 2015", "hook": "15 minutes on a park bench after a year and a half without an answer", "story": "townes-1951"}  ]
+   {"name": "Charles H. Townes", "years": "1915 — 2015", "hook": "15 minutes on a park bench after a year and a half without an answer", "story": "townes-1951"},
+   {"name": "James Watt", "years": "1736 — 1819", "hook": "He fixed an engine that threw away 3 quarters of its heat, on a lawn", "story": "watt-1765"},
+   {"name": "Clyde Tombaugh", "years": "1906 — 1997", "hook": "Hail took his college, so he dug a 24-foot pit with a shovel", "story": "tombaugh-1930"}  ]
  },
  {
   "id": "lead",
@@ -1614,6 +1642,8 @@ LEADERS_EN = [
    {"name": "Robert Schuman", "years": "1886 — 1963", "hook": "Stripped of office, then he opened Europe", "story": "schuman-1950"},
    {"name": "Eglantyne Jebb", "years": "1876 — 1928", "hook": "Arrested over a leaflet for enemy children, she wrote the 1924 declaration of children&rsquo;s rights", "story": "jebb-1919"},
    {"name": "Mary McLeod Bethune", "years": "1875 — 1955", "hook": "6 desks made from crates became a college", "story": "bethune-1904"},
-   {"name": "B. R. Ambedkar", "years": "1891 — 1956", "hook": "He could not drink water without a servant, and wrote a constitution", "story": "ambedkar-1927"}  ]
+   {"name": "B. R. Ambedkar", "years": "1891 — 1956", "hook": "He could not drink water without a servant, and wrote a constitution", "story": "ambedkar-1927"},
+   {"name": "John Hume", "years": "1937 — 2020", "hook": "Condemned for talking to the men with bombs, he wrote the agreement", "story": "hume-1998"},
+   {"name": "Wangari Maathai", "years": "1940 — 2011", "hook": "Knocked unconscious by police, she took the Nobel Prize 12 years later", "story": "maathai-1992"}  ]
  }
 ]
