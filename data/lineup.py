@@ -431,6 +431,16 @@ LINEUP = [
     "years": "1861 — 1947",
     "hook": "마차로 백만장자가 되고 자동차 회사를 2번 세우고 2번 잃었다"
    },
+   {
+    "name": "조지 풀먼",
+    "years": "1831 — 1897",
+    "hook": "건물을 통째로 들어 올리던 기술자가 기차에 침대를 들였다"
+   },
+   {
+    "name": "찰스 케터링",
+    "years": "1876 — 1958",
+    "hook": "눈이 나빠 학교를 그만둔 소년이 손 크랭크를 없앴다"
+   },
   ]
  },
  {
@@ -865,6 +875,16 @@ LINEUP = [
     "years": "1871 — 1937",
     "hook": "화장지에 쏜 포탄이 되돌아온 것 같은 결과로 원자핵을 찾았다"
    },
+   {
+    "name": "더글러스 엥겔바트",
+    "years": "1925 — 2013",
+    "hook": "나무 상자와 바퀴 2개, 90분의 시연"
+   },
+   {
+    "name": "찰스 타운스",
+    "years": "1915 — 2015",
+    "hook": "답 없는 1년 반 끝의 벤치 위 15분"
+   },
   ]
  },
  {
@@ -1298,6 +1318,11 @@ LINEUP = [
     "years": "1875 — 1955",
     "hook": "빈 상자로 만든 책상 6개에서 대학을 세웠다"
    },
+   {
+    "name": "B. R. 암베드카르",
+    "years": "1891 — 1956",
+    "hook": "하인이 없으면 물도 마시지 못하던 소년이 헌법을 썼다"
+   },
   ]
  }
 ]
@@ -1396,7 +1421,9 @@ LEADERS_EN = [
    {"name": "Charles Dow", "years": "1851 — 1902", "hook": "1 room of village schooling, and an average of 11 stocks", "story": "dow-1889"},
    {"name": "Cyrus McCormick", "years": "1809 — 1884", "hook": "A patent, then 7 years with almost no sales", "story": "mccormick-1834"},
    {"name": "Milton Bradley", "years": "1836 — 1911", "hook": "Lincoln grew a beard and he had to burn the stock", "story": "bradley-1860"},
-   {"name": "William C. Durant", "years": "1861 — 1947", "hook": "He founded 2 car companies and lost both", "story": "durant-1908"}  ]
+   {"name": "William C. Durant", "years": "1861 — 1947", "hook": "He founded 2 car companies and lost both", "story": "durant-1908"},
+   {"name": "George Pullman", "years": "1831 — 1897", "hook": "A house mover who put beds on trains", "story": "pullman-1864"},
+   {"name": "Charles F. Kettering", "years": "1876 — 1958", "hook": "A boy whose eyesight ended his studies took the crank off the car", "story": "kettering-1911"}  ]
  },
  {
   "id": "sci",
@@ -1490,7 +1517,9 @@ LEADERS_EN = [
    {"name": "Cecilia Payne", "years": "1900 — 1979", "hook": "She had to write that her own result was &lsquo;almost certainly not real&rsquo;", "story": "payne-1925"},
    {"name": "Arthur Eddington", "years": "1882 — 1944", "hook": "16 plates through cloud measured 1.75 seconds of arc", "story": "eddington-1919"},
    {"name": "Edwin Howard Armstrong", "years": "1890 — 1954", "hook": "The wave that erased static took 20 years to clear his name", "story": "armstrong-1933"},
-   {"name": "Ernest Rutherford", "years": "1871 — 1937", "hook": "A shell bouncing off tissue paper revealed the nucleus", "story": "rutherford-1911"}  ]
+   {"name": "Ernest Rutherford", "years": "1871 — 1937", "hook": "A shell bouncing off tissue paper revealed the nucleus", "story": "rutherford-1911"},
+   {"name": "Douglas Engelbart", "years": "1925 — 2013", "hook": "A wooden box with 2 wheels and 90 minutes on stage", "story": "engelbart-1968"},
+   {"name": "Charles H. Townes", "years": "1915 — 2015", "hook": "15 minutes on a park bench after a year and a half without an answer", "story": "townes-1951"}  ]
  },
  {
   "id": "lead",
@@ -1584,6 +1613,7 @@ LEADERS_EN = [
    {"name": "Booker T. Washington", "years": "1856 — 1915", "hook": "One room and 30 students to more than 100 buildings", "story": "washington-1881"},
    {"name": "Robert Schuman", "years": "1886 — 1963", "hook": "Stripped of office, then he opened Europe", "story": "schuman-1950"},
    {"name": "Eglantyne Jebb", "years": "1876 — 1928", "hook": "Arrested over a leaflet for enemy children, she wrote the 1924 declaration of children&rsquo;s rights", "story": "jebb-1919"},
-   {"name": "Mary McLeod Bethune", "years": "1875 — 1955", "hook": "6 desks made from crates became a college", "story": "bethune-1904"}  ]
+   {"name": "Mary McLeod Bethune", "years": "1875 — 1955", "hook": "6 desks made from crates became a college", "story": "bethune-1904"},
+   {"name": "B. R. Ambedkar", "years": "1891 — 1956", "hook": "He could not drink water without a servant, and wrote a constitution", "story": "ambedkar-1927"}  ]
  }
 ]
