@@ -466,6 +466,11 @@ LINEUP = [
     "years": "1858 — 1913",
     "hook": "폭발 사고와 소송 끝에 26.2퍼센트의 엔진을 만들었다"
    },
+   {
+    "name": "에른스트 아베",
+    "years": "1840 — 1905",
+    "hook": "아버지의 14시간을 기억해 1900년 8시간 노동제를 도입했다"
+   },
   ]
  },
  {
@@ -935,6 +940,16 @@ LINEUP = [
     "years": "1859 — 1927",
     "hook": "4등급 박사논문이 19년 뒤 노벨 화학상이 됐다"
    },
+   {
+    "name": "앨리스 해밀턴",
+    "years": "1869 — 1970",
+    "hook": "납 중독 공정 70가지를 밝혀내고 하버드 첫 여성 교수가 됐다"
+   },
+   {
+    "name": "올리버 헤비사이드",
+    "years": "1850 — 1925",
+    "hook": "학교를 16세에 그만두고 맥스웰의 방정식 20개를 4개로 줄였다"
+   },
   ]
  },
  {
@@ -1398,6 +1413,16 @@ LINEUP = [
     "years": "1876 — 1973",
     "hook": "헌책방에서 찾은 악보를 13년 연습해 첼로의 시대를 열었다"
    },
+   {
+    "name": "이그나치 얀 파데레프스키",
+    "years": "1860 — 1941",
+    "hook": "피아노를 멈추고 폴란드 독립을 연설해 1919년 총리가 됐다"
+   },
+   {
+    "name": "엘리자베스 블랙웰",
+    "years": "1821 — 1910",
+    "hook": "150명의 농담 같은 투표로 입학해 미국 첫 여성 의사가 됐다"
+   },
   ]
  }
 ]
@@ -1503,7 +1528,8 @@ LEADERS_EN = [
    {"name": "Maggie Lena Walker", "years": "1864 — 1934", "hook": "A former slave&rsquo;s daughter opened a bank that took a 31-cent deposit", "story": "walker-1903"},
    {"name": "John Deere", "years": "1804 — 1886", "hook": "Two burnt shops and a debt led to a plow that shed the prairie clay", "story": "deere-1837"},
    {"name": "Armand Peugeot", "years": "1849 — 1915", "hook": "When his cousin refused to invest in cars, he split the firm and built his own", "story": "peugeot-1896"},
-   {"name": "Rudolf Diesel", "years": "1858 — 1913", "hook": "Through an explosion and lawsuits he built an engine of 26.2 per cent", "story": "diesel-1897"}  ]
+   {"name": "Rudolf Diesel", "years": "1858 — 1913", "hook": "Through an explosion and lawsuits he built an engine of 26.2 per cent", "story": "diesel-1897"},
+   {"name": "Ernst Abbe", "years": "1840 — 1905", "hook": "He remembered his father&rsquo;s 14-hour day and gave his firm 8 hours", "story": "abbe-1900"},  ]
  },
  {
   "id": "sci",
@@ -1604,7 +1630,9 @@ LEADERS_EN = [
    {"name": "Clyde Tombaugh", "years": "1906 — 1997", "hook": "Hail took his college, so he dug a 24-foot pit with a shovel", "story": "tombaugh-1930"},
    {"name": "Henrietta Swan Leavitt", "years": "1868 — 1921", "hook": "A deaf computer turned the periods of 25 stars into the ruler of the universe", "story": "leavitt-1912"},
    {"name": "Dmitri Mendeleev", "years": "1834 — 1907", "hook": "He left three places empty and predicted the elements that would fill them", "story": "mendeleev-1869"},
-   {"name": "Svante Arrhenius", "years": "1859 — 1927", "hook": "A fourth-class thesis became the Nobel Prize in Chemistry 19 years later", "story": "arrhenius-1884"}  ]
+   {"name": "Svante Arrhenius", "years": "1859 — 1927", "hook": "A fourth-class thesis became the Nobel Prize in Chemistry 19 years later", "story": "arrhenius-1884"},
+   {"name": "Alice Hamilton", "years": "1869 — 1970", "hook": "She traced lead through more than 70 processes and became Harvard&rsquo;s first woman faculty member", "story": "hamilton-1910"},
+   {"name": "Oliver Heaviside", "years": "1850 — 1925", "hook": "He left school at 16 and cut Maxwell&rsquo;s 20 equations to 4", "story": "heaviside-1884"},  ]
  },
  {
   "id": "lead",
@@ -1704,6 +1732,8 @@ LEADERS_EN = [
    {"name": "Wangari Maathai", "years": "1940 — 2011", "hook": "Knocked unconscious by police, she took the Nobel Prize 12 years later", "story": "maathai-1992"},
    {"name": "Frances Perkins", "years": "1880 — 1965", "hook": "She watched 146 die behind a locked door and became the first woman in a cabinet", "story": "perkins-1911"},
    {"name": "Jeannette Rankin", "years": "1880 — 1973", "hook": "The day after Pearl Harbor she cast the only vote against war in Congress", "story": "rankin-1941"},
-   {"name": "Pablo Casals", "years": "1876 — 1973", "hook": "He practised a thrift-shop score for 13 years and opened the cello&rsquo;s age", "story": "casals-1889"}  ]
+   {"name": "Pablo Casals", "years": "1876 — 1973", "hook": "He practised a thrift-shop score for 13 years and opened the cello&rsquo;s age", "story": "casals-1889"},
+   {"name": "Ignacy Jan Paderewski", "years": "1860 — 1941", "hook": "He left the stage to speak for Poland and signed its treaty in 1919", "story": "paderewski-1919"},
+   {"name": "Elizabeth Blackwell", "years": "1821 — 1910", "hook": "Refused by every school, she entered on 150 students&rsquo; votes and became America&rsquo;s first woman doctor", "story": "blackwell-1849"},  ]
  }
 ]
