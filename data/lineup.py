@@ -446,6 +446,16 @@ LINEUP = [
     "years": "1783 — 1864",
     "hook": "농담이라 불린 얼음 배가 4,500달러를 잃었다"
    },
+   {
+    "name": "매기 레나 워커",
+    "years": "1864 — 1934",
+    "hook": "노예의 딸이 31센트를 받는 은행을 세웠다"
+   },
+   {
+    "name": "존 디어",
+    "years": "1804 — 1886",
+    "hook": "대장간이 2번 불탄 끝에 흙이 붙지 않는 쟁기를 만들었다"
+   },
   ]
  },
  {
@@ -900,6 +910,16 @@ LINEUP = [
     "years": "1906 — 1997",
     "hook": "우박이 앗아간 대학 대신 삽으로 24피트 구덩이를 팠다"
    },
+   {
+    "name": "헨리에타 스완 레빗",
+    "years": "1868 — 1921",
+    "hook": "귀가 들리지 않던 계산원이 별의 주기로 우주의 자를 만들었다"
+   },
+   {
+    "name": "드미트리 멘델레예프",
+    "years": "1834 — 1907",
+    "hook": "아직 없는 원소 3개의 자리를 비워 두고 주기율표를 완성했다"
+   },
   ]
  },
  {
@@ -1348,6 +1368,11 @@ LINEUP = [
     "years": "1940 — 2011",
     "hook": "경찰에 맞아 정신을 잃고 12년 뒤 노벨 평화상을 받았다"
    },
+   {
+    "name": "프랜시스 퍼킨스",
+    "years": "1880 — 1965",
+    "hook": "잠긴 문에서 146명이 죽는 것을 보고 미국 첫 여성 각료가 됐다"
+   },
   ]
  }
 ]
@@ -1449,7 +1474,9 @@ LEADERS_EN = [
    {"name": "William C. Durant", "years": "1861 — 1947", "hook": "He founded 2 car companies and lost both", "story": "durant-1908"},
    {"name": "George Pullman", "years": "1831 — 1897", "hook": "A house mover who put beds on trains", "story": "pullman-1864"},
    {"name": "Charles F. Kettering", "years": "1876 — 1958", "hook": "A boy whose eyesight ended his studies took the crank off the car", "story": "kettering-1911"},
-   {"name": "Frederic Tudor", "years": "1783 — 1864", "hook": "A voyage the papers called a joke lost 4,500 dollars", "story": "tudor-1806"}  ]
+   {"name": "Frederic Tudor", "years": "1783 — 1864", "hook": "A voyage the papers called a joke lost 4,500 dollars", "story": "tudor-1806"},
+   {"name": "Maggie Lena Walker", "years": "1864 — 1934", "hook": "A former slave&rsquo;s daughter opened a bank that took a 31-cent deposit", "story": "walker-1903"},
+   {"name": "John Deere", "years": "1804 — 1886", "hook": "Two burnt shops and a debt led to a plow that shed the prairie clay", "story": "deere-1837"}  ]
  },
  {
   "id": "sci",
@@ -1547,7 +1574,9 @@ LEADERS_EN = [
    {"name": "Douglas Engelbart", "years": "1925 — 2013", "hook": "A wooden box with 2 wheels and 90 minutes on stage", "story": "engelbart-1968"},
    {"name": "Charles H. Townes", "years": "1915 — 2015", "hook": "15 minutes on a park bench after a year and a half without an answer", "story": "townes-1951"},
    {"name": "James Watt", "years": "1736 — 1819", "hook": "He fixed an engine that threw away 3 quarters of its heat, on a lawn", "story": "watt-1765"},
-   {"name": "Clyde Tombaugh", "years": "1906 — 1997", "hook": "Hail took his college, so he dug a 24-foot pit with a shovel", "story": "tombaugh-1930"}  ]
+   {"name": "Clyde Tombaugh", "years": "1906 — 1997", "hook": "Hail took his college, so he dug a 24-foot pit with a shovel", "story": "tombaugh-1930"},
+   {"name": "Henrietta Swan Leavitt", "years": "1868 — 1921", "hook": "A deaf computer turned the periods of 25 stars into the ruler of the universe", "story": "leavitt-1912"},
+   {"name": "Dmitri Mendeleev", "years": "1834 — 1907", "hook": "He left three places empty and predicted the elements that would fill them", "story": "mendeleev-1869"}  ]
  },
  {
   "id": "lead",
@@ -1644,6 +1673,7 @@ LEADERS_EN = [
    {"name": "Mary McLeod Bethune", "years": "1875 — 1955", "hook": "6 desks made from crates became a college", "story": "bethune-1904"},
    {"name": "B. R. Ambedkar", "years": "1891 — 1956", "hook": "He could not drink water without a servant, and wrote a constitution", "story": "ambedkar-1927"},
    {"name": "John Hume", "years": "1937 — 2020", "hook": "Condemned for talking to the men with bombs, he wrote the agreement", "story": "hume-1998"},
-   {"name": "Wangari Maathai", "years": "1940 — 2011", "hook": "Knocked unconscious by police, she took the Nobel Prize 12 years later", "story": "maathai-1992"}  ]
+   {"name": "Wangari Maathai", "years": "1940 — 2011", "hook": "Knocked unconscious by police, she took the Nobel Prize 12 years later", "story": "maathai-1992"},
+   {"name": "Frances Perkins", "years": "1880 — 1965", "hook": "She watched 146 die behind a locked door and became the first woman in a cabinet", "story": "perkins-1911"}  ]
  }
 ]
