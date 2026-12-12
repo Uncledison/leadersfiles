@@ -456,6 +456,16 @@ LINEUP = [
     "years": "1804 — 1886",
     "hook": "대장간이 2번 불탄 끝에 흙이 붙지 않는 쟁기를 만들었다"
    },
+   {
+    "name": "아르망 푸조",
+    "years": "1849 — 1915",
+    "hook": "사촌이 자동차 투자를 거절하자 회사를 갈라 세웠다"
+   },
+   {
+    "name": "루돌프 디젤",
+    "years": "1858 — 1913",
+    "hook": "폭발 사고와 소송 끝에 26.2퍼센트의 엔진을 만들었다"
+   },
   ]
  },
  {
@@ -920,6 +930,11 @@ LINEUP = [
     "years": "1834 — 1907",
     "hook": "아직 없는 원소 3개의 자리를 비워 두고 주기율표를 완성했다"
    },
+   {
+    "name": "스반테 아레니우스",
+    "years": "1859 — 1927",
+    "hook": "4등급 박사논문이 19년 뒤 노벨 화학상이 됐다"
+   },
   ]
  },
  {
@@ -1373,6 +1388,16 @@ LINEUP = [
     "years": "1880 — 1965",
     "hook": "잠긴 문에서 146명이 죽는 것을 보고 미국 첫 여성 각료가 됐다"
    },
+   {
+    "name": "지네트 랭킨",
+    "years": "1880 — 1973",
+    "hook": "진주만 다음 날 상·하원에서 홀로 반대표를 던졌다"
+   },
+   {
+    "name": "파블로 카잘스",
+    "years": "1876 — 1973",
+    "hook": "헌책방에서 찾은 악보를 13년 연습해 첼로의 시대를 열었다"
+   },
   ]
  }
 ]
@@ -1476,7 +1501,9 @@ LEADERS_EN = [
    {"name": "Charles F. Kettering", "years": "1876 — 1958", "hook": "A boy whose eyesight ended his studies took the crank off the car", "story": "kettering-1911"},
    {"name": "Frederic Tudor", "years": "1783 — 1864", "hook": "A voyage the papers called a joke lost 4,500 dollars", "story": "tudor-1806"},
    {"name": "Maggie Lena Walker", "years": "1864 — 1934", "hook": "A former slave&rsquo;s daughter opened a bank that took a 31-cent deposit", "story": "walker-1903"},
-   {"name": "John Deere", "years": "1804 — 1886", "hook": "Two burnt shops and a debt led to a plow that shed the prairie clay", "story": "deere-1837"}  ]
+   {"name": "John Deere", "years": "1804 — 1886", "hook": "Two burnt shops and a debt led to a plow that shed the prairie clay", "story": "deere-1837"},
+   {"name": "Armand Peugeot", "years": "1849 — 1915", "hook": "When his cousin refused to invest in cars, he split the firm and built his own", "story": "peugeot-1896"},
+   {"name": "Rudolf Diesel", "years": "1858 — 1913", "hook": "Through an explosion and lawsuits he built an engine of 26.2 per cent", "story": "diesel-1897"}  ]
  },
  {
   "id": "sci",
@@ -1576,7 +1603,8 @@ LEADERS_EN = [
    {"name": "James Watt", "years": "1736 — 1819", "hook": "He fixed an engine that threw away 3 quarters of its heat, on a lawn", "story": "watt-1765"},
    {"name": "Clyde Tombaugh", "years": "1906 — 1997", "hook": "Hail took his college, so he dug a 24-foot pit with a shovel", "story": "tombaugh-1930"},
    {"name": "Henrietta Swan Leavitt", "years": "1868 — 1921", "hook": "A deaf computer turned the periods of 25 stars into the ruler of the universe", "story": "leavitt-1912"},
-   {"name": "Dmitri Mendeleev", "years": "1834 — 1907", "hook": "He left three places empty and predicted the elements that would fill them", "story": "mendeleev-1869"}  ]
+   {"name": "Dmitri Mendeleev", "years": "1834 — 1907", "hook": "He left three places empty and predicted the elements that would fill them", "story": "mendeleev-1869"},
+   {"name": "Svante Arrhenius", "years": "1859 — 1927", "hook": "A fourth-class thesis became the Nobel Prize in Chemistry 19 years later", "story": "arrhenius-1884"}  ]
  },
  {
   "id": "lead",
@@ -1674,6 +1702,8 @@ LEADERS_EN = [
    {"name": "B. R. Ambedkar", "years": "1891 — 1956", "hook": "He could not drink water without a servant, and wrote a constitution", "story": "ambedkar-1927"},
    {"name": "John Hume", "years": "1937 — 2020", "hook": "Condemned for talking to the men with bombs, he wrote the agreement", "story": "hume-1998"},
    {"name": "Wangari Maathai", "years": "1940 — 2011", "hook": "Knocked unconscious by police, she took the Nobel Prize 12 years later", "story": "maathai-1992"},
-   {"name": "Frances Perkins", "years": "1880 — 1965", "hook": "She watched 146 die behind a locked door and became the first woman in a cabinet", "story": "perkins-1911"}  ]
+   {"name": "Frances Perkins", "years": "1880 — 1965", "hook": "She watched 146 die behind a locked door and became the first woman in a cabinet", "story": "perkins-1911"},
+   {"name": "Jeannette Rankin", "years": "1880 — 1973", "hook": "The day after Pearl Harbor she cast the only vote against war in Congress", "story": "rankin-1941"},
+   {"name": "Pablo Casals", "years": "1876 — 1973", "hook": "He practised a thrift-shop score for 13 years and opened the cello&rsquo;s age", "story": "casals-1889"}  ]
  }
 ]
