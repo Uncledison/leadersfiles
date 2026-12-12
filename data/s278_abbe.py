@@ -81,7 +81,7 @@ STORY = {
     <p>1903년 9월 24일 그는 직원들에게 경영에서 물러난다는 통지를 받게 했고, 10월 초 예나의 거리에서 직원들이 횃불 행렬로 그를 보냈다. 경영에서 손을 뗀 뒤 그의 건강은 빠르게 나빠졌다.</p>
 
     <h2><span class="num">05</span>1903 — 1905, 마지막 2년</h2>
-    <p>1905년 1월 14일 예나에서 세상을 떠났다. 64세였다. 장례에는 예나 시민들이 대거 참여했고, 베를린 신문은 그를 &lsquo;말의 애국자가 아니라 행동의 애국자&rsquo;라고 적었다. 그는 예나 북부 묘지에 아내 곁에 묻혔고, 아돌프 폰 힐데브란트가 만든 초상 메달이 있는 유겐트슈틸 양식 묘비가 남았다.</p>
+    <p>1905년 1월 14일 예나에서 세상을 떠났다. 64세였다. 장례에는 예나 시민들이 대거 참여했고, 그의 뒤를 이은 지크프리트 차프스키는 독일물리학회 추도회에서 그를 &lsquo;큰 말이 아니라 행동의 애국자&rsquo;라고 불렀다. 그는 예나 북부 묘지에 아내 곁에 묻혔고, 아돌프 폰 힐데브란트가 만든 초상 메달이 있는 유겐트슈틸 양식 묘비가 남았다.</p>
     <p>그의 이름은 아베수, 아베 사인 조건, 아베 굴절계, 아베 콘덴서로 남았다. 1953년 노벨 물리학상을 받은 프리츠 제르니케의 위상차 현미경은 아베의 계산 위에 섰고, 한스 부슈의 전자현미경 연구도 그 이론을 딛고 있었다. 달의 아베 크레이터와 소행성 5224번도 그의 이름을 가진다. 칼 자이스 재단은 오늘날까지 칼 자이스와 쇼트를 소유한 채 회사를 운영하고 있다.</p>""",
     'quote_text_html': """&ldquo;경제적·과학적·기술적 미래를<br>굳건히 하고, 그렇게 하여<br>직원들의 고용 안정을<br>높인다.&rdquo;""",
     'quote_en': """&ldquo;To secure the economic, scientific<br>and technological future,<br>and in this way to improve<br>the job security of their employees.&rdquo;""",
@@ -182,7 +182,7 @@ STORY_EN = {
     <p>On 24 September 1903 his staff were told that he was stepping down from the management, and in early October the workers of Jena saw him off with a torchlight procession through the streets. After he left the management his health declined quickly.</p>
 
     <h2><span class="num">05</span>1903 &mdash; 1905, the last 2 years</h2>
-    <p>He died at Jena on 14 January 1905, aged 64. Much of the town attended the funeral, and the Berliner Tageblatt called him a patriot of deeds rather than of words. He is buried in the north cemetery at Jena beside his wife, under an Art Nouveau monument with a portrait medallion by Adolf von Hildebrand.</p>
+    <p>He died at Jena on 14 January 1905, aged 64. Much of the town attended the funeral, and Siegfried Czapski, his successor, called him at the German Physical Society&rsquo;s memorial meeting a patriot of deeds rather than of words. He is buried in the north cemetery at Jena beside his wife, under an Art Nouveau monument with a portrait medallion by Adolf von Hildebrand.</p>
     <p>His name survives in the Abbe number, the Abbe sine condition, the Abbe refractometer and the Abbe condenser. Frits Zernike&rsquo;s phase-contrast microscope, which won the Nobel Prize in Physics in 1953, stood on Abbe&rsquo;s calculations, and so did Hans Busch&rsquo;s work on the electron microscope. The crater Abbe on the Moon and asteroid 5224 carry his name. The Carl Zeiss Foundation still owns Carl Zeiss and Schott today.</p>""",
     'quote_text_html': """&ldquo;To secure the economic, scientific<br>and technological future,<br>and in this way to improve<br>the job security of their employees.&rdquo;""",
     'quote_en': """""",
