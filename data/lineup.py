@@ -506,6 +506,16 @@ LINEUP = [
     "years": "1819 — 1892",
     "hook": "3번 끊어진 케이블, 4번째에 대서양을 이었다"
    },
+   {
+    "name": "조세프 마리 자카드",
+    "years": "1752 — 1834",
+    "hook": "노동자를 덜어 주려 만든 직기를 노동자들이 광장에서 부쉈다"
+   },
+   {
+    "name": "루이 다게르",
+    "years": "1787 — 1851",
+    "hook": "불이 난 밤, 5층의 사진판을 지켜 달라고 소리쳤다"
+   },
   ]
  },
  {
@@ -1015,6 +1025,16 @@ LINEUP = [
     "years": "1775 — 1836",
     "hook": "18살에 아버지를 잃고, 27년 뒤 1주일의 전기역학"
    },
+   {
+    "name": "앙투안 라부아지에",
+    "years": "1743 — 1794",
+    "hook": "산소를 이름 붙인 사람, 청부인이라는 이유로 50살에 단두대에 올랐다"
+   },
+   {
+    "name": "메리 어닝",
+    "years": "1799 — 1847",
+    "hook": "12살에 첫 골격을 캐고, 학회 문 앞에서 멈췄다"
+   },
   ]
  },
  {
@@ -1523,6 +1543,11 @@ LINEUP = [
     "years": "1831 — 1904",
     "hook": "의사가 권한 것은 야외였다, 말에 올라 800마일"
    },
+   {
+    "name": "토머스 버나도",
+    "years": "1845 — 1905",
+    "hook": "자리가 없어 돌려보낸 소년이 죽자, 문을 열어 두었다"
+   },
   ]
  }
 ]
@@ -1637,6 +1662,8 @@ LEADERS_EN = [
    {"name": "Josiah Wedgwood", "years": "1730 — 1795", "hook": "The year after he lost a leg he made services for a queen and an empress", "story": "wedgwood-1768"},
    {"name": "John Jacob Astor", "years": "1763 — 1848", "hook": "A fur empire lost to a war, won back 4 years later by one act of Congress", "story": "astor-1813"},
    {"name": "Cyrus West Field", "years": "1819 — 1892", "hook": "3 cables snapped; the 4th joined two continents", "story": "field-1866"},
+   {"name": "Joseph Marie Jacquard", "years": "1752 — 1834", "hook": "He built a loom to spare the weavers, and the weavers broke it", "story": "jacquard-1805"},
+   {"name": "Louis Daguerre", "years": "1787 — 1851", "hook": "On the night of the fire he shouted to save the plates on the fifth floor", "story": "daguerre-1839"},
   ]
  },
  {
@@ -1747,6 +1774,8 @@ LEADERS_EN = [
    {"name": "Joseph Priestley", "years": "1733 — 1804", "hook": "In 1791 his church, house and laboratory burned for 3 days", "story": "priestley-1791"},
    {"name": "William Herschel", "years": "1738 — 1822", "hook": "The year 2 mirrors cracked he found a new planet", "story": "herschel-1781"},
    {"name": "André-Marie Ampère", "years": "1775 — 1836", "hook": "His father went to the guillotine at 18; 27 years later, electrodynamics in a week", "story": "ampere-1820"},
+   {"name": "Antoine Lavoisier", "years": "1743 — 1794", "hook": "The man who named oxygen, guillotined at 50 as a tax farmer", "story": "lavoisier-1794"},
+   {"name": "Mary Anning", "years": "1799 — 1847", "hook": "She found her first skeleton at 12 and stopped at a learned society's door", "story": "anning-1833"},
   ]
  },
  {
@@ -1857,6 +1886,7 @@ LEADERS_EN = [
    {"name": "Mary Wollstonecraft", "years": "1759 — 1797", "hook": "She wrote that women were weak only because they were not taught", "story": "wollstonecraft-1792"},
    {"name": "Anne Sullivan", "years": "1866 — 1936", "hook": "Nearly blind herself, she spelled water into a 6-year-old&rsquo;s palm", "story": "sullivan-1887"},
    {"name": "Isabella Bird", "years": "1831 — 1904", "hook": "A doctor prescribed open air; she took a horse 800 miles through the Rockies", "story": "bird-1873"},
+   {"name": "Thomas Barnardo", "years": "1845 — 1905", "hook": "A boy turned away died; from then on the door stayed open", "story": "barnardo-1870"},
   ]
  }
 ]
