@@ -471,6 +471,16 @@ LINEUP = [
     "years": "1840 — 1905",
     "hook": "아버지의 14시간을 기억해 1900년 8시간 노동제를 도입했다"
    },
+ {
+    "name": "일라이 휘트니",
+    "years": "1765 — 1825",
+    "hook": "하루 1파운드를 55파운드로 바꾸고 빚을 남겼다"
+   },
+ {
+    "name": "리처드 아크라이트",
+    "years": "1732 — 1792",
+    "hook": "글을 배우지 못한 이발사가 물레방아 옆에 공장을 세웠다"
+   },
   ]
  },
  {
@@ -950,6 +960,16 @@ LINEUP = [
     "years": "1850 — 1925",
     "hook": "학교를 16세에 그만두고 맥스웰의 방정식 20개를 4개로 줄였다"
    },
+ {
+    "name": "소피 제르맹",
+    "years": "1776 — 1831",
+    "hook": "여자라는 이유로 학교 대신 남학생의 이름으로 편지를 썼다"
+   },
+ {
+    "name": "로버트 밀리컨",
+    "years": "1868 — 1953",
+    "hook": "희랍어 전공자가 기름 방울로 전자의 전하를 쟀다"
+   },
   ]
  },
  {
@@ -1423,6 +1443,11 @@ LINEUP = [
     "years": "1821 — 1910",
     "hook": "150명의 농담 같은 투표로 입학해 미국 첫 여성 의사가 됐다"
    },
+ {
+    "name": "클라라 슈만",
+    "years": "1819 — 1896",
+    "hook": "포격 속 도시로 걸어 들어가 아이 3명을 데려왔다"
+   },
   ]
  }
 ]
@@ -1529,7 +1554,9 @@ LEADERS_EN = [
    {"name": "John Deere", "years": "1804 — 1886", "hook": "Two burnt shops and a debt led to a plow that shed the prairie clay", "story": "deere-1837"},
    {"name": "Armand Peugeot", "years": "1849 — 1915", "hook": "When his cousin refused to invest in cars, he split the firm and built his own", "story": "peugeot-1896"},
    {"name": "Rudolf Diesel", "years": "1858 — 1913", "hook": "Through an explosion and lawsuits he built an engine of 26.2 per cent", "story": "diesel-1897"},
-   {"name": "Ernst Abbe", "years": "1840 — 1905", "hook": "He remembered his father&rsquo;s 14-hour day and gave his firm 8 hours", "story": "abbe-1900"},  ]
+   {"name": "Ernst Abbe", "years": "1840 — 1905", "hook": "He remembered his father&rsquo;s 14-hour day and gave his firm 8 hours", "story": "abbe-1900"},
+   {"name": "Eli Whitney", "years": "1765 — 1825", "hook": "He turned a pound a day into 55, and was left with debt", "story": "whitney-1793"},
+   {"name": "Richard Arkwright", "years": "1732 — 1792", "hook": "A barber who never went to school built a mill by a waterwheel", "story": "arkwright-1785"},  ]
  },
  {
   "id": "sci",
@@ -1632,7 +1659,9 @@ LEADERS_EN = [
    {"name": "Dmitri Mendeleev", "years": "1834 — 1907", "hook": "He left three places empty and predicted the elements that would fill them", "story": "mendeleev-1869"},
    {"name": "Svante Arrhenius", "years": "1859 — 1927", "hook": "A fourth-class thesis became the Nobel Prize in Chemistry 19 years later", "story": "arrhenius-1884"},
    {"name": "Alice Hamilton", "years": "1869 — 1970", "hook": "She traced lead through more than 70 processes and became Harvard&rsquo;s first woman faculty member", "story": "hamilton-1910"},
-   {"name": "Oliver Heaviside", "years": "1850 — 1925", "hook": "He left school at 16 and cut Maxwell&rsquo;s 20 equations to 4", "story": "heaviside-1884"},  ]
+   {"name": "Oliver Heaviside", "years": "1850 — 1925", "hook": "He left school at 16 and cut Maxwell&rsquo;s 20 equations to 4", "story": "heaviside-1884"},
+   {"name": "Sophie Germain", "years": "1776 — 1831", "hook": "Barred from the schools, she wrote under a male student&rsquo;s name", "story": "germain-1816"},
+   {"name": "Robert Millikan", "years": "1868 — 1953", "hook": "A classics major measured the electron&rsquo;s charge with a drop of oil", "story": "millikan-1909"},  ]
  },
  {
   "id": "lead",
@@ -1734,6 +1763,7 @@ LEADERS_EN = [
    {"name": "Jeannette Rankin", "years": "1880 — 1973", "hook": "The day after Pearl Harbor she cast the only vote against war in Congress", "story": "rankin-1941"},
    {"name": "Pablo Casals", "years": "1876 — 1973", "hook": "He practised a thrift-shop score for 13 years and opened the cello&rsquo;s age", "story": "casals-1889"},
    {"name": "Ignacy Jan Paderewski", "years": "1860 — 1941", "hook": "He left the stage to speak for Poland and signed its treaty in 1919", "story": "paderewski-1919"},
-   {"name": "Elizabeth Blackwell", "years": "1821 — 1910", "hook": "Refused by every school, she entered on 150 students&rsquo; votes and became America&rsquo;s first woman doctor", "story": "blackwell-1849"},  ]
+   {"name": "Elizabeth Blackwell", "years": "1821 — 1910", "hook": "Refused by every school, she entered on 150 students&rsquo; votes and became America&rsquo;s first woman doctor", "story": "blackwell-1849"},
+   {"name": "Clara Schumann", "years": "1819 — 1896", "hook": "She walked into a city under fire for her 3 children", "story": "schumann-1849"},  ]
  }
 ]
