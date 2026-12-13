@@ -17,7 +17,7 @@ STORY = {
     'now_label': """Pavlova · 1905""",
     'event_date_note': '',
     'eyebrow': """안나 파블로바 스토리""",
-    'desc': """안나 파블로바는 1881년 2월 12일 상트페테르부르크의 프레오브라젠스키 연대 병원에서 태어났다. 미숙아로 태어나 자주 앓았고, 어머니는 그를 리고보 마을의 외할머니에게 맡겼다. 1890년 어머니와 함께 마린스키 극장에서 《잠자는 숲속의 미녀》를 본 것이 발레의 시작이었다. 9살 때 입학 시험에서 어리고 병약하다는 이유로 떨어졌지만, 1891년 10살에 입학해 그해 처음 무대에 섰다. 발레 학교에서 그는 좁은 발목과 심하게 휜 발, 긴 팔과 다리 때문에 ‘빗자루’, ‘작은 야만인’이라는 별명을 들었다. 1899년 18살에 졸업하고 마린스키 발레단에 들어갔고, 1905년 미셸 포킨이 안무한 《빈사의 백조》를 처음 추었다. 발레 학교 시절 발의 모양 때문에 서기 어려웠던 그는 밑창에 단단한 가죽을 대고 토박스를 넓혀 오늘날 토슈즈의 원형을 만들었다. 1910년 러시아 발레단을 떠나 자기 회사를 세우고 20년 동안 세계를 돌았다. 1931년 1월 23일 헤이그에서 가슴막염으로 49살 생일을 20일 앞두고 죽었다.""",
+    'desc': """안나 파블로바는 1881년 2월 12일 상트페테르부르크의 프레오브라젠스키 연대 병원에서 태어났다. 미숙아로 태어나 자주 앓았고, 어머니는 그를 리고보 마을의 할머니에게 맡겼다. 1890년 어머니와 함께 마린스키 극장에서 《잠자는 숲속의 미녀》를 본 것이 발레의 시작이었다. 9살 때 입학 시험에서 어리고 병약하다는 이유로 떨어졌지만, 1891년 10살에 입학해 그해 처음 무대에 섰다. 발레 학교에서 그는 좁은 발목과 심하게 휜 발, 긴 팔과 다리 때문에 ‘빗자루’, ‘작은 야만인’이라는 별명을 들었다. 1899년 18살에 졸업하고 마린스키 발레단에 들어갔고, 1905년 미셸 포킨이 안무한 《빈사의 백조》를 처음 추었다. 발레 학교 시절 발의 모양 때문에 서기 어려웠던 그는 밑창에 단단한 가죽을 대고 토박스를 넓혀 오늘날 토슈즈의 원형을 만들었다. 1909년 러시아 발레단의 첫 파리 시즌에 선 뒤 1910년 자기 회사를 세우고 20년 동안 세계를 돌았다. 1931년 1월 23일 헤이그에서 가슴막염으로 49살 생일을 20일 앞두고 죽었다.""",
     'card_desc': """병약해서 떨어졌던 아이가, 가녀림으로 백조가 되기까지.""",
     'minutes': """44분""",
     'sources_count': 5,
@@ -27,7 +27,7 @@ STORY = {
     'tl_hint': """단계를 눌러보세요""",
     'filebox': [
         ('상트페테르부르크에서 태어나다', '1881.02.12'),
-        ('리가보 마을의 외할머니에게 맡겨지다', '1880년대'),
+        ('리가보 마을의 할머니에게 맡겨지다', '1880년대'),
         ('《잠자는 숲속의 미녀》를 보다', '1890'),
         ('입학 시험에서 떨어지다', '1890'),
         ('황실 발레 학교에 들어가다', '1891'),
@@ -54,7 +54,7 @@ STORY = {
     'lead_html': """<span class="hl">1905년, 미셸 포킨은 안나 파블로바를 위해 2분짜리 독무를 만들었다.</span> 카미유 생상스의 《동물의 사육제》 가운데 ‘백조’에 맞춘 춤이었고, 제목은 《빈사의 백조》였다. 파블로바는 발레 학교에서 좁은 발목과 심하게 휜 발, 마른 몸 때문에 ‘빗자루’라는 별명을 들었다. 그 발로 오래 서려면 신발을 고쳐야 했다. 그는 밑창에 단단한 가죽을 대고 토박스를 넓혔다. 동료들은 그것을 반칙이라고 했지만, 그 신발은 오늘날 토슈즈의 원형이 됐다.""",
     'article_html': """<h2><span class="num">01</span>1881 — 1891, 병약한 아이</h2>
     <p>안나 마트베예브나 파블로바는 1881년 2월 12일 상트페테르부르크의 프레오브라젠스키 연대 병원에서 태어났다. 아버지 마트베이 파블로비치 파블로프는 그 연대에서 복무했고, 어머니 류보피 표도로브나는 농민 출신으로 은행가 라자르 폴랴코프의 집에서 세탁부로 일했다. 부모가 언제 결혼했는지는 자료마다 다르고, 그의 친아버지가 누구인지에 대한 이야기도 있지만 사료로 확인된 것은 아니다.</p>
-    <p>그는 미숙아로 태어나 자주 앓았고, 곧 리가보 마을로 보내져 외할머니의 손에서 자랐다. 1890년 어머니는 그를 마린스키 극장에 데려가 마리우스 페티파가 연출한 《잠자는 숲속의 미녀》를 보여 주었다. 화려한 무대는 아이에게 깊은 인상을 남겼다. 9살이 되던 해 어머니는 그를 황실 발레 학교 입학 시험에 데려갔지만, 너무 어리고 병약해 보인다는 이유로 떨어졌다. 1891년, 10살에 그는 입학했고 그해 페티파가 학생들을 위해 만든 《요정 이야기》로 처음 무대에 섰다.</p>
+    <p>그는 미숙아로 태어나 자주 앓았고, 곧 리가보 마을로 보내져 할머니의 손에서 자랐다. 1890년 어머니는 그를 마린스키 극장에 데려가 마리우스 페티파가 연출한 《잠자는 숲속의 미녀》를 보여 주었다. 화려한 무대는 아이에게 깊은 인상을 남겼다. 9살이 되던 해 어머니는 그를 황실 발레 학교 입학 시험에 데려갔지만, 너무 어리고 병약해 보인다는 이유로 떨어졌다. 1891년, 10살에 그는 입학했고 그해 페티파가 학생들을 위해 만든 《요정 이야기》로 처음 무대에 섰다.</p>
 
     <h2><span class="num">02</span>1891 — 1899, ‘빗자루’라는 별명</h2>
     <p>발레 학교의 훈련은 힘들었다. 그의 심하게 휜 발과 가느다란 발목, 긴 팔과 다리는 당시 발레리나에게 요구되던 작고 아담한 몸과 맞지 않았다. 동료 학생들은 그를 ‘빗자루’와 ‘작은 야만인(La petite sauvage)’이라고 놀렸다. 그는 굴하지 않고 기술을 닦았다. 한 동작을 배우면 그것이 될 때까지 되풀이했다. 그는 이렇게 말했다. “재능만으로 그 자리에 이르는 사람은 없다. 신은 재능을 주고, 노동이 재능을 천재로 만든다.”</p>
@@ -113,7 +113,7 @@ STORY_EN = {
     'title': """1905, the Dying Swan""",
     'title_html': """1905,<br>the Dying<br>Swan""",
     'eyebrow': """The Anna Pavlova story""",
-    'desc': """Anna Pavlova was born on 12 February 1881 in the Preobrazhensky Regiment hospital in St Petersburg. She was a premature, sickly child and was sent to her grandmother in the village of Ligovo. In 1890 her mother took her to see The Sleeping Beauty at the Maryinsky, and ballet began there. At 9 she was rejected by the Imperial Ballet School as too young and frail; at 10, in 1891, she was accepted and first appeared on stage that year. At school her thin ankles, severely arched feet and long limbs earned her the nicknames &lsquo;the broom&rsquo; and &lsquo;la petite sauvage&rsquo;. She graduated in 1899 at 18, joined the Maryinsky, and in 1905 danced Michel Fokine&rsquo;s The Dying Swan. Because her feet made it hard to stand on pointe, she put hard leather in the soles and widened the toe box, making the forerunner of the modern pointe shoe. After 1910 she left the Ballets Russes, formed her own company and toured the world for 20 years. She died of pleurisy in The Hague on 23 January 1931, 20 days short of her 50th birthday.""",
+    'desc': """Anna Pavlova was born on 12 February 1881 in the Preobrazhensky Regiment hospital in St Petersburg. She was a premature, sickly child and was sent to her grandmother in the village of Ligovo. In 1890 her mother took her to see The Sleeping Beauty at the Maryinsky, and ballet began there. At 9 she was rejected by the Imperial Ballet School as too young and frail; at 10, in 1891, she was accepted and first appeared on stage that year. At school her thin ankles, severely arched feet and long limbs earned her the nicknames &lsquo;the broom&rsquo; and &lsquo;la petite sauvage&rsquo;. She graduated in 1899 at 18, joined the Maryinsky, and in 1905 danced Michel Fokine&rsquo;s The Dying Swan. Because her feet made it hard to stand on pointe, she put hard leather in the soles and widened the toe box, making the forerunner of the modern pointe shoe. In 1909 she danced in the Ballets Russes&rsquo; first Paris season, then left it, formed her own company in 1910 and toured the world for 20 years. She died of pleurisy in The Hague on 23 January 1931, 20 days short of her 50th birthday.""",
     'card_desc': """A sickly child turned away at 9, who made her frailty into a swan.""",
     'minutes': """44 min read""",
     'alt': """Sepia editorial portrait of Anna Pavlova, an ornamented fur hat, a high lace collar, a heavy fur coat and a fur muff, a calm gaze to the front, a deep brown ground, warm gold light from the upper right (after a photograph of about 1905)""",
