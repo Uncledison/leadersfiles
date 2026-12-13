@@ -60,7 +60,7 @@ STORY = {
     'lead_html': """<span class="hl">1766년, 올라우다 에퀴아노는 40파운드를 내고 자기 몸을 샀다.</span> 11년 전 여동생과 함께 납치되어 배에 실려 온 소년이었다. 그는 그 돈을 카리브해의 배 위에서 과일과 유리잔을 팔아 모았다. 자유를 산 뒤에도 그는 몇 번이고 다시 노예가 될 뻔했다. 그래서 1789년 자기 이야기를 책으로 냈고, 그 책은 그의 생전에 9판을 찍었다.""",
     'article_html': """<h2><span class="num">01</span>1745 — 1756, 11살의 오후</h2>
     <p>올라우다 에퀴아노는 1789년 자서전에서 자기가 1745년 무렵 서아프리카 이보족 마을 에사카에서 태어났다고 적었다. 오늘의 나이지리아 남부에 해당하는 곳이다. 그는 살아남은 6명의 아들 중 막내였고 여동생도 있었다. 아버지는 여러 명의 노예를 거느린 마을 사람이었다. 에퀴아노는 그 마을에서 형들이 아이들을 납치하려던 시도를 물리쳤던 일을 기억했다.</p>
-    <p>그러나 11살이던 어느 날, 그는 가족의 울타리 안에 혼자 있다가 여동생과 함께 붙잡혔다. 둘은 곧 갈라져 서로 다른 상인에게 팔렸다. 그는 6번쯤 주인을 바꾸며 해안까지 끌려갔고, 납치된 지 6개월 만에 유럽 노예선에 실렸다. 그 배에는 244명의 아프리카인이 함께 실려 있었다.</p>
+    <p>그러나 11살이던 어느 날, 그는 가족의 울타리 안에 혼자 있다가 여동생과 함께 붙잡혔다. 둘은 곧 갈라져 서로 다른 상인에게 팔렸다. 그는 여러 번 주인을 바꾸며 해안까지 끌려갔고, 납치된 지 6개월 만에 유럽 노예선에 실렸다. 그 배에는 244명의 아프리카인이 함께 실려 있었다.</p>
     <p>배는 그를 바베이도스로 데려갔고, 그는 다시 버지니아로 팔려 갔다. 그곳에서 영국 해군 중위 마이클 헨리 파스컬이 그를 샀다. 파스컬은 소년에게 스웨덴 왕 구스타브 바사의 이름을 따 구스타부스 바사라는 이름을 붙였다. 그전에도 그는 노예선에서 마이클, 첫 주인에게 제이컵이라 불렸다. 그는 제이컵이라 불러 달라고 항의했지만 &lsquo;뺨을 여러 번 맞았고&rsquo; 결국 새 이름을 받아들였다. 그 이름을 그는 평생 공식 기록에 썼고, 에퀴아노라는 이름은 자서전에서만 썼다.</p>
 
     <h2><span class="num">02</span>1756 — 1766, 3번째 이름</h2>
@@ -160,7 +160,7 @@ STORY_EN = {
     'lead_html': """<span class="hl">In 1766 Olaudah Equiano laid down 40 pounds and bought his own body.</span> Eleven years earlier he had been seized with his sister and carried on board a ship. He saved the money selling fruit and glass tumblers from the deck of a Caribbean vessel. Even after he was free he came close to being enslaved again, and in 1789 he published his story as a book that ran through 9 editions in his lifetime.""",
     'article_html': """<h2><span class="num">01</span>1745 &mdash; 1756, an afternoon at 11</h2>
     <p>In his 1789 memoir Olaudah Equiano wrote that he was born around 1745 in Essaka, an Igbo village in what is now southern Nigeria. He was the youngest of 6 surviving sons and had a sister; his father owned several enslaved people. He remembered the day his older brothers helped drive off an attempt to kidnap children from the village.</p>
-    <p>Then, at about 11, he was alone in the family compound and was taken with his sister. The two were separated and sold to different traders. He changed owners some 6 times on the way to the coast, and 6 months after he was taken he was put on board a European slave ship with 244 other Africans.</p>
+    <p>Then, at about 11, he was alone in the family compound and was taken with his sister. The two were separated and sold to different traders. He changed owners several times on the way to the coast, and 6 months after he was taken he was put on board a European slave ship with 244 other Africans.</p>
     <p>The ship carried him to Barbados, and he was sold on to Virginia. There Michael Henry Pascal, a lieutenant in the Royal Navy, bought him and renamed him Gustavus Vassa, after the 16th-century King of Sweden. He had already been called Michael on the slave ship and Jacob by his first owner. He protested that he would rather be called Jacob, but his resistance, he wrote, &lsquo;gained me many a cuff&rsquo;, and he submitted. He used the name for the rest of his life on every official record; he used Equiano only in his autobiography.</p>
 
     <h2><span class="num">02</span>1756 &mdash; 1766, the third name</h2>

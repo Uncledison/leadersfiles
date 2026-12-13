@@ -1,4 +1,4 @@
-"""윌리엄 허셜 · William Herschel · 1738 — 1822, 1781년 2번 깨진 거울과 하나의 행성"""
+"""윌리엄 허셜 · William Herschel · 1738 — 1822, 1781년 2번의 실패와 하나의 행성"""
 
 STORY = {
     'lineup_name': """윌리엄 허셜""",
@@ -12,8 +12,8 @@ STORY = {
     'person_short': """허셜""",
     'years': """1738 — 1822""",
     'category': """sci""",
-    'title': """1781, 2번 깨진 거울""",
-    'title_html': """1781,<br>2번 깨진<br>거울""",
+    'title': """1781, 2번의 실패""",
+    'title_html': """1781,<br>2번의<br>실패""",
     'now_label': """Herschel · 1781""",
     'event_date_note': '',
     'eyebrow': """윌리엄 허셜 스토리""",
@@ -67,7 +67,7 @@ STORY = {
     <p>당시 천문학자들은 태양과 달, 가까운 행성만 보는 데 만족했다. 그는 더 멀리 있는 별과 성운을 보려면 빛을 모으는 큰 거울이 필요하다는 것을 알았다. 시중에서 살 수 있는 크기가 아니었다. 그는 동네 거울 연마공에게 배운 뒤 직접 청동 거울을 갈기 시작했고, 하루 16시간씩 달라붙었다. 그가 만든 거울은 그리니치 왕립천문대의 것보다도 선명했다.</p>
     <p>1774년 3월 1일 그는 천문 일지를 열고 토성의 고리와 오리온 대성운을 적었다. 1779년에는 배스 철학회에 들어가 윌리엄 왓슨을 알게 됐고, 그 인연이 훗날 왕립학회로 이어졌다. 그는 밤마다 하늘을 훑으며 가까이 붙어 있는 별의 쌍을 찾고 있었다. 그 일을 하려면, 거울을 더 크게 만들어야 했다.</p>
 
-    <h2><span class="num">03</span>1781, 2번 깨진 거울</h2>
+    <h2><span class="num">03</span>1781, 2번의 실패</h2>
     <p>1781년 그의 야심은 동네 주물 공장의 능력을 넘어섰다. 그는 자기 집 지하실에서 직접 금속을 녹여 거울 원판을 만들기로 했다. 브리태니커에 따르면 첫 번째 원판은 식으면서 갈라졌고, 2번째 시도에서는 금속이 돌바닥 위로 흘러넘쳤다. 그때는 그도 잠시 패배를 인정할 수밖에 없었다.</p>
     <p>캐럴라인은 그날을 이렇게 기억했다. &lsquo;주조하는 날이 정해졌고 금속이 화로에 있었는데, 붓기 직전에 새어 나오기 시작했습니다. 두 오빠와 주물공은 반대쪽 문으로 달아날 수밖에 없었습니다. 돌바닥이 사방으로 튀어 올라 위로 갔습니다. 가엾은 오빠는 열과 피로에 지쳐 벽돌더미 위에 쓰러졌습니다.&rsquo;</p>
     <p>그해 3월 13일 밤, 그는 쌍둥이자리에서 작은 원반처럼 보이는 물체를 발견했다. 처음에는 혜성이라고 생각했고, 그 판단을 왕립천문대장 네빌 매스컬린에게 보냈다. 핀란드-스웨덴 천문학자 안데르스 렉셀이 궤도를 계산하자 답이 달라졌다. 그것은 토성보다 먼 행성이었다. 그는 조지 3세를 기려 &lsquo;조지의 별&rsquo;이라 불렀지만, 그 이름은 남지 않고 오늘은 천왕성으로 불린다. 인류가 고대 이후 처음으로 발견한 행성이었다.</p>
@@ -80,13 +80,13 @@ STORY = {
     <h2><span class="num">05</span>1789 — 1822, 83살</h2>
     <p>1788년 5월 8일 그는 슬라우에서 과부 메리 피트와 결혼했고, 1792년 3월 7일 아들 존이 태어났다. 존은 훗날 아버지의 일을 이어 천문학자가 됐다. 1793년 그는 영국 시민권을 얻었다. 1800년에는 프리즘으로 햇빛을 나누어 색깔마다 온도를 재다가, 붉은 빛 너머에서 붉은 빛보다 1도 높은 온도를 발견했다. 눈에 보이지 않는 빛, 적외선이었다. 그는 그해 4월 결과를 발표했다.</p>
     <p>1816년 왕립 구엘프 훈장을 받았고, 1820년 왕립천문학회가 세워지자 초대 회장이 됐다. 1822년 8월 25일 슬라우의 자택에서 오랜 병 끝에 83살로 세상을 떠났다. 묘비에는 이렇게 적혔다. &lsquo;그는 하늘의 벽을 뚫었다.&rsquo;</p>
-    <p>그가 남긴 2,400개가 넘는 성운과 성단은 오늘날 은하와 성단 목록의 뼈대가 됐다. 2번 깨진 거울은 그가 만든 400개가 넘는 거울 가운데 실패한 2개였을 뿐이다. 실패를 세는 일과 별을 세는 일은, 그에게 같은 일이었다.</p>""",
+    <p>그가 남긴 2,400개가 넘는 성운과 성단은 오늘날 은하와 성단 목록의 뼈대가 됐다. 실패한 2번의 주조는 그가 만든 400개가 넘는 거울 가운데 2번의 시도였을 뿐이다. 실패를 세는 일과 별을 세는 일은, 그에게 같은 일이었다.</p>""",
     'quote_text_html': """&ldquo;2번째 주조에서 금속이<br>돌바닥으로 쏟아졌고,<br>오빠는 벽돌더미 위에 쓰러졌습니다.&rdquo;""",
     'quote_en': """&ldquo;At the second casting the metal ran out onto the flagstones, and my poor brother fell, exhausted, on a heap of brickbats.&rdquo;""",
     'quote_caption': """— 캐럴라인 허셜, 거울을 주조하던 날을 회고하며(위키백과가 전하는 회고)""",
-    'takeaway_line_html': """거울이 2번 깨진 해에<br>그는 새 행성<br>하나를 찾았다""",
+    'takeaway_line_html': """거울 주조가 2번 실패한 해에<br>그는 새 행성<br>1개를 찾았다""",
     'takeaway_sub': """윌리엄 허셜은 1781년 자기 집 지하에서 거울을 주조하다 2번 실패했습니다. 그해 3월 13일 그는 천왕성을 발견했고, 42살에 음악을 그만두고 천문학자가 됐습니다. 실패한 2개의 거울 뒤에 400개가 넘는 거울이 있었습니다.""",
-    'share_title': """1781, 2번 깨진 거울 · LEADERS FILES""",
+    'share_title': """1781, 2번의 실패 · LEADERS FILES""",
     'share_text': """오늘의 용기 한 줄 — 1781년 윌리엄 허셜은 자기 집 지하에서 망원경 거울을 주조하다 2번 실패했습니다. 첫 거울은 갈라지고, 2번째는 금속이 돌바닥에 쏟아졌습니다. 그해 3월 13일, 42살의 음악가였던 그는 하늘에서 새 행성 천왕성을 찾아냈습니다. · LEADERS FILES""",
     'sources_html': """<li>Wikipedia(영문), &lsquo;William Herschel&rsquo; — 1738년 11월 15일 출생과 1822년 8월 25일 사망, 하스텐베크와 1757년 영국행, 탈영 혐의와 1782년 사면, 1766년 배스, 16시간 연마, 1774년 일지, 1781년 3월 13일 천왕성, 코펄리 메달과 왕립학회, 1782년 국왕의 천문학자, 성운 목록, 1787년 위성, 1789년 40피트 망원경과 위성, 1788년 결혼과 1792년 존, 1800년 적외선, 1816년 훈장, 1820년 학회, 사망. https://en.wikipedia.org/wiki/William_Herschel</li>
       <li>Britannica, &lsquo;William Herschel&rsquo; — 1738년 11월 15일 출생, 1757년 하노버 점령과 영국행, 1766년 배스 오르간 주자, 1781년 거울 주조의 2번의 실패(첫 원판 균열, 2번째 금속 유출), 1781년 3월 13일 천왕성, 코펄리 메달과 1782년 연금 200파운드, 5,787배 확대, 848쌍성과 2,500개 성운, 1816년 기사작위. https://www.britannica.com/biography/William-Herschel</li>
@@ -105,7 +105,7 @@ STORY = {
     'timeline': [
         {"k": "1단계", "name": "오보에를 부는 소년", "year": "1738 — 1766", "sub": ["1738.11.15", "1757", "1766"], "title": "오보에를 부는 소년", "body": "군악대의 소년이 전쟁에서 밀려 영국으로 건너가고, 악보를 베끼며 배스의 오르간 주자가 됩니다."},
         {"k": "2단계", "name": "거울을 갈던 음악가", "year": "1766 — 1774", "sub": ["1766", "1772.08.24", "1774.03.01"], "title": "거울을 갈던 음악가", "body": "광학 책에서 망원경 만드는 법을 배우고, 여동생과 함께 하루 16시간씩 거울을 갈며 천문 일지를 엽니다."},
-        {"k": "3단계", "name": "2번 깨진 거울", "year": "1781", "sub": ["1781", "1781.03.13", "1781"], "title": "2번 깨진 거울", "body": "거울 주조에 2번 실패한 해에, 쌍둥이자리에서 움직이는 물체를 발견해 천왕성을 찾아냅니다."},
+        {"k": "3단계", "name": "2번의 실패", "year": "1781", "sub": ["1781", "1781.03.13", "1781"], "title": "2번의 실패", "body": "거울 주조에 2번 실패한 해에, 쌍둥이자리에서 움직이는 물체를 발견해 천왕성을 찾아냅니다."},
         {"k": "4단계", "name": "하늘을 세는 사람", "year": "1781 — 1789", "sub": ["1782", "1787.01.11", "1789"], "title": "하늘을 세는 사람", "body": "연금 200파운드로 음악을 그만두고, 성운을 세고 위성을 찾고, 40피트 망원경을 세웁니다."},
         {"k": "5단계", "name": "83살", "year": "1789 — 1822", "sub": ["1792.03.07", "1800.04", "1822.08.25"], "title": "83살", "body": "아들 존을 두고 적외선을 발견하고, 왕립천문학회 초대 회장이 된 뒤 83살로 세상을 떠납니다."},
     ],
@@ -116,11 +116,11 @@ STORY_EN = {
     'alt_name': """William Herschel""",
     'person': """William Herschel""",
     'person_short': """Herschel""",
-    'title': """1781, two cracked mirrors""",
-    'title_html': """1781,<br>two cracked<br>mirrors""",
+    'title': """1781, two failed castings""",
+    'title_html': """1781,<br>two failed<br>castings""",
     'eyebrow': """The William Herschel story""",
     'desc': """William Herschel was born on 15 November 1738 in Hanover. When the French occupied Hanover in 1757 he crossed to England at 19 and made a living copying music and teaching it. In 1766 he became organist of the Octagon Chapel at Bath, where he began building his own telescopes and spent up to 16 hours a day grinding mirrors. In 1781, casting a mirror in his own basement, he failed twice; that March, on the 13th, he found an object in the sky that proved to be a new planet, Uranus. In 1782 George III gave him a pension of 200 pounds and he gave up music. He built a 40-foot telescope in 1789, discovered infrared radiation in 1800, and died on 25 August 1822, aged 83.""",
-    'card_desc': """In the year two of his mirrors failed, a 42-year-old music teacher found a new planet.""",
+    'card_desc': """In the year two of his castings failed, a 42-year-old music teacher found a new planet.""",
     'minutes': """41 min read""",
     'alt': """Sepia editorial portrait of William Herschel, a powdered white wig, clear eyes looking to his left, a reddish-brown velvet coat and a ruffled white cravat, a deep brown ground, warm gold light from the upper left (after the portrait by Lemuel Francis Abbott, 1785)""",
     'tl_head': """From an oboe<br>to a 40-foot telescope""",
@@ -166,7 +166,7 @@ STORY_EN = {
     <p>Astronomers of the day were content with the Sun, the Moon and the nearby planets. He wanted the distant stars and nebulae, and knew he needed a large mirror to gather their light. No optician could supply one at a price he could pay. He took lessons from a local mirror-builder and began grinding speculum discs himself, up to 16 hours a day. His telescopes proved better even than those at Greenwich.</p>
     <p>On 1 March 1774 he opened an astronomical journal with Saturn&rsquo;s rings and the Great Orion Nebula. In 1779 he joined the Bath Philosophical Society and met William Watson, a connection that later led to the Royal Society. Every night he swept the sky for close pairs of stars. To do that properly, he needed a bigger mirror still.</p>
 
-    <h2><span class="num">03</span>1781, two cracked mirrors</h2>
+    <h2><span class="num">03</span>1781, two failed castings</h2>
     <p>In 1781 his ambition outran the local foundries. He decided to cast mirror discs himself in the basement of his house. According to Britannica the first disc cracked as it cooled, and on the second attempt the metal ran out onto the flagstones. Even he accepted temporary defeat.</p>
     <p>Caroline remembered the day: &lsquo;A day was set apart for casting, and the metal was in the furnace, but unfortunately it began to leak at the moment when ready for pouring, and both my brothers and the caster with his men were obliged to run out at opposite doors, for the stone flooring flew about in all directions, as high as the ceiling. My poor brother fell, exhausted with heat and exertion, on a heap of brickbats.&rsquo;</p>
     <p>On the night of 13 March 1781 he noticed, in Gemini, an object that looked like a small disc. He thought it was a comet and reported it to Nevil Maskelyne, the Astronomer Royal. When the Finnish-Swedish astronomer Anders Lexell computed its orbit, the answer changed: it was a planet beyond Saturn. Herschel called it the &lsquo;Georgian star&rsquo; after the King; the name did not last, and it is now Uranus. It was the first planet discovered since antiquity.</p>
@@ -179,13 +179,13 @@ STORY_EN = {
     <h2><span class="num">05</span>1789 &mdash; 1822, 83 years</h2>
     <p>On 8 May 1788 he married the widow Mary Pitt at Slough, and on 7 March 1792 their son John was born. John would carry on his father&rsquo;s work as an astronomer. In 1793 Herschel received British citizenship. In 1800, measuring the temperature of colours of sunlight split by a prism, he found a point beyond the red that was 1 degree warmer than the red itself: invisible light, infrared. He published the result in April.</p>
     <p>He was made a Knight of the Royal Guelphic Order in 1816, and when the Astronomical Society of London was founded in 1820 he became its first president. On 25 August 1822 he died at his house at Slough after a long illness, aged 83. His epitaph reads: &lsquo;Coelorum perrupit claustra&rsquo; &mdash; he broke through the barriers of the heavens.</p>
-    <p>His 2,400-odd nebulae and clusters became the frame of modern catalogues of galaxies and clusters. The two cracked mirrors were 2 failures among more than 400 mirrors he made. Counting failures and counting stars were, for him, the same work.</p>""",
+    <p>His 2,400-odd nebulae and clusters became the frame of modern catalogues of galaxies and clusters. The two failed castings were 2 attempts among more than 400 mirrors he made. Counting failures and counting stars were, for him, the same work.</p>""",
     'quote_text_html': """&ldquo;At the second casting the metal ran out onto the flagstones,<br>and my poor brother fell,<br>on a heap of brickbats.&rdquo;""",
     'quote_en': """""",
     'quote_caption': """&mdash; Caroline Herschel, remembering the day of the casting (as reported by Wikipedia)""",
-    'takeaway_line_html': """The year 2 mirrors broke<br>he found<br>a new planet""",
+    'takeaway_line_html': """The year 2 castings failed<br>he found<br>a new planet""",
     'takeaway_sub': """In 1781 William Herschel failed twice at casting a mirror in his own basement. That 13 March he found Uranus, and at 42 he gave up music for astronomy. Behind the 2 broken mirrors lay more than 400 that worked.""",
-    'share_title': """1781, two cracked mirrors &middot; LEADERS FILES""",
+    'share_title': """1781, two failed castings &middot; LEADERS FILES""",
     'share_text': """One line of courage for today &mdash; in 1781 William Herschel cast telescope mirrors in his own basement and failed twice: the first cracked, the second ran out onto the floor. On 13 March that year the 42-year-old music teacher found a new planet, Uranus. &middot; LEADERS FILES""",
     'sources_html': """<li>Wikipedia, &lsquo;William Herschel&rsquo; &mdash; his birth on 15 November 1738 and death on 25 August 1822, Hastenbeck and England in 1757, the desertion charge and pardon of 1782, Bath in 1766, 16 hours of grinding, the journal of 1774, Uranus on 13 March 1781, the Copley Medal and Royal Society, the King&rsquo;s astronomer of 1782, the catalogues of nebulae, the moons of 1787 and 1789, the 40-foot telescope, his marriage and son John, infrared in 1800, the knighthood of 1816, the society of 1820 and his death. https://en.wikipedia.org/wiki/William_Herschel</li>
       <li>Britannica, &lsquo;William Herschel&rsquo; &mdash; his birth in 1738, the occupation of Hanover and his escape in 1757, Bath in 1766, the 2 failed castings of 1781 (the first cracked, the second ran onto the flagstones), Uranus on 13 March 1781, the Copley Medal and the pension of 200 pounds in 1782, the magnification of 5,787 times, 848 double stars and 2,500 nebulae, and the knighthood of 1816. https://www.britannica.com/biography/William-Herschel</li>
@@ -204,7 +204,7 @@ The portrait is a secondary editorial image made from the portrait by Lemuel Fra
     'timeline': [
         {"k": "1", "name": "A boy with an oboe", "year": "1738 — 1766", "sub": ["15 November 1738", "1757", "1766"], "title": "A boy with an oboe", "body": "A band boy is pushed out of Hanover by war, crosses to England, copies music, and becomes organist at Bath."},
         {"k": "2", "name": "The musician who ground mirrors", "year": "1766 — 1774", "sub": ["1766", "24 August 1772", "1 March 1774"], "title": "The musician who ground mirrors", "body": "He learns telescope making from an optics book, grinds mirrors 16 hours a day with his sister, and opens an astronomical journal."},
-        {"k": "3", "name": "Two cracked mirrors", "year": "1781", "sub": ["1781", "13 March 1781", "1781"], "title": "Two cracked mirrors", "body": "In the year his casting fails twice, he finds a moving object in Gemini that proves to be the planet Uranus."},
+        {"k": "3", "name": "Two failed castings", "year": "1781", "sub": ["1781", "13 March 1781", "1781"], "title": "Two failed castings", "body": "In the year his casting fails twice, he finds a moving object in Gemini that proves to be the planet Uranus."},
         {"k": "4", "name": "Counting the sky", "year": "1781 — 1789", "sub": ["1782", "11 January 1787", "1789"], "title": "Counting the sky", "body": "On a pension of 200 pounds he leaves music, catalogues nebulae and moons, and raises the 40-foot telescope."},
         {"k": "5", "name": "83 years", "year": "1789 — 1822", "sub": ["7 March 1792", "April 1800", "25 August 1822"], "title": "83 years", "body": "He has a son, discovers infrared light, becomes the first president of the Astronomical Society, and dies at 83."},
     ],

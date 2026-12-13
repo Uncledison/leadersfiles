@@ -60,19 +60,19 @@ STORY = {
     ],
     'filebox_title': """사건 파일""",
     'lead_html': """<span class="hl">1791년 7월 14일 밤, 버밍엄의 폭도가 조지프 프리스틀리의 교회 2곳을 불태우고 그의 집으로 몰려갔다.</span> 사흘 동안 그의 실험실과 원고, 평생 모은 기구가 모두 재가 됐다. 다른 이교도들의 집 26채와 교회 3곳도 함께 탔다. 17년 전 산화수은에서 산소를 분리했던 손이, 이제는 재에서 무엇이 남았는지 세고 있었다. 그는 런던으로, 다시 미국으로 갔다. 실험실은 사라졌지만 질문은 남았다.""",
-    'article_html': """<h2><span class="num">01</span>1733 — 1761, 목사가 되지 못한 소년</h2>
+    'article_html': """<h2><span class="num">01</span>1733 — 1761, 말더듬이 소년</h2>
     <p>조지프 프리스틀리는 1733년 3월 요크셔 버스톨 근처 필드헤드에서 태어났다. 옷감을 마무리하는 장인이던 아버지 조너스 프리스틀리와 어머니 메리 스위프트 사이의 6남매 중 맏이였다. 1살 때 할아버지 집으로 보내졌고, 어머니가 세상을 떠난 뒤 6살에 집으로 돌아왔다. 아버지가 1741년 다시 장가들자 그는 3마일 떨어진 헥먼드와이크의 고모 사라 키글리 집에서 자랐다. 아이가 없던 고모는 그를 목사로 만들려고 최선의 교육을 붙여 주었다.</p>
     <p>그는 4살에 웨스트민스터 소요리문답 107문과 답을 한 글자도 틀리지 않고 외웠다고 전해진다. 어릴 때부터 그리스어와 라틴어, 히브리어를 배웠다. 1749년 무렵 큰 병을 앓고 죽는다고 생각했는데, 그 뒤로 말을 더듬게 됐다. 평생 남은 말더듬이었다. 목사가 되려던 계획도 그때 접어야 했다.</p>
     <p>1752년 노샘프턴셔의 데번트리 아카데미에 들어갔다. 이미 읽은 책이 많아 첫 2년 과정을 건너뛸 수 있었고, 자유로운 분위기 속에서 이성주의 신학으로 더 나아갔다. 1755년 서퍽의 니덤마켓에서 첫 목회를 맡았지만 교인들은 그의 신학이 얼마나 파격적인지 알고 나서 발길을 끊었다. 고모도 그가 칼뱅주의를 떠난 것을 알고는 더 이상 돕지 않았다. 1758년 체셔의 낸트위치로 옮겨 학교를 세웠고, 마음에 차지 않던 영어 문법책 대신 1761년 《영어 문법 입문》을 직접 썼다.</p>
 
     <h2><span class="num">02</span>1762 — 1774, 공기를 재는 사람</h2>
-    <p>1761년 워링턴 아카데미의 언어·수사학 교사가 됐고, 1762년 6월 23일 메리 윌킨슨과 결혼했다. 1765년 벤저민 프랭클린을 만난 것이 전기가 됐다. 그의 권유로 1767년 《전기의 역사와 현재 상태》를 냈고, 그해 탄산수를 만드는 방법을 찾아냈다. 1766년에는 전기 연구로 왕립학회 회원이 됐다. 1773년 셸번 백작의 사서 겸 교사가 되면서 실험에 쓸 시간과 돈이 생겼다.</p>
+    <p>1761년 워링턴 아카데미의 언어·수사학 교사가 됐고, 1762년 6월 23일 메리 윌킨슨과 결혼했다. 1765년 벤저민 프랭클린을 만난 것이 전기가 됐다. 1766년 전기 연구로 왕립학회 회원이 됐고, 1767년에는 그의 권유로 《전기의 역사와 현재 상태》를 냈으며 그해 탄산수를 만드는 방법을 찾아냈다. 1773년 셸번 백작의 사서 겸 교사가 되면서 실험에 쓸 시간과 돈이 생겼다.</p>
     <p>1774년 8월 1일, 그는 볼록렌즈로 태양빛을 모아 산화수은을 가열했다. 유리병 안에서 기체가 올라왔다. 촛불은 그 안에서 더 세게 탔고, 쥐는 오래 살았다. 그는 먼저 쥐에게, 다음에는 자기 자신에게 그 공기를 들이마시게 하고 이렇게 적었다. 촛불이 타고 숨을 쉬는 데는 보통 공기보다 5배에서 6배나 낫다고. 이름은 &lsquo;탈플로지스톤 공기&rsquo;라 붙였다. 오늘 우리가 산소라고 부르는 기체다.</p>
     <p>그해 가을 파리에 갔을 때 그는 실험을 앙투안 라부아지에에게 보여 주었다. 라부아지에는 그 데이터로 연소와 호흡의 이론을 다시 세웠고, 원소로서의 산소를 설명했다. 정작 프리스틀리는 평생 플로지스톤설을 버리지 않았다. 새 화학이 자리를 잡을수록 그는 점점 혼자가 됐다.</p>
 
     <h2><span class="num">03</span>1780 — 1788, 화약을 쌓는 목사</h2>
     <p>1780년 버밍엄 뉴미팅의 목사가 됐다. 설교와 교육은 일요일에만 맡는 조건이었고, 봉급은 100기니였다. 1781년에는 교인 150명을 가르쳤다. 이 도시에서 그는 매슈 볼턴, 제임스 와트, 조시아 웨지우드, 에라스무스 다윈이 모인 루나 소사이어티에 들어가 매달 실험과 발명을 이야기했다.</p>
-    <p>그의 글은 실험실 밖에서도 불을 댕겼다. 1782년 《기독지교의 부패사》는 삼위일체를 부정했고, 1785년 《자유 탐구의 중요성과 범위》에서 그는 이렇게 썼다. &lsquo;우리는 오류와 미신의 낡은 건물 아래에 화약을 하나하나 쌓고 있습니다. 작은 불꽃 하나가 곧 그것을 폭발시킬 수 있습니다.&rsquo; 이 문장 때문에 그는 &lsquo;화약 조&rsquo;라는 별명을 얻었다. 프랑스 혁명을 지지하는 발언과 함께, 그 별명은 정부와 이웃에게 위협으로 읽혔다.</p>
+    <p>그의 글은 실험실 밖에서도 불을 댕겼다. 1782년 《기독교의 부패사》는 삼위일체를 부정했고, 1785년 《자유 탐구의 중요성과 범위》에서 그는 이렇게 썼다. &lsquo;우리는 오류와 미신의 낡은 건물 아래에 화약을 하나하나 쌓고 있습니다. 작은 불꽃 하나가 곧 그것을 폭발시킬 수 있습니다.&rsquo; 이 문장 때문에 그는 &lsquo;화약 조&rsquo;라는 별명을 얻었다. 프랑스 혁명을 지지하는 발언과 함께, 그 별명은 정부와 이웃에게 위협으로 읽혔다.</p>
     <p>1788년 그는 노예무역을 반대하는 설교를 했고, 그 안에서 노예를 &lsquo;잉글랜드인만큼 잔인하게 다루는 나라는 없다&rsquo;고 말했다. 실험실에서는 계속 공기를 재고 있었다. 그가 옳았던 것과 틀렸던 것이 한 사람 안에 같이 쌓이고 있었다.</p>
 
     <h2><span class="num">04</span>1791, 3일</h2>
@@ -162,7 +162,7 @@ STORY_EN = {
         ('Dies at Northumberland, aged 70', '6 February 1804'),
     ],
     'lead_html': """<span class="hl">On the night of 14 July 1791 a Birmingham mob burned Joseph Priestley&rsquo;s two churches and moved on to his house.</span> Over 3 days his laboratory, his manuscripts and the instruments of a lifetime went up in smoke, along with 26 other Dissenters&rsquo; houses and 3 more churches. The hand that had isolated oxygen from mercuric oxide 17 years earlier was now counting what was left in the ash. He went to London, and then to America. The laboratory was gone; the questions were not.""",
-    'article_html': """<h2><span class="num">01</span>1733 &mdash; 1761, a boy who could not be a minister</h2>
+    'article_html': """<h2><span class="num">01</span>1733 &mdash; 1761, the boy with a stutter</h2>
     <p>Joseph Priestley was born in March 1733 at Fieldhead near Birstall in Yorkshire, the eldest of 6 children of Jonas Priestley, a cloth finisher, and Mary Swift. He was sent to his grandfather at about 1, and came home at 6 after his mother died. When his father remarried in 1741 he went to live with his childless aunt Sarah Keighley at Heckmondwike, 3 miles away, who set out to educate him for the ministry.</p>
     <p>At 4 he is said to have recited all 107 questions and answers of the Westminster Shorter Catechism without a mistake. He learned Greek, Latin and Hebrew. Around 1749 a serious illness made him believe he was dying, and it left him with a permanent stutter. The ministry had to wait.</p>
     <p>In 1752 he entered Daventry Academy, where he was allowed to skip the first 2 years and moved further towards rational Dissent. His first ministry, at Needham Market in Suffolk in 1755, went badly: attendance and donations fell away when the congregation learned how far his theology had gone, and his aunt cut off her support when she found he was no longer a Calvinist. In 1758 he moved to Nantwich, where the congregation cared less and his school succeeded. Appalled by the English grammars on sale, he wrote his own Rudiments of English Grammar in 1761.</p>
@@ -208,7 +208,7 @@ For the riots, Wikipedia states that 26 other Dissenters&rsquo; houses and 3 mor
 
 The portrait is a secondary editorial image made from the pastel by James Sharples of about 1797, in the public domain.""",
     'timeline': [
-        {"k": "1", "name": "A boy who could not be a minister", "year": "1733 — 1761", "sub": ["24 March 1733", "1749", "1761"], "title": "A boy who could not be a minister", "body": "A boy raised for the ministry loses his speech to illness, loses his first congregation, and writes his own English grammar."},
+        {"k": "1", "name": "The boy with a stutter", "year": "1733 — 1761", "sub": ["24 March 1733", "1749", "1761"], "title": "The boy with a stutter", "body": "A boy raised for the ministry loses his speech to illness, loses his first congregation, and writes his own English grammar."},
         {"k": "2", "name": "The man who weighed air", "year": "1762 — 1774", "sub": ["23 June 1762", "1773", "1 August 1774"], "title": "The man who weighed air", "body": "He marries, enters the Royal Society on his electrical work, and at Lord Shelburne&rsquo;s house heats mercuric oxide to isolate a new air."},
         {"k": "3", "name": "The gunpowder minister", "year": "1780 — 1788", "sub": ["1780", "1782", "1785"], "title": "The gunpowder minister", "body": "In Birmingham he experiments with the Lunar Society and earns the name 'Gunpowder Joe' with his writings against the Trinity."},
         {"k": "4", "name": "3 days", "year": "1791", "sub": ["14 July 1791", "17 July 1791", "July 1791"], "title": "3 days", "body": "A mob against a Bastille Day dinner burns 2 churches and his house and laboratory, and he flees to London."},
