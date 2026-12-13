@@ -481,6 +481,16 @@ LINEUP = [
     "years": "1732 — 1792",
     "hook": "글을 배우지 못한 이발사가 물레방아 옆에 공장을 세웠다"
    },
+ {
+    "name": "조지 스티븐슨",
+    "years": "1781 — 1848",
+    "hook": "17살까지 글을 몰랐던 소년이 450명을 태운 기차를 몰았다"
+   },
+ {
+    "name": "제임스 J. 힐",
+    "years": "1838 — 1916",
+    "hook": "한쪽 눈이 멀고 14살에 학교를 떠난 소년이 1,700마일을 놓았다"
+   },
   ]
  },
  {
@@ -970,6 +980,11 @@ LINEUP = [
     "years": "1868 — 1953",
     "hook": "희랍어 전공자가 기름 방울로 전자의 전하를 쟀다"
    },
+ {
+    "name": "앙리 푸앵카레",
+    "years": "1854 — 1912",
+    "hook": "상을 받은 논문이 틀렸다는 것을 스스로 찾아냈다"
+   },
   ]
  },
  {
@@ -1448,6 +1463,16 @@ LINEUP = [
     "years": "1819 — 1896",
     "hook": "포격 속 도시로 걸어 들어가 아이 3명을 데려왔다"
    },
+ {
+    "name": "메리 에드워즈 워커",
+    "years": "1832 — 1919",
+    "hook": "여자라 거절당한 군의관이 적진에서 4개월을 갇혔다"
+   },
+ {
+    "name": "존 미어",
+    "years": "1838 — 1914",
+    "hook": "6주 동안 눈을 잃고 1,000마일을 걸어 요세미티에 갔다"
+   },
   ]
  }
 ]
@@ -1556,7 +1581,9 @@ LEADERS_EN = [
    {"name": "Rudolf Diesel", "years": "1858 — 1913", "hook": "Through an explosion and lawsuits he built an engine of 26.2 per cent", "story": "diesel-1897"},
    {"name": "Ernst Abbe", "years": "1840 — 1905", "hook": "He remembered his father&rsquo;s 14-hour day and gave his firm 8 hours", "story": "abbe-1900"},
    {"name": "Eli Whitney", "years": "1765 — 1825", "hook": "He turned a pound a day into 55, and was left with debt", "story": "whitney-1793"},
-   {"name": "Richard Arkwright", "years": "1732 — 1792", "hook": "A barber who never went to school built a mill by a waterwheel", "story": "arkwright-1785"},  ]
+   {"name": "Richard Arkwright", "years": "1732 — 1792", "hook": "A barber who never went to school built a mill by a waterwheel", "story": "arkwright-1785"},
+   {"name": "George Stephenson", "years": "1781 — 1848", "hook": "Illiterate until 17, he drove the first public train of 450 people", "story": "stephenson-1825"},
+   {"name": "James J. Hill", "years": "1838 — 1916", "hook": "Blind in one eye and out of school at 14, he built 1,700 miles without a subsidy", "story": "hill-1893"},  ]
  },
  {
   "id": "sci",
@@ -1661,7 +1688,8 @@ LEADERS_EN = [
    {"name": "Alice Hamilton", "years": "1869 — 1970", "hook": "She traced lead through more than 70 processes and became Harvard&rsquo;s first woman faculty member", "story": "hamilton-1910"},
    {"name": "Oliver Heaviside", "years": "1850 — 1925", "hook": "He left school at 16 and cut Maxwell&rsquo;s 20 equations to 4", "story": "heaviside-1884"},
    {"name": "Sophie Germain", "years": "1776 — 1831", "hook": "Barred from the schools, she wrote under a male student&rsquo;s name", "story": "germain-1816"},
-   {"name": "Robert Millikan", "years": "1868 — 1953", "hook": "A classics major measured the electron&rsquo;s charge with a drop of oil", "story": "millikan-1909"},  ]
+   {"name": "Robert Millikan", "years": "1868 — 1953", "hook": "A classics major measured the electron&rsquo;s charge with a drop of oil", "story": "millikan-1909"},
+   {"name": "Henri Poincar\u00e9", "years": "1854 — 1912", "hook": "He found that the paper which won him a prize was wrong", "story": "poincare-1889"},  ]
  },
  {
   "id": "lead",
@@ -1764,6 +1792,8 @@ LEADERS_EN = [
    {"name": "Pablo Casals", "years": "1876 — 1973", "hook": "He practised a thrift-shop score for 13 years and opened the cello&rsquo;s age", "story": "casals-1889"},
    {"name": "Ignacy Jan Paderewski", "years": "1860 — 1941", "hook": "He left the stage to speak for Poland and signed its treaty in 1919", "story": "paderewski-1919"},
    {"name": "Elizabeth Blackwell", "years": "1821 — 1910", "hook": "Refused by every school, she entered on 150 students&rsquo; votes and became America&rsquo;s first woman doctor", "story": "blackwell-1849"},
-   {"name": "Clara Schumann", "years": "1819 — 1896", "hook": "She walked into a city under fire for her 3 children", "story": "schumann-1849"},  ]
+   {"name": "Clara Schumann", "years": "1819 — 1896", "hook": "She walked into a city under fire for her 3 children", "story": "schumann-1849"},
+   {"name": "Mary Edwards Walker", "years": "1832 — 1919", "hook": "Refused as a surgeon for being a woman, she spent 4 months a prisoner", "story": "walker-1864"},
+   {"name": "John Muir", "years": "1838 — 1914", "hook": "6 weeks without sight sent him walking 1,000 miles", "story": "muir-1867"},  ]
  }
 ]
