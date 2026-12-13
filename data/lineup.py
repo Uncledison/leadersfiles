@@ -526,6 +526,11 @@ LINEUP = [
     "years": "1875 — 1971",
     "hook": "4,000만 달러를 잃고 58살에 자기 매장 카운터에 섰다"
    },
+   {
+    "name": "찰스 프랜시스 브러시",
+    "years": "1849 — 1929",
+    "hook": "거리에 전기를 밝힌 사람이 뒤뜰에 17미터 풍차를 세웠다"
+   },
   ]
  },
  {
@@ -1050,6 +1055,16 @@ LINEUP = [
     "years": "1845 — 1921",
     "hook": "거울에 유제를 바를 수 없어, 수은 위에 판을 세웠다"
    },
+   {
+    "name": "오토 릴리엔탈",
+    "years": "1848 — 1896",
+    "hook": "2,000번 넘게 날았고, 마지막 비행은 15미터에서 끝났다"
+   },
+   {
+    "name": "발터 네른스트",
+    "years": "1864 — 1941",
+    "hook": "절대 영도에서 엔트로피가 0이 된다고 썼고, 아들 2명을 잃었다"
+   },
   ]
  },
  {
@@ -1573,6 +1588,16 @@ LINEUP = [
     "years": "1840 — 1917",
     "hook": "실물을 떴다는 모함에 모델 사진으로 답했다"
    },
+   {
+    "name": "안나 파블로바",
+    "years": "1881 — 1931",
+    "hook": "병약해서 떨어졌던 9살, 20년 뒤 세계를 돈 백조"
+   },
+   {
+    "name": "클로드 모네",
+    "years": "1840 — 1926",
+    "hook": "거듭 떨어지고 빚에 쫓기면서도, 83살에 다시 색을 찾았다"
+   },
   ]
  }
 ]
@@ -1691,6 +1716,7 @@ LEADERS_EN = [
    {"name": "Louis Daguerre", "years": "1787 — 1851", "hook": "On the night of the fire he shouted to save the plates on the fifth floor", "story": "daguerre-1839"},
    {"name": "Charles Lindbergh", "years": "1902 — 1974", "hook": "Down by parachute 4 times, he crossed the Atlantic on the 5th", "story": "lindbergh-1927"},
    {"name": "James Cash Penney", "years": "1875 — 1971", "hook": "Having lost 40 million dollars, he stood at his own counter at 58", "story": "penney-1933"},
+   {"name": "Charles Francis Brush", "years": "1849 — 1929", "hook": "The man who lit the streets put a 17-metre windmill in his garden", "story": "brush-1888"},
   ]
  },
  {
@@ -1804,6 +1830,8 @@ LEADERS_EN = [
    {"name": "Antoine Lavoisier", "years": "1743 — 1794", "hook": "The man who named oxygen, guillotined at 50 as a tax farmer", "story": "lavoisier-1794"},
    {"name": "Mary Anning", "years": "1799 — 1847", "hook": "She found her first skeleton at 12 and stopped at a learned society's door", "story": "anning-1833"},
    {"name": "Gabriel Lippmann", "years": "1845 — 1921", "hook": "Unable to coat a mirror, he stood his plate in mercury", "story": "lippmann-1891"},
+   {"name": "Otto Lilienthal", "years": "1848 — 1896", "hook": "More than 2,000 flights, and the last one ended at 15 metres", "story": "lilienthal-1896"},
+   {"name": "Walther Nernst", "years": "1864 — 1941", "hook": "He wrote that entropy reaches zero at absolute zero, after losing both sons", "story": "nernst-1906"},
   ]
  },
  {
@@ -1917,6 +1945,8 @@ LEADERS_EN = [
    {"name": "Thomas Barnardo", "years": "1845 — 1905", "hook": "A boy turned away died; from then on the door stayed open", "story": "barnardo-1870"},
    {"name": "Lewis Hine", "years": "1874 — 1940", "hook": "When the mills banned cameras he went in as a postcard seller", "story": "hine-1909"},
    {"name": "Auguste Rodin", "years": "1840 — 1917", "hook": "Accused of casting from life, he answered with photographs", "story": "rodin-1877"},
+   {"name": "Anna Pavlova", "years": "1881 — 1931", "hook": "Rejected at 9 as too frail, she became the swan who toured the world for 20 years", "story": "pavlova-1905"},
+   {"name": "Claude Monet", "years": "1840 — 1926", "hook": "Rejected year after year, he found colour again at 83", "story": "monet-1923"},
   ]
  }
 ]
