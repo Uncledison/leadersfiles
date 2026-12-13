@@ -491,6 +491,11 @@ LINEUP = [
     "years": "1838 — 1916",
     "hook": "한쪽 눈이 멀고 14살에 학교를 떠난 소년이 1,700마일을 놓았다"
    },
+ {
+    "name": "조시아 웨지우드",
+    "years": "1730 — 1795",
+    "hook": "다리를 잃은 이듬해 왕과 황후의 식기를 만들었다"
+   },
   ]
  },
  {
@@ -985,6 +990,16 @@ LINEUP = [
     "years": "1854 — 1912",
     "hook": "상을 받은 논문이 틀렸다는 것을 스스로 찾아냈다"
    },
+ {
+    "name": "조지프 프리스틀리",
+    "years": "1733 — 1804",
+    "hook": "1791년 사흘 동안 교회와 집과 실험실이 탔다"
+   },
+ {
+    "name": "윌리엄 허셜",
+    "years": "1738 — 1822",
+    "hook": "거울이 두 번 깨진 해에 천왕성을 찾았다"
+   },
   ]
  },
  {
@@ -1473,6 +1488,16 @@ LINEUP = [
     "years": "1838 — 1914",
     "hook": "6주 동안 눈을 잃고 1,000마일을 걸어 요세미티에 갔다"
    },
+ {
+    "name": "올라우다 에퀴아노",
+    "years": "1745 — 1797",
+    "hook": "11살에 납치된 소년이 40파운드로 자기 몸을 샀다"
+   },
+ {
+    "name": "메리 울스턴크래프트",
+    "years": "1759 — 1797",
+    "hook": "여자가 약한 것은 교육이 없어서라고 썼다"
+   },
   ]
  }
 ]
@@ -1583,7 +1608,9 @@ LEADERS_EN = [
    {"name": "Eli Whitney", "years": "1765 — 1825", "hook": "He turned a pound a day into 55, and was left with debt", "story": "whitney-1793"},
    {"name": "Richard Arkwright", "years": "1732 — 1792", "hook": "A barber who never went to school built a mill by a waterwheel", "story": "arkwright-1785"},
    {"name": "George Stephenson", "years": "1781 — 1848", "hook": "Illiterate until 17, he drove the first public train of 450 people", "story": "stephenson-1825"},
-   {"name": "James J. Hill", "years": "1838 — 1916", "hook": "Blind in one eye and out of school at 14, he built 1,700 miles without a subsidy", "story": "hill-1893"},  ]
+   {"name": "James J. Hill", "years": "1838 — 1916", "hook": "Blind in one eye and out of school at 14, he built 1,700 miles without a subsidy", "story": "hill-1893"},
+   {"name": "Josiah Wedgwood", "years": "1730 — 1795", "hook": "The year after he lost a leg he made services for a queen and an empress", "story": "wedgwood-1768"},
+  ]
  },
  {
   "id": "sci",
@@ -1689,7 +1716,10 @@ LEADERS_EN = [
    {"name": "Oliver Heaviside", "years": "1850 — 1925", "hook": "He left school at 16 and cut Maxwell&rsquo;s 20 equations to 4", "story": "heaviside-1884"},
    {"name": "Sophie Germain", "years": "1776 — 1831", "hook": "Barred from the schools, she wrote under a male student&rsquo;s name", "story": "germain-1816"},
    {"name": "Robert Millikan", "years": "1868 — 1953", "hook": "A classics major measured the electron&rsquo;s charge with a drop of oil", "story": "millikan-1909"},
-   {"name": "Henri Poincar\u00e9", "years": "1854 — 1912", "hook": "He found that the paper which won him a prize was wrong", "story": "poincare-1889"},  ]
+   {"name": "Henri Poincar\u00e9", "years": "1854 — 1912", "hook": "He found that the paper which won him a prize was wrong", "story": "poincare-1889"},
+   {"name": "Joseph Priestley", "years": "1733 — 1804", "hook": "In 1791 his church, house and laboratory burned for 3 days", "story": "priestley-1791"},
+   {"name": "William Herschel", "years": "1738 — 1822", "hook": "The year 2 mirrors cracked he found a new planet", "story": "herschel-1781"},
+  ]
  },
  {
   "id": "lead",
@@ -1794,6 +1824,9 @@ LEADERS_EN = [
    {"name": "Elizabeth Blackwell", "years": "1821 — 1910", "hook": "Refused by every school, she entered on 150 students&rsquo; votes and became America&rsquo;s first woman doctor", "story": "blackwell-1849"},
    {"name": "Clara Schumann", "years": "1819 — 1896", "hook": "She walked into a city under fire for her 3 children", "story": "schumann-1849"},
    {"name": "Mary Edwards Walker", "years": "1832 — 1919", "hook": "Refused as a surgeon for being a woman, she spent 4 months a prisoner", "story": "walker-1864"},
-   {"name": "John Muir", "years": "1838 — 1914", "hook": "6 weeks without sight sent him walking 1,000 miles", "story": "muir-1867"},  ]
+   {"name": "John Muir", "years": "1838 — 1914", "hook": "6 weeks without sight sent him walking 1,000 miles", "story": "muir-1867"},
+   {"name": "Olaudah Equiano", "years": "1745 — 1797", "hook": "Kidnapped at 11, he bought his own body for 40 pounds", "story": "equiano-1766"},
+   {"name": "Mary Wollstonecraft", "years": "1759 — 1797", "hook": "She wrote that women were weak only because they were not taught", "story": "wollstonecraft-1792"},
+  ]
  }
 ]
