@@ -100,7 +100,7 @@ STORY = {
 
 초상은 1877년 판화집에 실린 조각 초상(퍼블릭 도메인)을 바탕으로 만든 2차적 에디토리얼 이미지입니다. 1788년 다비드의 그림은 부인과 함께 그려져 단독 초상으로 쓰기 어려워 바탕으로 삼지 않았습니다.""",
     'timeline': [
-        {"k": "1단계", "name": "법학을 공부한 화학자", "year": "1743 — 1768", "sub": ["1743.08.26", "1764", "1768"], "title": "법학을 공부한 화학자", "body": "부유한 법조인 집안에서 태어나 5살에 재산을 물려받고, 법학을 마친 뒤 25살에 아카데미 회원이 됩니다. 같은 해 청부인 지분을 사서 연구비를 마련합니다."},
+        {"k": "1단계", "name": "법학을 공부한 화학자", "year": "1743 — 1768", "sub": ["1743.08.26", "1764", "1768"], "title": "법학을 공부한 화학자", "body": "부유한 법조인 집안에서 태어나 5살에 재산을 물려받고, 법학을 마친 뒤 25살에 아카데미 회원이 됩니다. 그 무렵 청부인 지분을 사서 연구비를 마련합니다."},
         {"k": "2단계", "name": "저울이 말하게 하다", "year": "1772 — 1783", "sub": ["1772.10.20", "1775.04.26", "1778"], "title": "저울이 말하게 하다", "body": "밀폐 용기에서 금속을 태워 무게를 재고, 공기의 한 성분이 결합한다는 것을 밝혀 1778년 그 성분을 산소라고 부릅니다."},
         {"k": "3단계", "name": "이름을 바꾸다", "year": "1787 — 1789", "sub": ["1787", "1788", "1789"], "title": "이름을 바꾸다", "body": "화학 명명법을 새로 만들고 《화학 원소론》에 33가지 원소를 싣습니다. 다비드가 부부의 초상을 그립니다."},
         {"k": "4단계", "name": "연구소를 잃다", "year": "1791 — 1793", "sub": ["1791.03", "1792", "1793.11.30"], "title": "연구소를 잃다", "body": "청부인 조합이 폐지되고 아스널의 연구소에서 나온 뒤, 체포 명령이 내려지자 스스로 수도원에 출두합니다."},
@@ -196,7 +196,7 @@ The exchange with judge Coffinhal is widely repeated but has no contemporary rec
 
 The portrait is a secondary editorial image made from a public-domain engraved portrait in an 1877 collection. David&rsquo;s painting of 1788 shows him with his wife and was not used as the base.""",
     'timeline': [
-        {"k": "1", "name": "A chemist who read law", "year": "1743 — 1768", "sub": ["26 August 1743", "1764", "1768"], "title": "A chemist who read law", "body": "Born into a legal family, he inherits a fortune at 5, finishes law, and at 25 joins the Academy. The same year he buys a share in the Ferme to pay for his research."},
+        {"k": "1", "name": "A chemist who read law", "year": "1743 — 1768", "sub": ["26 August 1743", "1764", "1768"], "title": "A chemist who read law", "body": "Born into a legal family, he inherits a fortune at 5, finishes law, and at 25 joins the Academy. About the same time he buys a share in the Ferme to pay for his research."},
         {"k": "2", "name": "Letting the balance speak", "year": "1772 — 1783", "sub": ["20 October 1772", "26 April 1775", "1778"], "title": "Letting the balance speak", "body": "He burns metals in sealed vessels and weighs them, shows that one part of the air combines with them, and in 1778 names that part oxygen."},
         {"k": "3", "name": "Renaming the world", "year": "1787 — 1789", "sub": ["1787", "1788", "1789"], "title": "Renaming the world", "body": "He sets out a new chemical nomenclature and lists 33 elements in the Traité. David paints the couple."},
         {"k": "4", "name": "Losing the laboratory", "year": "1791 — 1793", "sub": ["March 1791", "1792", "30 November 1793"], "title": "Losing the laboratory", "body": "The Ferme is abolished, he leaves the Arsenal, and when the arrest order comes he gives himself up at a convent."},
