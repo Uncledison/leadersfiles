@@ -516,6 +516,16 @@ LINEUP = [
     "years": "1787 — 1851",
     "hook": "불이 난 밤, 5층의 사진판을 지켜 달라고 소리쳤다"
    },
+   {
+    "name": "찰스 린드버그",
+    "years": "1902 — 1974",
+    "hook": "4번 낙하산으로 내려온 조종사가 5번째로 대서양을 건넜다"
+   },
+   {
+    "name": "제임스 캐시 페니",
+    "years": "1875 — 1971",
+    "hook": "4,000만 달러를 잃고 58살에 자기 매장 카운터에 섰다"
+   },
   ]
  },
  {
@@ -1035,6 +1045,11 @@ LINEUP = [
     "years": "1799 — 1847",
     "hook": "12살에 첫 골격을 캐고, 학회 문 앞에서 멈췄다"
    },
+   {
+    "name": "가브리엘 립만",
+    "years": "1845 — 1921",
+    "hook": "거울에 유제를 바를 수 없어, 수은 위에 판을 세웠다"
+   },
   ]
  },
  {
@@ -1548,6 +1563,16 @@ LINEUP = [
     "years": "1845 — 1905",
     "hook": "자리가 없어 돌려보낸 소년이 죽자, 문을 열어 두었다"
    },
+   {
+    "name": "루이스 하인",
+    "years": "1874 — 1940",
+    "hook": "공장이 사진을 막자 엽서 장수가 되어 들어갔다"
+   },
+   {
+    "name": "오귀스트 로댕",
+    "years": "1840 — 1917",
+    "hook": "실물을 떴다는 모함에 모델 사진으로 답했다"
+   },
   ]
  }
 ]
@@ -1664,6 +1689,8 @@ LEADERS_EN = [
    {"name": "Cyrus West Field", "years": "1819 — 1892", "hook": "3 cables snapped; the 4th joined two continents", "story": "field-1866"},
    {"name": "Joseph Marie Jacquard", "years": "1752 — 1834", "hook": "He built a loom to spare the weavers, and the weavers broke it", "story": "jacquard-1805"},
    {"name": "Louis Daguerre", "years": "1787 — 1851", "hook": "On the night of the fire he shouted to save the plates on the fifth floor", "story": "daguerre-1839"},
+   {"name": "Charles Lindbergh", "years": "1902 — 1974", "hook": "Down by parachute 4 times, he crossed the Atlantic on the 5th", "story": "lindbergh-1927"},
+   {"name": "James Cash Penney", "years": "1875 — 1971", "hook": "Having lost 40 million dollars, he stood at his own counter at 58", "story": "penney-1933"},
   ]
  },
  {
@@ -1776,6 +1803,7 @@ LEADERS_EN = [
    {"name": "André-Marie Ampère", "years": "1775 — 1836", "hook": "His father went to the guillotine at 18; 27 years later, electrodynamics in a week", "story": "ampere-1820"},
    {"name": "Antoine Lavoisier", "years": "1743 — 1794", "hook": "The man who named oxygen, guillotined at 50 as a tax farmer", "story": "lavoisier-1794"},
    {"name": "Mary Anning", "years": "1799 — 1847", "hook": "She found her first skeleton at 12 and stopped at a learned society's door", "story": "anning-1833"},
+   {"name": "Gabriel Lippmann", "years": "1845 — 1921", "hook": "Unable to coat a mirror, he stood his plate in mercury", "story": "lippmann-1891"},
   ]
  },
  {
@@ -1887,6 +1915,8 @@ LEADERS_EN = [
    {"name": "Anne Sullivan", "years": "1866 — 1936", "hook": "Nearly blind herself, she spelled water into a 6-year-old&rsquo;s palm", "story": "sullivan-1887"},
    {"name": "Isabella Bird", "years": "1831 — 1904", "hook": "A doctor prescribed open air; she took a horse 800 miles through the Rockies", "story": "bird-1873"},
    {"name": "Thomas Barnardo", "years": "1845 — 1905", "hook": "A boy turned away died; from then on the door stayed open", "story": "barnardo-1870"},
+   {"name": "Lewis Hine", "years": "1874 — 1940", "hook": "When the mills banned cameras he went in as a postcard seller", "story": "hine-1909"},
+   {"name": "Auguste Rodin", "years": "1840 — 1917", "hook": "Accused of casting from life, he answered with photographs", "story": "rodin-1877"},
   ]
  }
 ]
