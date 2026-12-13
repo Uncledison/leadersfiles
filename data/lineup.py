@@ -499,7 +499,7 @@ LINEUP = [
    {
     "name": "존 제이콥 애스터",
     "years": "1763 — 1848",
-    "hook": "전쟁에 잃은 모피 왕국, 4년 뒤 법 한 줄로 되찾다"
+    "hook": "전쟁에 잃은 모피 왕국, 4년 뒤 법 1줄로 되찾다"
    },
    {
     "name": "사이러스 필드",
@@ -1013,7 +1013,7 @@ LINEUP = [
    {
     "name": "앙드레 마리 앙페르",
     "years": "1775 — 1836",
-    "hook": "아버지가 단두대에서 죽은 해에 18살, 27년 뒤 1주일 만에 전기역학"
+    "hook": "18살에 아버지를 잃고, 27년 뒤 1주일의 전기역학"
    },
   ]
  },
@@ -1746,7 +1746,7 @@ LEADERS_EN = [
    {"name": "Henri Poincar\u00e9", "years": "1854 — 1912", "hook": "He found that the paper which won him a prize was wrong", "story": "poincare-1889"},
    {"name": "Joseph Priestley", "years": "1733 — 1804", "hook": "In 1791 his church, house and laboratory burned for 3 days", "story": "priestley-1791"},
    {"name": "William Herschel", "years": "1738 — 1822", "hook": "The year 2 mirrors cracked he found a new planet", "story": "herschel-1781"},
-   {"name": "André-Marie Ampère", "years": "1775 — 1836", "hook": "His father went to the guillotine when he was 18; 27 years later he built electrodynamics in a week", "story": "ampere-1820"},
+   {"name": "André-Marie Ampère", "years": "1775 — 1836", "hook": "His father went to the guillotine at 18; 27 years later, electrodynamics in a week", "story": "ampere-1820"},
   ]
  },
  {
