@@ -496,6 +496,16 @@ LINEUP = [
     "years": "1730 — 1795",
     "hook": "다리를 잃은 이듬해 왕과 황후의 식기를 만들었다"
    },
+   {
+    "name": "존 제이콥 애스터",
+    "years": "1763 — 1848",
+    "hook": "전쟁에 잃은 모피 왕국, 4년 뒤 법 한 줄로 되찾다"
+   },
+   {
+    "name": "사이러스 필드",
+    "years": "1819 — 1892",
+    "hook": "3번 끊어진 케이블, 4번째에 대서양을 이었다"
+   },
   ]
  },
  {
@@ -1000,6 +1010,11 @@ LINEUP = [
     "years": "1738 — 1822",
     "hook": "거울이 두 번 깨진 해에 천왕성을 찾았다"
    },
+   {
+    "name": "앙드레 마리 앙페르",
+    "years": "1775 — 1836",
+    "hook": "아버지가 단두대에서 죽은 해에 18살, 27년 뒤 1주일 만에 전기역학"
+   },
   ]
  },
  {
@@ -1498,6 +1513,16 @@ LINEUP = [
     "years": "1759 — 1797",
     "hook": "여자가 약한 것은 교육이 없어서라고 썼다"
    },
+ {
+    "name": "앤 설리번",
+    "years": "1866 — 1936",
+    "hook": "거의 눈이 먼 20살이 6살의 손바닥에 물을 썼다"
+   },
+ {
+    "name": "이사벨라 버드",
+    "years": "1831 — 1904",
+    "hook": "의사가 권한 것은 야외였다, 말에 올라 800마일"
+   },
   ]
  }
 ]
@@ -1610,6 +1635,8 @@ LEADERS_EN = [
    {"name": "George Stephenson", "years": "1781 — 1848", "hook": "Illiterate until 17, he drove the first public train of 450 people", "story": "stephenson-1825"},
    {"name": "James J. Hill", "years": "1838 — 1916", "hook": "Blind in one eye and out of school at 14, he built 1,700 miles without a subsidy", "story": "hill-1893"},
    {"name": "Josiah Wedgwood", "years": "1730 — 1795", "hook": "The year after he lost a leg he made services for a queen and an empress", "story": "wedgwood-1768"},
+   {"name": "John Jacob Astor", "years": "1763 — 1848", "hook": "A fur empire lost to a war, won back 4 years later by one act of Congress", "story": "astor-1813"},
+   {"name": "Cyrus West Field", "years": "1819 — 1892", "hook": "3 cables snapped; the 4th joined two continents", "story": "field-1866"},
   ]
  },
  {
@@ -1719,6 +1746,7 @@ LEADERS_EN = [
    {"name": "Henri Poincar\u00e9", "years": "1854 — 1912", "hook": "He found that the paper which won him a prize was wrong", "story": "poincare-1889"},
    {"name": "Joseph Priestley", "years": "1733 — 1804", "hook": "In 1791 his church, house and laboratory burned for 3 days", "story": "priestley-1791"},
    {"name": "William Herschel", "years": "1738 — 1822", "hook": "The year 2 mirrors cracked he found a new planet", "story": "herschel-1781"},
+   {"name": "André-Marie Ampère", "years": "1775 — 1836", "hook": "His father went to the guillotine when he was 18; 27 years later he built electrodynamics in a week", "story": "ampere-1820"},
   ]
  },
  {
@@ -1827,6 +1855,8 @@ LEADERS_EN = [
    {"name": "John Muir", "years": "1838 — 1914", "hook": "6 weeks without sight sent him walking 1,000 miles", "story": "muir-1867"},
    {"name": "Olaudah Equiano", "years": "1745 — 1797", "hook": "Kidnapped at 11, he bought his own body for 40 pounds", "story": "equiano-1766"},
    {"name": "Mary Wollstonecraft", "years": "1759 — 1797", "hook": "She wrote that women were weak only because they were not taught", "story": "wollstonecraft-1792"},
+   {"name": "Anne Sullivan", "years": "1866 — 1936", "hook": "Nearly blind herself, she spelled water into a 6-year-old&rsquo;s palm", "story": "sullivan-1887"},
+   {"name": "Isabella Bird", "years": "1831 — 1904", "hook": "A doctor prescribed open air; she took a horse 800 miles through the Rockies", "story": "bird-1873"},
   ]
  }
 ]
