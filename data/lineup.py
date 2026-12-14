@@ -541,6 +541,11 @@ LINEUP = [
     "years": "1888 — 1955",
     "hook": "준비한 이야기가 떨어진 첫 수업이 500만 부가 됐다"
    },
+   {
+    "name": "헨리 J. 카이저",
+    "years": "1882 — 1967",
+    "hook": "월급이 끊긴 4개월, 그는 현장에 남았다"
+   },
   ]
  },
  {
@@ -1085,6 +1090,16 @@ LINEUP = [
     "years": "1766 — 1844",
     "hook": "57년의 일지를 남긴 손이 원소의 무게를 쟀다"
    },
+   {
+    "name": "제임스 프레스콧 줄",
+    "years": "1818 — 1889",
+    "hook": "1843년 발표 뒤에 남은 것은 질문도 반박도 아닌 침묵이었다"
+   },
+   {
+    "name": "제임스 채드윅",
+    "years": "1891 — 1974",
+    "hook": "수용소 마구간에 실험실을 만들고 중성자를 찾아냈다"
+   },
   ]
  },
  {
@@ -1623,6 +1638,16 @@ LINEUP = [
     "years": "1804 — 1876",
     "hook": "남편의 유언장을 읽고 노앙을 떠난 26살의 여자"
    },
+   {
+    "name": "에밀리 디킨슨",
+    "years": "1830 — 1886",
+    "hook": "낯선 평론가에게 시가 살아 있는지 물었다"
+   },
+   {
+    "name": "어니스트 헤밍웨이",
+    "years": "1899 — 1961",
+    "hook": "18살에 박격포에 맞고 불멸의 착각을 잃었다"
+   },
   ]
  }
 ]
@@ -1744,6 +1769,7 @@ LEADERS_EN = [
    {"name": "Charles Francis Brush", "years": "1849 — 1929", "hook": "The man who lit the streets put a 17-metre windmill in his garden", "story": "brush-1888"},
    {"name": "Glenn Curtiss", "years": "1878 — 1930", "hook": "School ended at the 8th grade; he flew 1,550 metres and was sued 9 times", "story": "curtiss-1908"},
    {"name": "Dale Carnegie", "years": "1888 — 1955", "hook": "Out of material in his first class, he asked what made them angry", "story": "dcarnegie-1912"},
+   {"name": "Henry J. Kaiser", "years": "1882 — 1967", "hook": "Four months without pay, and he stayed on the job", "story": "kaiser-1913"},
   ]
  },
  {
@@ -1861,6 +1887,8 @@ LEADERS_EN = [
    {"name": "Walther Nernst", "years": "1864 — 1941", "hook": "He wrote that entropy reaches zero at absolute zero, after losing both sons", "story": "nernst-1906"},
    {"name": "Isaac Newton", "years": "1643 — 1727", "hook": "Plague shut the university, and 2 years alone opened the calculus", "story": "newton-1665"},
    {"name": "John Dalton", "years": "1766 — 1844", "hook": "57 years of weather, written by the hand that weighed the atoms", "story": "dalton-1844"},
+   {"name": "James Prescott Joule", "years": "1818 — 1889", "hook": "1843: met with silence, he measured the same value again", "story": "joule-1843"},
+   {"name": "James Chadwick", "years": "1891 — 1974", "hook": "He built a laboratory in a camp stable and found the neutron", "story": "chadwick-1914"},
   ]
  },
  {
@@ -1977,6 +2005,8 @@ LEADERS_EN = [
    {"name": "Anna Pavlova", "years": "1881 — 1931", "hook": "Rejected at 9 as too frail, she became the swan who toured the world for 20 years", "story": "pavlova-1905"},
    {"name": "Claude Monet", "years": "1840 — 1926", "hook": "Rejected year after year, he found colour again at 83", "story": "monet-1923"},
    {"name": "George Sand", "years": "1804 — 1876", "hook": "She read her husband&rsquo;s will and left Nohant at 26", "story": "sand-1831"},
+   {"name": "Emily Dickinson", "years": "1830 — 1886", "hook": "She asked a stranger whether her verse was alive", "story": "dickinson-1862"},
+   {"name": "Ernest Hemingway", "years": "1899 — 1961", "hook": "At 18 a mortar took the illusion of immortality", "story": "hemingway-1918"},
   ]
  }
 ]
