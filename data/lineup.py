@@ -531,6 +531,16 @@ LINEUP = [
     "years": "1849 — 1929",
     "hook": "거리에 전기를 밝힌 사람이 뒤뜰에 17미터 풍차를 세웠다"
    },
+   {
+    "name": "글렌 커티스",
+    "years": "1878 — 1930",
+    "hook": "8학년이 마지막 학력이던 그가 1,550미터를 날아 소송 9건을 받았다"
+   },
+   {
+    "name": "데일 카네기",
+    "years": "1888 — 1955",
+    "hook": "준비한 이야기가 떨어진 첫 수업이 500만 부가 됐다"
+   },
   ]
  },
  {
@@ -1065,6 +1075,16 @@ LINEUP = [
     "years": "1864 — 1941",
     "hook": "절대 영도에서 엔트로피가 0이 된다고 썼고, 아들 2명을 잃었다"
    },
+   {
+    "name": "아이작 뉴턴",
+    "years": "1643 — 1727",
+    "hook": "역병이 닫은 대학, 그 2년이 미적분을 열었다"
+   },
+   {
+    "name": "존 돌턴",
+    "years": "1766 — 1844",
+    "hook": "57년의 일지를 남긴 손이 원소의 무게를 쟀다"
+   },
   ]
  },
  {
@@ -1598,6 +1618,11 @@ LINEUP = [
     "years": "1840 — 1926",
     "hook": "거듭 떨어지고 빚에 쫓기면서도, 83살에 다시 색을 찾았다"
    },
+   {
+    "name": "조르주 상드",
+    "years": "1804 — 1876",
+    "hook": "남편의 유언장을 읽고 노앙을 떠난 26살의 여자"
+   },
   ]
  }
 ]
@@ -1717,6 +1742,8 @@ LEADERS_EN = [
    {"name": "Charles Lindbergh", "years": "1902 — 1974", "hook": "Down by parachute 4 times, he crossed the Atlantic on the 5th", "story": "lindbergh-1927"},
    {"name": "James Cash Penney", "years": "1875 — 1971", "hook": "Having lost 40 million dollars, he stood at his own counter at 58", "story": "penney-1933"},
    {"name": "Charles Francis Brush", "years": "1849 — 1929", "hook": "The man who lit the streets put a 17-metre windmill in his garden", "story": "brush-1888"},
+   {"name": "Glenn Curtiss", "years": "1878 — 1930", "hook": "School ended at the 8th grade; he flew 1,550 metres and was sued 9 times", "story": "curtiss-1908"},
+   {"name": "Dale Carnegie", "years": "1888 — 1955", "hook": "Out of material in his first class, he asked what made them angry", "story": "dcarnegie-1912"},
   ]
  },
  {
@@ -1832,6 +1859,8 @@ LEADERS_EN = [
    {"name": "Gabriel Lippmann", "years": "1845 — 1921", "hook": "Unable to coat a mirror, he stood his plate in mercury", "story": "lippmann-1891"},
    {"name": "Otto Lilienthal", "years": "1848 — 1896", "hook": "More than 2,000 flights, and the last one ended at 15 metres", "story": "lilienthal-1896"},
    {"name": "Walther Nernst", "years": "1864 — 1941", "hook": "He wrote that entropy reaches zero at absolute zero, after losing both sons", "story": "nernst-1906"},
+   {"name": "Isaac Newton", "years": "1643 — 1727", "hook": "Plague shut the university, and 2 years alone opened the calculus", "story": "newton-1665"},
+   {"name": "John Dalton", "years": "1766 — 1844", "hook": "57 years of weather, written by the hand that weighed the atoms", "story": "dalton-1844"},
   ]
  },
  {
@@ -1947,6 +1976,7 @@ LEADERS_EN = [
    {"name": "Auguste Rodin", "years": "1840 — 1917", "hook": "Accused of casting from life, he answered with photographs", "story": "rodin-1877"},
    {"name": "Anna Pavlova", "years": "1881 — 1931", "hook": "Rejected at 9 as too frail, she became the swan who toured the world for 20 years", "story": "pavlova-1905"},
    {"name": "Claude Monet", "years": "1840 — 1926", "hook": "Rejected year after year, he found colour again at 83", "story": "monet-1923"},
+   {"name": "George Sand", "years": "1804 — 1876", "hook": "She read her husband&rsquo;s will and left Nohant at 26", "story": "sand-1831"},
   ]
  }
 ]
