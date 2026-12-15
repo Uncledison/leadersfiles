@@ -556,6 +556,16 @@ LINEUP = [
     "years": "1867 — 1930",
     "hook": "헛간에서 직기를 부수던 목수의 아들이 자동직기를 만들었다"
    },
+   {
+    "name": "마셜 필드",
+    "years": "1834 — 1906",
+    "hook": "불탄 매장에서 남은 상품과 직원으로 20일 만에 다시 문을 열었다"
+   },
+   {
+    "name": "구스타프 스위프트",
+    "years": "1839 — 1903",
+    "hook": "철도회사들이 모두 거절한 냉장 화차를 자비로 만들어 캐나다로 우회했다"
+   },
   ]
  },
  {
@@ -1120,6 +1130,11 @@ LINEUP = [
     "years": "1852 — 1916",
     "hook": "화합물을 만들지 않는 기체를 찾아 원소의 한 족을 세웠다"
    },
+   {
+    "name": "어니스트 로런스",
+    "years": "1901 — 1958",
+    "hook": "대공황에 돈이 끊기자 고물 80톤 자석 위에서 원자를 돌렸다"
+   },
   ]
  },
  {
@@ -1673,6 +1688,16 @@ LINEUP = [
     "years": "1806 — 1873",
     "hook": "스무 살에 삶의 목적이 무의미하다는 답을 스스로에게서 들었다"
    },
+   {
+    "name": "잭 런던",
+    "years": "1876 — 1916",
+    "hook": "5달러와 40달러, 그리고 650통의 거절 통지 사이에서 계속 썼다"
+   },
+   {
+    "name": "윌리엄 로이드 개리슨",
+    "years": "1805 — 1879",
+    "hook": "폭도에게 밧줄로 끌려가고도 1인치도 물러서지 않았다"
+   },
   ]
  }
 ]
@@ -1797,6 +1822,8 @@ LEADERS_EN = [
    {"name": "Henry J. Kaiser", "years": "1882 — 1967", "hook": "Four months without pay, and he stayed on the job", "story": "kaiser-1913"},
    {"name": "Helena Rubinstein", "years": "1872 — 1965", "hook": "No money and no English, and one suitcase of cream", "story": "rubinstein-1896"},
    {"name": "Sakichi Toyoda", "years": "1867 — 1930", "hook": "A carpenter's son built looms in a barn and broke them", "story": "toyoda-1890"},
+   {"name": "Marshall Field", "years": "1834 — 1906", "hook": "He reopened 20 days after the fire with the goods and staff he had left", "story": "mfield-1871"},
+   {"name": "Gustavus Swift", "years": "1839 — 1903", "hook": "Every railroad refused his ice-cooled car, so he built it and went through Canada", "story": "swift-1878"},
   ]
  },
  {
@@ -1918,6 +1945,7 @@ LEADERS_EN = [
    {"name": "James Chadwick", "years": "1891 — 1974", "hook": "He built a laboratory in a camp stable and found the neutron", "story": "chadwick-1914"},
    {"name": "Max Born", "years": "1882 — 1970", "hook": "The answer he gave in 1926 was accepted 28 years later", "story": "born-1926"},
    {"name": "William Ramsay", "years": "1852 — 1916", "hook": "He found a gas that combined with nothing, and gave it a column", "story": "ramsay-1894"},
+   {"name": "Ernest Lawrence", "years": "1901 — 1958", "hook": "When the Depression money ran out he spun atoms on a junk 80-ton magnet", "story": "lawrence-1931"},
   ]
  },
  {
@@ -2037,6 +2065,8 @@ LEADERS_EN = [
    {"name": "Emily Dickinson", "years": "1830 — 1886", "hook": "She asked a stranger whether her verse was alive", "story": "dickinson-1862"},
    {"name": "Ernest Hemingway", "years": "1899 — 1961", "hook": "At 18 a mortar took the illusion of immortality", "story": "hemingway-1918"},
    {"name": "John Stuart Mill", "years": "1806 — 1873", "hook": "At 20 he heard his own answer that it would not be worth it", "story": "mill-1826"},
+   {"name": "Jack London", "years": "1876 — 1916", "hook": "5 dollars, 40 dollars and 650 rejection slips, and he kept writing", "story": "london-1899"},
+   {"name": "William Lloyd Garrison", "years": "1805 — 1879", "hook": "Roped through the streets, he would not retreat a single inch", "story": "garrison-1831"},
   ]
  }
 ]
