@@ -546,6 +546,16 @@ LINEUP = [
     "years": "1882 — 1967",
     "hook": "월급이 끊긴 4개월, 그는 현장에 남았다"
    },
+   {
+    "name": "헬레나 루빈스타인",
+    "years": "1872 — 1965",
+    "hook": "돈도 영어도 없이 호주에 도착해, 가방의 크림으로 시작했다"
+   },
+   {
+    "name": "도요다 사키치",
+    "years": "1867 — 1930",
+    "hook": "헛간에서 직기를 부수던 목수의 아들이 자동직기를 만들었다"
+   },
   ]
  },
  {
@@ -1100,6 +1110,16 @@ LINEUP = [
     "years": "1891 — 1974",
     "hook": "수용소 마구간에 실험실을 만들고 중성자를 찾아냈다"
    },
+   {
+    "name": "막스 보른",
+    "years": "1882 — 1970",
+    "hook": "1926년에 낸 답을 세상이 인정한 것은 28년 뒤였다"
+   },
+   {
+    "name": "윌리엄 램지",
+    "years": "1852 — 1916",
+    "hook": "화합물을 만들지 않는 기체를 찾아 원소의 한 족을 세웠다"
+   },
   ]
  },
  {
@@ -1648,6 +1668,11 @@ LINEUP = [
     "years": "1899 — 1961",
     "hook": "18살에 박격포에 맞고 불멸의 착각을 잃었다"
    },
+   {
+    "name": "존 스튜어트 밀",
+    "years": "1806 — 1873",
+    "hook": "스무 살에 삶의 목적이 무의미하다는 답을 스스로에게서 들었다"
+   },
   ]
  }
 ]
@@ -1770,6 +1795,8 @@ LEADERS_EN = [
    {"name": "Glenn Curtiss", "years": "1878 — 1930", "hook": "School ended at the 8th grade; he flew 1,550 metres and was sued 9 times", "story": "curtiss-1908"},
    {"name": "Dale Carnegie", "years": "1888 — 1955", "hook": "Out of material in his first class, he asked what made them angry", "story": "dcarnegie-1912"},
    {"name": "Henry J. Kaiser", "years": "1882 — 1967", "hook": "Four months without pay, and he stayed on the job", "story": "kaiser-1913"},
+   {"name": "Helena Rubinstein", "years": "1872 — 1965", "hook": "No money and no English, and one suitcase of cream", "story": "rubinstein-1896"},
+   {"name": "Sakichi Toyoda", "years": "1867 — 1930", "hook": "A carpenter's son built looms in a barn and broke them", "story": "toyoda-1890"},
   ]
  },
  {
@@ -1889,6 +1916,8 @@ LEADERS_EN = [
    {"name": "John Dalton", "years": "1766 — 1844", "hook": "57 years of weather, written by the hand that weighed the atoms", "story": "dalton-1844"},
    {"name": "James Prescott Joule", "years": "1818 — 1889", "hook": "1843: met with silence, he measured the same value again", "story": "joule-1843"},
    {"name": "James Chadwick", "years": "1891 — 1974", "hook": "He built a laboratory in a camp stable and found the neutron", "story": "chadwick-1914"},
+   {"name": "Max Born", "years": "1882 — 1970", "hook": "The answer he gave in 1926 was accepted 28 years later", "story": "born-1926"},
+   {"name": "William Ramsay", "years": "1852 — 1916", "hook": "He found a gas that combined with nothing, and gave it a column", "story": "ramsay-1894"},
   ]
  },
  {
@@ -2007,6 +2036,7 @@ LEADERS_EN = [
    {"name": "George Sand", "years": "1804 — 1876", "hook": "She read her husband&rsquo;s will and left Nohant at 26", "story": "sand-1831"},
    {"name": "Emily Dickinson", "years": "1830 — 1886", "hook": "She asked a stranger whether her verse was alive", "story": "dickinson-1862"},
    {"name": "Ernest Hemingway", "years": "1899 — 1961", "hook": "At 18 a mortar took the illusion of immortality", "story": "hemingway-1918"},
+   {"name": "John Stuart Mill", "years": "1806 — 1873", "hook": "At 20 he heard his own answer that it would not be worth it", "story": "mill-1826"},
   ]
  }
 ]
