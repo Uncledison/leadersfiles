@@ -33,7 +33,8 @@ STORY = {
         ('삼촌과 다툰 뒤 가정교사로 일하다', '1890년대 말'),
         ('멜버른 윈터가든다방에서 웨이트리스로 일하다', '1890년대 말'),
         ('제임스 톰슨에게 100파운드를 빌리다', '1900년 무렵'),
-        ('크렘 발라즈를 만들어 멜버른에 살롱을 열다', '1902'),
+        ('크렘 발라즈를 만들다', '1900년 무렵'),
+        ('멜버른에 첫 살롱을 열다', '1900년 무렵'),
         ('시드니로 옮기다', '1902'),
         ('런던 살롱을 열고 에드워드 티투스와 결혼하다', '1908'),
         ('아들 로이가 태어나다', '1909.12.12'),
@@ -60,7 +61,7 @@ STORY = {
     <p>그가 처음 머문 곳은 빅토리아주 서부 콜레인에 사는 삼촌의 집이었다. 삼촌은 가게를 했다. 그 지역은 양을 기르는 곳이었고, 양털에서 나오는 라놀린은 값싸고 흔한 재료였다. 그는 크림에 라벤더와 소나무 껍질, 수련을 넣어 라놀린의 독한 냄새를 덮었다. 처음에는 가져온 단지가 다 팔렸고, 그는 직접 만들기 시작했다.</p>
     <p>삼촌과 다툰 뒤 그는 잠시 가정교사를 했고, 이어 멜버른의 윈터가든다방에서 웨이트리스로 일했다. 그 다방에서 만난 사람이 로버 티 컴퍼니의 총무 제임스 톰슨이었다. 톰슨은 그에게 100파운드를 빌려주었고, 그 돈으로 '크렘 발라즈'가 만들어졌다.</p>
 
-    <h2><span class="num">03</span>1902, 백 파운드</h2>
+    <h2><span class="num">03</span>1896 — 1902, 백 파운드</h2>
     <p>크림은 멜버른 플린더스 레인의 펠턴 그림웨이드에서 만들었다. 라놀린과 밀랍, 값싼 향료가 대부분이었고, 만드는 데 6펜스 남짓이 들었다. 파는 값은 6실링이었다. 그가 광고에 쓴 문구는 '아름다움은 힘이다'였다.</p>
     <p>호주국립초상화미술관의 앵거스 트럼블이 기록한 대로, 그는 이 크림이 "카르파티아 산맥의 희귀한 약초로 만들어 러시아에서 들여온 것"이라고 말했다. 실제로는 멜버른에서 만든 라놀린과 밀랍이었다. 그가 판 것은 재료가 아니라 문장이었다. 5년 안에 사업은 시드니로 넓어졌고, 1902년 그는 시드니로 옮겼다. 시드니의 매출은 런던에 '살롱 드 보테 발라즈'를 열 만큼이었다.</p>
 
@@ -87,13 +88,13 @@ STORY = {
 
 출생 연도는 기록이 갈립니다. 위키백과는 1872년 12월 25일, 브리태니커는 1870년 12월 25일로 적습니다. 본문은 위키백과의 1872년을 따랐고, 그래서 사망 당시 나이를 숫자로 적지 않았습니다. 두 기록의 차이 때문에 92살과 95살 중 어느 쪽도 단정할 수 없습니다.
 
-&lsquo;카르파티아 산맥의 약초&rsquo; 발언과 6펜스·6실링의 값은 위키백과가 호주국립초상화미술관의 앵거스 트럼블 기록을 인용한 부분을 따랐습니다. 광고에 쓴 문구 &lsquo;아름다움은 힘이다&rsquo;는 그가 한 말이 아니라 크림에 붙은 문구이므로, 인용 표시에 그 성격을 밝혔습니다.
+&lsquo;카르파티아 산맥의 약초&rsquo; 발언과 6펜스·6실링의 값은 위키백과가 호주국립초상화미술관의 앵거스 트럼블 기록을 인용한 부분을 따랐습니다. 멜버른 살롱을 연 해는 기록에 명시되지 않아 &lsquo;1900년 무렵&rsquo;으로 적었고, 시드니 이주 연도만 1902년으로 단정했습니다. 광고에 쓴 문구 &lsquo;아름다움은 힘이다&rsquo;는 그가 한 말이 아니라 크림에 붙은 문구이므로, 인용 표시에 그 성격을 밝혔습니다.
 
 초상은 위키미디어 공용의 퍼블릭 도메인 사진(1930년대)을 바탕으로 만든 2차적 에디토리얼 이미지이며, 클로슈 모자와 귀걸이, 진주 목걸이, 들어 올린 턱의 원판 인상을 유지했습니다.""",
     'timeline': [
         {"k": "1단계", "name": "크라쿠프", "year": "1872 — 1896", "sub": ["1872.12.25", "8자매", "스위스"], "title": "크라쿠프", "body": "유대인 가정의 8자매 가운데 맏딸로 태어나 스위스에서 의학을 잠깐 공부하고, 정해진 혼담을 물리치고 호주로 갑니다."},
         {"k": "2단계", "name": "콜레인", "year": "1896 — 1900", "sub": ["1896", "라놀린", "웨이트리스"], "title": "콜레인", "body": "양농장 지대의 삼촌 집에 머물며 라놀린으로 크림을 만들고, 삼촌과 다툰 뒤 멜버른의 다방에서 웨이트리스로 일합니다."},
-        {"k": "3단계", "name": "100파운드", "year": "1902", "sub": ["100파운드", "6펜스", "6실링"], "title": "100파운드", "body": "제임스 톰슨에게 100파운드를 빌려 크렘 발라즈를 만들고 멜버른에 살롱을 엽니다. 만드는 값 6펜스, 파는 값 6실링이었습니다."},
+        {"k": "3단계", "name": "100파운드", "year": "1896 — 1902", "sub": ["100파운드", "6펜스", "6실링"], "title": "100파운드", "body": "제임스 톰슨에게 100파운드를 빌려 크렘 발라즈를 만들고 멜버른에 살롱을 엽니다. 만드는 값 6펜스, 파는 값 6실링이었습니다."},
         {"k": "4단계", "name": "런던과 뉴욕", "year": "1908 — 1928", "sub": ["1908", "1915", "1917"], "title": "런던과 뉴욕", "body": "여성에게 대출을 해주지 않는 은행 대신 자기 돈으로 런던에 갔고, 파리와 뉴욕으로 살롱을 넓혀 제조와 도매까지 맡습니다."},
         {"k": "5단계", "name": "팔았다가 다시", "year": "1928 — 1965", "sub": ["730만 달러", "100만 달러", "1965.04.01"], "title": "팔았다가 다시", "body": "미국 사업을 730만 달러에 팔았다가 대공황 뒤 100만 달러 미만에 되사들여 회사 가치를 1억 달러까지 키웁니다."},
     ],
@@ -121,7 +122,8 @@ STORY_EN = {
         ('Works as a governess after a quarrel with her uncle', 'late 1890s'),
         ('Works as a waitress at the Winter Garden tearooms in Melbourne', 'late 1890s'),
         ('Borrows 100 pounds from James Thompson', 'around 1900'),
-        ('Makes Crème Valazé and opens a salon in Melbourne', '1902'),
+        ('Makes Crème Valazé', 'around 1900'),
+        ('Opens a salon in Melbourne', 'around 1900'),
         ('Moves to Sydney', '1902'),
         ('Opens a salon in London and marries Edward Titus', '1908'),
         ('Her son Roy is born', '12 December 1909'),
@@ -147,7 +149,7 @@ STORY_EN = {
     <p>She first stayed with an uncle who kept a shop in Coleraine, in western Victoria. The district ran sheep, and lanolin from the fleece was cheap and everywhere. She masked its pungent smell with lavender, pine bark and water lilies. At first the jars she had brought sold, and then she began to make her own.</p>
     <p>After a disagreement with her uncle she spent a period as a governess, and then took work as a waitress at the Winter Garden tearooms in Melbourne. There she met James Thompson, general manager of the Robur Tea Company, who lent her 100 pounds. That money became Crème Valazé.</p>
 
-    <h2><span class="num">03</span>1902, one hundred pounds</h2>
+    <h2><span class="num">03</span>1896 &mdash; 1902, one hundred pounds</h2>
     <p>The cream was made for her by Felton Grimwade in Flinders Lane, Melbourne. It was mostly lanolin, wax and cheap perfume, and cost around 6 pence to make. It sold for 6 shillings. Her advertising line was 'Beauty is power'.</p>
     <p>As Angus Trumble of the National Portrait Gallery of Australia recorded, she claimed the cream was &lsquo;made with rare herbs from the Carpathian Mountains and imported from Russia&rsquo;. In fact it was lanolin and wax, made in Melbourne. What she sold was not the material but the sentence. Within 5 years the business had reached Sydney, and in 1902 she moved there. Sydney's revenue was enough to fund a salon in London, the Salon de Beauté Valazé.</p>
 
@@ -174,13 +176,13 @@ STORY_EN = {
 
 The birth year is recorded differently. Wikipedia gives 25 December 1872; Britannica gives 25 December 1870. The article follows Wikipedia, and for that reason gives no age at death in figures: the two records would make her 92 or 95, and neither can be settled here.
 
-The claim about &lsquo;rare herbs from the Carpathian Mountains&rsquo;, and the 6 pence and 6 shillings, follow the passage in which Wikipedia cites Angus Trumble of the National Portrait Gallery of Australia. &lsquo;Beauty is power&rsquo; was not a remark of hers but the line on her cream, and the caption says so.
+The claim about &lsquo;rare herbs from the Carpathian Mountains&rsquo;, and the 6 pence and 6 shillings, follow the passage in which Wikipedia cites Angus Trumble of the National Portrait Gallery of Australia. No source gives the year the Melbourne salon opened, so it is given as around 1900; only the move to Sydney is fixed at 1902. &lsquo;Beauty is power&rsquo; was not a remark of hers but the line on her cream, and the caption says so.
 
 The portrait is a secondary editorial image made from a public-domain photograph of the 1930s (Wikimedia Commons); the cloche hat, the earrings, the pearls and the lifted chin of the original are kept.""",
     'timeline': [
         {"k": "1", "name": "Kraków", "year": "1872 — 1896", "sub": ["25 December 1872", "8 daughters", "Switzerland"], "title": "Kraków", "body": "Eldest of 8 daughters in a Jewish family, she studies medicine briefly in Switzerland, declines an arranged marriage and leaves for Australia."},
         {"k": "2", "name": "Coleraine", "year": "1896 — 1900", "sub": ["1896", "lanolin", "waitress"], "title": "Coleraine", "body": "She stays with an uncle in sheep country, makes cream from lanolin, and after a quarrel waits tables in a Melbourne tearoom."},
-        {"k": "3", "name": "One hundred pounds", "year": "1902", "sub": ["100 pounds", "6 pence", "6 shillings"], "title": "One hundred pounds", "body": "A 100-pound loan from James Thompson becomes Crème Valazé and a salon in Melbourne: 6 pence to make, 6 shillings to sell."},
+        {"k": "3", "name": "One hundred pounds", "year": "1896 — 1902", "sub": ["100 pounds", "6 pence", "6 shillings"], "title": "One hundred pounds", "body": "A 100-pound loan from James Thompson becomes Crème Valazé and a salon in Melbourne: 6 pence to make, 6 shillings to sell."},
         {"k": "4", "name": "London and New York", "year": "1908 — 1928", "sub": ["1908", "1915", "1917"], "title": "London and New York", "body": "Refused a bank loan as a woman, she finances London herself, and extends to Paris and New York, taking on manufacturing and wholesale."},
         {"k": "5", "name": "Sold and bought back", "year": "1928 — 1965", "sub": ["7.3 million", "under 1 million", "1 April 1965"], "title": "Sold and bought back", "body": "She sells the American business for 7.3 million dollars, buys it back for under 1 million after the Depression, and grows it to 100 million."},
     ],
