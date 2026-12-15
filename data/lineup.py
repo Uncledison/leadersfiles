@@ -566,6 +566,11 @@ LINEUP = [
     "years": "1839 — 1903",
     "hook": "철도회사들이 모두 거절한 냉장 화차를 자비로 만들어 캐나다로 우회했다"
    },
+   {
+    "name": "애런 몽고메리 워드",
+    "years": "1843 — 1913",
+    "hook": "재고가 다 탄 다음 해, 종이 한 장으로 우편 판매를 시작했다"
+   },
   ]
  },
  {
@@ -1135,6 +1140,16 @@ LINEUP = [
     "years": "1901 — 1958",
     "hook": "대공황에 돈이 끊기자 고물 80톤 자석 위에서 원자를 돌렸다"
    },
+   {
+    "name": "앙리 무아상",
+    "years": "1852 — 1907",
+    "hook": "독성 가스에 여러 번 몸이 무너지고도 플루오린을 처음 떼어냈다"
+   },
+   {
+    "name": "알버트 마이켈슨",
+    "years": "1852 — 1931",
+    "hook": "0.40개가 나와야 할 자리에서 0.02개를 보고도 그대로 발표했다"
+   },
   ]
  },
  {
@@ -1698,6 +1713,16 @@ LINEUP = [
     "years": "1805 — 1879",
     "hook": "폭도에게 밧줄로 끌려가고도 1인치도 물러서지 않았다"
    },
+   {
+    "name": "마크 트웨인",
+    "years": "1835 — 1910",
+    "hook": "파산한 뒤 60살에 세계를 돌며 강연해 빚을 전액 갚았다"
+   },
+   {
+    "name": "루이자 메이 올컷",
+    "years": "1832 — 1888",
+    "hook": "바느질로 가족을 먹이며 쓴 책이 2주에 2,000부 팔렸다"
+   },
   ]
  }
 ]
@@ -1824,6 +1849,7 @@ LEADERS_EN = [
    {"name": "Sakichi Toyoda", "years": "1867 — 1930", "hook": "A carpenter's son built looms in a barn and broke them", "story": "toyoda-1890"},
    {"name": "Marshall Field", "years": "1834 — 1906", "hook": "He reopened 20 days after the fire with the goods and staff he had left", "story": "mfield-1871"},
    {"name": "Gustavus Swift", "years": "1839 — 1903", "hook": "Every railroad refused his ice-cooled car, so he built it and went through Canada", "story": "swift-1878"},
+   {"name": "Aaron Montgomery Ward", "years": "1843 — 1913", "hook": "The year after his stock burned, he sold by mail on one sheet of paper", "story": "ward-1872"},
   ]
  },
  {
@@ -1946,6 +1972,8 @@ LEADERS_EN = [
    {"name": "Max Born", "years": "1882 — 1970", "hook": "The answer he gave in 1926 was accepted 28 years later", "story": "born-1926"},
    {"name": "William Ramsay", "years": "1852 — 1916", "hook": "He found a gas that combined with nothing, and gave it a column", "story": "ramsay-1894"},
    {"name": "Ernest Lawrence", "years": "1901 — 1958", "hook": "When the Depression money ran out he spun atoms on a junk 80-ton magnet", "story": "lawrence-1931"},
+   {"name": "Henri Moissan", "years": "1852 — 1907", "hook": "Poisoned more than once by his own experiments, he still isolated fluorine", "story": "moissan-1886"},
+   {"name": "Albert A. Michelson", "years": "1852 — 1931", "hook": "He saw 0.02 of a fringe where 0.40 was due, and published it", "story": "michelson-1887"},
   ]
  },
  {
@@ -2067,6 +2095,8 @@ LEADERS_EN = [
    {"name": "John Stuart Mill", "years": "1806 — 1873", "hook": "At 20 he heard his own answer that it would not be worth it", "story": "mill-1826"},
    {"name": "Jack London", "years": "1876 — 1916", "hook": "5 dollars, 40 dollars and 650 rejection slips, and he kept writing", "story": "london-1899"},
    {"name": "William Lloyd Garrison", "years": "1805 — 1879", "hook": "Roped through the streets, he would not retreat a single inch", "story": "garrison-1831"},
+   {"name": "Mark Twain", "years": "1835 — 1910", "hook": "Bankrupt, he lectured round the world at 60 and paid every creditor", "story": "twain-1895"},
+   {"name": "Louisa May Alcott", "years": "1832 — 1888", "hook": "Sewing to feed her family, she wrote a book that sold 2,000 copies in 2 weeks", "story": "alcott-1868"},
   ]
  }
 ]
