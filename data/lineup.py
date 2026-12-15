@@ -581,6 +581,11 @@ LINEUP = [
     "years": "1881 — 1966",
     "hook": "간호학교를 중퇴한 농장 딸이 1,000달러로 연 빨간 문이 세계의 얼굴이 됐다"
    },
+   {
+    "name": "에드워드 보크",
+    "years": "1863 — 1930",
+    "hook": "12살 사환이 주 6달러 25센트로 시작해 26살에 100만 구독자 잡지의 편집장이 됐다"
+   },
   ]
  },
  {
@@ -1170,6 +1175,11 @@ LINEUP = [
     "years": "1892 — 1987",
     "hook": "전쟁이 가져간 5년 뒤, 전자도 파동이라고 쓴 논문 하나로 노벨상을 받았다"
    },
+   {
+    "name": "베르너 하이젠베르크",
+    "years": "1901 — 1976",
+    "hook": "현미경의 분해능을 몰라 낙제 직전까지 갔다가, 4년 뒤 그 현미경으로 불확정성 원리를 세웠다"
+   },
   ]
  },
  {
@@ -1748,6 +1758,21 @@ LINEUP = [
     "years": "1871 — 1919",
     "hook": "평생 절뚝이며 감옥에서도 다르게 생각하는 자유를 놓지 않았다"
    },
+   {
+    "name": "프레더릭 로 옴스테드",
+    "years": "1822 — 1903",
+    "hook": "설계를 배운 적 없는 사람이 마감 몇 분 전에 낸 도면으로 센트럴파크 공모 1등을 했다"
+   },
+   {
+    "name": "오 헨리",
+    "years": "1862 — 1910",
+    "hook": "854.08달러 횡령으로 수감된 3년 동안 야간 약사로 일하며 단편 14편을 썼다"
+   },
+   {
+    "name": "월트 휘트먼",
+    "years": "1819 — 1892",
+    "hook": "11살에 학교를 그만두고 36살에 자기 돈으로 찍은 시집을 33년 동안 고쳐 썼다"
+   },
   ]
  }
 ]
@@ -1877,6 +1902,7 @@ LEADERS_EN = [
    {"name": "Aaron Montgomery Ward", "years": "1843 — 1913", "hook": "The year after his stock burned, he sold by mail on one sheet of paper", "story": "ward-1872"},
    {"name": "Charles M. Schwab", "years": "1862 — 1939", "hook": "A dollar-a-day stake driver was president at 39 and in debt at 77", "story": "schwab-1908"},
    {"name": "Elizabeth Arden", "years": "1881 — 1966", "hook": "A farmer's daughter left nursing school; one red door became a global business", "story": "arden-1910"},
+   {"name": "Edward Bok", "years": "1863 — 1930", "hook": "An office boy at 12 on 6.25 dollars a week was editing a million-copy magazine at 26", "story": "bok-1876"},
   ]
  },
  {
@@ -2003,6 +2029,7 @@ LEADERS_EN = [
    {"name": "Albert A. Michelson", "years": "1852 — 1931", "hook": "He saw 0.02 of a fringe where 0.40 was due, and published it", "story": "michelson-1887"},
    {"name": "Wolfgang Pauli", "years": "1900 — 1958", "hook": "One rule that no two electrons share a state explained the structure of matter", "story": "pauli-1925"},
    {"name": "Louis de Broglie", "years": "1892 — 1987", "hook": "After 5 years lost to war, one thesis saying matter is a wave won the Nobel", "story": "broglie-1924"},
+   {"name": "Werner Heisenberg", "years": "1901 — 1976", "hook": "Nearly failed his doctorate over a microscope; 4 years later he used it to find uncertainty", "story": "heisenberg-1927"},
   ]
  },
  {
@@ -2127,6 +2154,9 @@ LEADERS_EN = [
    {"name": "Mark Twain", "years": "1835 — 1910", "hook": "Bankrupt, he lectured round the world at 60 and paid every creditor", "story": "twain-1895"},
    {"name": "Louisa May Alcott", "years": "1832 — 1888", "hook": "Sewing to feed her family, she wrote a book that sold 2,000 copies in 2 weeks", "story": "alcott-1868"},
    {"name": "Rosa Luxemburg", "years": "1871 — 1919", "hook": "Lame for life and years in prison, she kept the freedom to think differently", "story": "luxemburg-1918"},
+   {"name": "Frederick Law Olmsted", "years": "1822 — 1903", "hook": "With no design training, he handed in entry 33 minutes before the deadline and won Central Park", "story": "olmsted-1858"},
+   {"name": "O. Henry", "years": "1862 — 1910", "hook": "Sent to prison over 854.08 dollars, he wrote 14 stories there as the night druggist", "story": "ohenry-1898"},
+   {"name": "Walt Whitman", "years": "1819 — 1892", "hook": "He left school at 11 and paid to print 795 copies of a book he rewrote for 33 years", "story": "whitman-1855"},
   ]
  }
 ]
