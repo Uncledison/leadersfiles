@@ -571,6 +571,16 @@ LINEUP = [
     "years": "1843 — 1913",
     "hook": "재고가 다 탄 다음 해, 종이 한 장으로 우편 판매를 시작했다"
    },
+   {
+    "name": "찰스 슈왑",
+    "years": "1862 — 1939",
+    "hook": "말뚝 인부 하루 1달러에서 39살에 세계 첫 10억 달러 기업 사장이 됐다"
+   },
+   {
+    "name": "엘리자베스 아덴",
+    "years": "1881 — 1966",
+    "hook": "간호학교를 중퇴한 농장 딸이 1,000달러로 연 빨간 문이 세계의 얼굴이 됐다"
+   },
   ]
  },
  {
@@ -1150,6 +1160,16 @@ LINEUP = [
     "years": "1852 — 1931",
     "hook": "0.40개가 나와야 할 자리에서 0.02개를 보고도 그대로 발표했다"
    },
+   {
+    "name": "볼프강 파울리",
+    "years": "1900 — 1958",
+    "hook": "같은 방에 둘 수 없다는 규칙 하나로 물질의 구조를 설명했다"
+   },
+   {
+    "name": "루이 드 브로이",
+    "years": "1892 — 1987",
+    "hook": "전쟁이 가져간 5년 뒤, 전자도 파동이라고 쓴 논문 하나로 노벨상을 받았다"
+   },
   ]
  },
  {
@@ -1723,6 +1743,11 @@ LINEUP = [
     "years": "1832 — 1888",
     "hook": "바느질로 가족을 먹이며 쓴 책이 2주에 2,000부 팔렸다"
    },
+   {
+    "name": "로자 룩셈부르크",
+    "years": "1871 — 1919",
+    "hook": "평생 절뚝이며 감옥에서도 다르게 생각하는 자유를 놓지 않았다"
+   },
   ]
  }
 ]
@@ -1850,6 +1875,8 @@ LEADERS_EN = [
    {"name": "Marshall Field", "years": "1834 — 1906", "hook": "He reopened 20 days after the fire with the goods and staff he had left", "story": "mfield-1871"},
    {"name": "Gustavus Swift", "years": "1839 — 1903", "hook": "Every railroad refused his ice-cooled car, so he built it and went through Canada", "story": "swift-1878"},
    {"name": "Aaron Montgomery Ward", "years": "1843 — 1913", "hook": "The year after his stock burned, he sold by mail on one sheet of paper", "story": "ward-1872"},
+   {"name": "Charles M. Schwab", "years": "1862 — 1939", "hook": "A dollar-a-day stake driver was president at 39 and in debt at 77", "story": "schwab-1908"},
+   {"name": "Elizabeth Arden", "years": "1881 — 1966", "hook": "A farmer's daughter left nursing school; one red door became a global business", "story": "arden-1910"},
   ]
  },
  {
@@ -1974,6 +2001,8 @@ LEADERS_EN = [
    {"name": "Ernest Lawrence", "years": "1901 — 1958", "hook": "When the Depression money ran out he spun atoms on a junk 80-ton magnet", "story": "lawrence-1931"},
    {"name": "Henri Moissan", "years": "1852 — 1907", "hook": "Poisoned more than once by his own experiments, he still isolated fluorine", "story": "moissan-1886"},
    {"name": "Albert A. Michelson", "years": "1852 — 1931", "hook": "He saw 0.02 of a fringe where 0.40 was due, and published it", "story": "michelson-1887"},
+   {"name": "Wolfgang Pauli", "years": "1900 — 1958", "hook": "One rule that no two electrons share a state explained the structure of matter", "story": "pauli-1925"},
+   {"name": "Louis de Broglie", "years": "1892 — 1987", "hook": "After 5 years lost to war, one thesis saying matter is a wave won the Nobel", "story": "broglie-1924"},
   ]
  },
  {
@@ -2097,6 +2126,7 @@ LEADERS_EN = [
    {"name": "William Lloyd Garrison", "years": "1805 — 1879", "hook": "Roped through the streets, he would not retreat a single inch", "story": "garrison-1831"},
    {"name": "Mark Twain", "years": "1835 — 1910", "hook": "Bankrupt, he lectured round the world at 60 and paid every creditor", "story": "twain-1895"},
    {"name": "Louisa May Alcott", "years": "1832 — 1888", "hook": "Sewing to feed her family, she wrote a book that sold 2,000 copies in 2 weeks", "story": "alcott-1868"},
+   {"name": "Rosa Luxemburg", "years": "1871 — 1919", "hook": "Lame for life and years in prison, she kept the freedom to think differently", "story": "luxemburg-1918"},
   ]
  }
 ]
