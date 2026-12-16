@@ -586,6 +586,16 @@ LINEUP = [
     "years": "1863 — 1930",
     "hook": "12살 사환이 주 6달러 25센트로 시작해 26살에 100만 구독자 잡지의 편집장이 됐다"
    },
+   {
+    "name": "콘래드 힐튼",
+    "years": "1887 — 1979",
+    "hook": "호텔 8개를 세웠다가 대공황에 전부 넘기고 연봉 18,000달러의 지배인이 됐다"
+   },
+   {
+    "name": "루이 르노",
+    "years": "1877 — 1944",
+    "hook": "공과대학 입시에 떨어진 21살이 헛간에서 만든 차로 언덕 하나를 올라 주문 12대를 받았다"
+   },
   ]
  },
  {
@@ -1180,6 +1190,16 @@ LINEUP = [
     "years": "1901 — 1976",
     "hook": "현미경의 분해능을 몰라 낙제 직전까지 갔다가, 4년 뒤 그 현미경으로 불확정성 원리를 세웠다"
    },
+   {
+    "name": "J. J. 톰슨",
+    "years": "1856 — 1940",
+    "hook": "실험보다 수학으로 알려진 27살 교수가 음극선에서 원자보다 1,000배 가벼운 입자를 찾았다"
+   },
+   {
+    "name": "에른스트 마흐",
+    "years": "1838 — 1916",
+    "hook": "해군사관학교의 동료에게 편지를 보내 총알 앞의 공기를 사진 80장에 담았다"
+   },
   ]
  },
  {
@@ -1773,6 +1793,11 @@ LINEUP = [
     "years": "1819 — 1892",
     "hook": "11살에 학교를 그만두고 36살에 자기 돈으로 찍은 시집을 33년 동안 고쳐 썼다"
    },
+   {
+    "name": "라빈드라나트 타고르",
+    "years": "1861 — 1941",
+    "hook": "5년 사이에 아내와 딸과 아버지와 아들을 잃고, 병상에서 옮긴 시로 아시아 첫 노벨 문학상을 받았다"
+   },
   ]
  }
 ]
@@ -1903,6 +1928,8 @@ LEADERS_EN = [
    {"name": "Charles M. Schwab", "years": "1862 — 1939", "hook": "A dollar-a-day stake driver was president at 39 and in debt at 77", "story": "schwab-1908"},
    {"name": "Elizabeth Arden", "years": "1881 — 1966", "hook": "A farmer's daughter left nursing school; one red door became a global business", "story": "arden-1910"},
    {"name": "Edward Bok", "years": "1863 — 1930", "hook": "An office boy at 12 on 6.25 dollars a week was editing a million-copy magazine at 26", "story": "bok-1876"},
+   {"name": "Conrad Hilton", "years": "1887 — 1979", "hook": "He built 8 hotels, lost them all in the Depression and managed them for 18,000 dollars a year", "story": "hilton-1931"},
+   {"name": "Louis Renault", "years": "1877 — 1944", "hook": "A 21-year-old who failed the entrance exam built a car in a shed and won 12 orders up one hill", "story": "renault-1898"},
   ]
  },
  {
@@ -2030,6 +2057,8 @@ LEADERS_EN = [
    {"name": "Wolfgang Pauli", "years": "1900 — 1958", "hook": "One rule that no two electrons share a state explained the structure of matter", "story": "pauli-1925"},
    {"name": "Louis de Broglie", "years": "1892 — 1987", "hook": "After 5 years lost to war, one thesis saying matter is a wave won the Nobel", "story": "broglie-1924"},
    {"name": "Werner Heisenberg", "years": "1901 — 1976", "hook": "Nearly failed his doctorate over a microscope; 4 years later he used it to find uncertainty", "story": "heisenberg-1927"},
+   {"name": "J. J. Thomson", "years": "1856 — 1940", "hook": "A 27-year-old known as a mathematician found a particle 1,000 times lighter than an atom", "story": "jjthomson-1897"},
+   {"name": "Ernst Mach", "years": "1838 — 1916", "hook": "One letter to a naval academy colleague put the air in front of a bullet on 80 plates", "story": "mach-1887"},
   ]
  },
  {
@@ -2157,6 +2186,7 @@ LEADERS_EN = [
    {"name": "Frederick Law Olmsted", "years": "1822 — 1903", "hook": "With no design training, he handed in entry 33 minutes before the deadline and won Central Park", "story": "olmsted-1858"},
    {"name": "O. Henry", "years": "1862 — 1910", "hook": "Sent to prison over 854.08 dollars, he wrote 14 stories there as the night druggist", "story": "ohenry-1898"},
    {"name": "Walt Whitman", "years": "1819 — 1892", "hook": "He left school at 11 and paid to print 795 copies of a book he rewrote for 33 years", "story": "whitman-1855"},
+   {"name": "Rabindranath Tagore", "years": "1861 — 1941", "hook": "After losing his wife, a daughter, his father and his son in 5 years, poems translated in illness won the first Nobel for Asia", "story": "tagore-1913"},
   ]
  }
 ]
