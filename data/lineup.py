@@ -596,6 +596,11 @@ LINEUP = [
     "years": "1877 — 1944",
     "hook": "공과대학 입시에 떨어진 21살이 헛간에서 만든 차로 언덕 하나를 올라 주문 12대를 받았다"
    },
+   {
+    "name": "글렌 L. 마틴",
+    "years": "1886 — 1955",
+    "hook": "25센트짜리 연 공장에서 시작해 첫 비행기가 부서진 뒤 빈 교회에 공장을 세웠다"
+   },
   ]
  },
  {
@@ -1200,6 +1205,16 @@ LINEUP = [
     "years": "1838 — 1916",
     "hook": "해군사관학교의 동료에게 편지를 보내 총알 앞의 공기를 사진 80장에 담았다"
    },
+   {
+    "name": "루돌프 클라우지우스",
+    "years": "1822 — 1888",
+    "hook": "카르노의 원리와 에너지 보존의 모순을 풀어 엔트로피를 명명했다"
+   },
+   {
+    "name": "조지 가모프",
+    "years": "1904 — 1968",
+    "hook": "고전 물리학이 못 넘는다고 한 핵의 벽을 확률로 뚫어 알파 붕괴를 풀었다"
+   },
   ]
  },
  {
@@ -1798,6 +1813,16 @@ LINEUP = [
     "years": "1861 — 1941",
     "hook": "5년 사이에 아내와 딸과 아버지와 아들을 잃고, 병상에서 옮긴 시로 아시아 첫 노벨 문학상을 받았다"
    },
+   {
+    "name": "안톤 체호프",
+    "years": "1860 — 1904",
+    "hook": "첫공연에서 야유를 듣고 극장을 떠난 극작가가 2년 뒤 같은 작품으로 부활했다"
+   },
+   {
+    "name": "버트런드 러셀",
+    "years": "1872 — 1970",
+    "hook": "벌금 대신 책을 경매로 넘긴 수학자가 감옥 6개월 동안 책 한 권을 썼다"
+   },
   ]
  }
 ]
@@ -1930,6 +1955,7 @@ LEADERS_EN = [
    {"name": "Edward Bok", "years": "1863 — 1930", "hook": "An office boy at 12 on 6.25 dollars a week was editing a million-copy magazine at 26", "story": "bok-1876"},
    {"name": "Conrad Hilton", "years": "1887 — 1979", "hook": "He built 8 hotels, lost them all in the Depression and managed them for 18,000 dollars a year", "story": "hilton-1931"},
    {"name": "Louis Renault", "years": "1877 — 1944", "hook": "A 21-year-old who failed the entrance exam built a car in a shed and won 12 orders up one hill", "story": "renault-1898"},
+   {"name": "Glenn L. Martin", "years": "1886 — 1955", "hook": "From a kitchen factory of 25-cent kites, he opened a plant in an empty church after his first airplane broke", "story": "glennmartin-1912"},
   ]
  },
  {
@@ -2059,6 +2085,8 @@ LEADERS_EN = [
    {"name": "Werner Heisenberg", "years": "1901 — 1976", "hook": "Nearly failed his doctorate over a microscope; 4 years later he used it to find uncertainty", "story": "heisenberg-1927"},
    {"name": "J. J. Thomson", "years": "1856 — 1940", "hook": "A 27-year-old known as a mathematician found a particle 1,000 times lighter than an atom", "story": "jjthomson-1897"},
    {"name": "Ernst Mach", "years": "1838 — 1916", "hook": "One letter to a naval academy colleague put the air in front of a bullet on 80 plates", "story": "mach-1887"},
+   {"name": "Rudolf Clausius", "years": "1822 — 1888", "hook": "He resolved the contradiction between Carnot&rsquo;s principle and the conservation of energy, and named the entropy", "story": "clausius-1865"},
+   {"name": "George Gamow", "years": "1904 — 1968", "hook": "He crossed the wall of the nucleus as a probability and explained alpha decay", "story": "gamow-1928"},
   ]
  },
  {
@@ -2187,6 +2215,8 @@ LEADERS_EN = [
    {"name": "O. Henry", "years": "1862 — 1910", "hook": "Sent to prison over 854.08 dollars, he wrote 14 stories there as the night druggist", "story": "ohenry-1898"},
    {"name": "Walt Whitman", "years": "1819 — 1892", "hook": "He left school at 11 and paid to print 795 copies of a book he rewrote for 33 years", "story": "whitman-1855"},
    {"name": "Rabindranath Tagore", "years": "1861 — 1941", "hook": "After losing his wife, a daughter, his father and his son in 5 years, poems translated in illness won the first Nobel for Asia", "story": "tagore-1913"},
+   {"name": "Anton Chekhov", "years": "1860 — 1904", "hook": "Booed off the stage at the first night, he came back with the same play 2 years later", "story": "chekhov-1896"},
+   {"name": "Bertrand Russell", "years": "1872 — 1970", "hook": "He sent his books to auction instead of paying the fine and wrote a book in 6 months of prison", "story": "russell-1918"},
   ]
  }
 ]
