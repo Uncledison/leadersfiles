@@ -601,6 +601,16 @@ LINEUP = [
     "years": "1886 — 1955",
     "hook": "25센트짜리 연 공장에서 시작해 첫 비행기가 부서진 뒤 빈 교회에 공장을 세웠다"
    },
+   {
+    "name": "윌리엄 P. 리어",
+    "years": "1902 — 1978",
+    "hook": "60살에 자기 회사에서 밀려나 사재 1,200만 달러로 민간 제트기를 만들어 61살에 띄웠다"
+   },
+   {
+    "name": "사이러스 필드",
+    "years": "1819 — 1892",
+    "hook": "3주 만에 끊긴 대서양 전선을 8년 뒤 다시 놓아 두 대륙을 2분 거리로 만들었다"
+   },
   ]
  },
  {
@@ -1215,6 +1225,11 @@ LINEUP = [
     "years": "1904 — 1968",
     "hook": "고전 물리학이 못 넘는다고 한 핵의 벽을 확률로 뚫어 알파 붕괴를 풀었다"
    },
+   {
+    "name": "프리츠 하버",
+    "years": "1868 — 1934",
+    "hook": "공기에서 암모니아를 만들어 인류의 절반을 먹였고, 같은 화학으로 이프르에 독가스를 보냈다"
+   },
   ]
  },
  {
@@ -1823,6 +1838,16 @@ LINEUP = [
     "years": "1872 — 1970",
     "hook": "벌금 대신 책을 경매로 넘긴 수학자가 감옥 6개월 동안 책 한 권을 썼다"
    },
+   {
+    "name": "이디스 워튼",
+    "years": "1862 — 1937",
+    "hook": "11살에 첫 소설을 어머니에게 뺏기고 43살에 140,000부를 팔았다"
+   },
+   {
+    "name": "샤를 보들레르",
+    "years": "1821 — 1867",
+    "hook": "1857년 시집 한 권으로 300프랑을 물고 시 6편을 삭제당했고, 판결은 92년 뒤에 뒤집혔다"
+   },
   ]
  }
 ]
@@ -1956,6 +1981,8 @@ LEADERS_EN = [
    {"name": "Conrad Hilton", "years": "1887 — 1979", "hook": "He built 8 hotels, lost them all in the Depression and managed them for 18,000 dollars a year", "story": "hilton-1931"},
    {"name": "Louis Renault", "years": "1877 — 1944", "hook": "A 21-year-old who failed the entrance exam built a car in a shed and won 12 orders up one hill", "story": "renault-1898"},
    {"name": "Glenn L. Martin", "years": "1886 — 1955", "hook": "From a kitchen factory of 25-cent kites, he opened a plant in an empty church after his first airplane broke", "story": "glennmartin-1912"},
+   {"name": "William P. Lear", "years": "1902 — 1978", "hook": "At 60 his own board refused the jet, so he put in 12 million dollars and flew it at 61", "story": "lear-1963"},
+   {"name": "Cyrus West Field", "years": "1819 — 1892", "hook": "A cable dead in 3 weeks, laid again 8 years later to make the ocean 2 minutes wide", "story": "cfield-1866"},
   ]
  },
  {
@@ -2087,6 +2114,7 @@ LEADERS_EN = [
    {"name": "Ernst Mach", "years": "1838 — 1916", "hook": "One letter to a naval academy colleague put the air in front of a bullet on 80 plates", "story": "mach-1887"},
    {"name": "Rudolf Clausius", "years": "1822 — 1888", "hook": "He resolved the contradiction between Carnot&rsquo;s principle and the conservation of energy, and named the entropy", "story": "clausius-1865"},
    {"name": "George Gamow", "years": "1904 — 1968", "hook": "He crossed the wall of the nucleus as a probability and explained alpha decay", "story": "gamow-1928"},
+   {"name": "Fritz Haber", "years": "1868 — 1934", "hook": "He made bread out of air and sent the same chemistry over Ypres as gas", "story": "haber-1915"},
   ]
  },
  {
@@ -2217,6 +2245,8 @@ LEADERS_EN = [
    {"name": "Rabindranath Tagore", "years": "1861 — 1941", "hook": "After losing his wife, a daughter, his father and his son in 5 years, poems translated in illness won the first Nobel for Asia", "story": "tagore-1913"},
    {"name": "Anton Chekhov", "years": "1860 — 1904", "hook": "Booed off the stage at the first night, he came back with the same play 2 years later", "story": "chekhov-1896"},
    {"name": "Bertrand Russell", "years": "1872 — 1970", "hook": "He sent his books to auction instead of paying the fine and wrote a book in 6 months of prison", "story": "russell-1918"},
+   {"name": "Edith Wharton", "years": "1862 — 1937", "hook": "Her first novel was taken away at 11; at 43 her book sold 140,000 copies", "story": "wharton-1905"},
+   {"name": "Charles Baudelaire", "years": "1821 — 1867", "hook": "A book of poems fined 300 francs in 1857, cleared 92 years later", "story": "baudelaire-1857"},
   ]
  }
 ]
