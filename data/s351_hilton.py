@@ -23,7 +23,7 @@ STORY = {
     'minutes': """46분""",
     'sources_count': 6,
     'img': """hilton""",
-    'alt': """콘래드 힐튼의 세피아 에디토리얼 초상, 1956년 68살 무렵의 얼굴, 벗어진 정수리와 옆으로 넘긴 흰 머리, 얇은 콧수염, 짙은 눈가 주름과 처진 볼, 어두운 정장과 흰 손수건, 왼쪽의 금빛 조명과 검은 배경(1956년 신시내티 인콰이어러 보도 사진 기반)""",
+    'alt': """콘래드 힐튼의 세피아 에디토리얼 초상, 1956년 68살 무렵의 얼굴, 벗어진 정수리와 옆으로 넘긴 흰 머리, 얇은 콧수염, 짙은 눈가 주름과 처진 볼, 어두운 정장, 왼쪽의 금빛 조명과 검은 배경(1956년 신시내티 인콰이어러 보도 사진 기반)""",
     'tl_head': """호텔에서<br>지배인으로""",
     'tl_hint': """단계를 눌러보세요""",
     'filebox': [
@@ -119,7 +119,7 @@ STORY_EN = {
     'desc': """Conrad Hilton was born on 25 December 1887 at San Antonio in the New Mexico Territory to a Norwegian father and a German-American mother. He went to Texas to buy a bank and in 1919 bought the 40-room Mobley Hotel in Cisco for 40,000 dollars instead, going on to build 8 hotels in Texas by 1930. In the Depression he lost them to his creditors in December 1931 and stayed on as manager of his own hotels at 18,000 dollars a year. He was independent again with 5 hotels in 1934, bought the Waldorf-Astoria in 1949 and built the world&rsquo;s first international hotel chain. He died on 3 January 1979, aged 91.""",
     'card_desc': """A man who built 8 hotels lost all of them in the Depression and became the manager of his own hotels for 18,000 dollars a year. One line he wrote into the contract brought him back 2 years later.""",
     'minutes': """45 min read""",
-    'alt': """Sepia editorial portrait of Conrad Hilton at about 68 in 1956, a bald crown with white hair at the sides, a thin trimmed moustache, deep lines around the eyes and heavy jowls, a dark suit with a white pocket square, warm gold light from the left against a near-black background (after a Cincinnati Enquirer photograph of 1956)""",
+    'alt': """Sepia editorial portrait of Conrad Hilton at about 68 in 1956, a bald crown with white hair at the sides, a thin trimmed moustache, deep lines around the eyes and heavy jowls, a dark suit, warm gold light from the left against a near-black background (after a Cincinnati Enquirer photograph of 1956)""",
     'tl_head': """From hotels<br>to manager""",
     'filebox_title': """Case file""",
     'filebox': [

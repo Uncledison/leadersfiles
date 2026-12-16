@@ -23,7 +23,7 @@ STORY = {
     'minutes': """46분""",
     'sources_count': 6,
     'img': """renault""",
-    'alt': """루이 르노의 세피아 에디토리얼 초상, 1918년 41살의 얼굴, 짧게 자른 검은 머리와 구레나룻, 두꺼운 눈썹, 가지런한 콧수염, 나비넥타이와 어두운 정장, 두 손을 모은 자세, 왼쪽의 금빛 조명과 검은 배경(1918년 &lsquo;오토모빌리아&rsquo; 지면 사진 기반)""",
+    'alt': """루이 르노의 세피아 에디토리얼 초상, 1918년 41살의 얼굴, 짧게 자른 검은 머리와 구레나룻, 두꺼운 눈썹, 가지런한 콧수염, 흰 칼라와 어두운 넥타이, 어두운 정장, 두 손을 모은 자세, 왼쪽의 금빛 조명과 검은 배경(1918년 &lsquo;오토모빌리아&rsquo; 지면 사진 기반)""",
     'tl_head': """헛간에서<br>감옥까지""",
     'tl_hint': """단계를 눌러보세요""",
     'filebox': [
@@ -97,7 +97,7 @@ FT 전차의 첫 전투 투입일 1918년 5월 31일과 그가 1917년 2월 22�
 
 1944년 사망의 경위는 자료마다 표현이 달라, 체포와 프레스네 감옥에서의 사망이라는 사실만 적고 사인은 밝혀지지 않았다고 썼습니다. 회사가 국유화된 뒤 그의 공장이 프랑스 정부가 영구히 몰수한 유일한 공장이라는 점은 영문 위키백과를 따랐습니다.
 
-초상은 위키미디어 공용의 퍼블릭 도메인 사진(1918년 &lsquo;Automobilia&rsquo;)을 바탕으로 만들었고, 짧은 머리와 콧수염, 나비넥타이의 원판 인상을 유지했습니다.""",
+초상은 위키미디어 공용의 퍼블릭 도메인 사진(1918년 &lsquo;Automobilia&rsquo;)을 바탕으로 만들었고, 짧은 머리와 콧수염, 어두운 넥타이의 원판 인상을 유지했습니다.""",
     'timeline': [
         {"k": "1단계", "name": "빌랑쿠르의 헛간", "year": "1877 — 1898", "sub": ["1877.02.12", "1890년대", "1898"], "title": "빌랑쿠르의 헛간", "body": "파리의 부유한 집안에서 태어나 기계에 빠지고, 공과대학 입시에 떨어진 뒤 군 복무를 마치고 집 헛간에서 삼륜차를 개조합니다."},
         {"k": "2단계", "name": "몽마르트르의 내기", "year": "1898.12", "sub": ["1898.12.24", "13퍼센트", "12대"], "title": "몽마르트르의 내기", "body": "크리스마스 이브에 르픽 거리의 오르막을 올라 내기에서 이기고, 계약금을 붙인 주문 12대를 받습니다."},
@@ -118,7 +118,7 @@ STORY_EN = {
     'desc': """Louis Renault was born in Paris on 12 February 1877, the fourth of 6 children of a family in the button and textile trade. He failed the entrance examination for engineering school, and after his military service he built his first car in 1898 in the garden shed of the family house at Billancourt by converting a tricycle. On 24 December 1898 he drove up the slope of the Rue Lepic in Montmartre, won a bet and took 12 orders, and in 1899 he founded Renault Frères with his brothers. He designed the Renault FT, the first modern tank, in 1917, and died at Fresnes prison on 24 October 1944, aged 67.""",
     'card_desc': """A 21-year-old who failed the engineering entrance exam converted a tricycle in the family shed. On Christmas Eve he drove it up one hill, won a bet, and took 12 orders.""",
     'minutes': """45 min read""",
-    'alt': """Sepia editorial portrait of Louis Renault at 41 in 1918, short dark hair with sideburns, heavy eyebrows, a neat moustache, a bow tie and a dark suit, hands clasped, warm gold light from the left against a near-black background (after a photograph in Automobilia, 1918)""",
+    'alt': """Sepia editorial portrait of Louis Renault at 41 in 1918, short dark hair with sideburns, heavy eyebrows, a neat moustache, a white collar and a dark necktie, a dark suit, hands clasped, warm gold light from the left against a near-black background (after a photograph in Automobilia, 1918)""",
     'tl_head': """From a shed<br>to a prison""",
     'filebox_title': """Case file""",
     'filebox': [
@@ -191,7 +191,7 @@ The first action of the FT on 31 May 1918 and his own test drive of the prototyp
 
 Accounts of his death differ in wording, so the article gives only the arrest and his death at Fresnes, and that the cause was never established. That his works were the only ones France expropriated permanently follows the English Wikipedia.
 
-The portrait is an editorial image made from a public-domain photograph on Wikimedia Commons (<i>Automobilia</i>, 1918), keeping the short hair, moustache and bow tie of the original.""",
+The portrait is an editorial image made from a public-domain photograph on Wikimedia Commons (<i>Automobilia</i>, 1918), keeping the short hair, moustache and dark necktie of the original.""",
     'timeline': [
         {"k": "1", "name": "A shed at Billancourt", "year": "1877 — 1898", "sub": ["12 February 1877", "1890s", "1898"], "title": "A shed at Billancourt", "body": "Born into a wealthy Paris family, he is absorbed by machinery, fails the engineering entrance exam, and after his service converts a tricycle in the family shed."},
         {"k": "2", "name": "The bet", "year": "December 1898", "sub": ["24 December 1898", "13 per cent", "12 orders"], "title": "The bet", "body": "On Christmas Eve he drives up the Rue Lepic, wins the bet, and takes 12 orders with deposits."},
