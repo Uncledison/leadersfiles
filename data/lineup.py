@@ -621,6 +621,16 @@ LINEUP = [
     "years": "1831 — 1888",
     "hook": "모르핀 중독 속에서 만든 원액에 탄산수가 실수로 섞이며 세계에서 가장 유명한 음료가 됐다"
    },
+   {
+    "name": "에토레 부가티",
+    "years": "1881 — 1947",
+    "hook": "첫 경주에서 타이어가 미끄러진 차로 1,000회 넘게 우승하고, 1939년 아들을 시험 주행에서 잃었다"
+   },
+   {
+    "name": "하비 파이어스톤",
+    "years": "1868 — 1938",
+    "hook": "파산한 회사의 고무 바퀴 마차에서 미래를 보고 직원 12명으로 타이어 회사를 세웠다"
+   },
   ]
  },
  {
@@ -1250,6 +1260,11 @@ LINEUP = [
     "years": "1852 — 1934",
     "hook": "36살 생일에 자기 돈으로 학술지를 만들어, 신경세포가 서로 닿지 않는다는 것을 그렸다"
    },
+   {
+    "name": "폴 디랙",
+    "years": "1902 — 1984",
+    "hook": "1928년 방정식에서 나온 두 번째 해를 읽어, 아무도 본 적 없는 반입자를 먼저 계산했다"
+   },
   ]
  },
  {
@@ -1873,6 +1888,16 @@ LINEUP = [
     "years": "1867 — 1916",
     "hook": "2번 양자로 보내진 아이가 38살에 쓴 고양이 한 마리로 일본 근대소설을 열었다"
    },
+   {
+    "name": "버지니아 울프",
+    "years": "1882 — 1941",
+    "hook": "베로날 100그레인을 삼킨 뒤 식탁 위의 손 인쇄기로 출판사를 열고 &lsquo;자기만의 방&rsquo;을 썼다"
+   },
+   {
+    "name": "표트르 차이콥스키",
+    "years": "1840 — 1893",
+    "hook": "결혼 2개월 반 만에 무너진 뒤, 한 번도 만난 적 없는 후원자의 6,000루블로 다시 일어났다"
+   },
   ]
  }
 ]
@@ -2010,6 +2035,8 @@ LEADERS_EN = [
    {"name": "Cyrus West Field", "years": "1819 — 1892", "hook": "A cable dead in 3 weeks, laid again 8 years later to make the ocean 2 minutes wide", "story": "cfield-1866"},
    {"name": "David Sarnoff", "years": "1891 — 1971", "hook": "His radio music box was set aside; 6 years later 300,000 people heard one fight", "story": "sarnoff-1915"},
    {"name": "John Pemberton", "years": "1831 — 1888", "hook": "A soda poured by mistake became the world\u2019s most famous drink, and he died poor", "story": "pemberton-1886"},
+   {"name": "Ettore Bugatti", "years": "1881 — 1947", "hook": "A car that slid on its tyres at Lyon went on to win more than 1,000 races; in 1939 he lost his son on a test run", "story": "bugatti-1939"},
+   {"name": "Harvey S. Firestone", "years": "1868 — 1938", "hook": "He saw his future on the wheels of a failed company\u2019s buggy and started again with 12 employees", "story": "firestone-1896"},
   ]
  },
  {
@@ -2144,6 +2171,7 @@ LEADERS_EN = [
    {"name": "Fritz Haber", "years": "1868 — 1934", "hook": "He made bread out of air and sent the same chemistry over Ypres as gas", "story": "haber-1915"},
    {"name": "Ivan Pavlov", "years": "1849 — 1936", "hook": "He found the conditioned reflex in dogs that salivated before their food", "story": "pavlov-1904"},
    {"name": "Santiago Ram\u00f3n y Cajal", "years": "1852 — 1934", "hook": "On his 36th birthday he paid for his own journal to show that nerve cells never touch", "story": "cajal-1888"},
+   {"name": "Paul Dirac", "years": "1902 — 1984", "hook": "He read the second solution of his 1928 equation and calculated a particle no one had seen", "story": "dirac-1928"},
   ]
  },
  {
@@ -2277,6 +2305,8 @@ LEADERS_EN = [
    {"name": "Edith Wharton", "years": "1862 — 1937", "hook": "Her first novel was taken away at 11; at 43 her book sold 140,000 copies", "story": "wharton-1905"},
    {"name": "Charles Baudelaire", "years": "1821 — 1867", "hook": "A book of poems fined 300 francs in 1857, cleared 92 years later", "story": "baudelaire-1857"},
    {"name": "Natsume S\u014dseki", "years": "1867 — 1916", "hook": "Given away twice, he opened modern Japanese fiction at 38 with one cat", "story": "soseki-1905"},
+   {"name": "Virginia Woolf", "years": "1882 — 1941", "hook": "After 100 grains of Veronal she set a hand press on her dining table and wrote A Room of One\u2019s Own", "story": "woolf-1913"},
+   {"name": "Pyotr Ilyich Tchaikovsky", "years": "1840 — 1893", "hook": "Two months after his wedding he broke down, and a patroness he never met sent 6,000 roubles a year", "story": "tchaikovsky-1877"},
   ]
  }
 ]
