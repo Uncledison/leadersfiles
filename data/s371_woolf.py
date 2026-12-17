@@ -59,11 +59,11 @@ STORY = {
 
     <h2><span class="num">02</span>1904 — 1912, 고든 스퀘어의 목요일</h2>
     <p>아버지가 죽은 뒤 언니 버네사와 오빠 에이드리언은 집을 팔고 값싼 블룸즈버리로 옮겼다. 버지니아는 1904년 말 고든 스퀘어 46번지에 자리를 잡았고, 이듬해 3월부터 토비의 케임브리지 친구들을 불러 목요일 저녁 모임을 열었다. 케임브리지 트리니티 칼리지의 분위기를 옮겨 오려던 이 모임이 블룸즈버리 그룹의 핵이 됐다. 존 메이너드 케인스, E. M. 포스터, 로저 프라이가 이 모임을 거쳤다.</p>
-    <p>1906년 가을 그리스와 터키를 여행하던 중 토비가 장티푸스에 걸려 11월 20일 죽었다. 그의 나이 26살이었다. 버지니아는 1908년부터 첫 소설이 될 원고를 쓰기 시작했고, 1911년 11월 브런즈윅 스퀘어의 큰집으로 옮기면서 레너드 울프를 세입자로 들였다.</p>
+    <p>1906년 가을 그리스와 터키를 여행하던 중 토비가 장티푸스에 걸려 11월 20일 죽었다. 그의 나이 26살이었다. 버지니아는 블룸즈버리 시절에 첫 소설이 될 원고를 쓰기 시작했고, 1911년 11월 브런즈윅 스퀘어의 큰집으로 옮기면서 레너드 울프를 세입자로 들였다.</p>
     <p>레너드는 1912년 1월 11일 청혼했고, 두 사람은 그해 8월 10일 세인트 판크라스에서 결혼했다. 버지니아는 아이를 갖고 싶어 했지만 레너드는 반대했다. 아내의 정신 건강이 아이를 낳고 기르는 일을 견디지 못할 것이라고 생각했기 때문이다.</p>
 
     <h2><span class="num">03</span>1913, 베로날 100그레인</h2>
-    <p>결혼 전에 거의 끝내 두었던 《출항》의 원고를 그는 1912년 12월부터 1913년 3월까지 크게 고쳤다. 출판사가 원고를 받아들이고 교정지가 돌아왔을 때, 읽고 고치는 일은 그를 무너뜨렸다. 그는 1913년 봄과 여름에 2번 요양원에 들어갔다. 부분적으로 격리되고 책을 빼앗기고 강제로 먹이를 받는 치료였고, 그는 그곳을 혐오했다. 1913년 7월 28일 언니에게 보낸 편지에서 그는 곧 창문 밖으로 뛰어내려야 할 것 같다고 썼다.</p>
+    <p>결혼 전에 거의 끝내 두었던 《출항》의 원고를 그는 1912년 12월부터 1913년 3월까지 크게 고쳤다. 출판사가 원고를 받아들이고 교정지가 돌아왔을 때, 읽고 고치는 일은 그를 무너뜨렸다. 그는 1912년 불면증으로, 1913년 우울증으로 그 요양원에 다시 보내졌다. 부분적으로 격리되고 책을 빼앗기고 강제로 먹이를 받는 치료였고, 그는 그곳을 혐오했다. 1913년 7월 28일 언니에게 보낸 편지에서 그는 곧 창문 밖으로 뛰어내려야 할 것 같다고 썼다.</p>
     <p>요양원에서 나온 뒤 의사 두 명이 그를 다시 보내라고 했다. 그는 1913년 9월 9일 베로날 100그레인을 삼켰고 거의 죽을 뻔했다. 레너드의 형이자 외과의였던 제프리 케인스의 도움으로 목숨을 건졌다. 《출항》은 그 때문에 1915년 3월 26일에야 나왔다. 책이 나오던 1915년 2월에도 그는 다시 나빠져 그해 대부분을 병상에서 보냈다.</p>
     <p>오늘의 진단으로 보면 그의 증상은 조울증(양극성 장애)에 가장 가깝다. 두통과 불면이 몇 주씩 이어졌고, 그때마다 어두운 방에 누워 지내는 것 말고는 방법이 없었다. 1930년 에설 스미스에게 보낸 편지에서 그는 그 경험을 이렇게 적었다. &ldquo;광기는 경험으로서 무섭습니다. 그러나 그 용암 속에서 내가 쓰는 것의 대부분이 나옵니다.&rdquo;</p>
 
@@ -158,7 +158,7 @@ STORY_EN = {
     <p>Leonard proposed on 11 January 1912, and they married on 10 August at St Pancras. Virginia wanted children; Leonard refused, believing that she was not strong enough to bear the strain and that motherhood might worsen her mental health.</p>
 
     <h2><span class="num">03</span>1913, 100 grains of Veronal</h2>
-    <p>Between December 1912 and March 1913 she made large changes to The Voyage Out, which had been all but finished before her wedding. When the publisher accepted it, reading and correcting the proofs broke her. She was sent twice to a nursing home in the spring and summer of 1913, where the treatment meant partial isolation, no books and force-feeding, and she loathed it. On 28 July 1913 she wrote to her sister that she would soon have to jump out of a window.</p>
+    <p>Between December 1912 and March 1913 she made large changes to The Voyage Out, which had been all but finished before her wedding. When the publisher accepted it, reading and correcting the proofs broke her. She had been sent to a nursing home in 1912 for insomnia and was sent again in 1913 for depression, where the treatment meant partial isolation, no books and force-feeding, and she loathed it. On 28 July 1913 she wrote to her sister that she would soon have to jump out of a window.</p>
     <p>When she came out, 2 doctors advised that she be sent back. On 9 September 1913 she took an overdose of 100 grains of Veronal and nearly died; she was saved with the help of Leonard&rsquo;s brother, the surgeon Geoffrey Keynes. The Voyage Out was held back and appeared on 26 March 1915. In February 1915, just as it was due, she relapsed and spent most of that year unwell.</p>
     <p>In present-day terms most of her symptoms are attributed to bipolar disorder. Headaches and insomnia could last for weeks, and the only remedy was to lie in a darkened room. In a letter to Ethel Smyth in 1930 she wrote: &lsquo;As an experience, madness is terrific I can assure you, and not to be sniffed at; and in its lava I still find most of the things I write about.&rsquo;</p>
 

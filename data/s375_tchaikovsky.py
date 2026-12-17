@@ -97,6 +97,8 @@ STORY = {
 
 폰 메크의 연금 6,000루블은 베를린 필하모니·JSTOR Daily·옥스퍼드 연구가 모두 같은 액수를 적어 그대로 썼고, 후원 기간 13년은 위키백과와 JSTOR Daily를 따랐습니다.
 
+1885년의 3,000루블 연금은 위키백과를 따랐고, 베를린 필하모니는 그 연금이 1888년에 시작된 것으로 적어 연도에 이견이 있습니다.
+
 죽음의 원인은 콜레라로 적었으나, 1980년대 이후 자살설이 제기됐고 New Grove는 &lsquo;우리는 그가 어떻게 죽었는지 모른다&rsquo;고 적습니다. 본문은 통설만 적고 논쟁은 이 자리에 남깁니다.
 
 초상은 위키미디어 공용의 퍼블릭 도메인 사진(1888년, 에밀 로이틀링거)을 바탕으로 만들었고, 흰 머리와 수염, 장식이 달린 어두운 재킷의 원판 인상을 유지했습니다.""",
@@ -193,6 +195,8 @@ The wedding is given as 18 July 1877. The two and a half months are the period W
 The suicide attempt of September 1877 and the almost 48 hours unconscious follow the Berlin Philharmoniker account; the Wikipedia article is less specific, so only what the two share is written.
 
 The 6,000 roubles a year is the same figure in the Berlin Philharmoniker, JSTOR Daily and the Oxford study, and the 13 years follow Wikipedia and JSTOR Daily.
+
+The pension of 3,000 roubles is dated 1885 by Wikipedia; the Berlin Philharmoniker dates it to 1888, so the year is disputed.
 
 The cause of death is given as cholera, but a suicide theory was argued in the 1980s and New Grove records that we do not know how he died. The article keeps the common account and leaves the dispute here.
 
