@@ -611,6 +611,16 @@ LINEUP = [
     "years": "1819 — 1892",
     "hook": "3주 만에 끊긴 대서양 전선을 8년 뒤 다시 놓아 두 대륙을 2분 거리로 만들었다"
    },
+   {
+    "name": "데이비드 사노프",
+    "years": "1891 — 1971",
+    "hook": "라디오를 가정에 들이는 계획이 묵살된 뒤 6년 만에 30만 명이 같은 소리를 듣게 만들었다"
+   },
+   {
+    "name": "존 펨버턴",
+    "years": "1831 — 1888",
+    "hook": "모르핀 중독 속에서 만든 원액에 탄산수가 실수로 섞이며 세계에서 가장 유명한 음료가 됐다"
+   },
   ]
  },
  {
@@ -1230,6 +1240,16 @@ LINEUP = [
     "years": "1868 — 1934",
     "hook": "공기에서 암모니아를 만들어 인류의 절반을 먹였고, 같은 화학으로 이프르에 독가스를 보냈다"
    },
+   {
+    "name": "이반 파블로프",
+    "years": "1849 — 1936",
+    "hook": "음식보다 먼저 침을 흘린 개에서 조건반사를 찾아내, 배가 아니라 예상이 몸을 움직인다는 것을 보였다"
+   },
+   {
+    "name": "산티아고 라몬 이 카할",
+    "years": "1852 — 1934",
+    "hook": "36살 생일에 자기 돈으로 학술지를 만들어, 신경세포가 서로 닿지 않는다는 것을 그렸다"
+   },
   ]
  },
  {
@@ -1848,6 +1868,11 @@ LINEUP = [
     "years": "1821 — 1867",
     "hook": "1857년 시집 한 권으로 300프랑을 물고 시 6편을 삭제당했고, 판결은 92년 뒤에 뒤집혔다"
    },
+   {
+    "name": "나쓰메 소세키",
+    "years": "1867 — 1916",
+    "hook": "2번 양자로 보내진 아이가 38살에 쓴 고양이 한 마리로 일본 근대소설을 열었다"
+   },
   ]
  }
 ]
@@ -1983,6 +2008,8 @@ LEADERS_EN = [
    {"name": "Glenn L. Martin", "years": "1886 — 1955", "hook": "From a kitchen factory of 25-cent kites, he opened a plant in an empty church after his first airplane broke", "story": "glennmartin-1912"},
    {"name": "William P. Lear", "years": "1902 — 1978", "hook": "At 60 his own board refused the jet, so he put in 12 million dollars and flew it at 61", "story": "lear-1963"},
    {"name": "Cyrus West Field", "years": "1819 — 1892", "hook": "A cable dead in 3 weeks, laid again 8 years later to make the ocean 2 minutes wide", "story": "cfield-1866"},
+   {"name": "David Sarnoff", "years": "1891 — 1971", "hook": "His radio music box was set aside; 6 years later 300,000 people heard one fight", "story": "sarnoff-1915"},
+   {"name": "John Pemberton", "years": "1831 — 1888", "hook": "A soda poured by mistake became the world\u2019s most famous drink, and he died poor", "story": "pemberton-1886"},
   ]
  },
  {
@@ -2115,6 +2142,8 @@ LEADERS_EN = [
    {"name": "Rudolf Clausius", "years": "1822 — 1888", "hook": "He resolved the contradiction between Carnot&rsquo;s principle and the conservation of energy, and named the entropy", "story": "clausius-1865"},
    {"name": "George Gamow", "years": "1904 — 1968", "hook": "He crossed the wall of the nucleus as a probability and explained alpha decay", "story": "gamow-1928"},
    {"name": "Fritz Haber", "years": "1868 — 1934", "hook": "He made bread out of air and sent the same chemistry over Ypres as gas", "story": "haber-1915"},
+   {"name": "Ivan Pavlov", "years": "1849 — 1936", "hook": "He found the conditioned reflex in dogs that salivated before their food", "story": "pavlov-1904"},
+   {"name": "Santiago Ram\u00f3n y Cajal", "years": "1852 — 1934", "hook": "On his 36th birthday he paid for his own journal to show that nerve cells never touch", "story": "cajal-1888"},
   ]
  },
  {
@@ -2247,6 +2276,7 @@ LEADERS_EN = [
    {"name": "Bertrand Russell", "years": "1872 — 1970", "hook": "He sent his books to auction instead of paying the fine and wrote a book in 6 months of prison", "story": "russell-1918"},
    {"name": "Edith Wharton", "years": "1862 — 1937", "hook": "Her first novel was taken away at 11; at 43 her book sold 140,000 copies", "story": "wharton-1905"},
    {"name": "Charles Baudelaire", "years": "1821 — 1867", "hook": "A book of poems fined 300 francs in 1857, cleared 92 years later", "story": "baudelaire-1857"},
+   {"name": "Natsume S\u014dseki", "years": "1867 — 1916", "hook": "Given away twice, he opened modern Japanese fiction at 38 with one cat", "story": "soseki-1905"},
   ]
  }
 ]
