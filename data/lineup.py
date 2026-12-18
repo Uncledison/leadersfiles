@@ -651,6 +651,11 @@ LINEUP = [
     "years": "1839 — 1922",
     "hook": "21살에 직원 11명의 적자 공장을 물려받아 코코아로 재건하고, 1879년 노동자 마을 본빌을 세웠다"
    },
+   {
+    "name": "페루초 람보르기니",
+    "years": "1916 — 1993",
+    "hook": "버려진 군용 부품으로 트랙터 공장을 일으키고, 페라리 클러치 결함을 항의했다가 무시당하자 1963년 직접 슈퍼카 회사를 세웠다"
+   },
   ]
  },
  {
@@ -1305,6 +1310,11 @@ LINEUP = [
     "years": "1829 — 1896",
     "hook": "건축학에서 화학으로 전향해 탄소 4가설과 벤젠의 육각 고리 구조를 밝혔다"
    },
+   {
+    "name": "존 폰 노이만",
+    "years": "1903 — 1957",
+    "hook": "정치적 격변과 망명 속에서 게임 이론과 저장 프로그램 컴퓨터 구조를 정립했다"
+   },
   ]
  },
  {
@@ -1948,6 +1958,21 @@ LINEUP = [
     "years": "1860 — 1911",
     "hook": "1907년 딸의 죽음과 심장병 선고, 극장장 사임의 삼중고 속에서 《대지의 노래》와 교향곡 9번을 남겼다"
    },
+   {
+    "name": "세르게이 라흐마니노프",
+    "years": "1873 — 1943",
+    "hook": "1897년 교향곡 1번 초연의 참패 뒤 3년 동안 침묵하다, 니콜라이 달의 치료를 거쳐 피아노 협주곡 2번으로 돌아왔다"
+   },
+   {
+    "name": "헨리 데이비드 소로",
+    "years": "1817 — 1862",
+    "hook": "교사직을 그만두고 형을 잃은 뒤 월든 호숫가 오두막에서 《월든》과 《시민 불복종》을 남겼다"
+   },
+   {
+    "name": "에드바르트 뭉크",
+    "years": "1863 — 1944",
+    "hook": "절규를 그린 화자는 1908년 신경쇠약으로 병원에 들어가 병실을 화실로 삼아 평생 그림을 그렸다"
+   },
   ]
  }
 ]
@@ -2091,6 +2116,7 @@ LEADERS_EN = [
    {"name": "William Randolph Hearst", "years": "1863 — 1951", "hook": "Under 126 million dollars of debt in 1937 he handed over control but kept his newspapers", "story": "hearst-1937"},
    {"name": "Benjamin Franklin", "years": "1706 — 1790", "hook": "At 17 he ran from his apprenticeship and reached Philadelphia penniless; the press and Poor Richard made him rich", "story": "franklin-1723"},
    {"name": "George Cadbury", "years": "1839 — 1922", "hook": "He took over a failing factory of 11 employees at 21, rebuilt it on cocoa, and built the village of Bournville", "story": "cadbury-1861"},
+   {"name": "Ferruccio Lamborghini", "years": "1916 — 1993", "hook": "He built tractors from war surplus, then founded his own supercar company in 1963 after Ferrari brushed off his complaint about a clutch", "story": "lamborghini-1963"},
   ]
  },
  {
@@ -2230,6 +2256,7 @@ LEADERS_EN = [
    {"name": "Jean-Martin Charcot", "years": "1825 — 1893", "hook": "From abandoned women\u2019s wards he recorded more than 2,600 patients and founded neurology", "story": "charcot-1862"},
    {"name": "Jean-Henri Fabre", "years": "1823 — 1915", "hook": "Self-taught from poverty, he left teaching and wrote the 10 volumes of Souvenirs entomologiques alone on a waste plot", "story": "fabre-1879"},
    {"name": "August Kekul\u00e9", "years": "1829 — 1896", "hook": "He switched from architecture to chemistry and took the six-sided ring of benzene from a snake biting its own tail", "story": "kekule-1865"},
+   {"name": "John von Neumann", "years": "1903 — 1957", "hook": "In exile he founded game theory and, in 1945, the stored-program computer that keeps data and programs in one memory", "story": "vonneumann-1945"},
   ]
  },
  {
@@ -2367,6 +2394,9 @@ LEADERS_EN = [
    {"name": "Pyotr Ilyich Tchaikovsky", "years": "1840 — 1893", "hook": "Two months after his wedding he broke down, and a patroness he never met sent 6,000 roubles a year", "story": "tchaikovsky-1877"},
    {"name": "\u00c9douard Manet", "years": "1832 — 1883", "hook": "Rejected and mocked at the Salon, he opened the door to modern painting with Le D\u00e9jeuner sur l\u2019herbe", "story": "manet-1863"},
    {"name": "Gustav Mahler", "years": "1860 — 1911", "hook": "After his daughter&rsquo;s death, a heart diagnosis and forced resignation in 1907, he wrote Das Lied von der Erde and the Ninth", "story": "mahler-1907"},
+   {"name": "Sergei Rachmaninoff", "years": "1873 — 1943", "hook": "After his First Symphony failed in 1897 he was silent for three years, until Dr Dahl&rsquo;s treatment led to the Second Piano Concerto", "story": "rachmaninoff-1897"},
+   {"name": "Henry David Thoreau", "years": "1817 — 1862", "hook": "After leaving his school and losing his brother, he lived two years alone by Walden Pond and wrote Walden and Civil Disobedience", "story": "thoreau-1845"},
+   {"name": "Edvard Munch", "years": "1863 — 1944", "hook": "After The Scream and a 1908 breakdown, he turned a clinic room into a studio and kept painting for the rest of his life", "story": "munch-1908"},
   ]
  }
 ]
