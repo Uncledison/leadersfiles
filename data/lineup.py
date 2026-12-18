@@ -631,6 +631,16 @@ LINEUP = [
     "years": "1868 — 1938",
     "hook": "파산한 회사의 고무 바퀴 마차에서 미래를 보고 직원 12명으로 타이어 회사를 세웠다"
    },
+   {
+    "name": "찰스 루이스 티파니",
+    "years": "1812 — 1902",
+    "hook": "1837년 공황 한가운데 문구점을 열어 첫 3일 매출 4.98달러로 시작했다"
+   },
+   {
+    "name": "윌리엄 랜돌프 허스트",
+    "years": "1863 — 1951",
+    "hook": "1937년 1억 2,600만 달러의 빚 앞에서 경영권을 넘기고도 신문은 지켰다"
+   },
   ]
  },
  {
@@ -1265,6 +1275,16 @@ LINEUP = [
     "years": "1902 — 1984",
     "hook": "1928년 방정식에서 나온 두 번째 해를 읽어, 아무도 본 적 없는 반입자를 먼저 계산했다"
    },
+   {
+    "name": "클로드 베르나르",
+    "years": "1813 — 1878",
+    "hook": "희곡의 꿈을 접고 의대에서 평범했던 사람이 ‘내부 환경’ 개념으로 현대 생리학을 세웠다"
+   },
+   {
+    "name": "장 마르탱 샤르코",
+    "years": "1825 — 1893",
+    "hook": "살페트리에르의 버려진 여성 병동에서 2,600명이 넘는 환자를 기록해 신경학을 세웠다"
+   },
   ]
  },
  {
@@ -1898,6 +1918,11 @@ LINEUP = [
     "years": "1840 — 1893",
     "hook": "결혼 2개월 반 만에 무너진 뒤, 한 번도 만난 적 없는 후원자의 6,000루블로 다시 일어났다"
    },
+   {
+    "name": "에두아르 마네",
+    "years": "1832 — 1883",
+    "hook": "살롱의 잇단 낙선과 조롱 속에서도 ‘풀밭 위의 점심 식사’로 현대 회화의 문을 열었다"
+   },
   ]
  }
 ]
@@ -2037,6 +2062,8 @@ LEADERS_EN = [
    {"name": "John Pemberton", "years": "1831 — 1888", "hook": "A soda poured by mistake became the world\u2019s most famous drink, and he died poor", "story": "pemberton-1886"},
    {"name": "Ettore Bugatti", "years": "1881 — 1947", "hook": "A car that slid on its tyres at Lyon went on to win more than 1,000 races; in 1939 he lost his son on a test run", "story": "bugatti-1939"},
    {"name": "Harvey S. Firestone", "years": "1868 — 1938", "hook": "He saw his future on the wheels of a failed company\u2019s buggy and started again with 12 employees", "story": "firestone-1896"},
+   {"name": "Charles Lewis Tiffany", "years": "1812 — 1902", "hook": "A stationery shop opened in the Panic of 1837 took $4.98 in its first three days", "story": "tiffany-1837"},
+   {"name": "William Randolph Hearst", "years": "1863 — 1951", "hook": "Under 126 million dollars of debt in 1937 he handed over control but kept his newspapers", "story": "hearst-1937"},
   ]
  },
  {
@@ -2172,6 +2199,8 @@ LEADERS_EN = [
    {"name": "Ivan Pavlov", "years": "1849 — 1936", "hook": "He found the conditioned reflex in dogs that salivated before their food", "story": "pavlov-1904"},
    {"name": "Santiago Ram\u00f3n y Cajal", "years": "1852 — 1934", "hook": "On his 36th birthday he paid for his own journal to show that nerve cells never touch", "story": "cajal-1888"},
    {"name": "Paul Dirac", "years": "1902 — 1984", "hook": "He read the second solution of his 1928 equation and calculated a particle no one had seen", "story": "dirac-1928"},
+   {"name": "Claude Bernard", "years": "1813 — 1878", "hook": "A failed playwright and an average student, he named the environment inside the body", "story": "bernard-1865"},
+   {"name": "Jean-Martin Charcot", "years": "1825 — 1893", "hook": "From abandoned women\u2019s wards he recorded more than 2,600 patients and founded neurology", "story": "charcot-1862"},
   ]
  },
  {
@@ -2307,6 +2336,7 @@ LEADERS_EN = [
    {"name": "Natsume S\u014dseki", "years": "1867 — 1916", "hook": "Given away twice, he opened modern Japanese fiction at 38 with one cat", "story": "soseki-1905"},
    {"name": "Virginia Woolf", "years": "1882 — 1941", "hook": "After 100 grains of Veronal she set a hand press on her dining table and wrote A Room of One\u2019s Own", "story": "woolf-1913"},
    {"name": "Pyotr Ilyich Tchaikovsky", "years": "1840 — 1893", "hook": "Two months after his wedding he broke down, and a patroness he never met sent 6,000 roubles a year", "story": "tchaikovsky-1877"},
+   {"name": "\u00c9douard Manet", "years": "1832 — 1883", "hook": "Rejected and mocked at the Salon, he opened the door to modern painting with Le D\u00e9jeuner sur l\u2019herbe", "story": "manet-1863"},
   ]
  }
 ]
