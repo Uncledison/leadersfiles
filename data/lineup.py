@@ -641,6 +641,16 @@ LINEUP = [
     "years": "1863 — 1951",
     "hook": "1937년 1억 2,600만 달러의 빚 앞에서 경영권을 넘기고도 신문은 지켰다"
    },
+   {
+    "name": "벤저민 프랭클린",
+    "years": "1706 — 1790",
+    "hook": "17살에 도제를 뛰쳐나와 빈주머니로 필라델피아에 도착, 《가난한 리처드의 연감》으로 자수성가했다"
+   },
+   {
+    "name": "조지 캐드베리",
+    "years": "1839 — 1922",
+    "hook": "21살에 직원 11명의 적자 공장을 물려받아 코코아로 재건하고, 1879년 노동자 마을 본빌을 세웠다"
+   },
   ]
  },
  {
@@ -1285,6 +1295,16 @@ LINEUP = [
     "years": "1825 — 1893",
     "hook": "살페트리에르의 버려진 여성 병동에서 2,600명이 넘는 환자를 기록해 신경학을 세웠다"
    },
+   {
+    "name": "앙리 파브르",
+    "years": "1823 — 1915",
+    "hook": "가난한 농가에서 독학으로 교사가 됐으나 강단을 떠나, 황무지 아르마스에서 《곤충기》 10권을 혼자 썼다"
+   },
+   {
+    "name": "아우구스트 케쿨레",
+    "years": "1829 — 1896",
+    "hook": "건축학에서 화학으로 전향해 탄소 4가설과 벤젠의 육각 고리 구조를 밝혔다"
+   },
   ]
  },
  {
@@ -1923,6 +1943,11 @@ LINEUP = [
     "years": "1832 — 1883",
     "hook": "살롱의 잇단 낙선과 조롱 속에서도 ‘풀밭 위의 점심 식사’로 현대 회화의 문을 열었다"
    },
+   {
+    "name": "구스타프 말러",
+    "years": "1860 — 1911",
+    "hook": "1907년 딸의 죽음과 심장병 선고, 극장장 사임의 삼중고 속에서 《대지의 노래》와 교향곡 9번을 남겼다"
+   },
   ]
  }
 ]
@@ -2064,6 +2089,8 @@ LEADERS_EN = [
    {"name": "Harvey S. Firestone", "years": "1868 — 1938", "hook": "He saw his future on the wheels of a failed company\u2019s buggy and started again with 12 employees", "story": "firestone-1896"},
    {"name": "Charles Lewis Tiffany", "years": "1812 — 1902", "hook": "A stationery shop opened in the Panic of 1837 took $4.98 in its first three days", "story": "tiffany-1837"},
    {"name": "William Randolph Hearst", "years": "1863 — 1951", "hook": "Under 126 million dollars of debt in 1937 he handed over control but kept his newspapers", "story": "hearst-1937"},
+   {"name": "Benjamin Franklin", "years": "1706 — 1790", "hook": "At 17 he ran from his apprenticeship and reached Philadelphia penniless; the press and Poor Richard made him rich", "story": "franklin-1723"},
+   {"name": "George Cadbury", "years": "1839 — 1922", "hook": "He took over a failing factory of 11 employees at 21, rebuilt it on cocoa, and built the village of Bournville", "story": "cadbury-1861"},
   ]
  },
  {
@@ -2201,6 +2228,8 @@ LEADERS_EN = [
    {"name": "Paul Dirac", "years": "1902 — 1984", "hook": "He read the second solution of his 1928 equation and calculated a particle no one had seen", "story": "dirac-1928"},
    {"name": "Claude Bernard", "years": "1813 — 1878", "hook": "A failed playwright and an average student, he named the environment inside the body", "story": "bernard-1865"},
    {"name": "Jean-Martin Charcot", "years": "1825 — 1893", "hook": "From abandoned women\u2019s wards he recorded more than 2,600 patients and founded neurology", "story": "charcot-1862"},
+   {"name": "Jean-Henri Fabre", "years": "1823 — 1915", "hook": "Self-taught from poverty, he left teaching and wrote the 10 volumes of Souvenirs entomologiques alone on a waste plot", "story": "fabre-1879"},
+   {"name": "August Kekul\u00e9", "years": "1829 — 1896", "hook": "He switched from architecture to chemistry and took the six-sided ring of benzene from a snake biting its own tail", "story": "kekule-1865"},
   ]
  },
  {
@@ -2337,6 +2366,7 @@ LEADERS_EN = [
    {"name": "Virginia Woolf", "years": "1882 — 1941", "hook": "After 100 grains of Veronal she set a hand press on her dining table and wrote A Room of One\u2019s Own", "story": "woolf-1913"},
    {"name": "Pyotr Ilyich Tchaikovsky", "years": "1840 — 1893", "hook": "Two months after his wedding he broke down, and a patroness he never met sent 6,000 roubles a year", "story": "tchaikovsky-1877"},
    {"name": "\u00c9douard Manet", "years": "1832 — 1883", "hook": "Rejected and mocked at the Salon, he opened the door to modern painting with Le D\u00e9jeuner sur l\u2019herbe", "story": "manet-1863"},
+   {"name": "Gustav Mahler", "years": "1860 — 1911", "hook": "After his daughter&rsquo;s death, a heart diagnosis and forced resignation in 1907, he wrote Das Lied von der Erde and the Ninth", "story": "mahler-1907"},
   ]
  }
 ]
