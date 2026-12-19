@@ -666,6 +666,16 @@ LINEUP = [
     "years": "1783 — 1857",
     "hook": "아버지의 농장이 문서 결함으로 빼앗기고 빈털터리가 된 뒤, 1806년 뉴욕 더치 스트리트 6번지에 비누 가게를 열어 콜게이트를 세웠다"
    },
+   {
+    "name": "게일 보든",
+    "years": "1801 — 1874",
+    "hook": "육포 비스킷으로 6만 달러를 잃고 1852년 파산한 뒤, 배에서 우유로 숨진 아이들을 기억하며 농축 우유를 만들어 1864년 하루 2만 갤런을 받는 공장을 세웠다"
+   },
+   {
+    "name": "티에리 에르메스",
+    "years": "1801 — 1878",
+    "hook": "부모를 잃고 마구점 도제가 된 뒤 1821년 파리로 가, 1837년 마들렌 옆에 작업장을 열어 오늘날 에르메스의 뿌리가 됐다"
+   },
   ]
  },
  {
@@ -1335,6 +1345,16 @@ LINEUP = [
     "years": "1789 — 1854",
     "hook": "1827년 옴의 법칙을 내놓았지만 냉대와 조롱을 받고 교직을 그만두었다가, 1841년 왕립학회 코플리 메달을 받았다"
    },
+   {
+    "name": "크리스티안 하위헌스",
+    "years": "1629 — 1695",
+    "hook": "토성의 고리와 진자 시계, 파동설을 남기고 파리 왕립과학원을 이끌었으나, 1685년 낭트 칙령 폐지로 파리로 돌아가는 길이 닫히자 고향에서 《빛에 관한 논고》를 썼다"
+   },
+   {
+    "name": "아메데오 아보가드로",
+    "years": "1776 — 1856",
+    "hook": "1811년 같은 부피의 기체에 같은 수의 분자가 있다는 가설을 냈지만 잊혔고, 1822년 교수직까지 잃었으며, 그 가설이 인정받은 것은 1860년이었다"
+   },
   ]
  },
  {
@@ -1998,6 +2018,11 @@ LINEUP = [
     "years": "1813 — 1901",
     "hook": "1838~1840년 두 자녀와 아내를 잃은 뒤 코미디 오페라가 실패하고 작곡을 그만두려 했지만, 1842년 《나부코》로 다시 일어났다"
    },
+   {
+    "name": "요하네스 브람스",
+    "years": "1833 — 1897",
+    "hook": "1859년 라이프치히에서 피아노 협주곡이 야유로 무너진 뒤, 1865년 어머니의 죽음을 딛고 《독일 레퀴엠》을 써서 1868년 브레멘 성당에서 다시 일어났다"
+   },
   ]
  }
 ]
@@ -2144,6 +2169,8 @@ LEADERS_EN = [
    {"name": "Ferruccio Lamborghini", "years": "1916 — 1993", "hook": "He built tractors from war surplus, then founded his own supercar company in 1963 after Ferrari brushed off his complaint about a clutch", "story": "lamborghini-1963"},
    {"name": "Werner von Siemens", "years": "1816 — 1892", "hook": "Left with 9 younger siblings and close to ruin in 1846, he founded Siemens & Halske and opened the age of electricity", "story": "siemens-1847"},
    {"name": "William Colgate", "years": "1783 — 1857", "hook": "After his father&rsquo;s farm was lost on a defective title, he opened a soap shop at 6 Dutch Street in 1806", "story": "colgate-1806"},
+   {"name": "Gail Borden", "years": "1801 — 1874", "hook": "After losing $60,000 on meat biscuits and going bankrupt in 1852, he remembered the children who died from milk aboard ship and built condensed milk into a plant taking 20,000 gallons a day", "story": "borden-1852"},
+   {"name": "Thierry Herm\u00e8s", "years": "1801 — 1878", "hook": "Orphaned and apprenticed to a saddler, he went to Paris in 1821 and opened his workshop beside the Madeleine in 1837, the root of Herm\u00e8s", "story": "hermes-1821"},
   ]
  },
  {
@@ -2286,6 +2313,8 @@ LEADERS_EN = [
    {"name": "John von Neumann", "years": "1903 — 1957", "hook": "In exile he founded game theory and, in 1945, the stored-program computer that keeps data and programs in one memory", "story": "vonneumann-1945"},
    {"name": "Alessandro Volta", "years": "1745 — 1827", "hook": "Dismissed when the University of Pavia was closed in 1799, he built the first battery at his country house", "story": "volta-1799"},
    {"name": "Georg Simon Ohm", "years": "1789 — 1854", "hook": "Mocked for the law he found in 1827 and resigned from Cologne, he received the Copley Medal in 1841", "story": "ohm-1827"},
+   {"name": "Christiaan Huygens", "years": "1629 — 1695", "hook": "He left the ring of Saturn, the pendulum clock and the wave theory of light, but in 1685 the revocation of the Edict of Nantes closed his road back to Paris", "story": "huygens-1685"},
+   {"name": "Amedeo Avogadro", "years": "1776 — 1856", "hook": "He proposed in 1811 that equal volumes of gases hold equal numbers of molecules, lost his chair in 1822, and was proved right only at Karlsruhe in 1860", "story": "avogadro-1822"},
   ]
  },
  {
@@ -2427,6 +2456,7 @@ LEADERS_EN = [
    {"name": "Henry David Thoreau", "years": "1817 — 1862", "hook": "After leaving his school and losing his brother, he lived two years alone by Walden Pond and wrote Walden and Civil Disobedience", "story": "thoreau-1845"},
    {"name": "Edvard Munch", "years": "1863 — 1944", "hook": "After The Scream and a 1908 breakdown, he turned a clinic room into a studio and kept painting for the rest of his life", "story": "munch-1908"},
    {"name": "Giuseppe Verdi", "years": "1813 — 1901", "hook": "After losing his two children and his wife and seeing his comic opera fail in 1840, he rose again with Nabucco in 1842", "story": "verdi-1840"},
+   {"name": "Johannes Brahms", "years": "1833 — 1897", "hook": "After his piano concerto was hissed at Leipzig in 1859, he rose again at Bremen in 1868 with A German Requiem", "story": "brahms-1859"},
   ]
  }
 ]
