@@ -691,6 +691,11 @@ LINEUP = [
     "years": "1851 — 1929",
     "hook": "첫 회사가 기계 한 대도 못 팔고 무너지고 1900년 판매 금지령과 1901년 마이크 특허 무효까지 겪었지만, 1887년 특허를 낸 납작한 원반은 60년 넘게 레코드의 표준이 됐다"
    },
+   {
+    "name": "시어도어 뉴턴 베일",
+    "years": "1845 — 1920",
+    "hook": "1887년 회장 자리를 놓쳐 회사를 떠났지만, 1907년 62살에 다시 불려나와 ‘하나의 정책, 하나의 시스템, 보편적 서비스’로 미국의 전화망을 세웠다"
+   },
   ]
  },
  {
@@ -1385,6 +1390,16 @@ LINEUP = [
     "years": "1860 — 1927",
     "hook": "아버지를 여섯 살에 잃고 25살에 레이던 대학교 생리학 교수가 됐으며, 모세관 전류계의 작은 곡선을 계산으로 고치는 데 지쳐 270킬로그램의 실 갈바노미터를 3년 동안 벼려 1903년 심전도를 찍었다"
    },
+   {
+    "name": "오귀스탱 프레넬",
+    "years": "1788 — 1827",
+    "hook": "1817년 아카데미 회원 투표에서 1표를 받았지만 파동설로 회절을 설명해 그림자 속의 밝은 점을 예언했고, 등대 렌즈를 만들어 결핵으로 39살에 죽기 8일 전에 럼퍼드 메달을 받았다"
+   },
+   {
+    "name": "에밀 피셔",
+    "years": "1852 — 1919",
+    "hook": "‘장사에는 너무 멍청하다’는 소리를 듣고 화학자가 돼 당과 퓨린 연구로 1902년 노벨 화학상을 받았지만, 아내와 두 아들을 먼저 보낸 뒤 1919년 사흘 동안 재산 75만 마르크를 젊은 과학자들에게 넘기고 세상을 떠났다"
+   },
   ]
  },
  {
@@ -2073,6 +2088,16 @@ LINEUP = [
     "years": "1838 — 1875",
     "hook": "9살에 파리 음악원에 들어간 천재였지만 남의 곡을 옮겨 적으며 살았고, 1875년 《카르멘》 초연을 냉담한 반응 속에 마친 3개월 뒤 36살로 죽어 그 오페라의 세계적 성공을 보지 못했다"
    },
+   {
+    "name": "장 시벨리우스",
+    "years": "1865 — 1957",
+    "hook": "7개의 교향곡과 《핀란디아》로 핀란드의 국민 작곡가가 됐지만, 7번 교향곡 뒤 30년 동안 큰 곡을 내지 않았고 1931년 초연이 예고된 8번 교향곡은 끝내 오지 않았다"
+   },
+   {
+    "name": "헨리크 입센",
+    "years": "1828 — 1906",
+    "hook": "1850년 첫 희곡 《카틸리나》가 극장에서 거절당하고 친구의 유산으로 찍혀 대부분 폐지가 됐지만, 27년의 망명 끝에 《인형의 집》을 써서 셰익스피어 다음으로 가장 많이 공연되는 극작가가 됐다"
+   },
   ]
  }
 ]
@@ -2224,6 +2249,7 @@ LEADERS_EN = [
    {"name": "Louis-François Cartier", "years": "1819 — 1904", "hook": "Apprenticed as a watchmaker, he took over a small workshop on rue Montorgueil at 28 in 1847 just before revolution and panic struck; he held on, opened his own shop near the Palais-Royal in 1853 and in 1859 received an order from Empress Eugénie", "story": "cartier-1847"},
    {"name": "August Horch", "years": "1868 — 1951", "hook": "Pushed out of the company that bore his name in 1909 and barred from using it, he translated his surname into Latin and founded Audi", "story": "horch-1909"},
    {"name": "Emile Berliner", "years": "1851 — 1929", "hook": "His first company folded without selling a single machine, and he survived a sales injunction in 1900 and the loss of his microphone patent in 1901, yet his flat disc was the standard record for more than 60 years", "story": "berliner-1900"},
+   {"name": "Theodore Newton Vail", "years": "1845 — 1920", "hook": "Passed over for the presidency in 1887 and gone from the company, he was called back at 62 in 1907 to save AT&amp;T and built the idea of universal telephone service", "story": "vail-1887"},
   ]
  },
  {
@@ -2371,6 +2397,8 @@ LEADERS_EN = [
    {"name": "Léon Foucault", "years": "1819 — 1868", "hook": "He fainted at the sight of blood in 1839 and gave up medicine, taught himself physics, and in 1851 his 67-metre pendulum in the Panthéon showed the world the Earth turn", "story": "foucault-1839"},
    {"name": "Hermann von Helmholtz", "years": "1821 — 1894", "hook": "His paper of 1847, rejected by a journal and printed at his own expense, became the conservation of energy, and his ophthalmoscope of 1850 let doctors see inside the eye", "story": "helmholtz-1847"},
    {"name": "Willem Einthoven", "years": "1860 — 1927", "hook": "He lost his father at 6 and became professor of physiology at Leiden at 26; he refined a 270-kilogram string galvanometer over 3 years to record the electrocardiogram in 1903 and won the Nobel Prize in 1924", "story": "einthoven-1903"},
+   {"name": "Augustin-Jean Fresnel", "years": "1788 — 1827", "hook": "With a single vote in the Académie election of 1817 he explained diffraction by the wave theory, predicted the bright spot in a shadow, built the lighthouse lens and received the Rumford Medal 8 days before dying at 39", "story": "fresnel-1827"},
+   {"name": "Emil Fischer", "years": "1852 — 1919", "hook": "Called too stupid for business and sent to study, he won the 1902 Nobel Prize in Chemistry, lost his wife and two sons, and in 1919 gave his whole fortune to young scientists in the last three days of his life", "story": "fischer-1919"},
   ]
  },
  {
@@ -2517,6 +2545,8 @@ LEADERS_EN = [
    {"name": "Paul Cézanne", "years": "1839 — 1906", "hook": "Rejected by the Salon again and again and drawn as a failed painter in his friend Zola’s novel of 1886, he never put down his brush and held his first solo show at 56, in 1895", "story": "cezanne-1886"},
    {"name": "Herman Melville", "years": "1819 — 1891", "hook": "Moby-Dick barely sold in 1851 and a paper called him crazy in 1852, yet he kept writing through 19 years as a customs inspector, and the book was rediscovered in the 1920s", "story": "melville-1851"},
    {"name": "Georges Bizet", "years": "1838 — 1875", "hook": "A Conservatoire prodigy at 9 who lived by arranging other men&rsquo;s music, he saw Carmen premiere coldly in March 1875 and died at 36 three months later, never seeing it take the world", "story": "bizet-1875"},
+   {"name": "Jean Sibelius", "years": "1865 — 1957", "hook": "National composer of 7 symphonies and Finlandia, he published no major work after 1926, and the Eighth Symphony announced in 1931 never came", "story": "sibelius-1931"},
+   {"name": "Henrik Ibsen", "years": "1828 — 1906", "hook": "His first play, Catiline, was refused and pulped in 1850; after 27 years of exile he wrote A Doll&rsquo;s House and became the most performed dramatist after Shakespeare", "story": "ibsen-1850"},
   ]
  }
 ]
