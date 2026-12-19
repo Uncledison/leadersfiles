@@ -93,7 +93,7 @@ STORY = {
       <li>Colgate-Palmolive, &lsquo;Our History&rsquo; — 1806년 더치 스트리트의 비누·양초 사업, 1817년 첫 신문 광고, 1820년 저지시티 전분 공장, 1857년 콜게이트 앤드 컴퍼니로 재조직. https://www.colgatepalmolive.com/en-us/who-we-are/history</li>
       <li>International Directory of Company Histories, &lsquo;Colgate-Palmolive Company&rsquo; (Encyclopedia.com) — 23살 창업자, 둘째 해의 프랜시스 스미스 동업, 1812~13년 지분 인수와 보울스, 1820년 저지시티 공장의 윈저 비누와 펄 전분. https://www.encyclopedia.com/books/politics-and-business-magazines/colgate-palmolive-company</li>
       <li>Cosmetics and Skin, &lsquo;Colgate&rsquo; — 1804년 슬라이델 상회, 1806년 더치 스트리트 6번지, 1807년 스미스와 스미스 앤드 콜게이트, 1813년 지분 인수와 윌리엄 콜게이트 앤드 컴퍼니, 전분 사업은 1820년대에 시작. https://cosmeticsandskin.com/companies/colgate.php</li>
-      <li>The Reformed Reader, &lsquo;William Colgate&rsquo; — 19세기 전기의 재간(再刊)으로, 1798년 3월 영국을 떠나 하퍼드 카운티에 정착했다는 다른 연대기. https://www.reformedreader.org/colgate.htm</li>
+      <li>The Reformed Reader, &lsquo;William Colgate&rsquo; — 19세기 전기의 재간본으로, 1798년 3월 영국을 떠나 하퍼드 카운티에 정착했다는 다른 연대기. https://www.reformedreader.org/colgate.htm</li>
       <li>퍼블릭 도메인 초상화(위키미디어 공용, &lsquo;William Colgate.jpeg&rsquo;, W. W. Everts의 1881년 전기에서) &mdash; 초상의 바탕. https://commons.wikimedia.org/wiki/File:William_Colgate.jpeg</li>""",
     'fine': """출생과 가족, 1795년의 이주와 딜크리크 농장의 몰락, 볼티모어 비누 사업, 1806년 더치 스트리트의 개업, 1807년 프랜시스 스미스와의 동업, 1813년 지분 인수, 1817년 광고, 1820년 전분 공장, 1835년 대화재와 1837년 공황, 1845년 43,000파운드 가마, 1857년 사망은 영문 위키백과와 1941년 가계기 《Robert Colgate, the Immigrant》, 1959년 《The Colgate Story》, 콜게이트-팔몰리브 회사 연혁, International Directory of Company Histories, Cosmetics and Skin을 대조해 확인했습니다.
 
