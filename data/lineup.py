@@ -656,6 +656,16 @@ LINEUP = [
     "years": "1916 — 1993",
     "hook": "버려진 군용 부품으로 트랙터 공장을 일으키고, 페라리 클러치 결함을 항의했다가 무시당하자 1963년 직접 슈퍼카 회사를 세웠다"
    },
+   {
+    "name": "베르너 폰 지멘스",
+    "years": "1816 — 1892",
+    "hook": "부모를 잃고 동생 9명을 떠안은 채 1846년 파산 직전에 몰렸으나, 편지를 쓰고 동업을 시작해 지멘스&할스케를 세워 전기 시대를 열었다"
+   },
+   {
+    "name": "윌리엄 콜게이트",
+    "years": "1783 — 1857",
+    "hook": "아버지의 농장이 문서 결함으로 빼앗기고 빈털터리가 된 뒤, 1806년 뉴욕 더치 스트리트 6번지에 비누 가게를 열어 콜게이트를 세웠다"
+   },
   ]
  },
  {
@@ -1315,6 +1325,16 @@ LINEUP = [
     "years": "1903 — 1957",
     "hook": "정치적 격변과 망명 속에서 게임 이론과 저장 프로그램 컴퓨터 구조를 정립했다"
    },
+   {
+    "name": "알레산드로 볼타",
+    "years": "1745 — 1827",
+    "hook": "1799년 파비아 대학이 문을 닫아 교수직을 잃고 시골집으로 돌아가, 그해 겨울 세계 첫 전지를 만들었다"
+   },
+   {
+    "name": "게오르크 시몬 옴",
+    "years": "1789 — 1854",
+    "hook": "1827년 옴의 법칙을 내놓았지만 냉대와 조롱을 받고 교직을 그만두었다가, 1841년 왕립학회 코플리 메달을 받았다"
+   },
   ]
  },
  {
@@ -1973,6 +1993,11 @@ LINEUP = [
     "years": "1863 — 1944",
     "hook": "절규를 그린 화자는 1908년 신경쇠약으로 병원에 들어가 병실을 화실로 삼아 평생 그림을 그렸다"
    },
+   {
+    "name": "주세페 베르디",
+    "years": "1813 — 1901",
+    "hook": "1838~1840년 두 자녀와 아내를 잃은 뒤 코미디 오페라가 실패하고 작곡을 그만두려 했지만, 1842년 《나부코》로 다시 일어났다"
+   },
   ]
  }
 ]
@@ -2117,6 +2142,8 @@ LEADERS_EN = [
    {"name": "Benjamin Franklin", "years": "1706 — 1790", "hook": "At 17 he ran from his apprenticeship and reached Philadelphia penniless; the press and Poor Richard made him rich", "story": "franklin-1723"},
    {"name": "George Cadbury", "years": "1839 — 1922", "hook": "He took over a failing factory of 11 employees at 21, rebuilt it on cocoa, and built the village of Bournville", "story": "cadbury-1861"},
    {"name": "Ferruccio Lamborghini", "years": "1916 — 1993", "hook": "He built tractors from war surplus, then founded his own supercar company in 1963 after Ferrari brushed off his complaint about a clutch", "story": "lamborghini-1963"},
+   {"name": "Werner von Siemens", "years": "1816 — 1892", "hook": "Left with 9 younger siblings and close to ruin in 1846, he founded Siemens & Halske and opened the age of electricity", "story": "siemens-1847"},
+   {"name": "William Colgate", "years": "1783 — 1857", "hook": "After his father&rsquo;s farm was lost on a defective title, he opened a soap shop at 6 Dutch Street in 1806", "story": "colgate-1806"},
   ]
  },
  {
@@ -2257,6 +2284,8 @@ LEADERS_EN = [
    {"name": "Jean-Henri Fabre", "years": "1823 — 1915", "hook": "Self-taught from poverty, he left teaching and wrote the 10 volumes of Souvenirs entomologiques alone on a waste plot", "story": "fabre-1879"},
    {"name": "August Kekul\u00e9", "years": "1829 — 1896", "hook": "He switched from architecture to chemistry and took the six-sided ring of benzene from a snake biting its own tail", "story": "kekule-1865"},
    {"name": "John von Neumann", "years": "1903 — 1957", "hook": "In exile he founded game theory and, in 1945, the stored-program computer that keeps data and programs in one memory", "story": "vonneumann-1945"},
+   {"name": "Alessandro Volta", "years": "1745 — 1827", "hook": "Dismissed when the University of Pavia was closed in 1799, he built the first battery at his country house", "story": "volta-1799"},
+   {"name": "Georg Simon Ohm", "years": "1789 — 1854", "hook": "Mocked for the law he found in 1827 and resigned from Cologne, he received the Copley Medal in 1841", "story": "ohm-1827"},
   ]
  },
  {
@@ -2397,6 +2426,7 @@ LEADERS_EN = [
    {"name": "Sergei Rachmaninoff", "years": "1873 — 1943", "hook": "After his First Symphony failed in 1897 he was silent for three years, until Dr Dahl&rsquo;s treatment led to the Second Piano Concerto", "story": "rachmaninoff-1897"},
    {"name": "Henry David Thoreau", "years": "1817 — 1862", "hook": "After leaving his school and losing his brother, he lived two years alone by Walden Pond and wrote Walden and Civil Disobedience", "story": "thoreau-1845"},
    {"name": "Edvard Munch", "years": "1863 — 1944", "hook": "After The Scream and a 1908 breakdown, he turned a clinic room into a studio and kept painting for the rest of his life", "story": "munch-1908"},
+   {"name": "Giuseppe Verdi", "years": "1813 — 1901", "hook": "After losing his two children and his wife and seeing his comic opera fail in 1840, he rose again with Nabucco in 1842", "story": "verdi-1840"},
   ]
  }
 ]
