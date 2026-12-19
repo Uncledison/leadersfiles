@@ -681,6 +681,16 @@ LINEUP = [
     "years": "1819 — 1904",
     "hook": "어려서 시계 세공 도제로 들어가 1847년 스물여덟에 몽토르괴의 작은 작업장을 넘겨받았지만 이듬해 혁명과 공황이 덮쳤다. 버텨 낸 그는 1853년 팔레루아얄 곁에 자기 가게를 열고 1859년 황후 외제니의 주문을 받았다"
    },
+   {
+    "name": "아우구스트 호르히",
+    "years": "1868 — 1951",
+    "hook": "1909년 자기 성으로 세운 회사에서 밀려나고 소송에서 성을 상호로 쓸 권리까지 잃었지만, 그 성을 라틴어로 옮긴 ‘아우디’로 다시 시작했다"
+   },
+   {
+    "name": "에밀 베를리너",
+    "years": "1851 — 1929",
+    "hook": "첫 회사가 기계 한 대도 못 팔고 무너지고 1900년 판매 금지령과 1901년 마이크 특허 무효까지 겪었지만, 1887년 특허를 낸 납작한 원반은 60년 넘게 레코드의 표준이 됐다"
+   },
   ]
  },
  {
@@ -1365,6 +1375,16 @@ LINEUP = [
     "years": "1819 — 1868",
     "hook": "1839년 의대에서 피를 보고 기절해 의학을 포기한 뒤 스스로 물리를 익혀, 1851년 팡테옹 대성당의 67미터 진자로 지구가 돈다는 것을 눈으로 보여 주었다"
    },
+   {
+    "name": "헤르만 폰 헬름홀츠",
+    "years": "1821 — 1894",
+    "hook": "1847년 학술지에 거절당해 자비로 출판한 〈힘의 보존에 관하여〉가 에너지 보존 법칙이 됐고, 1850년 안경알을 붙여 만든 검안경으로 눈속을 처음 들여다봤다"
+   },
+   {
+    "name": "빌럼 에인트호번",
+    "years": "1860 — 1927",
+    "hook": "아버지를 여섯 살에 잃고 25살에 레이던 대학교 생리학 교수가 됐으며, 모세관 전류계의 작은 곡선을 계산으로 고치는 데 지쳐 270킬로그램의 실 갈바노미터를 3년 동안 벼려 1903년 심전도를 찍었다"
+   },
   ]
  },
  {
@@ -2048,6 +2068,11 @@ LINEUP = [
     "years": "1819 — 1891",
     "hook": "1851년 《모비 딕》이 거의 팔리지 않고 1852년 ‘미쳤다’는 기사까지 나왔지만 세관 검사로 19년을 일하며 계속 썼고, 《모비 딕》은 사후 1920년대에 다시 읽히기 시작했다"
    },
+   {
+    "name": "조르주 비제",
+    "years": "1838 — 1875",
+    "hook": "9살에 파리 음악원에 들어간 천재였지만 남의 곡을 옮겨 적으며 살았고, 1875년 《카르멘》 초연을 냉담한 반응 속에 마친 3개월 뒤 36살로 죽어 그 오페라의 세계적 성공을 보지 못했다"
+   },
   ]
  }
 ]
@@ -2197,6 +2222,8 @@ LEADERS_EN = [
    {"name": "Gail Borden", "years": "1801 — 1874", "hook": "After losing $60,000 on meat biscuits and going bankrupt in 1852, he remembered the children who died from milk aboard ship and built condensed milk into a plant taking 20,000 gallons a day", "story": "borden-1852"},
    {"name": "Thierry Herm\u00e8s", "years": "1801 — 1878", "hook": "Orphaned and apprenticed to a saddler, he went to Paris in 1821 and opened his workshop beside the Madeleine in 1837, the root of Herm\u00e8s", "story": "hermes-1821"},
    {"name": "Louis-François Cartier", "years": "1819 — 1904", "hook": "Apprenticed as a watchmaker, he took over a small workshop on rue Montorgueil at 28 in 1847 just before revolution and panic struck; he held on, opened his own shop near the Palais-Royal in 1853 and in 1859 received an order from Empress Eugénie", "story": "cartier-1847"},
+   {"name": "August Horch", "years": "1868 — 1951", "hook": "Pushed out of the company that bore his name in 1909 and barred from using it, he translated his surname into Latin and founded Audi", "story": "horch-1909"},
+   {"name": "Emile Berliner", "years": "1851 — 1929", "hook": "His first company folded without selling a single machine, and he survived a sales injunction in 1900 and the loss of his microphone patent in 1901, yet his flat disc was the standard record for more than 60 years", "story": "berliner-1900"},
   ]
  },
  {
@@ -2342,6 +2369,8 @@ LEADERS_EN = [
    {"name": "Christiaan Huygens", "years": "1629 — 1695", "hook": "He left the ring of Saturn, the pendulum clock and the wave theory of light, but in 1685 the revocation of the Edict of Nantes closed his road back to Paris", "story": "huygens-1685"},
    {"name": "Amedeo Avogadro", "years": "1776 — 1856", "hook": "He proposed in 1811 that equal volumes of gases hold equal numbers of molecules, lost his chair in 1822, and was proved right only at Karlsruhe in 1860", "story": "avogadro-1822"},
    {"name": "Léon Foucault", "years": "1819 — 1868", "hook": "He fainted at the sight of blood in 1839 and gave up medicine, taught himself physics, and in 1851 his 67-metre pendulum in the Panthéon showed the world the Earth turn", "story": "foucault-1839"},
+   {"name": "Hermann von Helmholtz", "years": "1821 — 1894", "hook": "His paper of 1847, rejected by a journal and printed at his own expense, became the conservation of energy, and his ophthalmoscope of 1850 let doctors see inside the eye", "story": "helmholtz-1847"},
+   {"name": "Willem Einthoven", "years": "1860 — 1927", "hook": "He lost his father at 6 and became professor of physiology at Leiden at 26; he refined a 270-kilogram string galvanometer over 3 years to record the electrocardiogram in 1903 and won the Nobel Prize in 1924", "story": "einthoven-1903"},
   ]
  },
  {
@@ -2487,6 +2516,7 @@ LEADERS_EN = [
    {"name": "Antonín Dvořák", "years": "1841 — 1904", "hook": "A poor viola player in the theatre orchestra, he lost 3 children between 1875 and 1877, completed his Stabat Mater, and at the Royal Albert Hall in 1883 became a composer of world standing", "story": "dvorak-1877"},
    {"name": "Paul Cézanne", "years": "1839 — 1906", "hook": "Rejected by the Salon again and again and drawn as a failed painter in his friend Zola’s novel of 1886, he never put down his brush and held his first solo show at 56, in 1895", "story": "cezanne-1886"},
    {"name": "Herman Melville", "years": "1819 — 1891", "hook": "Moby-Dick barely sold in 1851 and a paper called him crazy in 1852, yet he kept writing through 19 years as a customs inspector, and the book was rediscovered in the 1920s", "story": "melville-1851"},
+   {"name": "Georges Bizet", "years": "1838 — 1875", "hook": "A Conservatoire prodigy at 9 who lived by arranging other men&rsquo;s music, he saw Carmen premiere coldly in March 1875 and died at 36 three months later, never seeing it take the world", "story": "bizet-1875"},
   ]
  }
 ]
