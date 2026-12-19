@@ -676,6 +676,11 @@ LINEUP = [
     "years": "1801 — 1878",
     "hook": "부모를 잃고 마구점 도제가 된 뒤 1821년 파리로 가, 1837년 마들렌 옆에 작업장을 열어 오늘날 에르메스의 뿌리가 됐다"
    },
+   {
+    "name": "루이 프랑수아 카르티에",
+    "years": "1819 — 1904",
+    "hook": "어려서 시계 세공 도제로 들어가 1847년 스물여덟에 몽토르괴의 작은 작업장을 넘겨받았지만 이듬해 혁명과 공황이 덮쳤다. 버텨 낸 그는 1853년 팔레루아얄 곁에 자기 가게를 열고 1859년 황후 외제니의 주문을 받았다"
+   },
   ]
  },
  {
@@ -1355,6 +1360,11 @@ LINEUP = [
     "years": "1776 — 1856",
     "hook": "1811년 같은 부피의 기체에 같은 수의 분자가 있다는 가설을 냈지만 잊혔고, 1822년 교수직까지 잃었으며, 그 가설이 인정받은 것은 1860년이었다"
    },
+   {
+    "name": "레옹 푸코",
+    "years": "1819 — 1868",
+    "hook": "1839년 의대에서 피를 보고 기절해 의학을 포기한 뒤 스스로 물리를 익혀, 1851년 팡테옹 대성당의 67미터 진자로 지구가 돈다는 것을 눈으로 보여 주었다"
+   },
   ]
  },
  {
@@ -2023,6 +2033,21 @@ LINEUP = [
     "years": "1833 — 1897",
     "hook": "1859년 라이프치히에서 피아노 협주곡이 야유로 무너진 뒤, 1865년 어머니의 죽음을 딛고 《독일 레퀴엠》을 써서 1868년 브레멘 성당에서 다시 일어났다"
    },
+   {
+    "name": "안토닌 드보르자크",
+    "years": "1841 — 1904",
+    "hook": "오케스트라 비올라 연주자로 월급 7달러 50센트를 받으며 오페라를 반송당하던 작곡가가 1875~1877년 자녀 3명을 잃은 뒤 《스타바트 마테르》를 완성해 1883년 런던 로열 앨버트 홀에서 세계적 명성을 얻었다"
+   },
+   {
+    "name": "폴 세잔",
+    "years": "1839 — 1906",
+    "hook": "살롱의 거듭된 거절과 1886년 어릴 적 친구 졸라가 소설 《작품》에서 그린 실패한 화가의 이미지에도 붓을 놓지 않아, 1895년 56살에 첫 개인전을 열었다"
+   },
+   {
+    "name": "허먼 멜빌",
+    "years": "1819 — 1891",
+    "hook": "1851년 《모비 딕》이 거의 팔리지 않고 1852년 ‘미쳤다’는 기사까지 나왔지만 세관 검사로 19년을 일하며 계속 썼고, 《모비 딕》은 사후 1920년대에 다시 읽히기 시작했다"
+   },
   ]
  }
 ]
@@ -2171,6 +2196,7 @@ LEADERS_EN = [
    {"name": "William Colgate", "years": "1783 — 1857", "hook": "After his father&rsquo;s farm was lost on a defective title, he opened a soap shop at 6 Dutch Street in 1806", "story": "colgate-1806"},
    {"name": "Gail Borden", "years": "1801 — 1874", "hook": "After losing $60,000 on meat biscuits and going bankrupt in 1852, he remembered the children who died from milk aboard ship and built condensed milk into a plant taking 20,000 gallons a day", "story": "borden-1852"},
    {"name": "Thierry Herm\u00e8s", "years": "1801 — 1878", "hook": "Orphaned and apprenticed to a saddler, he went to Paris in 1821 and opened his workshop beside the Madeleine in 1837, the root of Herm\u00e8s", "story": "hermes-1821"},
+   {"name": "Louis-François Cartier", "years": "1819 — 1904", "hook": "Apprenticed as a watchmaker, he took over a small workshop on rue Montorgueil at 28 in 1847 just before revolution and panic struck; he held on, opened his own shop near the Palais-Royal in 1853 and in 1859 received an order from Empress Eugénie", "story": "cartier-1847"},
   ]
  },
  {
@@ -2315,6 +2341,7 @@ LEADERS_EN = [
    {"name": "Georg Simon Ohm", "years": "1789 — 1854", "hook": "Mocked for the law he found in 1827 and resigned from Cologne, he received the Copley Medal in 1841", "story": "ohm-1827"},
    {"name": "Christiaan Huygens", "years": "1629 — 1695", "hook": "He left the ring of Saturn, the pendulum clock and the wave theory of light, but in 1685 the revocation of the Edict of Nantes closed his road back to Paris", "story": "huygens-1685"},
    {"name": "Amedeo Avogadro", "years": "1776 — 1856", "hook": "He proposed in 1811 that equal volumes of gases hold equal numbers of molecules, lost his chair in 1822, and was proved right only at Karlsruhe in 1860", "story": "avogadro-1822"},
+   {"name": "Léon Foucault", "years": "1819 — 1868", "hook": "He fainted at the sight of blood in 1839 and gave up medicine, taught himself physics, and in 1851 his 67-metre pendulum in the Panthéon showed the world the Earth turn", "story": "foucault-1839"},
   ]
  },
  {
@@ -2457,6 +2484,9 @@ LEADERS_EN = [
    {"name": "Edvard Munch", "years": "1863 — 1944", "hook": "After The Scream and a 1908 breakdown, he turned a clinic room into a studio and kept painting for the rest of his life", "story": "munch-1908"},
    {"name": "Giuseppe Verdi", "years": "1813 — 1901", "hook": "After losing his two children and his wife and seeing his comic opera fail in 1840, he rose again with Nabucco in 1842", "story": "verdi-1840"},
    {"name": "Johannes Brahms", "years": "1833 — 1897", "hook": "After his piano concerto was hissed at Leipzig in 1859, he rose again at Bremen in 1868 with A German Requiem", "story": "brahms-1859"},
+   {"name": "Antonín Dvořák", "years": "1841 — 1904", "hook": "A poor viola player in the theatre orchestra, he lost 3 children between 1875 and 1877, completed his Stabat Mater, and at the Royal Albert Hall in 1883 became a composer of world standing", "story": "dvorak-1877"},
+   {"name": "Paul Cézanne", "years": "1839 — 1906", "hook": "Rejected by the Salon again and again and drawn as a failed painter in his friend Zola’s novel of 1886, he never put down his brush and held his first solo show at 56, in 1895", "story": "cezanne-1886"},
+   {"name": "Herman Melville", "years": "1819 — 1891", "hook": "Moby-Dick barely sold in 1851 and a paper called him crazy in 1852, yet he kept writing through 19 years as a customs inspector, and the book was rediscovered in the 1920s", "story": "melville-1851"},
   ]
  }
 ]
