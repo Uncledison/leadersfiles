@@ -20,7 +20,7 @@ STORY = {
     'desc': """데이비드 던바 뷰익은 1854년 9월 17일 스코틀랜드 애브로스에서 목수의 아들로 태어나 2살 때 미국 미시간주 디트로이트로 옮겼다. 아버지가 세상을 떠나자 1869년 15살에 학교를 그만두고 어머니를 도왔다. 배관 용품 회사를 인수해 주철 에나멜 욕조 제조법을 만들었고, 1899년 자동차 엔진으로 방향을 바꿔 회사를 2번 세웠다가 돈을 다 잃었다. 1903년 친구 벤저민 브리스코에게서 5,000달러를 빌려 뷰익 자동차 회사를 세웠고, 그 회사는 1908년 제너럴 모터스의 토대가 됐다. 그는 1906년 회사를 떠나며 100,000달러를 받았지만 캘리포니아 석유와 플로리다 땅에 투자했다가 잃었고, 1928년에는 전화기 1대 없이 디트로이트 직업학교 강사로 지냈다. 1929년 3월 5일 74살에 세상을 떠났다. 그의 이름을 단 자동차는 2000년까지 3,500만 대가 넘게 만들어졌다.""",
     'card_desc': """15살에 학교를 그만두고 어머니를 돕던 데이비드 던바 뷰익은 1903년 5,000달러를 빌려 뷰익 자동차 회사를 세웠다. 그 회사는 제너럴 모터스의 토대가 됐고 그의 이름으로 3,500만 대가 넘게 팔렸지만, 그는 1928년 전화기 1대 없이 지내다 74살에 세상을 떠났다.""",
     'minutes': """55분""",
-    'sources_count': 11,
+    'sources_count': 12,
     'img': """buick""",
     'alt': """데이비드 던바 뷰익의 세피아 에디토리얼 초상, 위로 넘긴 짙은 머리, 두툼한 콧수염, 높은 흰 칼라와 어두운 보타이, 짙은 정장 재킷, 왼쪽 위의 따뜻한 빛과 어두운 배경(1891년 사진 원판 기반)""",
     'tl_head': """15살에 학교를 그만두고,<br>2번 돈을 다 잃고,<br>1903년 5,000달러로 다시 세우다""",
@@ -89,7 +89,8 @@ STORY = {
     'share_title': """1903, 5,000달러를 빌려 세운 자동차 회사 · LEADERS FILES""",
     'share_text': """오늘의 용기 한 줄 — 데이비드 던바 뷰익은 15살에 학교를 그만두고 1903년 5,000달러를 빌려 뷰익 자동차 회사를 세웠고, 그의 이름을 단 자동차는 3,500만 대가 넘게 만들어졌습니다. · LEADERS FILES""",
     'sources_html': """<li>Wikipedia(영어), &lsquo;David Dunbar Buick&rsquo; — 생애, 두 회사에서의 자본 소진, 5,000달러 차입, 회사 설립, 말년의 빈곤과 사망. https://en.wikipedia.org/wiki/David_Dunbar_Buick</li>
-      <li>Wikipedia(중국어), &lsquo;大卫·邓巴·别克&rsquo; — 생애 요약과 자동차 명예의 전당 헌액(1974). https://zh.wikipedia.org/wiki/大卫·邓巴·别克</li>
+      <li>The National(스코틀랜드), Hamish MacPherson, &lsquo;The Scottish-born legend whose name still adorns US cars&rsquo;(2023.09.17) — 말년의 직업학교 강사, 결장암, 마지막 인터뷰. https://www.thenational.scot/news/23794901.scottish-born-legend-whose-name-still-adorns-us-cars/</li>
+      <li>Detroit&rsquo;s Great Rebellion, &lsquo;David-Buick&rsquo; — 1928년 인터뷰 인용문과 사업 시절 회고. http://www.detroits-great-rebellion.com/David-Buick.html</li>
       <li>Wikipedia(한국어), &lsquo;뷰익&rsquo; — 1903년 창립자 David Dunbar Buick, 제너럴 모터스 계열 브랜드. https://ko.wikipedia.org/wiki/뷰익</li>
       <li>BBC News Scotland, Magnus Bennett, &lsquo;David Buick: the motoring pioneer who lost everything&rsquo;(2021.11.15) — 100,000달러 퇴직금, 1924년 귀향, 직업학교 강사, 수술 뒤 폐렴, 마지막 인터뷰. https://www.bbc.com/news/uk-scotland-scotland-business-56459341</li>
       <li>Genesee County Historical Society, &lsquo;David Dunbar Buick&rsquo; — 1903년 브리스코의 회사 재편, 1903.09.03 플린트행, 1906.02.13 사임, 1928년 인터뷰와 25주년 행사. https://www.geneseehistory.org/david-dunbar-buick.html</li>
@@ -194,7 +195,8 @@ STORY_EN = {
     'share_title': """1903, The Car Company Built on a $5,000 Loan · LEADERS FILES""",
     'share_text': """One line of courage for today — David Dunbar Buick left school at 15 and in 1903 borrowed $5,000 to found the Buick Motor Company; more than 35,000,000 cars have carried his name. · LEADERS FILES""",
     'sources_html': """<li>Wikipedia, &lsquo;David Dunbar Buick&rsquo; &mdash; his life, the two companies, the $5,000 loan, the company of 1903, his later poverty and death. https://en.wikipedia.org/wiki/David_Dunbar_Buick</li>
-      <li>Wikipedia (Chinese), &lsquo;大卫·邓巴·别克&rsquo; &mdash; summary of his life and his 1974 induction into the Automotive Hall of Fame. https://zh.wikipedia.org/wiki/大卫·邓巴·别克</li>
+      <li>The National (Scotland), Hamish MacPherson, &lsquo;The Scottish-born legend whose name still adorns US cars&rsquo; (17 September 2023) &mdash; the trade school job, colon cancer and his last interview. https://www.thenational.scot/news/23794901.scottish-born-legend-whose-name-still-adorns-us-cars/</li>
+      <li>Detroit&rsquo;s Great Rebellion, &lsquo;David-Buick&rsquo; &mdash; the 1928 interview quotation and his memories of the early company. http://www.detroits-great-rebellion.com/David-Buick.html</li>
       <li>Wikipedia (Korean), &lsquo;뷰익&rsquo; &mdash; the marque founded in 1903 by David Dunbar Buick, now part of General Motors. https://ko.wikipedia.org/wiki/뷰익</li>
       <li>BBC News Scotland, Magnus Bennett, &lsquo;David Buick: the motoring pioneer who lost everything&rsquo; (15 November 2021) &mdash; the $100,000 pay-off, his return to Detroit in 1924, the trade school job, his death after surgery, and his last interview. https://www.bbc.com/news/uk-scotland-scotland-business-56459341</li>
       <li>Genesee County Historical Society, &lsquo;David Dunbar Buick&rsquo; &mdash; Briscoe&rsquo;s reorganisation in 1903, the move to Flint on 3 September 1903, his resignation on 13 February 1906, the 1928 interview and the 25th anniversary. https://www.geneseehistory.org/david-dunbar-buick.html</li>
