@@ -696,6 +696,16 @@ LINEUP = [
     "years": "1845 — 1920",
     "hook": "1887년 회장 자리를 놓쳐 회사를 떠났지만, 1907년 62살에 다시 불려나와 ‘하나의 정책, 하나의 시스템, 보편적 서비스’로 미국의 전화망을 세웠다"
    },
+   {
+    "name": "새뮤얼 콜트",
+    "years": "1814 — 1862",
+    "hook": "1843년 말까지 권총 1,000정이 넘게 만들고도 팔지 못한 채 공장이 경매로 넘어갔지만, 1847년 텍사스 레인저스의 1,000정 주문으로 재기해 부품을 맞바꿔 끼우는 권총을 대량 생산했다"
+   },
+   {
+    "name": "칼 자이스",
+    "years": "1816 — 1888",
+    "hook": "1846년 형에게 빌린 100탈러로 작업장을 열고 1850년 아내를 잃고 ‘외국인’이라 거절당했지만, 16년 뒤 26살 아베의 계산으로 세계 최고의 현미경을 만들었다"
+   },
   ]
  },
  {
@@ -1400,6 +1410,11 @@ LINEUP = [
     "years": "1852 — 1919",
     "hook": "‘장사에는 너무 멍청하다’는 소리를 듣고 화학자가 돼 당과 퓨린 연구로 1902년 노벨 화학상을 받았지만, 아내와 두 아들을 먼저 보낸 뒤 1919년 사흘 동안 재산 75만 마르크를 젊은 과학자들에게 넘기고 세상을 떠났다"
    },
+   {
+    "name": "니엘스 헨리크 아벨",
+    "years": "1802 — 1829",
+    "hook": "1824년 자기 돈으로 찍은 6쪽 논문으로 5차 방정식의 근의 공식이 없음을 증명했지만 가우스도 코시도 읽지 않았고, 임용 편지는 죽음 이틀 뒤에 도착했다"
+   },
   ]
  },
  {
@@ -2098,6 +2113,16 @@ LINEUP = [
     "years": "1828 — 1906",
     "hook": "1850년 첫 희곡 《카틸리나》가 극장에서 거절당하고 친구의 유산으로 찍혀 대부분 폐지가 됐지만, 27년의 망명 끝에 《인형의 집》을 써서 셰익스피어 다음으로 가장 많이 공연되는 극작가가 됐다"
    },
+   {
+    "name": "에디스 카벨",
+    "years": "1865 — 1915",
+    "hook": "1915년 독일 점령지 브뤼셀에서 연합군 병사 200명 가까이를 빼내다 총살됐고, 총살 전날 밤 ‘애국심만으로는 부족하다’고 말했다"
+   },
+   {
+    "name": "베시 콜먼",
+    "years": "1892 — 1926",
+    "hook": "미국의 비행학교가 여자와 흑인을 받지 않자 프랑스어를 배워 파리로 가 1921년 국제 조종사 자격증을 땄고, 백인과 흑인이 함께 앉는 공연에서만 날았다"
+   },
   ]
  }
 ]
@@ -2250,6 +2275,8 @@ LEADERS_EN = [
    {"name": "August Horch", "years": "1868 — 1951", "hook": "Pushed out of the company that bore his name in 1909 and barred from using it, he translated his surname into Latin and founded Audi", "story": "horch-1909"},
    {"name": "Emile Berliner", "years": "1851 — 1929", "hook": "His first company folded without selling a single machine, and he survived a sales injunction in 1900 and the loss of his microphone patent in 1901, yet his flat disc was the standard record for more than 60 years", "story": "berliner-1900"},
    {"name": "Theodore Newton Vail", "years": "1845 — 1920", "hook": "Passed over for the presidency in 1887 and gone from the company, he was called back at 62 in 1907 to save AT&amp;T and built the idea of universal telephone service", "story": "vail-1887"},
+   {"name": "Samuel Colt", "years": "1814 — 1862", "hook": "He had made more than 1,000 revolvers by the end of 1843 without selling them, and his factory went to auction, yet an order for 1,000 from the Texas Rangers in 1847 brought him back to mass-produce a revolver with interchangeable parts", "story": "colt-1843"},
+   {"name": "Carl Zeiss", "years": "1816 — 1888", "hook": "He opened a workshop with 100 talers borrowed from his brother in 1846, lost his wife in 1850 and was refused a post as a &lsquo;foreigner&rsquo;, yet 16 years later the calculations of the 26-year-old Ernst Abbe made him the world&rsquo;s finest microscope maker", "story": "zeiss-1850"},
   ]
  },
  {
@@ -2399,6 +2426,7 @@ LEADERS_EN = [
    {"name": "Willem Einthoven", "years": "1860 — 1927", "hook": "He lost his father at 6 and became professor of physiology at Leiden at 26; he refined a 270-kilogram string galvanometer over 3 years to record the electrocardiogram in 1903 and won the Nobel Prize in 1924", "story": "einthoven-1903"},
    {"name": "Augustin-Jean Fresnel", "years": "1788 — 1827", "hook": "With a single vote in the Académie election of 1817 he explained diffraction by the wave theory, predicted the bright spot in a shadow, built the lighthouse lens and received the Rumford Medal 8 days before dying at 39", "story": "fresnel-1827"},
    {"name": "Emil Fischer", "years": "1852 — 1919", "hook": "Called too stupid for business and sent to study, he won the 1902 Nobel Prize in Chemistry, lost his wife and two sons, and in 1919 gave his whole fortune to young scientists in the last three days of his life", "story": "fischer-1919"},
+   {"name": "Niels Henrik Abel", "years": "1802 — 1829", "hook": "In a 6-page pamphlet printed at his own expense in 1824 he proved that no radical formula solves the fifth-degree equation, yet Gauss and Cauchy did not read it, and the letter offering him a chair arrived 2 days after his death", "story": "abel-1829"},
   ]
  },
  {
@@ -2547,6 +2575,8 @@ LEADERS_EN = [
    {"name": "Georges Bizet", "years": "1838 — 1875", "hook": "A Conservatoire prodigy at 9 who lived by arranging other men&rsquo;s music, he saw Carmen premiere coldly in March 1875 and died at 36 three months later, never seeing it take the world", "story": "bizet-1875"},
    {"name": "Jean Sibelius", "years": "1865 — 1957", "hook": "National composer of 7 symphonies and Finlandia, he published no major work after 1926, and the Eighth Symphony announced in 1931 never came", "story": "sibelius-1931"},
    {"name": "Henrik Ibsen", "years": "1828 — 1906", "hook": "His first play, Catiline, was refused and pulped in 1850; after 27 years of exile he wrote A Doll&rsquo;s House and became the most performed dramatist after Shakespeare", "story": "ibsen-1850"},
+   {"name": "Edith Cavell", "years": "1865 — 1915", "hook": "In 1915 she helped some 200 Allied soldiers out of German-occupied Brussels and was shot by a firing squad; the night before, she said that patriotism is not enough", "story": "cavell-1915"},
+   {"name": "Bessie Coleman", "years": "1892 — 1926", "hook": "When American flight schools refused women and black people, she learned French and went to Paris to earn an international pilot&rsquo;s licence in 1921, and she flew only at shows open to both races", "story": "coleman-1921"},
   ]
  }
 ]
