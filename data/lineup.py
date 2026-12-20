@@ -716,6 +716,11 @@ LINEUP = [
     "years": "1858 — 1935",
     "hook": "11살에 신문사 사환으로 들어가 19살에 채터누가 타임스를 샀고, 1896년 8월 18일 빚을 내 9,000부의 《뉴욕 타임스》를 인수해 1센트 신문으로 되살렸다"
    },
+   {
+    "name": "데이비드 던바 뷰익",
+    "years": "1854 — 1929",
+    "hook": "1854년 스코틀랜드에서 태어나 15살에 학교를 그만두고 어머니를 도왔으며, 1903년 5,000달러를 빌려 세운 뷰익 자동차 회사가 제너럴 모터스의 토대가 됐지만 정작 그는 1928년 전화기 1대 없이 직업학교 강사로 지내다 74살에 세상을 떠났다"
+   },
   ]
  },
  {
@@ -1435,6 +1440,16 @@ LINEUP = [
     "years": "1750 — 1848",
     "hook": "10살에 앓은 열병으로 성장이 멈추고 한쪽 눈을 잃었지만, 오빠의 살림을 맡다 1786년 8월 1일 첫 혜성을 발견하고 1797년까지 혜성 8개를 찾아냈다"
    },
+   {
+    "name": "장바티스트 라마르크",
+    "years": "1744 — 1829",
+    "hook": "가난한 귀족 가문의 11째로 태어나 50살에 무척추동물 교수가 됐고, 1809년 《동물 철학》에서 최초의 체계적 진화론을 썼지만 말년에는 눈이 멀고 가난해 공동묘지에 묻혔다가 5년 뒤 유해마저 잃었다"
+   },
+   {
+    "name": "소피야 코발렙스카야",
+    "years": "1850 — 1891",
+    "hook": "러시아와 베를린의 대학이 여성에게 문을 닫자 위장 결혼과 개인 교습으로 공부해 1874년 괴팅겐에서 여성 최초로 수학 박사가 됐고, 1889년 유럽 최초의 여성 수학 정교수가 됐다"
+   },
   ]
  },
  {
@@ -2148,6 +2163,16 @@ LINEUP = [
     "years": "1811 — 1896",
     "hook": "5살에 어머니를, 1849년 18개월 된 아들을 콜레라로 잃은 뒤 《톰 아저씨의 오두막》을 써 1852년 펴냈고, 1년 안에 미국에서 300,000부가 팔렸다"
    },
+   {
+    "name": "윌리엄 윌버포스",
+    "years": "1759 — 1833",
+    "hook": "1789년 첫 연설로 12개 결의안을 냈지만 1791년 163표 대 88표로 부결되고 1793년에는 8표 차로 패하면서도 1807년 283표 대 16표로 노예무역 폐지법을 통과시켰고, 1833년 노예제 폐지법 통과 소식 3일 뒤 세상을 떠났다"
+   },
+   {
+    "name": "율리시스 S. 그랜트",
+    "years": "1822 — 1885",
+    "hook": "1854년 32살에 빈손으로 군복을 벗어 장작을 팔고 금시계를 전당포에 맡겼지만 1865년 애퍼매턱스에서 리를 항복받고 대통령을 지냈으며, 62살에 사기로 전 재산을 잃고 후두암으로 죽어 가며 쓴 회고록을 세상을 떠나기 5일 전에 끝냈다"
+   },
   ]
  }
 ]
@@ -2302,6 +2327,7 @@ LEADERS_EN = [
    {"name": "Theodore Newton Vail", "years": "1845 — 1920", "hook": "Passed over for the presidency in 1887 and gone from the company, he was called back at 62 in 1907 to save AT&amp;T and built the idea of universal telephone service", "story": "vail-1887"},
    {"name": "Samuel Colt", "years": "1814 — 1862", "hook": "He had made more than 1,000 revolvers by the end of 1843 without selling them, and his factory went to auction, yet an order for 1,000 from the Texas Rangers in 1847 brought him back to mass-produce a revolver with interchangeable parts", "story": "colt-1843"},
    {"name": "Carl Zeiss", "years": "1816 — 1888", "hook": "He opened a workshop with 100 talers borrowed from his brother in 1846, lost his wife in 1850 and was refused a post as a &lsquo;foreigner&rsquo;, yet 16 years later the calculations of the 26-year-old Ernst Abbe made him the world&rsquo;s finest microscope maker", "story": "zeiss-1850"},
+   {"name": "David Dunbar Buick", "years": "1854 — 1929", "hook": "He left school at 15 to help his widowed mother, borrowed $5,000 in 1903 to found Buick Motor Company, and by 1928 could not afford a telephone; he died at 74 while more than 35,000,000 cars carried his name", "story": "buick-1903"},
    {"name": "Howard Hughes", "years": "1905 — 1976", "hook": "Broken collarbone, broken ribs and third-degree burns in the XF-11 crash of 7 July 1946, yet on 2 November 1947 he flew his wooden H-4 Hercules himself 70 feet above the water", "story": "hughes-1947"},
    {"name": "Adolph Ochs", "years": "1858 — 1935", "hook": "An errand boy at a newspaper at 11 and owner of the Chattanooga Times at 19, he borrowed $75,000 on 18 August 1896 to take over the 9,000-copy New York Times and revived it as a one-cent paper", "story": "ochs-1896"},
   ]
@@ -2456,6 +2482,8 @@ LEADERS_EN = [
    {"name": "Niels Henrik Abel", "years": "1802 — 1829", "hook": "In a 6-page pamphlet printed at his own expense in 1824 he proved that no radical formula solves the fifth-degree equation, yet Gauss and Cauchy did not read it, and the letter offering him a chair arrived 2 days after his death", "story": "abel-1829"},
    {"name": "William Smith", "years": "1769 — 1839", "hook": "A blacksmith&rsquo;s son who taught himself surveying, he learned on a canal cutting that fossils tell the strata apart and drew the strata map of England and Wales in 1815, went to a debtors&rsquo; prison, and received the first Wollaston Medal in 1831", "story": "smith-1815"},
    {"name": "Caroline Herschel", "years": "1750 — 1848", "hook": "Stunted and blind in one eye after a fever at 10, she kept her brother&rsquo;s house until she found her first comet on 1 August 1786 and went on to discover 8 comets by 1797", "story": "herschel-1786"},
+   {"name": "Jean-Baptiste Lamarck", "years": "1744 — 1829", "hook": "The 11th child of an impoverished noble family, he became professor of invertebrates at 50 and set out the first coherent theory of evolution in 1809; blind and poor, he was buried in a common grave and his bones were lost 5 years later", "story": "lamarck-1809"},
+   {"name": "Sofia Kovalevskaya", "years": "1850 — 1891", "hook": "With the universities shut to women, she married to get a passport and studied privately under Weierstrass, taking a doctorate at Göttingen in 1874 and becoming in 1889 the first woman in modern Europe to hold a chair in mathematics", "story": "kovalevskaya-1874"},
   ]
  },
  {
@@ -2607,6 +2635,8 @@ LEADERS_EN = [
    {"name": "Edith Cavell", "years": "1865 — 1915", "hook": "In 1915 she helped some 200 Allied soldiers out of German-occupied Brussels and was shot by a firing squad; the night before, she said that patriotism is not enough", "story": "cavell-1915"},
    {"name": "Bessie Coleman", "years": "1892 — 1926", "hook": "When American flight schools refused women and black people, she learned French and went to Paris to earn an international pilot&rsquo;s licence in 1921, and she flew only at shows open to both races", "story": "coleman-1921"},
    {"name": "Harriet Beecher Stowe", "years": "1811 — 1896", "hook": "Having lost her mother at 5 and her 18-month-old son to cholera in 1849, she wrote Uncle Tom&rsquo;s Cabin and published it in 1852; 300,000 copies were sold in the United States within a year", "story": "stowe-1852"},
+   {"name": "William Wilberforce", "years": "1759 — 1833", "hook": "Defeated 163 to 88 in 1791 and by 8 votes in 1793, he carried the abolition of the slave trade in 1807 by 283 votes to 16, and died 3 days after hearing that slavery itself would be abolished", "story": "wilberforce-1807"},
+   {"name": "Ulysses S. Grant", "years": "1822 — 1885", "hook": "Broke and out of the army at 32, he took Lee&rsquo;s surrender at Appomattox, served 8 years as president, lost everything to fraud at 62, and finished his memoir 5 days before dying of throat cancer, leaving his wife about $450,000", "story": "grant-1885"},
   ]
  }
 ]
