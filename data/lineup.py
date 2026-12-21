@@ -731,6 +731,16 @@ LINEUP = [
     "years": "1846 — 1935",
     "hook": "13살에 삼촌의 주방에 들어가 1890년 런던 사보이 호텔의 주방을 이끌었지만 1898년 공급업체 뇌물로 쫓겨났고, 파리 리츠와 런던 칼턴에서 다시 일어나 1903년 《요리 안내서》와 주방 여단 시스템을 남겼다"
    },
+   {
+    "name": "필립 아머",
+    "years": "1832 — 1901",
+    "hook": "19살에 뉴욕 농가를 떠나 걸어서 캘리포니아 금광으로 가 8,000달러를 모으고, 1867년 시카고에 아머 앤 컴퍼니를 세워 ‘꿀꿀 소리만 빼고 다 쓴다’고 했지만 1898년 ‘방부 소고기’ 스캔들로 명성에 금이 갔다"
+   },
+   {
+    "name": "에드워드 하리먼",
+    "years": "1848 — 1909",
+    "hook": "14살에 월스트리트 사환으로 들어가 22살에 증권거래소 회원이 됐고, 1897년 1억 1,000만 달러에 파산한 유니온 퍼시픽 철도를 사들여 10년 만에 다시 일으켰다"
+   },
   ]
  },
  {
@@ -1465,6 +1475,11 @@ LINEUP = [
     "years": "1907 — 1996",
     "hook": "15살에 RAF 신체검사에서 두 번 떨어지고 ‘실용적이지 않다’는 답을 듣고 5파운드 갱신료를 못 내 특허를 잃었지만, 1941년 5월 15일 그가 만든 제트 엔진이 크랜웰에서 날았다"
    },
+   {
+    "name": "메리 서머빌",
+    "years": "1780 — 1872",
+    "hook": "대학에 다닌 적 없이 밤을 새워 유클리드를 익혀 1831년 라플라스의 《천체역학》을 보통말로 옮긴 《천상의 역학》을 썼고, 이 책은 케임브리지 교과서가 됐다"
+   },
   ]
  },
  {
@@ -2198,6 +2213,16 @@ LINEUP = [
     "years": "1793 — 1880",
     "hook": "15살에 남녀 교사의 월급 차이를 보고 1840년 런던 대회에서 여성이라는 이유로 자리를 빼앗긴 뒤, 1848년 세네카 폴스 대회를 열어 《감정 선언》에 서명했다"
    },
+   {
+    "name": "오토 폰 비스마르크",
+    "years": "1815 — 1898",
+    "hook": "1862년 헌법 위기 속에 불려와 ‘철과 피’를 말하며 3번의 짧은 전쟁으로 1871년 독일을 통일했고, 1883~1889년 세계 최초의 근대 사회보험을 만들었다"
+   },
+   {
+    "name": "존 브라운",
+    "years": "1800 — 1859",
+    "hook": "눈병과 파산, 가족의 죽음을 겪은 뒤 1859년 하퍼스페리의 연방 조병창을 습격해 36시간 만에 사로잡혔고, 사형대에서 ‘이 죄 많은 땅의 죄악은 피 없이는 결코 씻기지 않으리라’는 쪽지를 남겼다"
+   },
   ]
  }
 ]
@@ -2357,6 +2382,8 @@ LEADERS_EN = [
    {"name": "Adolph Ochs", "years": "1858 — 1935", "hook": "An errand boy at a newspaper at 11 and owner of the Chattanooga Times at 19, he borrowed $75,000 on 18 August 1896 to take over the 9,000-copy New York Times and revived it as a one-cent paper", "story": "ochs-1896"},
    {"name": "William Hesketh Lever", "years": "1851 — 1925", "hook": "Starting at 15 in his father&rsquo;s grocery for a shilling a week, he began making his own soap in 1885 and built Port Sunlight; a &lsquo;Soap Trust&rsquo; campaign cut sales by 60 per cent in 1906, yet he won &pound;50,000 in court the next year", "story": "lever-1885"},
    {"name": "Auguste Escoffier", "years": "1846 — 1935", "hook": "Apprenticed at 13 in his uncle&rsquo;s kitchen, he ran the Savoy until he was dismissed over supplier kickbacks in 1898, rose again at the Ritz and the Carlton, and in 1903 left the world Le Guide Culinaire and the brigade de cuisine", "story": "escoffier-1903"},
+   {"name": "Philip Danforth Armour", "years": "1832 — 1901", "hook": "Leaving a New York farm at 19 to walk to the California goldfields, he made $8,000, founded Armour &amp; Company in Chicago in 1867 and used everything but the squeal &mdash; until the 1898 embalmed-beef scandal damaged his name", "story": "armour-1867"},
+   {"name": "E. H. Harriman", "years": "1848 — 1909", "hook": "An errand boy on Wall Street at 14 and an exchange member at 22, he bought the bankrupt Union Pacific for $110 million in 1897 and rebuilt it in 10 years", "story": "harriman-1897"},
   ]
  },
  {
@@ -2512,6 +2539,7 @@ LEADERS_EN = [
    {"name": "Jean-Baptiste Lamarck", "years": "1744 — 1829", "hook": "The 11th child of an impoverished noble family, he became professor of invertebrates at 50 and set out the first coherent theory of evolution in 1809; blind and poor, he was buried in a common grave and his bones were lost 5 years later", "story": "lamarck-1809"},
    {"name": "Sofia Kovalevskaya", "years": "1850 — 1891", "hook": "With the universities shut to women, she married to get a passport and studied privately under Weierstrass, taking a doctorate at Göttingen in 1874 and becoming in 1889 the first woman in modern Europe to hold a chair in mathematics", "story": "kovalevskaya-1874"},
    {"name": "Frank Whittle", "years": "1907 — 1996", "hook": "Rejected twice by the RAF medical at 15, told his idea was impractical and out of pocket over a &pound;5 patent fee, he saw his jet engine fly from Cranwell on 15 May 1941", "story": "whittle-1941"},
+   {"name": "Mary Somerville", "years": "1780 — 1872", "hook": "Never at a university, she taught herself Euclid by night and in 1831 put Laplace&rsquo;s M&eacute;canique C&eacute;leste into common language in The Mechanism of the Heavens, which became a Cambridge textbook", "story": "somerville-1831"},
   ]
  },
  {
@@ -2667,6 +2695,8 @@ LEADERS_EN = [
    {"name": "Ulysses S. Grant", "years": "1822 — 1885", "hook": "Broke and out of the army at 32, he took Lee&rsquo;s surrender at Appomattox, served 8 years as president, lost everything to fraud at 62, and finished his memoir 5 days before dying of throat cancer, leaving his wife about $450,000", "story": "grant-1885"},
    {"name": "Dorothea Dix", "years": "1802 — 1887", "hook": "Sent to her grandmother&rsquo;s at 12 and teaching at 14, she saw mentally ill people locked in a jail basement in 1841, wrote her Memorial in 1843 and helped found 32 hospitals, yet counted her Civil War work a failure", "story": "dix-1843"},
    {"name": "Lucretia Mott", "years": "1793 — 1880", "hook": "Finding at 15 that women teachers were paid less, and barred as a woman from the London convention of 1840, she held the Seneca Falls Convention in 1848 and signed the Declaration of Sentiments", "story": "mott-1848"},
+   {"name": "Otto von Bismarck", "years": "1815 — 1898", "hook": "Called in during Prussia&rsquo;s constitutional crisis of 1862, he spoke of iron and blood, unified Germany through 3 wars by 1871 and built the world&rsquo;s first modern social insurance in 1883&ndash;1889", "story": "bismarck-1871"},
+   {"name": "John Brown", "years": "1800 — 1859", "hook": "After failing eyesight, bankruptcy and the loss of family, he seized the federal armory at Harpers Ferry in 1859, was taken in 36 hours and left a note on the scaffold that the crimes of this land would never be purged away but with blood", "story": "brown-1859"},
   ]
  }
 ]
