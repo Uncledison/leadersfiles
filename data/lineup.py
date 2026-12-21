@@ -721,6 +721,16 @@ LINEUP = [
     "years": "1854 — 1929",
     "hook": "1854년 스코틀랜드에서 태어나 15살에 학교를 그만두고 어머니를 도왔으며, 1903년 5,000달러를 빌려 세운 뷰익 자동차 회사가 제너럴 모터스의 토대가 됐지만 정작 그는 1928년 전화기 1대 없이 직업학교 강사로 지내다 74살에 세상을 떠났다"
    },
+   {
+    "name": "윌리엄 헤스케스 리버",
+    "years": "1851 — 1925",
+    "hook": "1851년 볼턴의 식료품점에서 1주에 1실링을 받으며 바닥을 쓸던 소년은 1885년 비누를 직접 만들기 시작해 포트 선라이트를 세웠고, 1906년 ‘비누 트러스트’ 보도로 매출이 60% 무너졌지만 이듬해 법정에서 50,000파운드를 이겼다"
+   },
+   {
+    "name": "오귀스트 에스코피에",
+    "years": "1846 — 1935",
+    "hook": "13살에 삼촌의 주방에 들어가 1890년 런던 사보이 호텔의 주방을 이끌었지만 1898년 공급업체 뇌물로 쫓겨났고, 파리 리츠와 런던 칼턴에서 다시 일어나 1903년 《요리 안내서》와 주방 여단 시스템을 남겼다"
+   },
   ]
  },
  {
@@ -1450,6 +1460,11 @@ LINEUP = [
     "years": "1850 — 1891",
     "hook": "러시아와 베를린의 대학이 여성에게 문을 닫자 위장 결혼과 개인 교습으로 공부해 1874년 괴팅겐에서 여성 최초로 수학 박사가 됐고, 1889년 유럽 최초의 여성 수학 정교수가 됐다"
    },
+   {
+    "name": "프랭크 휘틀",
+    "years": "1907 — 1996",
+    "hook": "15살에 RAF 신체검사에서 두 번 떨어지고 ‘실용적이지 않다’는 답을 듣고 5파운드 갱신료를 못 내 특허를 잃었지만, 1941년 5월 15일 그가 만든 제트 엔진이 크랜웰에서 날았다"
+   },
   ]
  },
  {
@@ -2173,6 +2188,16 @@ LINEUP = [
     "years": "1822 — 1885",
     "hook": "1854년 32살에 빈손으로 군복을 벗어 장작을 팔고 금시계를 전당포에 맡겼지만 1865년 애퍼매턱스에서 리를 항복받고 대통령을 지냈으며, 62살에 사기로 전 재산을 잃고 후두암으로 죽어 가며 쓴 회고록을 세상을 떠나기 5일 전에 끝냈다"
    },
+   {
+    "name": "도러시아 딕스",
+    "years": "1802 — 1887",
+    "hook": "12살에 할머니 집으로 보내져 14살에 교사가 됐고, 1841년 감옥 지하에서 갇힌 정신질환자들을 본 뒤 1843년 보고서를 내 평생 32곳의 정신병원을 세웠지만 정작 남북전쟁 육군 간호총감 일은 스스로 실패로 여겼다"
+   },
+   {
+    "name": "루크레티아 모트",
+    "years": "1793 — 1880",
+    "hook": "15살에 남녀 교사의 월급 차이를 보고 1840년 런던 대회에서 여성이라는 이유로 자리를 빼앗긴 뒤, 1848년 세네카 폴스 대회를 열어 《감정 선언》에 서명했다"
+   },
   ]
  }
 ]
@@ -2330,6 +2355,8 @@ LEADERS_EN = [
    {"name": "David Dunbar Buick", "years": "1854 — 1929", "hook": "He left school at 15 to help his widowed mother, borrowed $5,000 in 1903 to found Buick Motor Company, and by 1928 could not afford a telephone; he died at 74 while more than 35,000,000 cars carried his name", "story": "buick-1903"},
    {"name": "Howard Hughes", "years": "1905 — 1976", "hook": "Broken collarbone, broken ribs and third-degree burns in the XF-11 crash of 7 July 1946, yet on 2 November 1947 he flew his wooden H-4 Hercules himself 70 feet above the water", "story": "hughes-1947"},
    {"name": "Adolph Ochs", "years": "1858 — 1935", "hook": "An errand boy at a newspaper at 11 and owner of the Chattanooga Times at 19, he borrowed $75,000 on 18 August 1896 to take over the 9,000-copy New York Times and revived it as a one-cent paper", "story": "ochs-1896"},
+   {"name": "William Hesketh Lever", "years": "1851 — 1925", "hook": "Starting at 15 in his father&rsquo;s grocery for a shilling a week, he began making his own soap in 1885 and built Port Sunlight; a &lsquo;Soap Trust&rsquo; campaign cut sales by 60 per cent in 1906, yet he won &pound;50,000 in court the next year", "story": "lever-1885"},
+   {"name": "Auguste Escoffier", "years": "1846 — 1935", "hook": "Apprenticed at 13 in his uncle&rsquo;s kitchen, he ran the Savoy until he was dismissed over supplier kickbacks in 1898, rose again at the Ritz and the Carlton, and in 1903 left the world Le Guide Culinaire and the brigade de cuisine", "story": "escoffier-1903"},
   ]
  },
  {
@@ -2484,6 +2511,7 @@ LEADERS_EN = [
    {"name": "Caroline Herschel", "years": "1750 — 1848", "hook": "Stunted and blind in one eye after a fever at 10, she kept her brother&rsquo;s house until she found her first comet on 1 August 1786 and went on to discover 8 comets by 1797", "story": "herschel-1786"},
    {"name": "Jean-Baptiste Lamarck", "years": "1744 — 1829", "hook": "The 11th child of an impoverished noble family, he became professor of invertebrates at 50 and set out the first coherent theory of evolution in 1809; blind and poor, he was buried in a common grave and his bones were lost 5 years later", "story": "lamarck-1809"},
    {"name": "Sofia Kovalevskaya", "years": "1850 — 1891", "hook": "With the universities shut to women, she married to get a passport and studied privately under Weierstrass, taking a doctorate at Göttingen in 1874 and becoming in 1889 the first woman in modern Europe to hold a chair in mathematics", "story": "kovalevskaya-1874"},
+   {"name": "Frank Whittle", "years": "1907 — 1996", "hook": "Rejected twice by the RAF medical at 15, told his idea was impractical and out of pocket over a &pound;5 patent fee, he saw his jet engine fly from Cranwell on 15 May 1941", "story": "whittle-1941"},
   ]
  },
  {
@@ -2637,6 +2665,8 @@ LEADERS_EN = [
    {"name": "Harriet Beecher Stowe", "years": "1811 — 1896", "hook": "Having lost her mother at 5 and her 18-month-old son to cholera in 1849, she wrote Uncle Tom&rsquo;s Cabin and published it in 1852; 300,000 copies were sold in the United States within a year", "story": "stowe-1852"},
    {"name": "William Wilberforce", "years": "1759 — 1833", "hook": "Defeated 163 to 88 in 1791 and by 8 votes in 1793, he carried the abolition of the slave trade in 1807 by 283 votes to 16, and died 3 days after hearing that slavery itself would be abolished", "story": "wilberforce-1807"},
    {"name": "Ulysses S. Grant", "years": "1822 — 1885", "hook": "Broke and out of the army at 32, he took Lee&rsquo;s surrender at Appomattox, served 8 years as president, lost everything to fraud at 62, and finished his memoir 5 days before dying of throat cancer, leaving his wife about $450,000", "story": "grant-1885"},
+   {"name": "Dorothea Dix", "years": "1802 — 1887", "hook": "Sent to her grandmother&rsquo;s at 12 and teaching at 14, she saw mentally ill people locked in a jail basement in 1841, wrote her Memorial in 1843 and helped found 32 hospitals, yet counted her Civil War work a failure", "story": "dix-1843"},
+   {"name": "Lucretia Mott", "years": "1793 — 1880", "hook": "Finding at 15 that women teachers were paid less, and barred as a woman from the London convention of 1840, she held the Seneca Falls Convention in 1848 and signed the Declaration of Sentiments", "story": "mott-1848"},
   ]
  }
 ]
