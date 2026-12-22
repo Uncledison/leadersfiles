@@ -79,7 +79,7 @@ STORY = {
 
         <h2><span class="num">04</span>1917.11 — 단식, 정신병동, 그리고 ‘공포의 밤’</h2>
     <p>11월 5일 폴과 로즈 윈슬로는 정치범 대우 요구가 거절되자 단식 투쟁을 시작했다. 교도관들은 그녀를 침대에 묶고 코에 튜브를 넣어 날달걀과 우유를 밀어 넣었고, 하루 3번 급식했다. 그녀는 정신병동으로 옮겨졌다.</p>
-    <p>11월 14일 밤 오코쿤 작업장에서는 간수 40여 명이 여성들을 마구 때리고 끌고 다녔는데, 이날은 '공포의 밤'으로 불린다. 루시 번스는 두 팔을 머리 위로 수갑이 채워진 채 밤을 새웠고, 도라 루이스는 머리를 쇠 침대에 부딪쳐 정신을 잃었다. 11월 27일과 28일, 폴을 비롯한 수감자들은 석방됐다. 지역 운동가 도로시 데이도 이때 수감됐다가 풀려났다.</p>
+    <p>11월 14일 밤 오코쿤 작업장에서는 간수 40여 명이 여성들을 마구 때리고 끌고 다녔는데, 이날은 '공포의 밤'으로 불린다. 루시 번스는 두 팔을 머리 위로 수갑이 채워진 채 밤을 새웠고, 도라 루이스는 머리를 쇠 침대에 부딪쳐 정신을 잃었다. 11월 27일과 28일, 폴을 비롯한 수감자들은 석방됐다. 훗날 가톨릭 노동자 운동을 세우는 20살의 도로시 데이도 이때 수감됐다가 풀려났다.</p>
     <p>2달 뒤 윌슨 대통령은 여성 참정권 수정헌법을 지지하는 법안을 발표했고, 1918년 1월 이를 의회에 보냈다. 1919년 5월 21일 하원, 6월 4일 상원을 통과한 수정헌법 19조는 1920년 8월 18일 테네시주의 비준으로 완성됐다.</p>
 
         <h2><span class="num">05</span>1923 — 1977, 평등권 수정헌법, 그리고 92살</h2>
@@ -203,7 +203,7 @@ STORY_EN = {
 
         <h2><span class="num">04</span>November 1917 &mdash; hunger strike, the psychiatric ward and the Night of Terror</h2>
     <p>On 5 November Paul and Rose Winslow began a hunger strike when their demand for political prisoner status was refused. The guards strapped her down and fed her raw eggs and milk through a tube in her nose, three times a day. She was moved to the psychiatric ward.</p>
-    <p>On the night of 14 November 1917 about 40 guards at the Occoquan Workhouse beat and dragged the women prisoners in what became known as the &lsquo;Night of Terror&rsquo;. Lucy Burns was handcuffed with her arms above her head all night, and Dora Lewis was thrown against an iron bed and knocked unconscious. On 27 and 28 November Paul and the other prisoners were released. The community organiser Dorothy Day was among the women jailed then.</p>
+    <p>On the night of 14 November 1917 about 40 guards at the Occoquan Workhouse beat and dragged the women prisoners in what became known as the &lsquo;Night of Terror&rsquo;. Lucy Burns was handcuffed with her arms above her head all night, and Dora Lewis was thrown against an iron bed and knocked unconscious. On 27 and 28 November Paul and the other prisoners were released. Twenty-year-old Dorothy Day, who would later launch the Catholic Worker Movement, was among the women jailed then.</p>
     <p>Two months later Wilson announced a bill supporting a woman suffrage amendment and sent it to Congress in January 1918. The 19th Amendment passed the House on 21 May 1919 and the Senate on 4 June 1919, and was completed by Tennessee&rsquo;s ratification on 18 August 1920.</p>
 
         <h2><span class="num">05</span>1923 &mdash; 1977, the Equal Rights Amendment, and 92</h2>

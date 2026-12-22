@@ -83,7 +83,7 @@ STORY = {
     <p>1850년대에도 그는 실패를 거듭했다. 1852년 만토바와 1853년 밀란 봉기, 1857년 칼라브리아의 피사카네 원정은 모두 실패했고, 마치니는 다시 궐석으로 사형을 선고받았다.</p>
 
         <h2><span class="num">05</span>1860 — 1872, 통일은 그가 원한 방식이 아니었다</h2>
-    <p>1858년 런던에서 《펜시에로 에 아치오네》를 창간했고, 1860년 4월 23일에는 이탈리아 노동자들에게 바치는 《인간 의무론》을 펴냈다. 같은 해 가리발디의 1,000명 원정이 남부 이탈리아로 출발했을 때 그도 합류하려 했지만, 가리발디의 부관은 그를 밀어냈다.</p>
+    <p>1858년 런던에서 《펜시에로 에 아치오네》를 창간했고, 1860년 4월 23일에는 이탈리아 노동자들에게 바치는 《인간 의무론》을 펴냈다. 같은 해 가리발디의 1,000명 원정이 남부 이탈리아로 출발했을 때 그는 가리발디를 찾아갔지만, 9월 나폴리에서 가리발디 측 부통령 조르조 팔라비치노에게서 떠나 달라는 말을 들었다.</p>
     <p>1861년 3월 17일 이탈리아 왕국은 사보이아 왕정 아래에서 세워졌다. 그는 이 방식에 반대해 1867년 이탈리아 하원의 의석을 거부했고, 1870년에는 시칠리아에서 반란을 일으키려다 체포되어 가에타에 갇혔다. 그해 10월 로마가 왕국에 넘어간 뒤 사면으로 풀려나 런던으로 돌아갔다.</p>
     <p>1872년 3월 10일 그는 피사에서 흉막염으로 66살에 세상을 떠났다. 장례식은 제노바에서 열렸고 10만 명이 참석했다. 그가 꿈꾼 단일 이탈리아는 태어났지만 공화국이 아니라 왕국이었고, 그가 살아서 그 통일의 주도권을 쥔 것은 아니었다. 그러나 가리발디, 마하트마 간디, 우드로 윌슨, 쑨원 같은 후대의 사람들이 그의 글을 읽었다.</p>""",
     'quote_text_html': """&ldquo;Restituire l&rsquo;Italia in Nazione di liberi ed eguali, Una, Indipendente, Sovrana.&rdquo;""",
@@ -203,7 +203,7 @@ STORY_EN = {
     <p>The 1850s brought failure after failure. The risings at Mantua in 1852 and Milan in 1853 and Pisacane&rsquo;s expedition in Calabria in 1857 all failed, and Mazzini was again sentenced to death in absentia.</p>
 
         <h2><span class="num">05</span>1860 &mdash; 1872, a unity he had not wanted this way</h2>
-    <p>In 1858 he founded Pensiero e azione in London, and on 23 April 1860 he published The Duties of Man, addressed to Italian workers. That year, when Garibaldi&rsquo;s Thousand sailed for southern Italy, he tried to join them, but Garibaldi&rsquo;s deputy turned him away.</p>
+    <p>In 1858 he founded Pensiero e azione in London, and on 23 April 1860 he published The Duties of Man, addressed to Italian workers. That year, when Garibaldi set out with his Thousand for southern Italy, he tried to reach him; in September, in Naples, Garibaldi&rsquo;s vice-dictator Giorgio Pallavicino asked him to move on.</p>
     <p>On 17 March 1861 the Kingdom of Italy was proclaimed under the House of Savoy. He opposed the arrangement, refused a seat in the Chamber in 1867, and in 1870 was arrested at Gaeta after trying to start a rising in Sicily. Freed by amnesty when Rome passed to the kingdom in October, he returned to London.</p>
     <p>He died of pleurisy in Pisa on 10 March 1872 at 66. His funeral was held in Genoa and 100,000 people took part. The united Italy he had dreamed of was born, but as a kingdom, not a republic, and he did not lead its making while alive. Yet Garibaldi, Mahatma Gandhi, Woodrow Wilson and Sun Yat-sen read his writings.</p>""",
     'quote_text_html': """&ldquo;Restituire l&rsquo;Italia in Nazione di liberi ed eguali, Una, Indipendente, Sovrana.&rdquo;""",
