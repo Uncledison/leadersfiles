@@ -751,6 +751,11 @@ LINEUP = [
     "years": "1836 — 1892",
     "hook": "50센트와 옷 보따리를 들고 농가를 떠나 1869년 ‘검은 금요일’로 악명을 얻고 1872년 이리 철도에서 쫓겨났지만, 유니언 퍼시픽을 사들여 흑자 회사로 바꿨다"
    },
+   {
+    "name": "헤티 그린",
+    "years": "1834 — 1916",
+    "hook": "아버지의 유산 600만 달러가 신탁에 묶여 이자만 받게 되자 직접 투자에 나서, 1907년 공황 때 뉴욕시에 110만 달러를 빌려주고 ‘월스트리트의 여왕’이 됐다"
+   },
   ]
  },
  {
@@ -1500,6 +1505,16 @@ LINEUP = [
     "years": "1821 — 1902",
     "hook": "상슐레지엔 티푸스 보고서를 쓰고 혁명에 가담했다가 면직됐지만, 뷔르츠부르크의 7년 동안 ‘모든 세포는 세포에서 온다’를 세우고 1858년 《세포병리학》으로 현대 병리학의 기초를 놓았다"
    },
+   {
+    "name": "험프리 데이비",
+    "years": "1778 — 1829",
+    "hook": "1794년 아버지를 잃고 약제사 도제로 들어간 끝에 1807년 28살에 전지로 가성칼륨에서 칼륨을, 같은 날 가성소다에서 나트륨을 분리하고, 1815년 탄광 안전등을 만들고 특허를 내지 않았다"
+   },
+   {
+    "name": "카밀로 골지",
+    "years": "1843 — 1926",
+    "hook": "1872년 재정난으로 아비아테그라소의 만성질환 병원으로 밀려나 병원 주방을 실험실로 바꾸고 1873년 신경세포를 통째로 검게 물들이는 ‘흑색 반응’을 발명했으며 1906년 노벨 생리학·의학상을 받았다"
+   },
   ]
  },
  {
@@ -2248,6 +2263,16 @@ LINEUP = [
     "years": "1815 — 1902",
     "hook": "11살에 ‘네가 아들이었더라면’이라는 아버지의 말을 듣고 자라 1848년 세네카 폴스에서 《감정 선언》을 읽었고, 수전 B. 앤서니와 반세기 동안 여성 참정권 운동을 이끌었다"
    },
+   {
+    "name": "주세페 마치니",
+    "years": "1805 — 1872",
+    "hook": "1830년 체포되어 망명을 택한 뒤 1831년 마르세유에서 ‘청년 이탈리아’를 세웠고, 1833년 12명이 처형되고 절친이 옥중에서 자살한 뒤에도 1849년 로마 공화국의 삼두 집정관이 되어 정부를 이끌었다"
+   },
+   {
+    "name": "앨리스 폴",
+    "years": "1885 — 1977",
+    "hook": "1917년 백악관 앞 ‘침묵의 보초’ 시위를 이끌다 7개월 형을 받고 옥중 단식으로 강제 급식당했지만, 1920년 수정헌법 19조로 미국 여성의 투표권이 이뤄졌다"
+   },
   ]
  }
 ]
@@ -2411,6 +2436,7 @@ LEADERS_EN = [
    {"name": "E. H. Harriman", "years": "1848 — 1909", "hook": "An errand boy on Wall Street at 14 and an exchange member at 22, he bought the bankrupt Union Pacific for $110 million in 1897 and rebuilt it in 10 years", "story": "harriman-1897"},
    {"name": "P. T. Barnum", "years": "1810 — 1891", "hook": "Jailed over a newspaper editorial, bankrupt at 46 and twice burnt out of his museum, he started a circus at 60 and opened The Greatest Show on Earth in Brooklyn in 1871", "story": "barnum-1871"},
    {"name": "Jay Gould", "years": "1836 — 1892", "hook": "Sent from a farm with 50 cents and a sack of clothes, he made his name in Black Friday of 1869 and was ousted from Erie in 1872, yet bought the Union Pacific and turned it profitable", "story": "gould-1874"},
+   {"name": "Hetty Green", "years": "1834 — 1916", "hook": "When her father&rsquo;s $6 million estate was locked in trust and she could touch only the interest, she invested it herself, and in the Panic of 1907 lent New York City $1.1 million as the &lsquo;Queen of Wall Street&rsquo;", "story": "green-1865"},
   ]
  },
  {
@@ -2569,6 +2595,8 @@ LEADERS_EN = [
    {"name": "Mary Somerville", "years": "1780 — 1872", "hook": "Never at a university, she taught herself Euclid by night and in 1831 put Laplace&rsquo;s M&eacute;canique C&eacute;leste into common language in The Mechanism of the Heavens, which became a Cambridge textbook", "story": "somerville-1831"},
    {"name": "Georges Lema&icirc;tre", "years": "1894 — 1966", "hook": "His 1927 expanding-universe paper was dismissed by Einstein as abominable physics, yet in 1931 his primeval atom opened the way to Big Bang cosmology", "story": "lemaitre-1927"},
    {"name": "Rudolf Virchow", "years": "1821 — 1902", "hook": "Dismissed after his typhus report and the revolution of 1848, he spent 7 years at W&uuml;rzburg establishing that every cell comes from a cell, and in 1858 published Cellular Pathology", "story": "virchow-1858"},
+   {"name": "Humphry Davy", "years": "1778 — 1829", "hook": "Apprenticed to an apothecary after his father died, he taught himself chemistry; in 1807, at 28, he pulled potassium out of caustic potash with a battery and sodium from caustic soda the same day, and in 1815 made the miners&rsquo; safety lamp without patenting it", "story": "davy-1807"},
+   {"name": "Camillo Golgi", "years": "1843 — 1926", "hook": "Sent by money troubles to the Hospital of the Chronically Ill at Abbiategrasso in 1872, he turned a hospital kitchen into a laboratory, found the &lsquo;black reaction&rsquo; that stained whole nerve cells in 1873, and shared the 1906 Nobel Prize", "story": "golgi-1873"},
   ]
  },
  {
@@ -2727,6 +2755,8 @@ LEADERS_EN = [
    {"name": "Otto von Bismarck", "years": "1815 — 1898", "hook": "Called in during Prussia&rsquo;s constitutional crisis of 1862, he spoke of iron and blood, unified Germany through 3 wars by 1871 and built the world&rsquo;s first modern social insurance in 1883&ndash;1889", "story": "bismarck-1871"},
    {"name": "John Brown", "years": "1800 — 1859", "hook": "After failing eyesight, bankruptcy and the loss of family, he seized the federal armory at Harpers Ferry in 1859, was taken in 36 hours and left a note on the scaffold that the crimes of this land would never be purged away but with blood", "story": "brown-1859"},
    {"name": "Elizabeth Cady Stanton", "years": "1815 — 1902", "hook": "Told 'I wish you were a boy' as a girl, she read the Declaration of Sentiments at Seneca Falls in 1848 and led the women's suffrage movement with Susan B. Anthony for half a century", "story": "stanton-1848"},
+   {"name": "Giuseppe Mazzini", "years": "1805 — 1872", "hook": "Arrested in 1830 and choosing exile, he founded Young Italy in Marseille in 1831; after 12 followers were executed and his closest friend killed himself in prison, he led the Roman Republic as a triumvir in 1849", "story": "mazzini-1831"},
+   {"name": "Alice Paul", "years": "1885 — 1977", "hook": "She led the 1917 Silent Sentinels at the White House gates, was sentenced to 7 months and force-fed after a hunger strike, and saw the 19th Amendment give American women the vote in 1920", "story": "paul-1917"},
   ]
  }
 ]
