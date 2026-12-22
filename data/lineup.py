@@ -741,6 +741,16 @@ LINEUP = [
     "years": "1848 — 1909",
     "hook": "14살에 월스트리트 사환으로 들어가 22살에 증권거래소 회원이 됐고, 1897년 1억 1,000만 달러에 파산한 유니온 퍼시픽 철도를 사들여 10년 만에 다시 일으켰다"
    },
+   {
+    "name": "P. T. 바넘",
+    "years": "1810 — 1891",
+    "hook": "신문 사설로 감옥에 갇히고 시계회사 보증으로 46살에 파산하고 박물관을 2번 불에 잃은 뒤, 60살에 서커스를 시작해 1871년 브루클린에서 ‘지구상 최고의 쇼’를 열었다"
+   },
+   {
+    "name": "제이 굴드",
+    "years": "1836 — 1892",
+    "hook": "50센트와 옷 보따리를 들고 농가를 떠나 1869년 ‘검은 금요일’로 악명을 얻고 1872년 이리 철도에서 쫓겨났지만, 유니언 퍼시픽을 사들여 흑자 회사로 바꿨다"
+   },
   ]
  },
  {
@@ -1479,6 +1489,16 @@ LINEUP = [
     "name": "메리 서머빌",
     "years": "1780 — 1872",
     "hook": "대학에 다닌 적 없이 밤을 새워 유클리드를 익혀 1831년 라플라스의 《천체역학》을 보통말로 옮긴 《천상의 역학》을 썼고, 이 책은 케임브리지 교과서가 됐다"
+   },
+   {
+    "name": "조르주 르메트르",
+    "years": "1894 — 1966",
+    "hook": "1927년 벨기에 학술지에 팽창 우주 논문을 냈다가 아인슈타인에게 ‘물리는 형편없다’는 말을 듣고, 1931년 ‘원시 원자’로 빅뱅 우주의 첫 씨앗을 놓았다"
+   },
+   {
+    "name": "루돌프 피르호",
+    "years": "1821 — 1902",
+    "hook": "상슐레지엔 티푸스 보고서를 쓰고 혁명에 가담했다가 면직됐지만, 뷔르츠부르크의 7년 동안 ‘모든 세포는 세포에서 온다’를 세우고 1858년 《세포병리학》으로 현대 병리학의 기초를 놓았다"
    },
   ]
  },
@@ -2223,6 +2243,11 @@ LINEUP = [
     "years": "1800 — 1859",
     "hook": "눈병과 파산, 가족의 죽음을 겪은 뒤 1859년 하퍼스페리의 연방 조병창을 습격해 36시간 만에 사로잡혔고, 사형대에서 ‘이 죄 많은 땅의 죄악은 피 없이는 결코 씻기지 않으리라’는 쪽지를 남겼다"
    },
+   {
+    "name": "엘리자베스 케이디 스탠턴",
+    "years": "1815 — 1902",
+    "hook": "11살에 ‘네가 아들이었더라면’이라는 아버지의 말을 듣고 자라 1848년 세네카 폴스에서 《감정 선언》을 읽었고, 수전 B. 앤서니와 반세기 동안 여성 참정권 운동을 이끌었다"
+   },
   ]
  }
 ]
@@ -2384,6 +2409,8 @@ LEADERS_EN = [
    {"name": "Auguste Escoffier", "years": "1846 — 1935", "hook": "Apprenticed at 13 in his uncle&rsquo;s kitchen, he ran the Savoy until he was dismissed over supplier kickbacks in 1898, rose again at the Ritz and the Carlton, and in 1903 left the world Le Guide Culinaire and the brigade de cuisine", "story": "escoffier-1903"},
    {"name": "Philip Danforth Armour", "years": "1832 — 1901", "hook": "Leaving a New York farm at 19 to walk to the California goldfields, he made $8,000, founded Armour &amp; Company in Chicago in 1867 and used everything but the squeal &mdash; until the 1898 embalmed-beef scandal damaged his name", "story": "armour-1867"},
    {"name": "E. H. Harriman", "years": "1848 — 1909", "hook": "An errand boy on Wall Street at 14 and an exchange member at 22, he bought the bankrupt Union Pacific for $110 million in 1897 and rebuilt it in 10 years", "story": "harriman-1897"},
+   {"name": "P. T. Barnum", "years": "1810 — 1891", "hook": "Jailed over a newspaper editorial, bankrupt at 46 and twice burnt out of his museum, he started a circus at 60 and opened The Greatest Show on Earth in Brooklyn in 1871", "story": "barnum-1871"},
+   {"name": "Jay Gould", "years": "1836 — 1892", "hook": "Sent from a farm with 50 cents and a sack of clothes, he made his name in Black Friday of 1869 and was ousted from Erie in 1872, yet bought the Union Pacific and turned it profitable", "story": "gould-1874"},
   ]
  },
  {
@@ -2540,6 +2567,8 @@ LEADERS_EN = [
    {"name": "Sofia Kovalevskaya", "years": "1850 — 1891", "hook": "With the universities shut to women, she married to get a passport and studied privately under Weierstrass, taking a doctorate at Göttingen in 1874 and becoming in 1889 the first woman in modern Europe to hold a chair in mathematics", "story": "kovalevskaya-1874"},
    {"name": "Frank Whittle", "years": "1907 — 1996", "hook": "Rejected twice by the RAF medical at 15, told his idea was impractical and out of pocket over a &pound;5 patent fee, he saw his jet engine fly from Cranwell on 15 May 1941", "story": "whittle-1941"},
    {"name": "Mary Somerville", "years": "1780 — 1872", "hook": "Never at a university, she taught herself Euclid by night and in 1831 put Laplace&rsquo;s M&eacute;canique C&eacute;leste into common language in The Mechanism of the Heavens, which became a Cambridge textbook", "story": "somerville-1831"},
+   {"name": "Georges Lema&icirc;tre", "years": "1894 — 1966", "hook": "His 1927 expanding-universe paper was dismissed by Einstein as abominable physics, yet in 1931 his primeval atom opened the way to Big Bang cosmology", "story": "lemaitre-1927"},
+   {"name": "Rudolf Virchow", "years": "1821 — 1902", "hook": "Dismissed after his typhus report and the revolution of 1848, he spent 7 years at W&uuml;rzburg establishing that every cell comes from a cell, and in 1858 published Cellular Pathology", "story": "virchow-1858"},
   ]
  },
  {
@@ -2697,6 +2726,7 @@ LEADERS_EN = [
    {"name": "Lucretia Mott", "years": "1793 — 1880", "hook": "Finding at 15 that women teachers were paid less, and barred as a woman from the London convention of 1840, she held the Seneca Falls Convention in 1848 and signed the Declaration of Sentiments", "story": "mott-1848"},
    {"name": "Otto von Bismarck", "years": "1815 — 1898", "hook": "Called in during Prussia&rsquo;s constitutional crisis of 1862, he spoke of iron and blood, unified Germany through 3 wars by 1871 and built the world&rsquo;s first modern social insurance in 1883&ndash;1889", "story": "bismarck-1871"},
    {"name": "John Brown", "years": "1800 — 1859", "hook": "After failing eyesight, bankruptcy and the loss of family, he seized the federal armory at Harpers Ferry in 1859, was taken in 36 hours and left a note on the scaffold that the crimes of this land would never be purged away but with blood", "story": "brown-1859"},
+   {"name": "Elizabeth Cady Stanton", "years": "1815 — 1902", "hook": "Told 'I wish you were a boy' as a girl, she read the Declaration of Sentiments at Seneca Falls in 1848 and led the women's suffrage movement with Susan B. Anthony for half a century", "story": "stanton-1848"},
   ]
  }
 ]
