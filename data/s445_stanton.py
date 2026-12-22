@@ -80,7 +80,7 @@ STORY = {
 
         <h2><span class="num">04</span>1869 — 1895, 분열, 그리고 《여성 성경》</h2>
     <p>남북전쟁 뒤 수정헌법 14조와 15조가 흑인 남성에게만 참정권을 주려 하자 스탠턴과 앤서니는 반대했다. 모든 여성과 모든 흑인에게 동시에 참정권을 주어야 한다는 것이었다. 이 논쟁에서 스탠턴은 흑인과 이민 노동자를 낮추는 인종차별적 표현을 쓰기도 했고, 오랜 친구 프레더릭 더글러스에게서 비판을 받았다. 1869년 5월 전미여성참정권협회(NWSA)가 세워지고 그녀가 초대 회장이 됐으며, 루시 스톤이 이끄는 다른 단체와의 분열은 20년 넘게 이어졌다.</p>
-    <p>그녀는 1880년 투표소에서 투표용지를 받지 못하자 그것을 집어 던졌고, 1872년과 1878년에는 의회에 여성 참정권 수정헌법안이 상정되게 했다. 그 안은 40여 년 뒤 수정헌법 19조가 되어 통과했다. 1881년부터 1886년까지 그녀는 앤서니, 마틸다 조슬린 게이지와 함께 《여성 참정권의 역사》 1~3권을 썼고, 1888년 워싱턴에서 국제여성협의회를 결성했다.</p>
+    <p>그녀는 1880년 투표소에서 투표용지를 받지 못하자 그것을 집어 던졌고, 1872년에는 상원 사법위원회에서 여성 참정권을 호소했으며, 1878년에는 상원에 여성 참정권 수정헌법안이 상정되게 했다. 그 안은 40여 년 뒤 수정헌법 19조가 되어 통과했다. 1881년부터 1886년까지 그녀는 앤서니, 마틸다 조슬린 게이지와 함께 《여성 참정권의 역사》 1~3권을 썼고, 1888년 워싱턴에서 국제여성협의회를 결성했다.</p>
     <p>1890년 두 단체가 합쳐진 전미여성참정권협회(NAWSA)의 초대 회장이 됐고, 1892년에는 자신이 가장 좋아한 연설 〈자기 자신의 고독〉을 3차례 했다. "여성들이 기대고 보호받기를 얼마나 원하든, 남성들이 얼마나 그렇게 해 주기를 바라든, 그들은 홀로 인생의 항해를 떠나야 한다"는 말이었다. 1895년에는 성경을 여성의 눈으로 비판한 《여성 성경》 1권을 펴냈고, 이듬해 NAWSA 대회는 그 책과 거리를 두는 결의안을 53 대 41로 통과시켰다. 그는 이로써 운동의 젊은 세대와 멀어졌다.</p>
 
         <h2><span class="num">05</span>1902.10.26 — 오늘, 18년 뒤의 수정헌법 19조</h2>
@@ -203,7 +203,7 @@ STORY_EN = {
 
         <h2><span class="num">04</span>1869 &mdash; 1895, the split and The Woman&rsquo;s Bible</h2>
     <p>After the Civil War, when the 14th and 15th Amendments were to give the vote to black men only, Stanton and Anthony opposed them, insisting that all women and all African Americans should be enfranchised together. In that debate Stanton sometimes wrote in racially condescending terms about black and immigrant men, and her old friend Frederick Douglass rebuked her. In May 1869 the National Woman Suffrage Association was formed with Stanton as its first president; the split with Lucy Stone&rsquo;s rival association lasted more than 20 years.</p>
-    <p>In 1880 she tried to vote and threw her ballot at the officials when they refused it. In 1872 and 1878 she helped bring a woman suffrage amendment before Congress; that text, 40 years later, became the 19th Amendment. From 1881 to 1886 she wrote volumes 1&ndash;3 of History of Woman Suffrage with Anthony and Matilda Joslyn Gage, and in 1888 she helped form the International Council of Women in Washington.</p>
+    <p>In 1880 she tried to vote and threw her ballot at the officials when they refused it. In 1872 she addressed the Senate Judiciary Committee, and in 1878 she helped bring a woman suffrage amendment before Congress; that text, 40 years later, became the 19th Amendment. From 1881 to 1886 she wrote volumes 1&ndash;3 of History of Woman Suffrage with Anthony and Matilda Joslyn Gage, and in 1888 she helped form the International Council of Women in Washington.</p>
     <p>In 1890 the two associations merged as NAWSA and she became its first president. In 1892 she delivered her favourite speech, &lsquo;The Solitude of Self&rsquo;, three times: &lsquo;no matter how much women prefer to lean, to be protected and supported, nor how much men desire to have them do so, they must make the voyage of life alone.&rsquo; In 1895 she published the first volume of The Woman&rsquo;s Bible, reading scripture from a woman&rsquo;s point of view. The next year the NAWSA convention voted 53 to 41 to distance itself from the book, and she grew estranged from the younger leaders of the movement.</p>
 
         <h2><span class="num">05</span>26 October 1902 &mdash; today, the 19th Amendment 18 years later</h2>
