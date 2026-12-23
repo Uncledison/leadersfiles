@@ -791,6 +791,16 @@ LINEUP = [
     "years": "1873 — 1976",
     "hook": "7살에 고아가 되어 모피 가게에서 주당 2달러로 시작한 헝가리 이민자가 1912년 40,000달러를 들여 40분짜리 《엘리자베스 여왕》을 사들여 페이머스 플레이어스를 세우고 패러마운트를 키웠다"
    },
+   {
+    "name": "헤라르트 필립스",
+    "years": "1858 — 1942",
+    "hook": "1890년 말 동업자가 손을 떼자 1891년 5월 15일 아버지의 돈으로 에인트호번의 빈 공장을 사 전구 하나만 만들기 시작해, 1905년 해마다 400만 개를 만드는 유럽 3위의 회사로 키웠다"
+   },
+   {
+    "name": "안토니 포커르",
+    "years": "1890 — 1939",
+    "hook": "1910년 첫 비행기와 2호기를 동업자에게 잃은 21살 청년이 1911년 9월 1일 3호기로 하를렘의 교회 첨탑을 돌아 날았고, 제1차 세계대전의 ‘포커르의 재앙’과 F.VII 삼발기를 남겼다"
+   },
   ]
  },
  {
@@ -1585,6 +1595,11 @@ LINEUP = [
     "years": "1845 — 1918",
     "hook": "1874년 29살에 무한에도 크기가 다르다는 것을 처음으로 증명했으나 크로네커에게 공격당하고 우울증과 요양원 생활 끝에 1918년 요양원에서 세상을 떠났다"
    },
+   {
+    "name": "기타사토 시바사부로",
+    "years": "1853 — 1931",
+    "hook": "1889년 베를린의 코흐 연구실에서 세계 최초로 파상풍균을 순수 배양하고 이듬해 혈청요법을 열었으며, 1894년 홍콩에서 페스트균을 확인하고 1914년 사비로 기타사토 연구소를 세웠다"
+   },
   ]
  },
  {
@@ -2373,6 +2388,16 @@ LINEUP = [
     "years": "1900 — 1986",
     "hook": "1940년 리투아니아 카우나스 영사관이 닫히기 전 본국의 명령을 어기고 유대인 난민에게 2,100장 넘는 통과 비자를 손으로 써 주어 수천 명을 살렸고, 1984년 야드바솀의 ‘세계의 의인’이 됐다"
    },
+   {
+    "name": "무스타파 케말 아타튀르크",
+    "years": "1881 — 1938",
+    "hook": "갈리폴리에서 제국의 수도를 지킨 장군이 1919년 5월 19일 삼순에 상륙해 국민운동을 일으키고, 1923년 공화국을 선포해 초대 대통령으로서 술탄제와 칼리프제를 폐지하고 로마자 알파벳을 도입했다"
+   },
+   {
+    "name": "쑨원",
+    "years": "1866 — 1925",
+    "hook": "홍콩의 의사가 1896년 런던의 청나라 공사관에 갇혔다 12일 만에 풀려나 혁명에 평생을 바쳤고, 1911년 우창 봉기 2개월 뒤 임시대총통이 되어 중화민국을 선포했다"
+   },
   ]
  }
 ]
@@ -2544,6 +2569,8 @@ LEADERS_EN = [
    {"name": "Caleb Bradham", "years": "1867 — 1934", "hook": "In 1893 he created Pepsi-Cola at a New Bern soda fountain and built some 300 bottlers in 24 states, went bankrupt on 31 May 1923 when sugar collapsed, sold the company for $30,000 and went back to his drugstore counter", "story": "bradham-1923"},
    {"name": "Wilhelm Maybach", "years": "1846 — 1929", "hook": "Orphaned at 10 and raised at the Bruderhaus in Reutlingen, he fitted an engine to a wooden bicycle in November 1885 and rode 3 kilometres; by 1901 his Mercedes had made him the 'King of Designers' in France", "story": "maybach-1885"},
    {"name": "Adolph Zukor", "years": "1873 — 1976", "hook": "Orphaned at 7 in Hungary and sweeping a fur store for $2 a week, he paid $40,000 in 1912 for the 40-minute Queen Elizabeth, founded Famous Players and built Paramount into a Hollywood power", "story": "zukor-1912"},
+   {"name": "Gerard Philips", "years": "1858 — 1942", "hook": "When his partner walked away at the end of 1890, he bought an empty factory in Eindhoven with his father's money on 15 May 1891 and built a top-three European lamp company by 1905 by concentrating on one product: the light bulb", "story": "philips-1891"},
+   {"name": "Anthony Fokker", "years": "1890 — 1939", "hook": "After losing his first two aeroplanes to his business partner, the 21-year-old flew a third around the tower of Haarlem's church on 1 September 1911, and went on to make the Fokker Scourge of the First World War and the F.VII trimotor", "story": "fokker-1911"},
   ]
  },
  {
@@ -2711,6 +2738,7 @@ LEADERS_EN = [
    {"name": "Konstantin Tsiolkovsky", "years": "1857 — 1935", "hook": "Deaf at 9 and barred from school, he taught himself, wrote the rocket equation in 1897 and published Exploration of Outer Space by Means of Rocket Devices in 1903; through his son's death in 1902, papers lost in 1908 and arrest in 1919 he received a lifetime pension in 1921", "story": "tsiolkovsky-1903"},
    {"name": "Hideyo Noguchi", "years": "1876 — 1928", "hook": "Burned in the hearth at 1 and raised on a poor farm, he passed the medical examination at 21 and sailed to America; in 1913 he found the syphilis spirochete in 12 of 70 brains of general-paralysis patients", "story": "noguchi-1913"},
    {"name": "Georg Cantor", "years": "1845 — 1918", "hook": "In 1874, at 29, he proved for the first time that infinity has different sizes, yet was attacked by Kronecker and spent his last years in and out of sanatoria, dying in one in 1918", "story": "cantor-1874"},
+   {"name": "Kitasato Shibasaburō", "years": "1853 — 1931", "hook": "In 1889 in Koch's laboratory in Berlin he grew the tetanus bacillus in pure culture for the first time in the world, opened serum therapy the next year, identified the plague bacillus in Hong Kong in 1894 and founded the Kitasato Institute with his own money in 1914", "story": "kitasato-1889"},
   ]
  },
  {
@@ -2877,6 +2905,8 @@ LEADERS_EN = [
    {"name": "Irena Sendler", "years": "1910 — 2008", "hook": "Arrested by the Gestapo in October 1943, tortured and sentenced to death, she hid the children's names and was released on the way to execution; she kept their records after the war and was named Righteous Among the Nations in 1965", "story": "sendler-1943"},
    {"name": "Harry S. Truman", "years": "1884 — 1972", "hook": "He closed his clothing store in 1922 with about $20,000 of debt and paid it off over 15 years; in 1948, with approval at 36 per cent and almost every poll against him, he won the presidency by 303 electoral votes to 189", "story": "truman-1948"},
    {"name": "Chiune Sugihara", "years": "1900 — 1986", "hook": "In 1940, before the Kaunas consulate closed, he disobeyed Tokyo and hand-wrote more than 2,100 transit visas for Jewish refugees, saving thousands; in 1984 Yad Vashem named him Righteous Among the Nations", "story": "sugihara-1940"},
+   {"name": "Mustafa Kemal Atatürk", "years": "1881 — 1938", "hook": "A general who held the imperial capital at Gallipoli landed at Samsun on 19 May 1919 and set a national movement in motion, proclaimed the Republic in 1923 and abolished the sultanate and caliphate and brought in a Latin alphabet", "story": "ataturk-1923"},
+   {"name": "Sun Yat-sen", "years": "1866 — 1925", "hook": "A doctor in Hong Kong, held for 12 days in the Qing legation in London in 1896, gave his life to revolution and two months after the Wuchang uprising of 1911 became provisional president, proclaiming the Republic of China", "story": "sunyatsen-1911"},
   ]
  }
 ]
