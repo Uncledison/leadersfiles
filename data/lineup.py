@@ -766,6 +766,16 @@ LINEUP = [
     "years": "1864 — 1950",
     "hook": "1901년 3월 9일 공장이 불에 타 72,000달러의 피해를 냈지만 곡선형 대시 런어바웃 한 대로 그해 425대, 이듬해 2,500대를 팔았고, 1904년 회사에서 밀려난 뒤 REO를 세웠다"
    },
+   {
+    "name": "프랭크 세이벌링",
+    "years": "1859 — 1955",
+    "hook": "1898년 마흔을 앞두고 실직한 채 처남에게서 3,500달러를 빌려 판지 공장을 사서 굿이어를 세웠고, 1916년 세계 최대 타이어 회사로 키운 뒤 1921년 61세에 밀려나 배버턴에 세이벌링 러버를 다시 세워 6년 만에 업계 7위로 올렸다"
+   },
+   {
+    "name": "루이 셰브럴레이",
+    "years": "1878 — 1941",
+    "hook": "1911년 11월 3일 자신의 이름으로 쉐보레 자동차 회사를 세웠으나 듀런트와 다투다 1915년 지분과 이름을 넘기고, 1930년 항공기 엔진 회사마저 잃은 뒤 1932년 자기 이름이 붙은 쉐보레 공장에 정비공으로 돌아갔다"
+   },
   ]
  },
  {
@@ -1535,6 +1545,11 @@ LINEUP = [
     "years": "1889 — 1972",
     "hook": "1909년과 1910년 헬리콥터 두 대를 띄우지 못하고 비행기로 돌아섰다가 1919년 빈손으로 미국에 건너와 라흐마니노프의 5,000달러로 회사를 세웠고, 30년 뒤인 1939년 9월 14일 VS-300으로 헬리콥터를 띄웠다"
    },
+   {
+    "name": "페르디난트 폰 체펠린",
+    "years": "1838 — 1917",
+    "hook": "1890년 52세에 강제 퇴역한 뒤 1900년 LZ 1을 띄웠으나 자금이 바닥났고, 1908년 8월 5일 LZ 4마저 에히터딩엔에서 불탄 뒤 독일 국민이 모은 600만 마르크가 넘는 돈으로 비행선 사업을 다시 세웠다"
+   },
   ]
  },
  {
@@ -2298,6 +2313,16 @@ LINEUP = [
     "years": "1859 — 1935",
     "hook": "1894년 12월 22일 간첩으로 유죄를 선고받고 1895년 1월 5일 에콜 밀리테르의 뜰에서 계급장을 뜯긴 뒤 악마의 섬에서 1,517일을 보냈지만, 1906년 7월 12일 무죄를 선고받아 소령으로 복직했다"
    },
+   {
+    "name": "앙리 뒤낭",
+    "years": "1828 — 1910",
+    "hook": "1859년 솔페리노의 40,000명 사상자를 보고 적십자를 구상해 1863년 국제적십자위원회를 세웠으나 1867년 파산과 함께 밀려나 빈털터리가 됐고, 1895년 한 기자에게 발견되어 1901년 첫 노벨평화상을 받았다"
+   },
+   {
+    "name": "서굿 마셜",
+    "years": "1908 — 1993",
+    "hook": "1930년 흑인이라는 이유로 메릴랜드 대학교 법학전문대학원 문이 닫히자 5년 뒤 그 학교를 상대로 소송을 내 이겼고, 대법원에서 32건 중 29건을 이긴 뒤 1967년 8월 30일 미국 첫 흑인 대법관이 됐다"
+   },
   ]
  }
 ]
@@ -2464,6 +2489,8 @@ LEADERS_EN = [
    {"name": "Hetty Green", "years": "1834 — 1916", "hook": "When her father&rsquo;s $6 million estate was locked in trust and she could touch only the interest, she invested it herself, and in the Panic of 1907 lent New York City $1.1 million as the &lsquo;Queen of Wall Street&rsquo;", "story": "green-1865"},
    {"name": "Elias Howe", "years": "1819 — 1867", "hook": "He took out a patent for the sewing machine in 1846 yet sold none at $300, borrowed his passage home from England in 1849, then won his patent suit in 1854 and took in more than $2,000,000 in royalties", "story": "howe-1849"},
    {"name": "Ransom E. Olds", "years": "1864 — 1950", "hook": "When his Detroit factory burned on 9 March 1901 he lost $72,000 and kept one little runabout, yet sold 425 cars that year and 2,500 the next, and after he was pushed out in 1904 he founded REO", "story": "olds-1901"},
+   {"name": "Frank Seiberling", "years": "1859 — 1955", "hook": "Jobless at 38 in 1898, he borrowed $3,500 to buy an old strawboard factory and found Goodyear, made it the world's largest tire company by 1916, was pushed out at 61 in 1921, and started Seiberling Rubber in Barberton, reaching 7th in the industry within six years", "story": "seiberling-1898"},
+   {"name": "Louis Chevrolet", "years": "1878 — 1941", "hook": "He founded the Chevrolet Motor Car Company under his own name on 3 November 1911, gave up his shares and his name in 1915, lost his aircraft-engine firm in 1930, and returned as a mechanic to a Chevrolet plant bearing his name in 1932", "story": "chevrolet-1911"},
   ]
  },
  {
@@ -2626,6 +2653,7 @@ LEADERS_EN = [
    {"name": "Camillo Golgi", "years": "1843 — 1926", "hook": "Sent by money troubles to the Hospital of the Chronically Ill at Abbiategrasso in 1872, he turned a hospital kitchen into a laboratory, found the &lsquo;black reaction&rsquo; that stained whole nerve cells in 1873, and shared the 1906 Nobel Prize", "story": "golgi-1873"},
    {"name": "John Harrison", "years": "1693 — 1776", "hook": "He worked nearly 40 years toward the £20,000 longitude prize and in 1761 produced H4, 5 seconds slow after 81 days at sea, yet the reward was refused and only in 1773, at 80, did Parliament award him £8,750", "story": "harrison-1761"},
    {"name": "Igor Sikorsky", "years": "1889 — 1972", "hook": "His helicopters failed to lift in 1909 and 1910, he reached New York in 1919 with nothing and built a company on Rachmaninoff's $5,000, and 30 years after the first failure, on 14 September 1939, his VS-300 flew", "story": "sikorsky-1939"},
+   {"name": "Ferdinand von Zeppelin", "years": "1838 — 1917", "hook": "Forced to retire at 52 in 1890, he flew LZ 1 in 1900 and ran out of money; when LZ 4 burned at Echterdingen on 5 August 1908, the German public gave more than 6 million marks and the airship enterprise stood up again", "story": "zeppelin-1908"},
   ]
  },
  {
@@ -2787,6 +2815,8 @@ LEADERS_EN = [
    {"name": "Giuseppe Mazzini", "years": "1805 — 1872", "hook": "Arrested in 1830 and choosing exile, he founded Young Italy in Marseille in 1831; after 12 followers were executed and his closest friend killed himself in prison, he led the Roman Republic as a triumvir in 1849", "story": "mazzini-1831"},
    {"name": "Alice Paul", "years": "1885 — 1977", "hook": "She led the 1917 Silent Sentinels at the White House gates, was sentenced to 7 months and force-fed after a hunger strike, and saw the 19th Amendment give American women the vote in 1920", "story": "paul-1917"},
    {"name": "Alfred Dreyfus", "years": "1859 — 1935", "hook": "Convicted of treason on 22 December 1894 and stripped of his rank on 5 January 1895, he spent 1,517 days on Devil's Island before he was declared innocent on 12 July 1906 and restored as a major", "story": "dreyfus-1894"},
+   {"name": "Henry Dunant", "years": "1828 — 1910", "hook": "After seeing 40,000 casualties at Solferino in 1859 he founded the Red Cross in 1863, was bankrupted and pushed out in 1867, was found by a journalist in 1895 and received the first Nobel Peace Prize in 1901", "story": "dunant-1867"},
+   {"name": "Thurgood Marshall", "years": "1908 — 1993", "hook": "Shut out of the University of Maryland law school in 1930, he sued it five years later and won, won 29 of 32 cases before the Supreme Court, and on 30 August 1967 became the first African American justice", "story": "marshall-1930"},
   ]
  }
 ]
