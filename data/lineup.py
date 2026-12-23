@@ -781,6 +781,16 @@ LINEUP = [
     "years": "1867 — 1934",
     "hook": "1893년 뉴번의 소다 파운틴에서 펩시콜라를 만들어 24개 주에 병입업자 300곳을 두었으나 1923년 5월 31일 설탕 값 폭락 앞에서 파산하고 회사를 30,000달러에 넘긴 뒤 다시 약국 카운터로 돌아갔다"
    },
+   {
+    "name": "빌헬름 마이바흐",
+    "years": "1846 — 1929",
+    "hook": "10살에 고아가 되어 로이틀링겐 브루더하우스에서 자란 소년이 1885년 11월 나무 자전거에 가솔린 엔진을 달아 3킬로미터를 달렸고, 1901년 메르세데스로 프랑스에서 ‘설계자의 왕’이라 불렸다"
+   },
+   {
+    "name": "아돌프 주커",
+    "years": "1873 — 1976",
+    "hook": "7살에 고아가 되어 모피 가게에서 주당 2달러로 시작한 헝가리 이민자가 1912년 40,000달러를 들여 40분짜리 《엘리자베스 여왕》을 사들여 페이머스 플레이어스를 세우고 패러마운트를 키웠다"
+   },
   ]
  },
  {
@@ -1565,6 +1575,16 @@ LINEUP = [
     "years": "1857 — 1935",
     "hook": "9살에 성홍열로 청력을 잃고 학교에 가지 못한 채 독학해 1897년 로켓 방정식을 세우고 1903년 《반동 기구에 의한 세계 공간의 탐구》를 펴냈으나, 1902년 아들의 죽음과 1908년 원고 유실, 1919년 체포를 지나 1921년 평생 연금을 받았다"
    },
+   {
+    "name": "노구치 히데요",
+    "years": "1876 — 1928",
+    "hook": "1살에 이로리에 떨어져 왼손이 굳었고 가난한 농가에서 자란 소년이 1897년 21살에 의사가 되어 미국으로 건너가, 1913년 마비성 치매 환자의 뇌 70구 가운데 12구에서 매독균을 찾아냈다"
+   },
+   {
+    "name": "게오르크 칸토어",
+    "years": "1845 — 1918",
+    "hook": "1874년 29살에 무한에도 크기가 다르다는 것을 처음으로 증명했으나 크로네커에게 공격당하고 우울증과 요양원 생활 끝에 1918년 요양원에서 세상을 떠났다"
+   },
   ]
  },
  {
@@ -2348,6 +2368,11 @@ LINEUP = [
     "years": "1884 — 1972",
     "hook": "1922년 옷가게를 접고 빚 20,000달러를 15년에 걸쳐 갚았고, 1948년 봄 지지율 36%로 패배가 점쳐지던 대선에서 선거인단 303 대 189로 이겨 대통령으로 당선됐다"
    },
+   {
+    "name": "스기하라 지우네",
+    "years": "1900 — 1986",
+    "hook": "1940년 리투아니아 카우나스 영사관이 닫히기 전 본국의 명령을 어기고 유대인 난민에게 2,100장 넘는 통과 비자를 손으로 써 주어 수천 명을 살렸고, 1984년 야드바솀의 ‘세계의 의인’이 됐다"
+   },
   ]
  }
 ]
@@ -2517,6 +2542,8 @@ LEADERS_EN = [
    {"name": "Frank Seiberling", "years": "1859 — 1955", "hook": "Jobless at 38 in 1898, he borrowed $3,500 to buy an old strawboard factory and found Goodyear, made it the world's largest tire company by 1916, was pushed out at 61 in 1921, and started Seiberling Rubber in Barberton, reaching 7th in the industry within six years", "story": "seiberling-1898"},
    {"name": "Louis Chevrolet", "years": "1878 — 1941", "hook": "He founded the Chevrolet Motor Car Company under his own name on 3 November 1911, gave up his shares and his name in 1915, lost his aircraft-engine firm in 1930, and returned as a mechanic to a Chevrolet plant bearing his name in 1932", "story": "chevrolet-1911"},
    {"name": "Caleb Bradham", "years": "1867 — 1934", "hook": "In 1893 he created Pepsi-Cola at a New Bern soda fountain and built some 300 bottlers in 24 states, went bankrupt on 31 May 1923 when sugar collapsed, sold the company for $30,000 and went back to his drugstore counter", "story": "bradham-1923"},
+   {"name": "Wilhelm Maybach", "years": "1846 — 1929", "hook": "Orphaned at 10 and raised at the Bruderhaus in Reutlingen, he fitted an engine to a wooden bicycle in November 1885 and rode 3 kilometres; by 1901 his Mercedes had made him the 'King of Designers' in France", "story": "maybach-1885"},
+   {"name": "Adolph Zukor", "years": "1873 — 1976", "hook": "Orphaned at 7 in Hungary and sweeping a fur store for $2 a week, he paid $40,000 in 1912 for the 40-minute Queen Elizabeth, founded Famous Players and built Paramount into a Hollywood power", "story": "zukor-1912"},
   ]
  },
  {
@@ -2682,6 +2709,8 @@ LEADERS_EN = [
    {"name": "Ferdinand von Zeppelin", "years": "1838 — 1917", "hook": "Forced to retire at 52 in 1890, he flew LZ 1 in 1900 and ran out of money; when LZ 4 burned at Echterdingen on 5 August 1908, the German public gave more than 6 million marks and the airship enterprise stood up again", "story": "zeppelin-1908"},
    {"name": "Williamina Fleming", "years": "1857 — 1911", "hook": "Abandoned and pregnant in 1879, she worked as a maid in the Harvard Observatory director's household, joined the observatory in 1881, found the Horsehead Nebula in 1888, classified more than 10,000 stars and became Harvard's first woman curator of astronomical photographs in 1898", "story": "fleming-1888"},
    {"name": "Konstantin Tsiolkovsky", "years": "1857 — 1935", "hook": "Deaf at 9 and barred from school, he taught himself, wrote the rocket equation in 1897 and published Exploration of Outer Space by Means of Rocket Devices in 1903; through his son's death in 1902, papers lost in 1908 and arrest in 1919 he received a lifetime pension in 1921", "story": "tsiolkovsky-1903"},
+   {"name": "Hideyo Noguchi", "years": "1876 — 1928", "hook": "Burned in the hearth at 1 and raised on a poor farm, he passed the medical examination at 21 and sailed to America; in 1913 he found the syphilis spirochete in 12 of 70 brains of general-paralysis patients", "story": "noguchi-1913"},
+   {"name": "Georg Cantor", "years": "1845 — 1918", "hook": "In 1874, at 29, he proved for the first time that infinity has different sizes, yet was attacked by Kronecker and spent his last years in and out of sanatoria, dying in one in 1918", "story": "cantor-1874"},
   ]
  },
  {
@@ -2847,6 +2876,7 @@ LEADERS_EN = [
    {"name": "Thurgood Marshall", "years": "1908 — 1993", "hook": "Shut out of the University of Maryland law school in 1930, he sued it five years later and won, won 29 of 32 cases before the Supreme Court, and on 30 August 1967 became the first African American justice", "story": "marshall-1930"},
    {"name": "Irena Sendler", "years": "1910 — 2008", "hook": "Arrested by the Gestapo in October 1943, tortured and sentenced to death, she hid the children's names and was released on the way to execution; she kept their records after the war and was named Righteous Among the Nations in 1965", "story": "sendler-1943"},
    {"name": "Harry S. Truman", "years": "1884 — 1972", "hook": "He closed his clothing store in 1922 with about $20,000 of debt and paid it off over 15 years; in 1948, with approval at 36 per cent and almost every poll against him, he won the presidency by 303 electoral votes to 189", "story": "truman-1948"},
+   {"name": "Chiune Sugihara", "years": "1900 — 1986", "hook": "In 1940, before the Kaunas consulate closed, he disobeyed Tokyo and hand-wrote more than 2,100 transit visas for Jewish refugees, saving thousands; in 1984 Yad Vashem named him Righteous Among the Nations", "story": "sugihara-1940"},
   ]
  }
 ]
