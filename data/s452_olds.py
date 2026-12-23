@@ -52,7 +52,7 @@ STORY = {
         ('올즈모빌 브랜드가 107년 만에 단종되다', '2004'),
     ],
     'filebox_title': """사건 파일""",
-    'lead_html': """<span class="hl">1901년 3월 9일, 디트로이트의 올즈 자동차 공장이 불에 타 72,000달러의 피해를 냈다.</span> 직원 몇 명이 3층에서 뛰어내렸고, 불 속에서 살아남은 차는 작은 곡선형 대시 런어바웃 한 대뿐이었다. 회사가 이미 받아 둔 주문은 300대가 넘었다. 그해 올즈 자동차 공장은 425대를 팔았고, 이듬해에는 2,500대를 팔았다. 3년 전 세운 회사의 경영권을 넘겨줬던 36살의 랜섬 올즈는 그해 다시 미국 자동차 산업의 중심에 섰다.""",
+    'lead_html': """<span class="hl">1901년 3월 9일, 디트로이트의 올즈 자동차 공장이 불에 타 72,000달러의 피해를 냈다.</span> 직원 몇 명이 3층에서 뛰어내렸고, 불 속에서 살아남은 차는 작은 곡선형 대시 런어바웃 한 대뿐이었다. 회사가 이미 받아 둔 주문은 300대가 넘었다. 그해 올즈 자동차 공장은 425대를 팔았고, 이듬해에는 2,500대를 팔았다. 4년 전 세운 회사의 경영권을 넘겨줬던 36살의 랜섬 올즈는 그해 다시 미국 자동차 산업의 중심에 섰다.""",
     'article_html': """<h2><span class="num">01</span>1864 — 1901, 대장장이의 아들, 랜싱에서 차를 만들다</h2>
     <p>랜섬 엘리 올즈는 1864년 6월 3일 오하이오 제네바에서 대장장이이자 목형공인 플라이니 피스크 올즈와 세라 와플 올즈의 막내아들로 태어났다. 가족은 그가 어릴 때 클리블랜드로, 이어 미시간 랜싱으로 옮겼다. 그는 고등학교를 중퇴하고 아버지의 공장 ‘피. 에프. 올즈 앤드 선’에서 일했다. 1887년까지 증기 자동차를 만들었다고 주장했고, 1896년에는 가솔린 자동차를 만들었다.</p>
     <p>1897년 8월 21일, 그는 랜싱에 올즈 자동차 회사를 세웠다. 2년 뒤 구리와 목재로 큰돈을 번 사무엘 L. 스미스가 회사를 사들여 이름을 올즈 자동차 공장으로 바꾸고 디트로이트로 옮겼다. 스미스가 사장을 맡고 올즈는 부사장 겸 총지배인이 됐다.</p>
@@ -60,7 +60,7 @@ STORY = {
 
         <h2><span class="num">02</span>1901.03.09, 공장이 타다</h2>
     <p>그해 3월 9일 공장에서 폭발과 함께 불이 났다. 피해액은 72,000달러였다. 《디트로이트 뉴스》는 그 화재를 “드물게 장엄한 광경”이라고 적었다. 직원 몇 명이 3층에서 뛰어내렸고, 전기차 시제차가 위층 바닥을 뚫고 아래 사무실로 떨어지기도 했다. 주조동만 온전히 남았고, 곡선형 대시 런어바웃 한 대가 불길에서 빠져나왔다.</p>
-    <p>올즈는 이 화재 덕분에 여러 모델 가운데 대시 런어바웃을 고를 수 있었다고 말했다. 그러나 전기 작가는 화재 전에 이미 300대가 넘는 대시 런어바웃 주문이 들어와 있었다는 점을 들어 그 이야기를 의심한다. 화재 당시 회사가 받아 둔 주문은 334대였다.</p>
+    <p>올즈는 이 화재 덕분에 여러 모델 가운데 대시 런어바웃을 고를 수 있었다고 말했다. 그러나 전기 작가는 화재 전에 이미 300대가 넘는 대시 런어바웃 주문이 들어와 있었다는 점을 들어 그 이야기를 의심한다. 화재 당시 회사가 받아 둔 주문은 300대가 넘었다.</p>
     <p>공장은 랜싱으로 옮겨 다시 서고, 도지 형제와 렐런드 같은 부품 회사들이 다시 일어서는 일을 도왔다. 그해 올즈 자동차 공장은 425대를 팔았다.</p>
 
         <h2><span class="num">03</span>1901, 425대 — 뉴욕 오토쇼와 1,000대</h2>
@@ -162,7 +162,7 @@ STORY_EN = {
         ('Inducted into the Automotive Hall of Fame', '1968'),
         ('The Oldsmobile brand is discontinued after 107 years', '2004'),
     ],
-    'lead_html': """<span class="hl">On 9 March 1901 the Olds Motor Works in Detroit burned to the ground, causing $72,000 in damage.</span> Several workers jumped from the third floor, and the only car to come out of the flames was a little Curved Dash runabout. The company already held more than 300 orders. That year it sold 425 cars, and the next year 2,500. Ransom Olds, 36, who had handed over control of the company he founded three years earlier, was back at the centre of the American car industry.""",
+    'lead_html': """<span class="hl">On 9 March 1901 the Olds Motor Works in Detroit burned to the ground, causing $72,000 in damage.</span> Several workers jumped from the third floor, and the only car to come out of the flames was a little Curved Dash runabout. The company already held more than 300 orders. That year it sold 425 cars, and the next year 2,500. Ransom Olds, 36, who had handed over control of the company he founded four years earlier, was back at the centre of the American car industry.""",
     'article_html': """<h2><span class="num">01</span>1864 &mdash; 1901, a blacksmith&rsquo;s son builds a car in Lansing</h2>
     <p>Ransom Eli Olds was born on 3 June 1864 in Geneva, Ohio, the youngest son of the blacksmith and pattern-maker Pliny Fiske Olds and Sarah Whipple Olds. The family moved to Cleveland while he was a boy and then to Lansing, Michigan. He left high school to work in his father&rsquo;s firm, P. F. Olds &amp; Son. He claimed to have built a steam car as early as 1887 and built a gasoline-powered car in 1896.</p>
     <p>On 21 August 1897 he founded the Olds Motor Vehicle Company in Lansing. Two years later Samuel L. Smith, who had made a fortune in copper and lumber, bought the company, renamed it Olds Motor Works and moved it to Detroit. Smith became president; Olds became vice president and general manager.</p>
