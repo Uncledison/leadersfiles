@@ -756,6 +756,16 @@ LINEUP = [
     "years": "1834 — 1916",
     "hook": "아버지의 유산 600만 달러가 신탁에 묶여 이자만 받게 되자 직접 투자에 나서, 1907년 공황 때 뉴욕시에 110만 달러를 빌려주고 ‘월스트리트의 여왕’이 됐다"
    },
+   {
+    "name": "일라이어스 하우",
+    "years": "1819 — 1867",
+    "hook": "1846년 재봉틀 특허를 받았지만 300달러짜리 기계는 1대도 팔지 못하고, 1849년 영국에서 뱃삯을 빌려 빈손으로 돌아와 아내를 잃은 뒤 1854년 특허 소송에서 이겨 1867년까지 2,000,000달러가 넘는 사용료를 받았다"
+   },
+   {
+    "name": "랜섬 올즈",
+    "years": "1864 — 1950",
+    "hook": "1901년 3월 9일 공장이 불에 타 72,000달러의 피해를 냈지만 곡선형 대시 런어바웃 한 대로 그해 425대, 이듬해 2,500대를 팔았고, 1904년 회사에서 밀려난 뒤 REO를 세웠다"
+   },
   ]
  },
  {
@@ -1515,6 +1525,16 @@ LINEUP = [
     "years": "1843 — 1926",
     "hook": "1872년 재정난으로 아비아테그라소의 만성질환 병원으로 밀려나 병원 주방을 실험실로 바꾸고 1873년 신경세포를 통째로 검게 물들이는 ‘흑색 반응’을 발명했으며 1906년 노벨 생리학·의학상을 받았다"
    },
+   {
+    "name": "존 해리슨",
+    "years": "1693 — 1776",
+    "hook": "1714년 경도법의 20,000파운드 상금을 향해 40년 가까이 해상 시계를 만들었고, 1761년 81일 5시간의 항해에서 5초 늦은 H4를 내놓았지만 상금은 거절당했으며, 1773년 80살에야 의회에서 8,750파운드를 받았다"
+   },
+   {
+    "name": "이고리 시코르스키",
+    "years": "1889 — 1972",
+    "hook": "1909년과 1910년 헬리콥터 두 대를 띄우지 못하고 비행기로 돌아섰다가 1919년 빈손으로 미국에 건너와 라흐마니노프의 5,000달러로 회사를 세웠고, 30년 뒤인 1939년 9월 14일 VS-300으로 헬리콥터를 띄웠다"
+   },
   ]
  },
  {
@@ -2273,6 +2293,11 @@ LINEUP = [
     "years": "1885 — 1977",
     "hook": "1917년 백악관 앞 ‘침묵의 보초’ 시위를 이끌다 7개월 형을 받고 옥중 단식으로 강제 급식당했지만, 1920년 수정헌법 19조로 미국 여성의 투표권이 이뤄졌다"
    },
+   {
+    "name": "알프레드 드레퓌스",
+    "years": "1859 — 1935",
+    "hook": "1894년 12월 22일 간첩으로 유죄를 선고받고 1895년 1월 5일 에콜 밀리테르의 뜰에서 계급장을 뜯긴 뒤 악마의 섬에서 1,517일을 보냈지만, 1906년 7월 12일 무죄를 선고받아 소령으로 복직했다"
+   },
   ]
  }
 ]
@@ -2437,6 +2462,8 @@ LEADERS_EN = [
    {"name": "P. T. Barnum", "years": "1810 — 1891", "hook": "Jailed over a newspaper editorial, bankrupt at 46 and twice burnt out of his museum, he started a circus at 60 and opened The Greatest Show on Earth in Brooklyn in 1871", "story": "barnum-1871"},
    {"name": "Jay Gould", "years": "1836 — 1892", "hook": "Sent from a farm with 50 cents and a sack of clothes, he made his name in Black Friday of 1869 and was ousted from Erie in 1872, yet bought the Union Pacific and turned it profitable", "story": "gould-1874"},
    {"name": "Hetty Green", "years": "1834 — 1916", "hook": "When her father&rsquo;s $6 million estate was locked in trust and she could touch only the interest, she invested it herself, and in the Panic of 1907 lent New York City $1.1 million as the &lsquo;Queen of Wall Street&rsquo;", "story": "green-1865"},
+   {"name": "Elias Howe", "years": "1819 — 1867", "hook": "He took out a patent for the sewing machine in 1846 yet sold none at $300, borrowed his passage home from England in 1849, then won his patent suit in 1854 and took in more than $2,000,000 in royalties", "story": "howe-1849"},
+   {"name": "Ransom E. Olds", "years": "1864 — 1950", "hook": "When his Detroit factory burned on 9 March 1901 he lost $72,000 and kept one little runabout, yet sold 425 cars that year and 2,500 the next, and after he was pushed out in 1904 he founded REO", "story": "olds-1901"},
   ]
  },
  {
@@ -2597,6 +2624,8 @@ LEADERS_EN = [
    {"name": "Rudolf Virchow", "years": "1821 — 1902", "hook": "Dismissed after his typhus report and the revolution of 1848, he spent 7 years at W&uuml;rzburg establishing that every cell comes from a cell, and in 1858 published Cellular Pathology", "story": "virchow-1858"},
    {"name": "Humphry Davy", "years": "1778 — 1829", "hook": "Apprenticed to an apothecary after his father died, he taught himself chemistry; in 1807, at 28, he pulled potassium out of caustic potash with a battery and sodium from caustic soda the same day, and in 1815 made the miners&rsquo; safety lamp without patenting it", "story": "davy-1807"},
    {"name": "Camillo Golgi", "years": "1843 — 1926", "hook": "Sent by money troubles to the Hospital of the Chronically Ill at Abbiategrasso in 1872, he turned a hospital kitchen into a laboratory, found the &lsquo;black reaction&rsquo; that stained whole nerve cells in 1873, and shared the 1906 Nobel Prize", "story": "golgi-1873"},
+   {"name": "John Harrison", "years": "1693 — 1776", "hook": "He worked nearly 40 years toward the £20,000 longitude prize and in 1761 produced H4, 5 seconds slow after 81 days at sea, yet the reward was refused and only in 1773, at 80, did Parliament award him £8,750", "story": "harrison-1761"},
+   {"name": "Igor Sikorsky", "years": "1889 — 1972", "hook": "His helicopters failed to lift in 1909 and 1910, he reached New York in 1919 with nothing and built a company on Rachmaninoff's $5,000, and 30 years after the first failure, on 14 September 1939, his VS-300 flew", "story": "sikorsky-1939"},
   ]
  },
  {
@@ -2757,6 +2786,7 @@ LEADERS_EN = [
    {"name": "Elizabeth Cady Stanton", "years": "1815 — 1902", "hook": "Told 'I wish you were a boy' as a girl, she read the Declaration of Sentiments at Seneca Falls in 1848 and led the women's suffrage movement with Susan B. Anthony for half a century", "story": "stanton-1848"},
    {"name": "Giuseppe Mazzini", "years": "1805 — 1872", "hook": "Arrested in 1830 and choosing exile, he founded Young Italy in Marseille in 1831; after 12 followers were executed and his closest friend killed himself in prison, he led the Roman Republic as a triumvir in 1849", "story": "mazzini-1831"},
    {"name": "Alice Paul", "years": "1885 — 1977", "hook": "She led the 1917 Silent Sentinels at the White House gates, was sentenced to 7 months and force-fed after a hunger strike, and saw the 19th Amendment give American women the vote in 1920", "story": "paul-1917"},
+   {"name": "Alfred Dreyfus", "years": "1859 — 1935", "hook": "Convicted of treason on 22 December 1894 and stripped of his rank on 5 January 1895, he spent 1,517 days on Devil's Island before he was declared innocent on 12 July 1906 and restored as a major", "story": "dreyfus-1894"},
   ]
  }
 ]
