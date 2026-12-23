@@ -776,6 +776,11 @@ LINEUP = [
     "years": "1878 — 1941",
     "hook": "1911년 11월 3일 자신의 이름으로 쉐보레 자동차 회사를 세웠으나 듀런트와 다투다 1915년 지분과 이름을 넘기고, 1930년 항공기 엔진 회사마저 잃은 뒤 1932년 자기 이름이 붙은 쉐보레 공장에 정비공으로 돌아갔다"
    },
+   {
+    "name": "케일럽 브래드엄",
+    "years": "1867 — 1934",
+    "hook": "1893년 뉴번의 소다 파운틴에서 펩시콜라를 만들어 24개 주에 병입업자 300곳을 두었으나 1923년 5월 31일 설탕 값 폭락 앞에서 파산하고 회사를 30,000달러에 넘긴 뒤 다시 약국 카운터로 돌아갔다"
+   },
   ]
  },
  {
@@ -1550,6 +1555,16 @@ LINEUP = [
     "years": "1838 — 1917",
     "hook": "1890년 52세에 강제 퇴역한 뒤 1900년 LZ 1을 띄웠으나 자금이 바닥났고, 1908년 8월 5일 LZ 4마저 에히터딩엔에서 불탄 뒤 독일 국민이 모은 600만 마르크가 넘는 돈으로 비행선 사업을 다시 세웠다"
    },
+   {
+    "name": "윌리어미나 플레밍",
+    "years": "1857 — 1911",
+    "hook": "1879년 임신한 채 남편에게 버림받아 하버드 천문대장 집의 하녀로 일하다 1881년 천문대 직원이 됐고, 1888년 말머리 성운을 찾아내 10,000개 넘는 별을 분류한 뒤 1898년 하버드 첫 여성 사진 큐레이터가 됐다"
+   },
+   {
+    "name": "콘스탄틴 치올콥스키",
+    "years": "1857 — 1935",
+    "hook": "9살에 성홍열로 청력을 잃고 학교에 가지 못한 채 독학해 1897년 로켓 방정식을 세우고 1903년 《반동 기구에 의한 세계 공간의 탐구》를 펴냈으나, 1902년 아들의 죽음과 1908년 원고 유실, 1919년 체포를 지나 1921년 평생 연금을 받았다"
+   },
   ]
  },
  {
@@ -2323,6 +2338,16 @@ LINEUP = [
     "years": "1908 — 1993",
     "hook": "1930년 흑인이라는 이유로 메릴랜드 대학교 법학전문대학원 문이 닫히자 5년 뒤 그 학교를 상대로 소송을 내 이겼고, 대법원에서 32건 중 29건을 이긴 뒤 1967년 8월 30일 미국 첫 흑인 대법관이 됐다"
    },
+   {
+    "name": "이레나 센들러",
+    "years": "1910 — 2008",
+    "hook": "1943년 10월 게스타포에 체포되어 고문 끝에 사형을 선고받았으나 아이들의 명단을 숨기고 처형 직전 풀려나, 전쟁 뒤에도 아이들의 이름을 지켰고 1965년 야드바솀의 ‘열방의 의인’이 됐다"
+   },
+   {
+    "name": "해리 S. 트루먼",
+    "years": "1884 — 1972",
+    "hook": "1922년 옷가게를 접고 빚 20,000달러를 15년에 걸쳐 갚았고, 1948년 봄 지지율 36%로 패배가 점쳐지던 대선에서 선거인단 303 대 189로 이겨 대통령으로 당선됐다"
+   },
   ]
  }
 ]
@@ -2491,6 +2516,7 @@ LEADERS_EN = [
    {"name": "Ransom E. Olds", "years": "1864 — 1950", "hook": "When his Detroit factory burned on 9 March 1901 he lost $72,000 and kept one little runabout, yet sold 425 cars that year and 2,500 the next, and after he was pushed out in 1904 he founded REO", "story": "olds-1901"},
    {"name": "Frank Seiberling", "years": "1859 — 1955", "hook": "Jobless at 38 in 1898, he borrowed $3,500 to buy an old strawboard factory and found Goodyear, made it the world's largest tire company by 1916, was pushed out at 61 in 1921, and started Seiberling Rubber in Barberton, reaching 7th in the industry within six years", "story": "seiberling-1898"},
    {"name": "Louis Chevrolet", "years": "1878 — 1941", "hook": "He founded the Chevrolet Motor Car Company under his own name on 3 November 1911, gave up his shares and his name in 1915, lost his aircraft-engine firm in 1930, and returned as a mechanic to a Chevrolet plant bearing his name in 1932", "story": "chevrolet-1911"},
+   {"name": "Caleb Bradham", "years": "1867 — 1934", "hook": "In 1893 he created Pepsi-Cola at a New Bern soda fountain and built some 300 bottlers in 24 states, went bankrupt on 31 May 1923 when sugar collapsed, sold the company for $30,000 and went back to his drugstore counter", "story": "bradham-1923"},
   ]
  },
  {
@@ -2654,6 +2680,8 @@ LEADERS_EN = [
    {"name": "John Harrison", "years": "1693 — 1776", "hook": "He worked nearly 40 years toward the £20,000 longitude prize and in 1761 produced H4, 5 seconds slow after 81 days at sea, yet the reward was refused and only in 1773, at 80, did Parliament award him £8,750", "story": "harrison-1761"},
    {"name": "Igor Sikorsky", "years": "1889 — 1972", "hook": "His helicopters failed to lift in 1909 and 1910, he reached New York in 1919 with nothing and built a company on Rachmaninoff's $5,000, and 30 years after the first failure, on 14 September 1939, his VS-300 flew", "story": "sikorsky-1939"},
    {"name": "Ferdinand von Zeppelin", "years": "1838 — 1917", "hook": "Forced to retire at 52 in 1890, he flew LZ 1 in 1900 and ran out of money; when LZ 4 burned at Echterdingen on 5 August 1908, the German public gave more than 6 million marks and the airship enterprise stood up again", "story": "zeppelin-1908"},
+   {"name": "Williamina Fleming", "years": "1857 — 1911", "hook": "Abandoned and pregnant in 1879, she worked as a maid in the Harvard Observatory director's household, joined the observatory in 1881, found the Horsehead Nebula in 1888, classified more than 10,000 stars and became Harvard's first woman curator of astronomical photographs in 1898", "story": "fleming-1888"},
+   {"name": "Konstantin Tsiolkovsky", "years": "1857 — 1935", "hook": "Deaf at 9 and barred from school, he taught himself, wrote the rocket equation in 1897 and published Exploration of Outer Space by Means of Rocket Devices in 1903; through his son's death in 1902, papers lost in 1908 and arrest in 1919 he received a lifetime pension in 1921", "story": "tsiolkovsky-1903"},
   ]
  },
  {
@@ -2817,6 +2845,8 @@ LEADERS_EN = [
    {"name": "Alfred Dreyfus", "years": "1859 — 1935", "hook": "Convicted of treason on 22 December 1894 and stripped of his rank on 5 January 1895, he spent 1,517 days on Devil's Island before he was declared innocent on 12 July 1906 and restored as a major", "story": "dreyfus-1894"},
    {"name": "Henry Dunant", "years": "1828 — 1910", "hook": "After seeing 40,000 casualties at Solferino in 1859 he founded the Red Cross in 1863, was bankrupted and pushed out in 1867, was found by a journalist in 1895 and received the first Nobel Peace Prize in 1901", "story": "dunant-1867"},
    {"name": "Thurgood Marshall", "years": "1908 — 1993", "hook": "Shut out of the University of Maryland law school in 1930, he sued it five years later and won, won 29 of 32 cases before the Supreme Court, and on 30 August 1967 became the first African American justice", "story": "marshall-1930"},
+   {"name": "Irena Sendler", "years": "1910 — 2008", "hook": "Arrested by the Gestapo in October 1943, tortured and sentenced to death, she hid the children's names and was released on the way to execution; she kept their records after the war and was named Righteous Among the Nations in 1965", "story": "sendler-1943"},
+   {"name": "Harry S. Truman", "years": "1884 — 1972", "hook": "He closed his clothing store in 1922 with about $20,000 of debt and paid it off over 15 years; in 1948, with approval at 36 per cent and almost every poll against him, he won the presidency by 303 electoral votes to 189", "story": "truman-1948"},
   ]
  }
 ]
