@@ -830,6 +830,16 @@ LINEUP = [
     "name": "아돌프 다슬러",
     "years": "1900 — 1978",
     "hook": "구두 수선공의 아들이 세탁실에서 운동화를 만들기 시작해 1924년 형 루돌프와 ‘다슬러 형제 신발 공장’을 세웠고, 전후 결별한 뒤 1949년 47명으로 아디다스를 세워 1954년 ‘베른의 기적’을 이뤄냈다"
+   },
+   {
+    "name": "이나모리 가즈오",
+    "years": "1932 — 2022",
+    "hook": "가고시마의 인쇄소 아들로 태어나 13살에 폐결핵과 공습을 겪고 2번의 입시에 떨어진 뒤, 월급이 밀리던 교토의 절연자 회사에서 1956년 포르스테라이트를 개발했고 1959년 27살에 동료 7명과 교토 세라믹을 세워 2010년 파산한 일본항공을 맡아 2012년 재상장시켰다"
+   },
+   {
+    "name": "버나드 크로거",
+    "years": "1860 — 1938",
+    "hook": "1873년 공황으로 아버지의 잡화점이 무너지자 13살에 학교를 그만둔 그가 1883년 372달러로 66 펄 스트리트에 가게를 열었으나 두 주 뒤 말이 기차에 치이고 1884년 71.1피트의 오하이오강 홍수에 가게가 잠겼는데도 다시 일어나 1902년 40개 점포·연 매출 175만 달러의 크로거를 세웠고 1929년에는 5,575개 점포를 거느렸다"
    }
   ]
  },
@@ -1664,6 +1674,16 @@ LINEUP = [
     "name": "비비언 토머스",
     "years": "1910 — 1985",
     "hook": "은행 붕괴로 학비를 잃고 1930년 밴더빌트대 연구실의 ‘잡역부’로 들어간 그가 개 200마리를 수술해 ‘블루 베이비’ 수술법을 만들었고, 1944년 11월 29일 발판 위에서 최초의 수술을 이끌었으나 논문에는 이름이 없었다"
+   },
+   {
+    "name": "니콜라이 바빌로프",
+    "years": "1887 — 1943",
+    "hook": "모스크바의 상인 집안에서 태어나 115차례 원정으로 64개국을 돌며 25만 점의 씨앗을 모아 세계 최대의 종자 은행을 만들었지만, 리센코를 편든 스탈린의 미움을 사 1940년 우크라이나에서 체포돼 1943년 1월 26일 사라토프 감옥에서 55세에 굶어 죽었다"
+   },
+   {
+    "name": "퍼시 줄리언",
+    "years": "1899 — 1975",
+    "hook": "앨라배마의 노예의 손자로 드폴대학을 수석으로 졸업하고 빈대학에서 박사가 된 화학자가 1935년 필로스티그민의 전합성을 이뤄냈으나 인종 차별로 교수 자리를 얻지 못했고, 1936년 글리든에 들어가 대두에서 프로게스테론과 코르티손을 만드는 길을 연 뒤 1950년 오크파크 첫 흑인 가구로서 화염병을 견뎌냈다"
    }
   ]
  },
@@ -2497,6 +2517,11 @@ LINEUP = [
     "name": "조피 숄",
     "years": "1921 — 1943",
     "hook": "뮌헨대에 다니던 21살이 1943년 2월 18일 오빠 한스와 함께 ‘백장미’의 6번째 전단지를 대학 본관에 뿌리다 체포돼, 2월 22일 인민법원에서 사형을 선고받고 그날 오후 단두대에 섰다"
+   },
+   {
+    "name": "비톨트 필레츠키",
+    "years": "1901 — 1948",
+    "hook": "폴란드 기병 장교로 1940년 9월 스스로 아우슈비츠 4859번이 되어 2년 반 동안 ‘군사조직연합’을 조직하고 학살 보고를 바깥으로 보낸 뒤 1943년 4월 탈출해 〈비톨트 보고서〉를 썼고, 1944년 바르샤바 봉기에 참전했다가 1947년 공산 정권에 체포돼 1948년 5월 25일 바르샤바 모코투프 감옥에서 총살됐다"
    }
   ]
  }
@@ -2677,6 +2702,8 @@ LEADERS_EN = [
    {"name": "Salvatore Ferragamo", "years": "1898 — 1960", "hook": "He made white shoes overnight at nine, became the shoemaker to the stars in Hollywood in 1923, filed for bankruptcy in August 1933, began again in Palazzo Spini Feroni under his sister&rsquo;s name in 1936, and in 1947 won the Neiman Marcus Award with an invisible sandal of nylon fishing line", "story": "ferragamo-1933"},
    {"name": "Shinjiro Torii", "years": "1879 — 1962", "hook": "He opened Torii Shoten in Osaka in 1899, won with Akadama Port Wine in 1907, built Japan&rsquo;s first malt whisky distillery at Yamazaki in 1923, and after Shirofuda failed as &lsquo;smelling burnt&rsquo; in 1929 brought Japanese whisky back with Kakubin in 1937", "story": "torii-1929"},
    {"name": "Adolf Dassler", "years": "1900 — 1978", "hook": "The son of a cobbler who began making sports shoes in a washroom, he founded the Dassler Brothers Shoe Factory with Rudolf in 1924, split with him after the war, and founded adidas with 47 employees in 1949 before the screw-in studs of 1954 brought the Miracle of Bern", "story": "dassler-1954"},
+   {"name": "Kazuo Inamori", "years": "1932 — 2022", "hook": "The son of a Kagoshima printing family, he survived tuberculosis at 13 and two failed entrance exams, achieved Japan&rsquo;s first forsterite synthesis at a Kyoto insulator maker behind on wages, founded Kyoto Ceramic at 27 in 1959, and at 77 took over the bankrupt Japan Airlines and relisted it in 2012", "story": "inamori-1959"},
+   {"name": "Bernard Kroger", "years": "1860 — 1938", "hook": "After the Panic of 1873 ruined his father&rsquo;s store he left school at 13, opened a store at 66 Pearl Street in 1883 with $372, lost his horse to a train two weeks later and his store to the 71.1-foot Ohio River flood of 1884, then built 40 stores and $1.75 million in sales by 1902 and 5,575 stores by 1929", "story": "kroger-1884"},
   ]
  },
  {
@@ -2852,6 +2879,8 @@ LEADERS_EN = [
    {"name": "Nicolaus Copernicus", "years": "1473 — 1543", "hook": "Raised by his uncle the Bishop of Warmia, he circulated a heliocentric outline before 1514, kept observing from Frombork, and at the urging of Rheticus published De revolutionibus orbium coelestium at Nuremberg in 1543", "story": "copernicus-1543"},
    {"name": "Maria Sibylla Merian", "years": "1647 — 1717", "hook": "She kept silkworms at 13, published two books on caterpillars, sold 255 of her own paintings in 1699 to sail with her daughter to Suriname, and in 1705 published Metamorphosis Insectorum Surinamensium", "story": "merian-1699"},
    {"name": "Vivien Thomas", "years": "1910 — 1985", "hook": "He lost his college savings in a bank failure, entered Vanderbilt&rsquo;s laboratory as a janitor in 1930, worked out the blue baby operation on nearly 200 dogs, guided the first operation on a child from a step stool on 29 November 1944, and was given an honorary doctorate only in 1976", "story": "vthomas-1944"},
+   {"name": "Nikolai Vavilov", "years": "1887 — 1943", "hook": "He made 115 expeditions to 64 countries and gathered 250,000 seeds &mdash; the world&rsquo;s largest seed bank &mdash; but earned Stalin&rsquo;s enmity through Trofim Lysenko, was arrested in 1940 and starved to death in a Saratov prison on 26 January 1943", "story": "vavilov-1943"},
+   {"name": "Percy Lavon Julian", "years": "1899 — 1975", "hook": "The grandson of enslaved people, he graduated from DePauw as valedictorian, took a PhD in Vienna, completed the first synthesis of physostigmine in 1935, opened cheap routes to progesterone and cortisone at Glidden from 1936, and endured a firebomb as the first Black family in Oak Park in 1950", "story": "julian-1950"},
   ]
  },
  {
@@ -3027,6 +3056,7 @@ LEADERS_EN = [
    {"name": "Robert Falcon Scott", "years": "1868 — 1912", "hook": "He led Discovery and Terra Nova, reached the South Pole on 17 January 1912 five weeks after Amundsen, and died on the return; his last diary entry of 29 March 1912 reads &lsquo;For God&rsquo;s sake look after our people.&rsquo;", "story": "scott-1912"},
    {"name": "Oscar Wilde", "years": "1854 — 1900", "hook": "With two plays on the London stage in 1895 he was convicted of gross indecency and sentenced to two years&rsquo; hard labour; in Reading Gaol he wrote De Profundis and after his release died in Paris in 1900", "story": "wilde-1895"},
    {"name": "Sophie Scholl", "years": "1921 — 1943", "hook": "A 21-year-old Munich student, she and her brother Hans were caught scattering the sixth White Rose leaflet in the university on 18 February 1943, sentenced to death by the People&rsquo;s Court on 22 February and executed that afternoon", "story": "scholl-1943"},
+   {"name": "Witold Pilecki", "years": "1901 — 1948", "hook": "A Polish cavalry officer, he let himself be captured in 1940 to enter Auschwitz as prisoner 4859, built an underground army and sent reports out for two and a half years, escaped in April 1943, fought in the Warsaw Uprising, and was shot in a communist Warsaw prison on 25 May 1948", "story": "pilecki-1940"},
   ]
  }
 ]
