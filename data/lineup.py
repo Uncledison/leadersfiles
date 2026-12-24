@@ -806,6 +806,11 @@ LINEUP = [
     "years": "1851 — 1929",
     "hook": "남북전쟁으로 학교를 잃고 21살에 1.75달러를 들고 애틀랜타에 온 약사가 1888년 코카콜라의 권리를 사들이기 시작해 1891년 모두 2,300달러에 단독으로 손에 넣고, 1895년에는 미국의 모든 주에서 팔리는 음료로 키웠다"
    },
+   {
+    "name": "잠셋지 타타",
+    "years": "1839 — 1904",
+    "hook": "1869년 문을 닫은 기름 공장을 사 방적 공장으로 바꾸고, 봄베이 상인들이 비웃은 나그푸르의 공장을 1877년 1월 1일 문을 열었으며, 1903년 12월 인도 첫 전기 호텔 타지마할 호텔을 지었다"
+   }
   ]
  },
  {
@@ -1615,6 +1620,16 @@ LINEUP = [
     "years": "1863 — 1941",
     "hook": "성홍열로 거의 귀를 잃은 여성이 1896년 하버드 천문대의 계산수로 시급 25센트에 들어가 1901년 첫 항성 목록을 냈고, 평생 35만 개가 넘는 별을 분류해 오늘날까지 쓰이는 O·B·A·F·G·K·M 분류 체계를 만들었다"
    },
+   {
+    "name": "안토니 판 레이우엔훅",
+    "years": "1632 — 1723",
+    "hook": "옷감 장수가 손수 만든 한 장짜리 렌즈로 물속의 ‘작은 동물들’을 보고 1676년 왕립학회에 보냈으나, 학회는 믿지 못해 1677년 목사 3명을 델프트로 보내 확인한 뒤 관찰을 인정했다"
+   },
+   {
+    "name": "튀코 브라헤",
+    "years": "1546 — 1601",
+    "hook": "1566년 결투에서 콧등을 잃고 금속 코를 단 25살의 귀족이 1572년 카시오페이아자리에 나타난 새 별을 14개월 관측하고, 훤섬의 우라니보르크에서 21년 동안 맨눈으로 별의 위치를 쟀다"
+   }
   ]
  },
  {
@@ -2423,6 +2438,16 @@ LINEUP = [
     "years": "1890 — 1969",
     "hook": "1944년 6월 5일 노르망디 상륙을 앞두고 실패할 경우 ‘모든 책임은 나에게 있다’는 성명을 미리 써 둔 장군이 연합군을 승리로 이끌고, 대통령으로서 1953년 한국 전쟁 정전을 이뤘다"
    },
+   {
+    "name": "잔 다르크",
+    "years": "1412 — 1431",
+    "hook": "17살에 오를레앙의 포위를 풀고 랭스에서 샤를 7세를 왕으로 앉혔으나 1430년 콩피에뉴에서 사로잡혀 이단 재판에 섰고, 1431년 5월 24일 화형을 앞두고 철회 문서에 서명했지만 사흘 뒤 다시 남자 옷을 입어 5월 30일 19세로 화형을 당했다"
+   },
+   {
+    "name": "데이비드 리빙스턴",
+    "years": "1813 — 1873",
+    "hook": "목화 공장에서 하루 14시간 일하던 소년이 의사가 돼 1855년 빅토리아 폭포를 본 첫 유럽인이 되고 아프리카를 동서로 가로질렀으나, 잠베지 원정이 실패로 끝난 뒤에도 1866년 다시 들어가 1871년 우지지에서 스탠리에게 발견됐다"
+   }
   ]
  }
 ]
@@ -2597,6 +2622,7 @@ LEADERS_EN = [
    {"name": "Gerard Philips", "years": "1858 — 1942", "hook": "When his partner walked away at the end of 1890, he bought an empty factory in Eindhoven with his father's money on 15 May 1891 and built a top-three European lamp company by 1905 by concentrating on one product: the light bulb", "story": "philips-1891"},
    {"name": "Anthony Fokker", "years": "1890 — 1939", "hook": "After losing his first two aeroplanes to his business partner, the 21-year-old flew a third around the tower of Haarlem's church on 1 September 1911, and went on to make the Fokker Scourge of the First World War and the F.VII trimotor", "story": "fokker-1911"},
    {"name": "Asa Griggs Candler", "years": "1851 — 1929", "hook": "A druggist who lost his schooling to the Civil War and came to Atlanta at 21 with 1.75 dollars bought the rights to Coca-Cola in 1888, paid 2,300 dollars in all for sole ownership by 1891 and built it into a drink sold in every state by 1895", "story": "candler-1888"},
+   {"name": "Jamsetji Tata", "years": "1839 — 1904", "hook": "In 1869 he bought a shut-down oil mill and turned it into a cotton mill; he opened the Nagpur mill that Bombay laughed at on 1 January 1877, and in December 1903 opened India&rsquo;s first hotel with electricity, the Taj Mahal Hotel", "story": "tata-1869"},
   ]
  },
  {
@@ -2767,6 +2793,8 @@ LEADERS_EN = [
    {"name": "Kitasato Shibasaburō", "years": "1853 — 1931", "hook": "In 1889 in Koch's laboratory in Berlin he grew the tetanus bacillus in pure culture for the first time in the world, opened serum therapy the next year, identified the plague bacillus in Hong Kong in 1894 and founded the Kitasato Institute with his own money in 1914", "story": "kitasato-1889"},
    {"name": "Carl Linnaeus", "years": "1707 — 1778", "hook": "A boy told by his teachers that he would never be a scholar walked more than 2,000 kilometres through Lapland in 1732 and in 1735 published the 12-page Systema Naturae, which gave every living thing a two-word name", "story": "linnaeus-1735"},
    {"name": "Annie Jump Cannon", "years": "1863 — 1941", "hook": "Nearly deafened by scarlet fever, she joined the Harvard Computers in 1896 at 25 cents an hour, published her first catalogue of stellar spectra in 1901 and classified more than 350,000 stars, settling the O B A F G K M order still used today", "story": "cannon-1901"},
+   {"name": "Antonie van Leeuwenhoek", "years": "1632 — 1723", "hook": "A draper who made single-lens microscopes by hand saw &lsquo;little animals&rsquo; in water; when the Royal Society doubted his letter of 1676 it sent three ministers to Delft in 1677 to check, and in 1683 he saw the first bacteria in his own teeth", "story": "leeuwenhoek-1676"},
+   {"name": "Tycho Brahe", "years": "1546 — 1601", "hook": "After losing part of his nose in a duel in 1566 and wearing a metal nose, he watched the new star in Cassiopeia for 14 months in 1572 and measured the stars with the naked eye for 21 years at Uraniborg on Hven", "story": "brahe-1572"},
   ]
  },
  {
@@ -2937,6 +2965,8 @@ LEADERS_EN = [
    {"name": "Sun Yat-sen", "years": "1866 — 1925", "hook": "A doctor in Hong Kong, held for 12 days in the Qing legation in London in 1896, gave his life to revolution and two months after the Wuchang uprising of 1911 became provisional president, proclaiming the Republic of China", "story": "sunyatsen-1911"},
    {"name": "Martin Luther", "years": "1483 — 1546", "hook": "A professor who entered a monastery after a lightning bolt in 1505 sent out 95 theses against indulgences on 31 October 1517, refused to recant at Worms in 1521 and, outlawed, translated the Bible into German at the Wartburg", "story": "luther-1517"},
    {"name": "Dwight D. Eisenhower", "years": "1890 — 1969", "hook": "Before the Normandy landings of 6 June 1944 he wrote a statement taking all blame if the invasion failed, then said Go; as president he brought about the Korean War armistice in 1953 and warned against the military-industrial complex in 1961", "story": "eisenhower-1944"},
+   {"name": "Joan of Arc", "years": "1412 — 1431", "hook": "At 17 she raised the siege of Orl&eacute;ans and saw Charles VII crowned at Reims; captured at Compi&egrave;gne and tried for heresy, she signed an abjuration before the stake on 24 May 1431, put on men&rsquo;s clothes again three days later and was burned on 30 May, aged about 19", "story": "joanofarc-1431"},
+   {"name": "David Livingstone", "years": "1813 — 1873", "hook": "A cotton-mill boy who worked 14 hours a day became a doctor and in 1855 was the first European to see Victoria Falls; after the Zambezi expedition failed he went back in 1866, was found by Stanley at Ujiji on 10 November 1871 and died at Chitambo on 1 May 1873", "story": "livingstone-1871"},
   ]
  }
 ]
