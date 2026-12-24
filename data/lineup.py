@@ -840,6 +840,11 @@ LINEUP = [
     "name": "버나드 크로거",
     "years": "1860 — 1938",
     "hook": "1873년 공황으로 아버지의 잡화점이 무너지자 13살에 학교를 그만둔 그가 1883년 372달러로 66 펄 스트리트에 가게를 열었으나 두 주 뒤 말이 기차에 치이고 1884년 71.1피트의 오하이오강 홍수에 가게가 잠겼는데도 다시 일어나 1902년 40개 점포·연 매출 175만 달러의 크로거를 세웠고 1929년에는 5,575개 점포를 거느렸다"
+   },
+   {
+    "name": "메리 픽퍼드",
+    "years": "1892 — 1979",
+    "hook": "토론토에서 태어나 5살에 아버지를 잃고 1909년 바이오그래프에서 하루 10달러로 영화에 데뷔한 배우가, 1916년 주 10,000달러·수익 절반·보증 104만 달러의 계약으로 100만 달러 계약을 맺은 첫 배우가 됐고 1919년 유나이티드 아티스트를 공동 창립했다"
    }
   ]
  },
@@ -1684,6 +1689,11 @@ LINEUP = [
     "name": "퍼시 줄리언",
     "years": "1899 — 1975",
     "hook": "앨라배마의 노예의 손자로 드폴대학을 수석으로 졸업하고 빈대학에서 박사가 된 화학자가 1935년 필로스티그민의 전합성을 이뤄냈으나 인종 차별로 교수 자리를 얻지 못했고, 1936년 글리든에 들어가 대두에서 프로게스테론과 코르티손을 만드는 길을 연 뒤 1950년 오크파크 첫 흑인 가구로서 화염병을 견뎌냈다"
+   },
+   {
+    "name": "필로 판즈워스",
+    "years": "1906 — 1971",
+    "hook": "유타의 통나무집에서 태어나 밭을 갈던 14살에 전자식 화면을 착안하고 1927년 9월 7일 첫 전자 텔레비전 화면을 보냈으며, RCA와의 특허 전쟁에서 이겨 1939년 100만 달러 라이선스 계약을 맺었으나 1971년 64세로 세상을 떠났다"
    }
   ]
  },
@@ -2522,6 +2532,21 @@ LINEUP = [
     "name": "비톨트 필레츠키",
     "years": "1901 — 1948",
     "hook": "폴란드 기병 장교로 1940년 9월 스스로 아우슈비츠 4859번이 되어 2년 반 동안 ‘군사조직연합’을 조직하고 학살 보고를 바깥으로 보낸 뒤 1943년 4월 탈출해 〈비톨트 보고서〉를 썼고, 1944년 바르샤바 봉기에 참전했다가 1947년 공산 정권에 체포돼 1948년 5월 25일 바르샤바 모코투프 감옥에서 총살됐다"
+   },
+   {
+    "name": "알렉산드르 솔제니친",
+    "years": "1918 — 2008",
+    "hook": "포병 대위로 참전했다가 1945년 스탈린을 비판한 편지가 발각돼 8년형을 받고 에키바스투즈의 수용소와 암투 끝에 살아남아 1962년 《이반 데니소비치의 하루》를 발표했고, 1970년 노벨 문학상을 받은 뒤 1974년 《수용소 군도》로 추방됐다"
+   },
+   {
+    "name": "패니 루 해머",
+    "years": "1917 — 1977",
+    "hook": "미시시피의 소작인으로 1962년 투표 등록을 시도했다가 해고와 총격 위협을 겪고 1963년 위노나의 감옥에서 폭행당한 뒤, 1964년 미시시피 자유민주당을 세워 민주당 전당대회에서 “이것이 미국입니까”라고 증언했다"
+   },
+   {
+    "name": "텐징 노르가이",
+    "years": "1914 — 1986",
+    "hook": "셰르파 짐꾼 소년으로 1935년 첫 에베레스트 원정에 들어가 1952년 8,595미터까지 올랐고, 1953년 5월 29일 에드먼드 힐러리와 함께 세계 최초로 에베레스트 정상에 섰으며 영국 국적이 아니어서 기사 작위 대신 조지 메달을 받았다"
    }
   ]
  }
@@ -2704,6 +2729,7 @@ LEADERS_EN = [
    {"name": "Adolf Dassler", "years": "1900 — 1978", "hook": "The son of a cobbler who began making sports shoes in a washroom, he founded the Dassler Brothers Shoe Factory with Rudolf in 1924, split with him after the war, and founded adidas with 47 employees in 1949 before the screw-in studs of 1954 brought the Miracle of Bern", "story": "dassler-1954"},
    {"name": "Kazuo Inamori", "years": "1932 — 2022", "hook": "The son of a Kagoshima printing family, he survived tuberculosis at 13 and two failed entrance exams, achieved Japan&rsquo;s first forsterite synthesis at a Kyoto insulator maker behind on wages, founded Kyoto Ceramic at 27 in 1959, and at 77 took over the bankrupt Japan Airlines and relisted it in 2012", "story": "inamori-1959"},
    {"name": "Bernard Kroger", "years": "1860 — 1938", "hook": "After the Panic of 1873 ruined his father&rsquo;s store he left school at 13, opened a store at 66 Pearl Street in 1883 with $372, lost his horse to a train two weeks later and his store to the 71.1-foot Ohio River flood of 1884, then built 40 stores and $1.75 million in sales by 1902 and 5,575 stores by 1929", "story": "kroger-1884"},
+   {"name": "Mary Pickford", "years": "1892 — 1979", "hook": "Born in Toronto and fatherless at 5, she signed with Biograph at 10 dollars a day in 1909, became the first actress to sign a million-dollar contract in June 1916, and in 1919 co-founded United Artists with Chaplin, Fairbanks and Griffith", "story": "pickford-1916"},
   ]
  },
  {
@@ -2881,6 +2907,7 @@ LEADERS_EN = [
    {"name": "Vivien Thomas", "years": "1910 — 1985", "hook": "He lost his college savings in a bank failure, entered Vanderbilt&rsquo;s laboratory as a janitor in 1930, worked out the blue baby operation on nearly 200 dogs, guided the first operation on a child from a step stool on 29 November 1944, and was given an honorary doctorate only in 1976", "story": "vthomas-1944"},
    {"name": "Nikolai Vavilov", "years": "1887 — 1943", "hook": "He made 115 expeditions to 64 countries and gathered 250,000 seeds &mdash; the world&rsquo;s largest seed bank &mdash; but earned Stalin&rsquo;s enmity through Trofim Lysenko, was arrested in 1940 and starved to death in a Saratov prison on 26 January 1943", "story": "vavilov-1943"},
    {"name": "Percy Lavon Julian", "years": "1899 — 1975", "hook": "The grandson of enslaved people, he graduated from DePauw as valedictorian, took a PhD in Vienna, completed the first synthesis of physostigmine in 1935, opened cheap routes to progesterone and cortisone at Glidden from 1936, and endured a firebomb as the first Black family in Oak Park in 1950", "story": "julian-1950"},
+   {"name": "Philo Farnsworth", "years": "1906 — 1971", "hook": "Born in a Utah log cabin, he imagined electronic television at 14 while ploughing, sent the first electronic image on 7 September 1927, beat RCA in a patent fight, and died in 1971 holding more than 300 patents", "story": "farnsworth-1927"},
   ]
  },
  {
@@ -3057,6 +3084,9 @@ LEADERS_EN = [
    {"name": "Oscar Wilde", "years": "1854 — 1900", "hook": "With two plays on the London stage in 1895 he was convicted of gross indecency and sentenced to two years&rsquo; hard labour; in Reading Gaol he wrote De Profundis and after his release died in Paris in 1900", "story": "wilde-1895"},
    {"name": "Sophie Scholl", "years": "1921 — 1943", "hook": "A 21-year-old Munich student, she and her brother Hans were caught scattering the sixth White Rose leaflet in the university on 18 February 1943, sentenced to death by the People&rsquo;s Court on 22 February and executed that afternoon", "story": "scholl-1943"},
    {"name": "Witold Pilecki", "years": "1901 — 1948", "hook": "A Polish cavalry officer, he let himself be captured in 1940 to enter Auschwitz as prisoner 4859, built an underground army and sent reports out for two and a half years, escaped in April 1943, fought in the Warsaw Uprising, and was shot in a communist Warsaw prison on 25 May 1948", "story": "pilecki-1940"},
+   {"name": "Aleksandr Solzhenitsyn", "years": "1918 — 2008", "hook": "An artillery captain arrested in 1945 for letters criticising Stalin, he served eight years in the Gulag, published One Day in the Life of Ivan Denisovich in 1962, won the 1970 Nobel Prize in Literature, and was deported in 1974 after The Gulag Archipelago", "story": "solzhenitsyn-1945"},
+   {"name": "Fannie Lou Hamer", "years": "1917 — 1977", "hook": "A Mississippi sharecropper who was fired and shot at for trying to register to vote in 1962 and beaten in the Winona jail in 1963, she co-founded the Mississippi Freedom Democratic Party and asked the 1964 Democratic convention, 'Is this America?'", "story": "hamer-1964"},
+   {"name": "Tenzing Norgay", "years": "1914 — 1986", "hook": "A Sherpa porter on his seventh Everest expedition, he reached 8,595 metres in 1952 and on 29 May 1953 stood on the summit with Edmund Hillary; not a British subject, he received the George Medal instead of a knighthood", "story": "tenzing-1953"},
   ]
  }
 ]
