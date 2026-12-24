@@ -815,6 +815,21 @@ LINEUP = [
     "name": "이와사키 야타로",
     "years": "1835 — 1885",
     "hook": "옥중에서 산술을 배운 몰락 향사의 아들이 1870년 도사 번의 배 3척으로 구쓰모 상회를 세우고, 1873년 미쓰비시 상회로 이름을 바꾼 뒤 1877년 세이난 전쟁 수송으로 일본 증기선 총톤수의 73%를 차지했다"
+   },
+   {
+    "name": "살바토레 페라가모",
+    "years": "1898 — 1960",
+    "hook": "9살에 누나의 흰 구두를 밤새 만들고 1923년 할리우드에서 ‘별들의 구두공’이 됐으나 1933년 8월 파산했고, 1936년 누나 이름으로 팔라초 스피니 페로니에서 다시 시작해 1947년 낚싯줄로 만든 ‘보이지 않는 샌들’로 니먼 마커스 상을 받았다"
+   },
+   {
+    "name": "도리이 신지로",
+    "years": "1879 — 1962",
+    "hook": "오사카의 약종상 점원이 1899년 도리이 상점을 열고 1907년 ‘아카다마 포트와인’으로 성공한 뒤 1923년 야마자키에 일본 첫 몰트 위스키 증류소를 지었고, 1929년 ‘검댕 냄새’라는 백찰의 실패를 딛고 1937년 ‘각병’으로 일본 위스키를 세웠다"
+   },
+   {
+    "name": "아돌프 다슬러",
+    "years": "1900 — 1978",
+    "hook": "구두 수선공의 아들이 세탁실에서 운동화를 만들기 시작해 1924년 형 루돌프와 ‘다슬러 형제 신발 공장’을 세웠고, 전후 결별한 뒤 1949년 47명으로 아디다스를 세워 1954년 ‘베른의 기적’을 이뤄냈다"
    }
   ]
  },
@@ -1644,6 +1659,11 @@ LINEUP = [
     "name": "마리아 지빌라 메리안",
     "years": "1647 — 1717",
     "hook": "13살에 누에를 키우며 곤충을 관찰한 화가가 1699년 그림 255점을 팔아 딸과 수리남으로 가 1705년 판화 60장의 『수리남 곤충의 변태』를 펴냈다"
+   },
+   {
+    "name": "비비언 토머스",
+    "years": "1910 — 1985",
+    "hook": "은행 붕괴로 학비를 잃고 1930년 밴더빌트대 연구실의 ‘잡역부’로 들어간 그가 개 200마리를 수술해 ‘블루 베이비’ 수술법을 만들었고, 1944년 11월 29일 발판 위에서 최초의 수술을 이끌었으나 논문에는 이름이 없었다"
    }
   ]
  },
@@ -2472,6 +2492,11 @@ LINEUP = [
     "name": "오스카 와일드",
     "years": "1854 — 1900",
     "hook": "『진지함이 중요하냐』가 런던 무대에 오른 1895년 봄, 퀸즈베리 후작과의 소송 끝에 ‘공인 추잡죄’로 2년 노역형을 받고 레딩 교도소에서 『깊은 곳에서』를 썼다"
+   },
+   {
+    "name": "조피 숄",
+    "years": "1921 — 1943",
+    "hook": "뮌헨대에 다니던 21살이 1943년 2월 18일 오빠 한스와 함께 ‘백장미’의 6번째 전단지를 대학 본관에 뿌리다 체포돼, 2월 22일 인민법원에서 사형을 선고받고 그날 오후 단두대에 섰다"
    }
   ]
  }
@@ -2649,6 +2674,9 @@ LEADERS_EN = [
    {"name": "Asa Griggs Candler", "years": "1851 — 1929", "hook": "A druggist who lost his schooling to the Civil War and came to Atlanta at 21 with 1.75 dollars bought the rights to Coca-Cola in 1888, paid 2,300 dollars in all for sole ownership by 1891 and built it into a drink sold in every state by 1895", "story": "candler-1888"},
    {"name": "Jamsetji Tata", "years": "1839 — 1904", "hook": "In 1869 he bought a shut-down oil mill and turned it into a cotton mill; he opened the Nagpur mill that Bombay laughed at on 1 January 1877, and in December 1903 opened India&rsquo;s first hotel with electricity, the Taj Mahal Hotel", "story": "tata-1869"},
    {"name": "Yataro Iwasaki", "years": "1835 — 1885", "hook": "The son of a fallen rural samurai who learned arithmetic in prison, he took over three ships from the Tosa domain in 1870, renamed the firm Mitsubishi in 1873, and by 1877 owned 61 steamships, 73% of Japan&rsquo;s steamship tonnage", "story": "iwasaki-1870"},
+   {"name": "Salvatore Ferragamo", "years": "1898 — 1960", "hook": "He made white shoes overnight at nine, became the shoemaker to the stars in Hollywood in 1923, filed for bankruptcy in August 1933, began again in Palazzo Spini Feroni under his sister&rsquo;s name in 1936, and in 1947 won the Neiman Marcus Award with an invisible sandal of nylon fishing line", "story": "ferragamo-1933"},
+   {"name": "Shinjiro Torii", "years": "1879 — 1962", "hook": "He opened Torii Shoten in Osaka in 1899, won with Akadama Port Wine in 1907, built Japan&rsquo;s first malt whisky distillery at Yamazaki in 1923, and after Shirofuda failed as &lsquo;smelling burnt&rsquo; in 1929 brought Japanese whisky back with Kakubin in 1937", "story": "torii-1929"},
+   {"name": "Adolf Dassler", "years": "1900 — 1978", "hook": "The son of a cobbler who began making sports shoes in a washroom, he founded the Dassler Brothers Shoe Factory with Rudolf in 1924, split with him after the war, and founded adidas with 47 employees in 1949 before the screw-in studs of 1954 brought the Miracle of Bern", "story": "dassler-1954"},
   ]
  },
  {
@@ -2823,6 +2851,7 @@ LEADERS_EN = [
    {"name": "Tycho Brahe", "years": "1546 — 1601", "hook": "After losing part of his nose in a duel in 1566 and wearing a metal nose, he watched the new star in Cassiopeia for 14 months in 1572 and measured the stars with the naked eye for 21 years at Uraniborg on Hven", "story": "brahe-1572"},
    {"name": "Nicolaus Copernicus", "years": "1473 — 1543", "hook": "Raised by his uncle the Bishop of Warmia, he circulated a heliocentric outline before 1514, kept observing from Frombork, and at the urging of Rheticus published De revolutionibus orbium coelestium at Nuremberg in 1543", "story": "copernicus-1543"},
    {"name": "Maria Sibylla Merian", "years": "1647 — 1717", "hook": "She kept silkworms at 13, published two books on caterpillars, sold 255 of her own paintings in 1699 to sail with her daughter to Suriname, and in 1705 published Metamorphosis Insectorum Surinamensium", "story": "merian-1699"},
+   {"name": "Vivien Thomas", "years": "1910 — 1985", "hook": "He lost his college savings in a bank failure, entered Vanderbilt&rsquo;s laboratory as a janitor in 1930, worked out the blue baby operation on nearly 200 dogs, guided the first operation on a child from a step stool on 29 November 1944, and was given an honorary doctorate only in 1976", "story": "vthomas-1944"},
   ]
  },
  {
@@ -2997,6 +3026,7 @@ LEADERS_EN = [
    {"name": "David Livingstone", "years": "1813 — 1873", "hook": "A cotton-mill boy who worked 14 hours a day became a doctor and in 1855 was the first European to see Victoria Falls; after the Zambezi expedition failed he went back in 1866, was found by Stanley at Ujiji on 10 November 1871 and died at Chitambo on 1 May 1873", "story": "livingstone-1871"},
    {"name": "Robert Falcon Scott", "years": "1868 — 1912", "hook": "He led Discovery and Terra Nova, reached the South Pole on 17 January 1912 five weeks after Amundsen, and died on the return; his last diary entry of 29 March 1912 reads &lsquo;For God&rsquo;s sake look after our people.&rsquo;", "story": "scott-1912"},
    {"name": "Oscar Wilde", "years": "1854 — 1900", "hook": "With two plays on the London stage in 1895 he was convicted of gross indecency and sentenced to two years&rsquo; hard labour; in Reading Gaol he wrote De Profundis and after his release died in Paris in 1900", "story": "wilde-1895"},
+   {"name": "Sophie Scholl", "years": "1921 — 1943", "hook": "A 21-year-old Munich student, she and her brother Hans were caught scattering the sixth White Rose leaflet in the university on 18 February 1943, sentenced to death by the People&rsquo;s Court on 22 February and executed that afternoon", "story": "scholl-1943"},
   ]
  }
 ]
