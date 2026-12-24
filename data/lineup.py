@@ -801,6 +801,11 @@ LINEUP = [
     "years": "1890 — 1939",
     "hook": "1910년 첫 비행기와 2호기를 동업자에게 잃은 21살 청년이 1911년 9월 1일 3호기로 하를렘의 교회 첨탑을 돌아 날았고, 제1차 세계대전의 ‘포커르의 재앙’과 F.VII 삼발기를 남겼다"
    },
+   {
+    "name": "아사 캔들러",
+    "years": "1851 — 1929",
+    "hook": "남북전쟁으로 학교를 잃고 21살에 1.75달러를 들고 애틀랜타에 온 약사가 1888년 코카콜라의 권리를 사들이기 시작해 1891년 모두 2,300달러에 단독으로 손에 넣고, 1895년에는 미국의 모든 주에서 팔리는 음료로 키웠다"
+   },
   ]
  },
  {
@@ -1600,6 +1605,16 @@ LINEUP = [
     "years": "1853 — 1931",
     "hook": "1889년 베를린의 코흐 연구실에서 세계 최초로 파상풍균을 순수 배양하고 이듬해 혈청요법을 열었으며, 1894년 홍콩에서 페스트균을 확인하고 1914년 사비로 기타사토 연구소를 세웠다"
    },
+   {
+    "name": "카를 린네",
+    "years": "1707 — 1778",
+    "hook": "교사들에게 ‘학자가 되지 못할 아이’라는 말을 들은 소년이 1732년 라플란드를 2,000킬로미터 넘게 걸어 다니며 식물을 모으고, 1735년 12쪽짜리 《자연의 체계》로 생물에 두 단어 이름을 붙이는 체계를 세웠다"
+   },
+   {
+    "name": "애니 점프 캐넌",
+    "years": "1863 — 1941",
+    "hook": "성홍열로 거의 귀를 잃은 여성이 1896년 하버드 천문대의 계산수로 시급 25센트에 들어가 1901년 첫 항성 목록을 냈고, 평생 35만 개가 넘는 별을 분류해 오늘날까지 쓰이는 O·B·A·F·G·K·M 분류 체계를 만들었다"
+   },
   ]
  },
  {
@@ -2398,6 +2413,16 @@ LINEUP = [
     "years": "1866 — 1925",
     "hook": "홍콩의 의사가 1896년 런던의 청나라 공사관에 갇혔다 12일 만에 풀려나 혁명에 평생을 바쳤고, 1911년 우창 봉기 2개월 뒤 임시대총통이 되어 중화민국을 선포했다"
    },
+   {
+    "name": "마르틴 루터",
+    "years": "1483 — 1546",
+    "hook": "벼락 앞에서 수도원에 들어간 교수가 1517년 10월 31일 면죄부에 맞서 95개 조항을 냈고, 1521년 보름스에서 철회를 거부하고 추방당한 뒤 바르트부르크에 숨어 독일어 성경을 번역했다"
+   },
+   {
+    "name": "드와이트 D. 아이젠하워",
+    "years": "1890 — 1969",
+    "hook": "1944년 6월 5일 노르망디 상륙을 앞두고 실패할 경우 ‘모든 책임은 나에게 있다’는 성명을 미리 써 둔 장군이 연합군을 승리로 이끌고, 대통령으로서 1953년 한국 전쟁 정전을 이뤘다"
+   },
   ]
  }
 ]
@@ -2571,6 +2596,7 @@ LEADERS_EN = [
    {"name": "Adolph Zukor", "years": "1873 — 1976", "hook": "Orphaned at 7 in Hungary and sweeping a fur store for $2 a week, he paid $40,000 in 1912 for the 40-minute Queen Elizabeth, founded Famous Players and built Paramount into a Hollywood power", "story": "zukor-1912"},
    {"name": "Gerard Philips", "years": "1858 — 1942", "hook": "When his partner walked away at the end of 1890, he bought an empty factory in Eindhoven with his father's money on 15 May 1891 and built a top-three European lamp company by 1905 by concentrating on one product: the light bulb", "story": "philips-1891"},
    {"name": "Anthony Fokker", "years": "1890 — 1939", "hook": "After losing his first two aeroplanes to his business partner, the 21-year-old flew a third around the tower of Haarlem's church on 1 September 1911, and went on to make the Fokker Scourge of the First World War and the F.VII trimotor", "story": "fokker-1911"},
+   {"name": "Asa Griggs Candler", "years": "1851 — 1929", "hook": "A druggist who lost his schooling to the Civil War and came to Atlanta at 21 with 1.75 dollars bought the rights to Coca-Cola in 1888, paid 2,300 dollars in all for sole ownership by 1891 and built it into a drink sold in every state by 1895", "story": "candler-1888"},
   ]
  },
  {
@@ -2739,6 +2765,8 @@ LEADERS_EN = [
    {"name": "Hideyo Noguchi", "years": "1876 — 1928", "hook": "Burned in the hearth at 1 and raised on a poor farm, he passed the medical examination at 21 and sailed to America; in 1913 he found the syphilis spirochete in 12 of 70 brains of general-paralysis patients", "story": "noguchi-1913"},
    {"name": "Georg Cantor", "years": "1845 — 1918", "hook": "In 1874, at 29, he proved for the first time that infinity has different sizes, yet was attacked by Kronecker and spent his last years in and out of sanatoria, dying in one in 1918", "story": "cantor-1874"},
    {"name": "Kitasato Shibasaburō", "years": "1853 — 1931", "hook": "In 1889 in Koch's laboratory in Berlin he grew the tetanus bacillus in pure culture for the first time in the world, opened serum therapy the next year, identified the plague bacillus in Hong Kong in 1894 and founded the Kitasato Institute with his own money in 1914", "story": "kitasato-1889"},
+   {"name": "Carl Linnaeus", "years": "1707 — 1778", "hook": "A boy told by his teachers that he would never be a scholar walked more than 2,000 kilometres through Lapland in 1732 and in 1735 published the 12-page Systema Naturae, which gave every living thing a two-word name", "story": "linnaeus-1735"},
+   {"name": "Annie Jump Cannon", "years": "1863 — 1941", "hook": "Nearly deafened by scarlet fever, she joined the Harvard Computers in 1896 at 25 cents an hour, published her first catalogue of stellar spectra in 1901 and classified more than 350,000 stars, settling the O B A F G K M order still used today", "story": "cannon-1901"},
   ]
  },
  {
@@ -2907,6 +2935,8 @@ LEADERS_EN = [
    {"name": "Chiune Sugihara", "years": "1900 — 1986", "hook": "In 1940, before the Kaunas consulate closed, he disobeyed Tokyo and hand-wrote more than 2,100 transit visas for Jewish refugees, saving thousands; in 1984 Yad Vashem named him Righteous Among the Nations", "story": "sugihara-1940"},
    {"name": "Mustafa Kemal Atatürk", "years": "1881 — 1938", "hook": "A general who held the imperial capital at Gallipoli landed at Samsun on 19 May 1919 and set a national movement in motion, proclaimed the Republic in 1923 and abolished the sultanate and caliphate and brought in a Latin alphabet", "story": "ataturk-1923"},
    {"name": "Sun Yat-sen", "years": "1866 — 1925", "hook": "A doctor in Hong Kong, held for 12 days in the Qing legation in London in 1896, gave his life to revolution and two months after the Wuchang uprising of 1911 became provisional president, proclaiming the Republic of China", "story": "sunyatsen-1911"},
+   {"name": "Martin Luther", "years": "1483 — 1546", "hook": "A professor who entered a monastery after a lightning bolt in 1505 sent out 95 theses against indulgences on 31 October 1517, refused to recant at Worms in 1521 and, outlawed, translated the Bible into German at the Wartburg", "story": "luther-1517"},
+   {"name": "Dwight D. Eisenhower", "years": "1890 — 1969", "hook": "Before the Normandy landings of 6 June 1944 he wrote a statement taking all blame if the invasion failed, then said Go; as president he brought about the Korean War armistice in 1953 and warned against the military-industrial complex in 1961", "story": "eisenhower-1944"},
   ]
  }
 ]
