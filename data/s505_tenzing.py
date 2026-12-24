@@ -31,7 +31,7 @@ STORY = {
         ('청소년기에 2번 집을 뛰쳐나가 카트만두와 다르질링으로 가다', '1930년대 초'),
         ('다르질링의 셰르파 동네 투송 부스티에 자리 잡다', '1933'),
         ('에릭 시프턴의 1935년 에베레스트 정찰대에 고산 짐꾼으로 합류하다', '1935'),
-        ('존 헌트가 원정대를 꾸릴 때 그를 “내가 본 셰르파 중 가장 개인적 야망이 큰 사람”으로 기억하다', '1935~1953'),
+        ('존 헌트가 원정대를 꾸릴 때 그를 “내가 본 셰르파 중 가장 개인적 야망이 큰 사람”으로 기억하다', '1953'),
         ('1936년 영국 에베레스트 원정에 참가하다', '1936'),
         ('1938년 영국 에베레스트 원정에 참가하고 히말라야 클럽의 타이거 메달을 받다', '1938'),
         ('치트랄에서 소령의 시종으로 일하던 중 첫 아내 다와 푸티가 숨지다', '1944'),
@@ -47,7 +47,7 @@ STORY = {
         ('얼어붙은 힐러리의 장화를 2시간 녹인 뒤 오전 6시 30분 마지막 등반을 시작하다', '1953.05.29'),
         ('“힐러리 스텝” 12미터 암벽을 넘어 오전 11시 30분 에베레스트 정상(8,848미터)에 서다', '1953.05.29'),
         ('정상에서 15분을 보내고, 힐러리가 텐징이 깃발을 든 유명한 사진을 찍다', '1953.05.29'),
-        ('엘리자베스 2세의 대관식 사흘 전에 정상 등정 소식이 런던에 전해지다', '1953.06.01'),
+        ('엘리자베스 2세의 대관식 전날인 6월 1일에 정상 등정 소식이 런던에 전해지다', '1953.06.01'),
         ('엘리자베스 2세가 그를 조지 메달 수여자로 승인하고 다우닝가가 발표하다', '1953.07.01'),
         ('네팔 국왕 트리부반이 네팔 별 훈장을 수여하다', '1953'),
         ('다르질링의 히말라야 등산학교 초대 현장 훈련 책임자가 되다', '1954'),
@@ -75,7 +75,7 @@ STORY = {
     <p>5월 28일 두 사람은 8,500미터에 텐트를 치고 마지막 밤을 보냈다. 이튿날 아침 힐러리는 밖에 둔 장화가 얼어붙은 것을 발견하고 2시간 동안 녹였다. 오전 6시 30분 두 사람은 14킬로그램의 산소 장비를 지고 출발했고, 오전 9시 남쪽 정상에 닿았다. 정상 직전 12미터 암벽을 힐러리가 먼저 오르고 텐징이 뒤따랐다. 그 벽은 뒤에 ‘힐러리 스텝’이라 불렸다. 오전 11시 30분, 두 사람은 에베레스트 정상(29,028피트, 8,848미터)에 섰다. 그들은 15분가량 머물렀고, 힐러리가 텐징이 깃발을 들고 선 사진을 찍었다. 텐징은 신에게 바치는 과자와 비스킷을 눈에 묻었고, 하산길에 조지 로우가 데운 수프를 들고 마중 나왔다.</p>
 
         <h2><span class="num">04</span>1953 — 1954, 정상 뒤의 소문, 조지 메달</h2>
-    <p>정상 등정 소식은 엘리자베스 2세의 대관식 사흘 전인 6월 1일에 런던에 전해졌다. 힐러리와 헌트는 기사 작위를 받았지만, 텐징은 영국 국적이 아니어서 기사가 될 수 없었다. 7월 1일 다우닝가는 엘리자베스 2세가 그에게 조지 메달을 수여하기로 승인했다고 발표했다. 네팔 국왕 트리부반도 그에게 별 훈장을 수여했다.</p>
+    <p>정상 등정 소식은 엘리자베스 2세의 대관식 전날인 6월 1일에 런던에 전해졌고, 이튿날인 대관식 날 《더 타임스》가 특종으로 보도했다. 힐러리와 헌트는 기사 작위를 받았지만, 텐징은 영국 국적이 아니어서 기사가 될 수 없었다. 7월 1일 다우닝가는 엘리자베스 2세가 그에게 조지 메달을 수여하기로 승인했다고 발표했다. 네팔 국왕 트리부반도 그에게 별 훈장을 수여했다.</p>
     <p>누가 먼저 정상에 올랐는지에 대한 질문이 쏟아졌다. 원정대장 헌트는 “그들은 팀으로 함께 도착했다”고 답했다. 텐징은 1955년 자서전 《맨 오브 에베레스트》에서 진실을 밝혔다. “나는 ‘첫째’와 ‘둘째’를 생각하지 않았다. … 힐러리가 먼저 정상에 올랐고, 내가 그 뒤를 밟았다.” 1954년 그는 다르질링의 히말라야 등산학교 초대 현장 훈련 책임자가 됐다.</p>
 
         <h2><span class="num">05</span>1954 — 1986, “긴 길이었다”</h2>
@@ -155,7 +155,7 @@ STORY_EN = {
         ('Runs away from home twice as a teenager, to Kathmandu and then to Darjeeling', 'early 1930s'),
         ('Settles in the Sherpa quarter of Too Song Busti, Darjeeling', '1933'),
         ('Joins Eric Shipton&rsquo;s Everest reconnaissance of 1935 as a high-altitude porter', '1935'),
-        ('John Hunt later remembers him as having &lsquo;greater personal ambition than any Sherpa I had met&rsquo;', '1935&ndash;1953'),
+        ('John Hunt later remembers him as having &lsquo;greater personal ambition than any Sherpa I had met&rsquo;', '1953'),
         ('Takes part in the British Everest expedition', '1936'),
         ('Takes part in the British Everest expedition and receives the Himalayan Club&rsquo;s Tiger Medal', '1938'),
         ('His first wife, Dawa Phuti, dies while he is working as a major&rsquo;s batman in Chitral', '1944'),
@@ -171,7 +171,7 @@ STORY_EN = {
         ('After two hours warming Hillary&rsquo;s frozen boots, the two set out at 6:30 a.m.', '29 May 1953'),
         ('They climb the 12-metre rock face later called the Hillary Step and reach the 8,848-metre summit at 11:30 a.m.', '29 May 1953'),
         ('They spend 15 minutes on top and Hillary takes the famous photograph of Tenzing with his flags', '29 May 1953'),
-        ('News of the summit reaches London three days before the coronation of Elizabeth II', '1 June 1953'),
+        ('News of the summit reaches London on 1 June, the day before the coronation of Elizabeth II', '1 June 1953'),
         ('Elizabeth II approves the award of the George Medal to Tenzing; 10 Downing Street announces it', '1 July 1953'),
         ('King Tribhuvan of Nepal awards him the Order of the Star of Nepal', '1953'),
         ('Becomes the first Director of Field Training at the Himalayan Mountaineering Institute, Darjeeling', '1954'),
@@ -198,7 +198,7 @@ STORY_EN = {
     <p>On 28 May the two pitched a tent at 8,500 metres for the last night. The next morning Hillary found his boots frozen solid and spent two hours warming them. They set out at 6:30 a.m. with 14 kilograms of oxygen gear, reached the South Summit at 9 a.m., and climbed the 12-metre rock face later called the Hillary Step. At 11:30 a.m. they reached the 29,028-foot (8,848-metre) summit. They spent about 15 minutes there; Hillary took the famous photograph of Tenzing with his flags, and Tenzing buried sweets and biscuits in the snow as a Buddhist offering. On the descent they met George Lowe coming up with hot soup.</p>
 
         <h2><span class="num">04</span>1953 &mdash; 1954, the question of who was first, and the George Medal</h2>
-    <p>News of the summit reached London on 1 June, three days before the coronation of Elizabeth II. Hillary and Hunt were knighted, but Tenzing, not a British subject, could not be. On 1 July 10 Downing Street announced that the Queen had approved the award of the George Medal to him. King Tribhuvan of Nepal also gave him the Order of the Star of Nepal.</p>
+    <p>News of the summit reached London on 1 June, the day before the coronation of Elizabeth II, and The Times published its scoop on coronation morning. Hillary and Hunt were knighted, but Tenzing, not a British subject, could not be. On 1 July 10 Downing Street announced that the Queen had approved the award of the George Medal to him. King Tribhuvan of Nepal also gave him the Order of the Star of Nepal.</p>
     <p>Journalists kept asking which of the two had reached the top first. Hunt said, &lsquo;They reached it together, as a team.&rsquo; In his 1955 autobiography, Man of Everest, Tenzing told the truth: &lsquo;I was not thinking of &ldquo;first&rdquo; and &ldquo;second&rdquo; ... Hillary stepped on top first. And I stepped up after him.&rsquo; In 1954 he became the first Director of Field Training at the Himalayan Mountaineering Institute in Darjeeling.</p>
 
         <h2><span class="num">05</span>1954 &mdash; 1986, &lsquo;it has been a long road&rsquo;</h2>
