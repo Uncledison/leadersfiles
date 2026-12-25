@@ -856,6 +856,16 @@ LINEUP = [
     "years": "1859 — 1938",
     "hook": "런던의 14살 사환으로 21살에 에디슨의 비서가 되어 시카고 에디슨을 흑자로 돌리고 5억 달러 전력 제국을 세웠으나 1932년 무너져 60만 주주가 저축을 잃었고, 세 번의 재판에서 모두 무죄를 받은 뒤 1938년 파리 지하철역 계단에서 30프랑을 남기고 숨졌다"
    },
+   {
+    "name": "올레 키르크 크리스티안센",
+    "years": "1891 — 1958",
+    "hook": "덴마크 빌룬의 목수로 1924년과 1942년 공장이 불에 타고 1932년 아내를 잃은 뒤 나무 장난감을 깎기 시작해 1934년 ‘leg godt’에서 딴 ‘레고’를 세웠으며, 1949년 ‘오토매틱 바인딩 브릭’을 내고 1958년 1월 28일 오늘날의 벽돌 특허를 낸 뒤 그해 66세로 숨졌다"
+   },
+   {
+    "name": "루스 핸들러",
+    "years": "1916 — 2002",
+    "hook": "덴버의 열 자녀 중 막내로 태어나 1945년 차고에서 마텔을 공동 창업하고 1959년 3월 9일 뉴욕 장난감 박람회에 3달러짜리 ‘바비’를 내놓아 첫해 30만 개를 팔았으며, 1970년 유방암 수술과 1975년 회사 퇴출 뒤 보형물 ‘니어리 미’로 다시 일어섰다"
+   },
   ]
  },
  {
@@ -1715,6 +1725,16 @@ LINEUP = [
     "years": "1888 — 1970",
     "hook": "재무부 관리로 일하며 밤늦게 연구하던 인도의 물리학자로, 1921년 지중해의 푸른빛에 의문을 품은 뒤 1928년 2월 28일 라만 효과를 발견해 1930년 아시아 출신 첫 노벨 물리학상 수상자가 됐고 1934년 인도 과학 아카데미를 세웠다"
    },
+   {
+    "name": "잭 킬비",
+    "years": "1923 — 2005",
+    "hook": "캔자스의 얼음 폭풍이 전자공학으로 이끈 전기공학자로 MIT 입시 수학에서 아슬아슬하게 떨어져 일리노이대를 나오고, 1958년 여름 텍사스 인스트루먼트의 휴가 없는 신입으로 ‘모놀리식 아이디어’를 내 9월 12일 첫 집적회로를 동작시켰으며 2000년 노벨 물리학상을 받았다"
+   },
+   {
+    "name": "버지니아 아프가",
+    "years": "1909 — 1974",
+    "hook": "뉴저지 웨스트필드의 소녀로 외과의를 꿈꾸다 컬럼비아 의과대학을 90명 중 4등으로 졸업했으나 마취과로 방향을 바꿔, 1952년 갓 태어난 아이의 심박수·호흡·근긴장·반사·피부색을 0~2점으로 매기는 ‘아프가 점수’를 고안하고 1959년 마치 오브 다임스로 옮겨 기형 예방에 힘썼다"
+   },
   ]
  },
  {
@@ -2573,6 +2593,11 @@ LINEUP = [
     "years": "1914 — 1944",
     "hook": "평화주의자였던 인도계 영국인으로 1943년 연합군 최초의 여성 무전 통신원으로 점령된 파리에 내려가, 동료들이 모두 잡힌 뒤에도 귀환 명령을 거부하고 3개월 반을 버텼으며 1944년 다하우에서 총살된 뒤 1949년 조지 훈장이 추서됐다"
    },
+   {
+    "name": "루쉰",
+    "years": "1881 — 1936",
+    "hook": "사오싱의 몰락한 양반 집안에서 태어나 센다이 의학 전문학교에서 처형 장면 환등기를 본 뒤 의학을 버리고 문학을 택했으며, 1918년 5월 《신청년》에 《광인일기》를 발표해 중국 첫 현대 백화 소설을 썼고 1936년 10월 19일 55세로 숨졌다"
+   },
   ]
  }
 ]
@@ -2757,6 +2782,8 @@ LEADERS_EN = [
    {"name": "Bernard Kroger", "years": "1860 — 1938", "hook": "After the Panic of 1873 ruined his father&rsquo;s store he left school at 13, opened a store at 66 Pearl Street in 1883 with $372, lost his horse to a train two weeks later and his store to the 71.1-foot Ohio River flood of 1884, then built 40 stores and $1.75 million in sales by 1902 and 5,575 stores by 1929", "story": "kroger-1884"},
    {"name": "Mary Pickford", "years": "1892 — 1979", "hook": "Born in Toronto and fatherless at 5, she signed with Biograph at 10 dollars a day in 1909, became the first actress to sign a million-dollar contract in June 1916, and in 1919 co-founded United Artists with Chaplin, Fairbanks and Griffith", "story": "pickford-1916"},
    {"name": "Carl Laemmle", "years": "1867 — 1939", "hook": "Born poor in a Jewish family in Laupheim, he reached New York at 17 with $50, opened a theatre at 39, fought Edison&rsquo;s film monopoly and built Universal City on 230 acres in 1915; pushed out in 1936, he spent his last years signing more than 300 affidavits for Jews in Nazi Germany", "story": "laemmle-1915"},
+   {"name": "Ole Kirk Christiansen", "years": "1891 — 1958", "hook": "A carpenter in Billund who lost his workshop to fire in 1924 and 1942 and his wife in 1932, he turned to wooden toys, took the name LEGO from the Danish leg godt in 1934, launched the Automatic Binding Bricks in 1949 and filed the patent for the brick of today on 28 January 1958, dying that year at 66", "story": "olekirk-1932"},
+   {"name": "Ruth Handler", "years": "1916 — 2002", "hook": "The youngest of ten children in Denver, she co-founded Mattel in a garage in 1945 and put a three-dollar Barbie on the New York toy fair on 9 March 1959, selling 300,000 in the first year; after breast cancer in 1970 and being ousted in 1975, she built the Nearly Me prosthesis and came back", "story": "rhandler-1959"},
   ]
  },
  {
@@ -2937,6 +2964,8 @@ LEADERS_EN = [
    {"name": "Philo Farnsworth", "years": "1906 — 1971", "hook": "Born in a Utah log cabin, he imagined electronic television at 14 while ploughing, sent the first electronic image on 7 September 1927, beat RCA in a patent fight, and died in 1971 holding more than 300 patents", "story": "farnsworth-1927"},
    {"name": "C. V. Raman", "years": "1888 — 1970", "hook": "A finance official in Calcutta who studied light at night after office hours, he wondered at the blue of the Mediterranean in 1921, discovered the Raman effect on 28 February 1928 and became the first Asian to win the Nobel Prize in Physics in 1930", "story": "raman-1928"},
    {"name": "Gertrude B. Elion", "years": "1918 — 1999", "hook": "Born to poor Jewish immigrants in New York, she was rejected 15 times for graduate study and worked as a secretary and pickle inspector, then made 6-mercaptopurine, azathioprine and acyclovir at Burroughs Wellcome and won the 1988 Nobel Prize in Medicine without a doctorate", "story": "elion-1988"},
+   {"name": "Jack Kilby", "years": "1923 — 2005", "hook": "Lured into electronics by an ice storm in Kansas, he narrowly failed MIT&rsquo;s maths exam, graduated from Illinois, and as a new Texas Instruments employee with no vacation worked out the &lsquo;monolithic idea&rsquo; in the summer of 1958, ran the first integrated circuit on 12 September and shared the 2000 Nobel Prize in Physics", "story": "kilby-1958"},
+   {"name": "Virginia Apgar", "years": "1909 — 1974", "hook": "A girl from Westfield, New Jersey who graduated fourth in her class of 90 at Columbia&rsquo;s medical school, she was steered from surgery into anaesthesiology and in 1952 devised the ten-point Apgar score for newborns, taken at sixty seconds; in 1959 she moved to the March of Dimes to fight birth defects", "story": "apgar-1952"},
   ]
  },
  {
@@ -3117,6 +3146,7 @@ LEADERS_EN = [
    {"name": "Fannie Lou Hamer", "years": "1917 — 1977", "hook": "A Mississippi sharecropper who was fired and shot at for trying to register to vote in 1962 and beaten in the Winona jail in 1963, she co-founded the Mississippi Freedom Democratic Party and asked the 1964 Democratic convention, 'Is this America?'", "story": "hamer-1964"},
    {"name": "Tenzing Norgay", "years": "1914 — 1986", "hook": "A Sherpa porter on his seventh Everest expedition, he reached 8,595 metres in 1952 and on 29 May 1953 stood on the summit with Edmund Hillary; not a British subject, he received the George Medal instead of a knighthood", "story": "tenzing-1953"},
    {"name": "Noor Inayat Khan", "years": "1914 — 1944", "hook": "A pacifist British-Indian agent who was the first woman wireless operator sent into occupied France in 1943, she refused to leave Paris when her network was arrested, made two escape attempts, survived ten months of solitary at Pforzheim and was shot at Dachau in 1944", "story": "khan-1943"},
+   {"name": "Lu Xun", "years": "1881 — 1936", "hook": "Born into a declining family in Shaoxing, he left the Sendai medical school after a lantern slide of an execution in 1906 and turned to literature; his &lsquo;Diary of a Madman&rsquo;, published in New Youth in May 1918, was the first modern Chinese story in the vernacular, and his coffin in 1936 was draped with &lsquo;Soul of the Nation&rsquo;", "story": "luxun-1918"},
   ]
  }
 ]
