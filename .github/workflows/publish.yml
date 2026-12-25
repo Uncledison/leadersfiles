@@ -1,0 +1,51 @@
+name: Daily Publish Story
+
+on:
+  schedule:
+    # UTC 23:45 = KST(한국 시간) 매일 오전 08:45 시작 (+0~30분 랜덤 → 08:45~09:15 발행)
+    - cron: '45 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Random delay (0-30 min, scheduled only)
+        if: github.event_name == 'schedule'
+        run: |
+          DELAY=$((RANDOM % 1800))
+          echo "Sleeping ${DELAY}s for natural timing..."
+          sleep "$DELAY"
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build site for today (KST)
+        env:
+          TZ: Asia/Seoul
+        run: python3 tools/build_site.py
+
+      - name: Commit and push if changed
+        env:
+          TZ: Asia/Seoul
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          TODAY=$(date +%Y-%m-%d)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: publish ${TODAY} story"
+          git push origin main
