@@ -845,7 +845,17 @@ LINEUP = [
     "name": "메리 픽퍼드",
     "years": "1892 — 1979",
     "hook": "토론토에서 태어나 5살에 아버지를 잃고 1909년 바이오그래프에서 하루 10달러로 영화에 데뷔한 배우가, 1916년 주 10,000달러·수익 절반·보증 104만 달러의 계약으로 100만 달러 계약을 맺은 첫 배우가 됐고 1919년 유나이티드 아티스트를 공동 창립했다"
-   }
+   },
+   {
+    "name": "칼 래멜",
+    "years": "1867 — 1939",
+    "hook": "독일 라우프하임의 가난한 유대인 소년으로 17살에 50달러를 들고 뉴욕에 와 39살에 극장을 열고 에디슨의 영화 독점에 맞서 1915년 230에이커의 유니버설 시티를 세웠으며, 1936년 회사에서 밀려난 뒤 보증서 300통으로 유대인 300가구 이상을 미국으로 불러들였다"
+   },
+   {
+    "name": "새뮤얼 인설",
+    "years": "1859 — 1938",
+    "hook": "런던의 14살 사환으로 21살에 에디슨의 비서가 되어 시카고 에디슨을 흑자로 돌리고 5억 달러 전력 제국을 세웠으나 1932년 무너져 60만 주주가 저축을 잃었고, 세 번의 재판에서 모두 무죄를 받은 뒤 1938년 파리 지하철역 계단에서 30프랑을 남기고 숨졌다"
+   },
   ]
  },
  {
@@ -1694,7 +1704,17 @@ LINEUP = [
     "name": "필로 판즈워스",
     "years": "1906 — 1971",
     "hook": "유타의 통나무집에서 태어나 밭을 갈던 14살에 전자식 화면을 착안하고 1927년 9월 7일 첫 전자 텔레비전 화면을 보냈으며, RCA와의 특허 전쟁에서 이겨 1939년 100만 달러 라이선스 계약을 맺었으나 1971년 64세로 세상을 떠났다"
-   }
+   },
+   {
+    "name": "거트루드 B. 엘리언",
+    "years": "1918 — 1999",
+    "hook": "뉴욕의 가난한 유대인 이민자 집안에서 태어나 대학원 지원 15통이 거절당하고 비서와 피클 검사원으로 일했으나, 1944년 히칭스의 조수로 들어가 6-머캅토퓨린·아자티오프린·아시클로버를 만들고 1988년 박사 학위 없이 노벨 생리의학상을 받았다"
+   },
+   {
+    "name": "C. V. 라만",
+    "years": "1888 — 1970",
+    "hook": "재무부 관리로 일하며 밤늦게 연구하던 인도의 물리학자로, 1921년 지중해의 푸른빛에 의문을 품은 뒤 1928년 2월 28일 라만 효과를 발견해 1930년 아시아 출신 첫 노벨 물리학상 수상자가 됐고 1934년 인도 과학 아카데미를 세웠다"
+   },
   ]
  },
  {
@@ -2547,7 +2567,12 @@ LINEUP = [
     "name": "텐징 노르가이",
     "years": "1914 — 1986",
     "hook": "셰르파 짐꾼 소년으로 1935년 첫 에베레스트 원정에 들어가 1952년 8,595미터까지 올랐고, 1953년 5월 29일 에드먼드 힐러리와 함께 세계 최초로 에베레스트 정상에 섰으며 영국 국적이 아니어서 기사 작위 대신 조지 메달을 받았다"
-   }
+   },
+   {
+    "name": "누어 이나야트 칸",
+    "years": "1914 — 1944",
+    "hook": "평화주의자였던 인도계 영국인으로 1943년 연합군 최초의 여성 무전 통신원으로 점령된 파리에 내려가, 동료들이 모두 잡힌 뒤에도 귀환 명령을 거부하고 3개월 반을 버텼으며 1944년 다하우에서 총살된 뒤 1949년 조지 훈장이 추서됐다"
+   },
   ]
  }
 ]
@@ -2586,6 +2611,7 @@ LEADERS_EN = [
    {"name": "James Dyson", "years": "1947 — ", "hook": "5,126 failures, then prototype 5,127", "story": "dyson-1983"},
    {"name": "Howard Schultz", "years": "1953 — ", "hook": "242 people, and 217 who said no", "story": "schultz-1987"},
    {"name": "Enzo Ferrari", "years": "1898 — 1988", "hook": "At 49, the first car with his name, in a factory that burned twice", "story": "ferrari-1947"},
+   {"name": "Samuel Insull", "years": "1859 — 1938", "hook": "An office boy at 14 who came to America at 21 as Edison&rsquo;s secretary, he turned Chicago Edison round and built a $500 million electricity empire, lost it in 1932 with the savings of 600,000 shareholders, was acquitted in three trials and died on a Paris metro stairway in 1938 with 30 francs in his pocket", "story": "insull-1932"},
    {"name": "Phil Knight", "years": "1938 — ", "hook": "From a 50-dollar sample order and a car trunk to Nike", "story": "knight-1964"},
    {"name": "Koo In-hwoi", "years": "1907 — 1969", "hook": "The lids on his best-selling cream kept cracking", "story": "kooinhwoi-1947"},
    {"name": "Kiichiro Toyoda", "years": "1894 — 1952", "hook": "500 engine blocks thrown away before the first car", "story": "toyoda-1934"},
@@ -2730,6 +2756,7 @@ LEADERS_EN = [
    {"name": "Kazuo Inamori", "years": "1932 — 2022", "hook": "The son of a Kagoshima printing family, he survived tuberculosis at 13 and two failed entrance exams, achieved Japan&rsquo;s first forsterite synthesis at a Kyoto insulator maker behind on wages, founded Kyoto Ceramic at 27 in 1959, and at 77 took over the bankrupt Japan Airlines and relisted it in 2012", "story": "inamori-1959"},
    {"name": "Bernard Kroger", "years": "1860 — 1938", "hook": "After the Panic of 1873 ruined his father&rsquo;s store he left school at 13, opened a store at 66 Pearl Street in 1883 with $372, lost his horse to a train two weeks later and his store to the 71.1-foot Ohio River flood of 1884, then built 40 stores and $1.75 million in sales by 1902 and 5,575 stores by 1929", "story": "kroger-1884"},
    {"name": "Mary Pickford", "years": "1892 — 1979", "hook": "Born in Toronto and fatherless at 5, she signed with Biograph at 10 dollars a day in 1909, became the first actress to sign a million-dollar contract in June 1916, and in 1919 co-founded United Artists with Chaplin, Fairbanks and Griffith", "story": "pickford-1916"},
+   {"name": "Carl Laemmle", "years": "1867 — 1939", "hook": "Born poor in a Jewish family in Laupheim, he reached New York at 17 with $50, opened a theatre at 39, fought Edison&rsquo;s film monopoly and built Universal City on 230 acres in 1915; pushed out in 1936, he spent his last years signing more than 300 affidavits for Jews in Nazi Germany", "story": "laemmle-1915"},
   ]
  },
  {
@@ -2908,6 +2935,8 @@ LEADERS_EN = [
    {"name": "Nikolai Vavilov", "years": "1887 — 1943", "hook": "He made 115 expeditions to 64 countries and gathered 250,000 seeds &mdash; the world&rsquo;s largest seed bank &mdash; but earned Stalin&rsquo;s enmity through Trofim Lysenko, was arrested in 1940 and starved to death in a Saratov prison on 26 January 1943", "story": "vavilov-1943"},
    {"name": "Percy Lavon Julian", "years": "1899 — 1975", "hook": "The grandson of enslaved people, he graduated from DePauw as valedictorian, took a PhD in Vienna, completed the first synthesis of physostigmine in 1935, opened cheap routes to progesterone and cortisone at Glidden from 1936, and endured a firebomb as the first Black family in Oak Park in 1950", "story": "julian-1950"},
    {"name": "Philo Farnsworth", "years": "1906 — 1971", "hook": "Born in a Utah log cabin, he imagined electronic television at 14 while ploughing, sent the first electronic image on 7 September 1927, beat RCA in a patent fight, and died in 1971 holding more than 300 patents", "story": "farnsworth-1927"},
+   {"name": "C. V. Raman", "years": "1888 — 1970", "hook": "A finance official in Calcutta who studied light at night after office hours, he wondered at the blue of the Mediterranean in 1921, discovered the Raman effect on 28 February 1928 and became the first Asian to win the Nobel Prize in Physics in 1930", "story": "raman-1928"},
+   {"name": "Gertrude B. Elion", "years": "1918 — 1999", "hook": "Born to poor Jewish immigrants in New York, she was rejected 15 times for graduate study and worked as a secretary and pickle inspector, then made 6-mercaptopurine, azathioprine and acyclovir at Burroughs Wellcome and won the 1988 Nobel Prize in Medicine without a doctorate", "story": "elion-1988"},
   ]
  },
  {
@@ -3087,6 +3116,7 @@ LEADERS_EN = [
    {"name": "Aleksandr Solzhenitsyn", "years": "1918 — 2008", "hook": "An artillery captain arrested in 1945 for letters criticising Stalin, he served eight years in the Gulag, published One Day in the Life of Ivan Denisovich in 1962, won the 1970 Nobel Prize in Literature, and was deported in 1974 after The Gulag Archipelago", "story": "solzhenitsyn-1945"},
    {"name": "Fannie Lou Hamer", "years": "1917 — 1977", "hook": "A Mississippi sharecropper who was fired and shot at for trying to register to vote in 1962 and beaten in the Winona jail in 1963, she co-founded the Mississippi Freedom Democratic Party and asked the 1964 Democratic convention, 'Is this America?'", "story": "hamer-1964"},
    {"name": "Tenzing Norgay", "years": "1914 — 1986", "hook": "A Sherpa porter on his seventh Everest expedition, he reached 8,595 metres in 1952 and on 29 May 1953 stood on the summit with Edmund Hillary; not a British subject, he received the George Medal instead of a knighthood", "story": "tenzing-1953"},
+   {"name": "Noor Inayat Khan", "years": "1914 — 1944", "hook": "A pacifist British-Indian agent who was the first woman wireless operator sent into occupied France in 1943, she refused to leave Paris when her network was arrested, made two escape attempts, survived ten months of solitary at Pforzheim and was shot at Dachau in 1944", "story": "khan-1943"},
   ]
  }
 ]
