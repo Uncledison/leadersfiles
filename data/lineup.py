@@ -871,6 +871,16 @@ LINEUP = [
     "years": "1806 — 1859",
     "hook": "포츠머스의 토목 기사 집안에서 태어나 1828년 템스 터널 붕괴에서 광부 6명을 잃고 간신히 살아남은 뒤 클리프턴 현수교와 그레이트 웨스턴 철도, 7피트 광궤, 대서양 3대 증기선을 설계했으며, 1859년 9월 5일 《대동방호》 갑판에서 마지막 사진을 남기고 두 시간 뒤 쓰러져 그해 9월 15일 53세로 숨었고, 그 배는 1866년 대서양 해저 전신선을 이었다"
    },
+   {
+    "name": "캐서린 그레이엄",
+    "years": "1917 — 2001",
+    "hook": "1963년 남편이 스스로 목숨을 끊자 경영 경험 없이 워싱턴 포스트를 맡아, 1971년 6월 18일 ‘가자, 인쇄하자’로 펜타곤 문서를 인쇄하고 대법원에서 이겼으며, 1972년 워터게이트 보도로 퓰리처상을 받았다"
+   },
+   {
+    "name": "허브 켈러허",
+    "years": "1931 — 2019",
+    "hook": "변호사로 텍사스에 내려와 고객의 아이디어로 세운 항공사를 경쟁사 소송 4년 끝에 1971년 6월 18일 첫 비행으로 띄워, 보잉 737 단일 기종과 저요금, 직원 우선 경영으로 35년 연속 흑자를 냈다"
+   },
   ]
  },
  {
@@ -1750,6 +1760,11 @@ LINEUP = [
     "years": "1928 — 2016",
     "hook": "필라델피아의 소녀로 배서 칼리지를 1948년 졸업했으나 프린스턴 대학원에서 여성이라 거절당하고 1965년 팔로마 천문대 첫 여성 관측자가 됐으며, 1980년 6월 《천체물리학 저널》에 21개 나선은하의 회전 곡선을 실어 ‘빛을 내지 않는 물질이 은하 너머에 존재한다’는 증거를 내놓았고, 2016년 88세로 숨은 뒤 2019년 칠레의 대형 망원경이 그녀의 이름을 붙였다"
    },
+   {
+    "name": "넷티 스티븐스",
+    "years": "1861 — 1912",
+    "hook": "교사로 여러 해를 지내다 35세에 스탠퍼드에 들어가 1903년 브린마에서 박사가 됐고, 1905년 《정자형성 연구》에서 거저리 암컷의 큰 염색체 20개와 수컷의 큰 것 19개·작은 것 1개를 밝혀 성이 염색체로 정해진다는 증거를 냈다"
+   },
   ]
  },
  {
@@ -2623,6 +2638,16 @@ LINEUP = [
     "years": "1866 — 1955",
     "hook": "메릴랜드의 셰어크로퍼 가정에서 태어나 열두 살에 배에 올라 1887년 옷가게에서 로버트 피어리를 만나 일곱 번의 북극 항해를 함께했고, 1909년 4월 6일 북극점에 닿은 6명 가운데 한 사람으로 자신이 첫 발자국을 남겼다고 말했으나 돌아와 뉴욕 세관에서 23년을 일했으며, 1988년 4월 6일 알링턴 국립묘지에 옮겨졌다"
    },
+   {
+    "name": "빅토르 프랑클",
+    "years": "1905 — 1997",
+    "hook": "나치 수용소 4곳에서 부모와 형제와 아내를 잃고, 1946년 9일 만에 《죽음의 수용소에서》를 써 ‘모든 것을 빼앗겨도 마지막 자유는 남는다’고 적었으며, 1997년 92세로 숨었다"
+   },
+   {
+    "name": "김대중",
+    "years": "1924 — 2009",
+    "hook": "1924년 하의도에서 태어나 1971년 대선에 45.25%로 패하고 도쿄 납치와 사형 선고, 옥살이를 견딘 뒤, 1997년 첫 평화적 정권교체로 대통령이 되어 2000년 6월 15일 평양 정상회담과 노벨 평화상을 이뤘다"
+   },
   ]
  }
 ]
@@ -2810,6 +2835,8 @@ LEADERS_EN = [
    {"name": "Ole Kirk Christiansen", "years": "1891 — 1958", "hook": "A carpenter in Billund who lost his workshop to fire in 1924 and 1942 and his wife in 1932, he turned to wooden toys, took the name LEGO from the Danish leg godt in 1934, launched the Automatic Binding Bricks in 1949 and filed the patent for the brick of today on 28 January 1958, dying that year at 66", "story": "olekirk-1932"},
    {"name": "Ruth Handler", "years": "1916 — 2002", "hook": "The youngest of ten children in Denver, she co-founded Mattel in a garage in 1945 and put a three-dollar Barbie on the New York toy fair on 9 March 1959, selling 300,000 in the first year; after breast cancer in 1970 and being ousted in 1975, she built the Nearly Me prosthesis and came back", "story": "rhandler-1959"},
    {"name": "Isambard Kingdom Brunel", "years": "1806 — 1859", "hook": "An engineer&rsquo;s son from Portsmouth who barely survived the Thames Tunnel collapse of 1828, he designed the Clifton Suspension Bridge, pushed the 7-foot broad gauge on the Great Western Railway and built three Atlantic steamships; on 5 September 1859 he was photographed on the deck of the Great Eastern, had a stroke two hours later and died on 15 September at 53, and in 1866 that ship laid the Atlantic telegraph cable", "story": "brunel-1859"},
+   {"name": "Katharine Graham", "years": "1917 — 2001", "hook": "With no experience of running a newspaper, she took over The Washington Post after her husband&rsquo;s suicide in 1963, printed the Pentagon Papers on 18 June 1971 and won in the Supreme Court, then won a Pulitzer for Watergate", "story": "graham-1971"},
+   {"name": "Herb Kelleher", "years": "1931 — 2019", "hook": "A Texas lawyer who kept his client&rsquo;s airline alive through 4 years of lawsuits and saw Southwest&rsquo;s first flights take off on 18 June 1971; one aircraft type, low fares and employees first brought 35 straight profitable years", "story": "kelleher-1971"},
   ]
  },
  {
@@ -2994,6 +3021,7 @@ LEADERS_EN = [
    {"name": "Virginia Apgar", "years": "1909 — 1974", "hook": "A girl from Westfield, New Jersey who graduated fourth in her class of 90 at Columbia&rsquo;s medical school, she was steered from surgery into anaesthesiology and in 1952 devised the ten-point Apgar score for newborns, taken at sixty seconds; in 1959 she moved to the March of Dimes to fight birth defects", "story": "apgar-1952"},
    {"name": "Satyendra Nath Bose", "years": "1894 — 1974", "hook": "First in mathematics at Calcutta, he became a lecturer at Dacca in 1921; when a journal rejected his paper on Planck&rsquo;s law he mailed it to Einstein on 4 June 1924, Einstein translated it, and from that way of counting indistinguishable particles came Bose&ndash;Einstein statistics, the boson and the condensate; nominated 11 times for the Nobel Prize between 1956 and 1972, he won none and died in 1974 at 80", "story": "bose-1924"},
    {"name": "Vera Rubin", "years": "1928 — 2016", "hook": "Graduated from Vassar in 1948 and turned away from Princeton as a woman, she became Palomar&rsquo;s first woman observer in 1965 and in June 1980 published the rotation curves of 21 spiral galaxies in the Astrophysical Journal, writing that non-luminous matter must exist beyond the optical galaxy; she died in 2016 at 88 and in 2019 the great survey telescope in Chile was renamed after her", "story": "rubin-1980"},
+   {"name": "Nettie Stevens", "years": "1861 — 1912", "hook": "A schoolteacher who entered Stanford at 35 and took her PhD at Bryn Mawr in 1903; in Studies in Spermatogenesis (1905) she showed 20 large chromosomes in the female mealworm and 19 plus 1 small in the male, evidence that chromosomes decide sex", "story": "stevens-1905"},
   ]
  },
  {
@@ -3177,6 +3205,8 @@ LEADERS_EN = [
    {"name": "Lu Xun", "years": "1881 — 1936", "hook": "Born into a declining family in Shaoxing, he left the Sendai medical school after a lantern slide of an execution in 1906 and turned to literature; his &lsquo;Diary of a Madman&rsquo;, published in New Youth in May 1918, was the first modern Chinese story in the vernacular, and his coffin in 1936 was draped with &lsquo;Soul of the Nation&rsquo;", "story": "luxun-1918"},
    {"name": "Corazon Aquino", "years": "1933 — 2009", "hook": "A wealthy Tarlac daughter who married Senator Ninoy Aquino and raised five children as a housewife, she led a funeral procession of two million after he was shot on the Manila airport staircase on 21 August 1983, became the face of the opposition and, after the fraudulent snap election of 7 February 1986, was sworn in on 25 February as the Philippines&rsquo; first woman president; she survived seven coups and died in 2009 at 76", "story": "aquino-1986"},
    {"name": "Matthew Henson", "years": "1866 — 1955", "hook": "A sharecropper&rsquo;s son from Maryland who went to sea at twelve, met Robert Peary in a Washington clothing store in 1887 and sailed on seven Arctic expeditions; on 6 April 1909 he was one of six men to reach the North Pole and said his was the first footprint there, yet came home to 23 years at the New York customs house, and was reinterred at Arlington in 1988", "story": "henson-1909"},
+   {"name": "Viktor Frankl", "years": "1905 — 1997", "hook": "He lost his parents, brother and wife in 4 Nazi camps, wrote Man&rsquo;s Search for Meaning in 9 days in 1946 and left the line that everything can be taken from a man but the last freedom, and died in 1997 at 92", "story": "frankl-1946"},
+   {"name": "Kim Dae-jung", "years": "1924 — 2009", "hook": "Born on Hauido in 1924, he lost the 1971 election with 45.25%, survived a Tokyo kidnapping and a death sentence, won the first peaceful transfer of power in 1997 and signed the Pyongyang declaration of 15 June 2000 before the Nobel Peace Prize", "story": "kimdaejung-2000"},
   ]
  }
 ]
