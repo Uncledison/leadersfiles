@@ -926,6 +926,11 @@ LINEUP = [
     "years": "1954 — ",
     "hook": "14살에 아이를 잃고 앵커 자리에서 밀려났지만, 1986년 9월 8일 ‘오프라 윈프리 쇼’를 전국에 내보내 25년 동안 낮 시간대 1위를 지켰다"
    },
+   {
+    "name": "손정의",
+    "years": "1957 — ",
+    "hook": "재일 한국인 소년이 16살에 미국으로 건너가 1981년 24살에 후쿠오카의 작은 사무실에서 소프트뱅크를 세우고, 닷컴 버블에서 700억 달러를 잃고도 아이폰과 ARM으로 다시 일어섰다"
+   },
   ]
  },
  {
@@ -1850,6 +1855,16 @@ LINEUP = [
     "years": "1934 — 2025",
     "hook": "학위 없이 곰베로 가 1960년 11월 4일 침팬지가 풀줄기로 흰개미를 낚는 것을 보고 ‘도구를 만드는 동물’이라는 정의를 바꿨다"
    },
+   {
+    "name": "노먼 볼로그",
+    "years": "1914 — 2009",
+    "hook": "1933년 미네소타 대 입학시험에 떨어진 아이오와 농장 소년이 1944년 멕시코에서 반왜성 다수확 밀을 만들어 1970년 노벨 평화상을 받았다"
+   },
+   {
+    "name": "샐리 라이드",
+    "years": "1951 — 2012",
+    "hook": "테니스 선수를 꿈꾸다 물리학으로 돌아선 여성이 1977년 스탠퍼드 학생 신문 1면의 NASA 공고를 보고 지원해 1983년 6월 18일 미국 첫 여성 우주비행사가 됐다"
+   },
   ]
  },
  {
@@ -2773,6 +2788,16 @@ LINEUP = [
     "years": "1928 — 2016",
     "hook": "15살에 아우슈비츠의 번호 A-7713을 새기고 10년의 침묵 끝에 《밤》을 써 1986년 노벨 평화상을 받았다"
    },
+   {
+    "name": "레흐 바웬사",
+    "years": "1943 — ",
+    "hook": "해고된 전기공이 1980년 8월 14일 그단스크 조선소의 울타리를 넘어 파업을 이끌고 ‘연대’를 세워 1,000만 명을 모았고, 1983년 노벨 평화상과 1990년 첫 직선 대통령이 됐다"
+   },
+   {
+    "name": "조세핀 베이커",
+    "years": "1906 — 1975",
+    "hook": "세인트루이스 뒷골목의 소녀가 1925년 10월 2일 파리 《레뷔 네그르》로 스타가 되고, 레지스탕스로 싸운 뒤 1963년 워싱턴 행진에서 연설한 유일한 여성이 됐다"
+   },
   ]
  }
 ]
@@ -2971,6 +2996,7 @@ LEADERS_EN = [
    {"name": "Giorgio Armani", "years": "1934 — 2025", "hook": "At 41 he founded his own house, loosened the jacket shoulder and brought men&rsquo;s tailoring to women", "story": "armani-1975"},
    {"name": "Jack Ma", "years": "1964 — ", "hook": "Rejected by 3 entrance exams and some 30 job applications, he founded Alibaba with 18 people in a Hangzhou apartment in 1999 and took it to a record $25 billion IPO", "story": "jackma-1999"},
    {"name": "Oprah Winfrey", "years": "1954 — ", "hook": "Abused and a mother at 14, pushed off the anchor desk, she took The Oprah Winfrey Show national on 8 September 1986 and held number one in daytime for 25 years", "story": "oprah-1986"},
+   {"name": "Masayoshi Son", "years": "1957 — ", "hook": "A Zainichi Korean boy went to the US at 16 and founded SoftBank at 24 in 1981; after losing $70 billion in the dot-com crash he rose again with the iPhone and ARM", "story": "masayoshison-1981"},
   ]
  },
  {
@@ -3164,6 +3190,8 @@ LEADERS_EN = [
    {"name": "Sergei Korolev", "years": "1907 — 1966", "hook": "Back from a Kolyma gold mine, he put Sputnik 1 into orbit on an R-7 rocket in 1957", "story": "korolev-1957"},
    {"name": "Barry Marshall", "years": "1951 — ", "hook": "He drank a broth of H. pylori to prove that ulcers are an infection", "story": "bmarshall-1984"},
    {"name": "Jane Goodall", "years": "1934 — 2025", "hook": "With no degree she went to Gombe and on 4 November 1960 watched a chimpanzee fish for termites with a grass stem, breaking the definition of man the tool-maker", "story": "goodall-1960"},
+   {"name": "Norman Borlaug", "years": "1914 — 2009", "hook": "A farm boy from Iowa who failed his university entrance exam in 1933 bred the semi-dwarf wheat of the Green Revolution in Mexico and received the Nobel Peace Prize in 1970", "story": "borlaug-1944"},
+   {"name": "Sally Ride", "years": "1951 — 2012", "hook": "A girl who dreamed of tennis went back to physics, answered a NASA notice in the Stanford newspaper in 1977, and on 18 June 1983 became the first American woman in space", "story": "ride-1983"},
   ]
  },
  {
@@ -3357,6 +3385,8 @@ LEADERS_EN = [
    {"name": "Steve Biko", "years": "1946 — 1977", "hook": "He said &lsquo;black is beautiful&rsquo; and led Black Consciousness until he died in police custody in 1977, aged 30", "story": "biko-1977"},
    {"name": "Ruth Bader Ginsburg", "years": "1933 — 2020", "hook": "Turned down by every law firm, she built the ACLU Women&rsquo;s Rights Project, won 5 of 6 Supreme Court arguments and in 1993 became the second woman justice", "story": "ginsburg-1993"},
    {"name": "Elie Wiesel", "years": "1928 — 2016", "hook": "Deported to Auschwitz at 15, tattooed A-7713, he broke 10 years of silence with Night and received the Nobel Peace Prize in 1986", "story": "wiesel-1986"},
+   {"name": "Lech Wałęsa", "years": "1943 — ", "hook": "A sacked electrician climbed the fence of the Gdańsk Shipyard on 14 August 1980, led a strike and founded Solidarity, 10 million strong; Nobel Peace Prize 1983, first directly elected president in 1990", "story": "walesa-1980"},
+   {"name": "Josephine Baker", "years": "1906 — 1975", "hook": "A girl from a St. Louis back street became a star in Paris on 2 October 1925, fought for the Resistance, and was the only woman to speak at the March on Washington in 1963", "story": "baker-1925"},
   ]
  }
 ]
