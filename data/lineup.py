@@ -916,6 +916,16 @@ LINEUP = [
     "years": "1934 — 2025",
     "hook": "41살에 첫 회사를 세워 재킷의 어깨를 풀고, 남성 양복의 구조를 여성에게 옮긴 디자이너"
    },
+   {
+    "name": "잭 마",
+    "years": "1964 — ",
+    "hook": "입시에 3번 떨어지고 30여 곳의 일자리 지원에 모두 탈락한 영어 교사가 1999년 항저우의 아파트에서 18명과 알리바바를 세웠다"
+   },
+   {
+    "name": "오프라 윈프리",
+    "years": "1954 — ",
+    "hook": "14살에 아이를 잃고 앵커 자리에서 밀려났지만, 1986년 9월 8일 ‘오프라 윈프리 쇼’를 전국에 내보내 25년 동안 낮 시간대 1위를 지켰다"
+   },
   ]
  },
  {
@@ -1835,6 +1845,11 @@ LINEUP = [
     "years": "1951 — ",
     "hook": "헬리코박터 배양액을 스스로 마셔 위염을 일으키고 위궤양이 세균병임을 증명했다"
    },
+   {
+    "name": "제인 구달",
+    "years": "1934 — 2025",
+    "hook": "학위 없이 곰베로 가 1960년 11월 4일 침팬지가 풀줄기로 흰개미를 낚는 것을 보고 ‘도구를 만드는 동물’이라는 정의를 바꿨다"
+   },
   ]
  },
  {
@@ -2748,6 +2763,16 @@ LINEUP = [
     "years": "1946 — 1977",
     "hook": "‘검은 것은 아름답다’를 외치며 흑인 의식을 이끌다 1977년 경찰 구치 중 30세로 숨졌다"
    },
+   {
+    "name": "루스 베이더 긴즈버그",
+    "years": "1933 — 2020",
+    "hook": "법무법인의 문이 닫혔던 여성이 ACLU 여성권리프로젝트를 세워 대법원에서 6건 중 5건을 이기고 1993년 2번째 여성 대법관이 됐다"
+   },
+   {
+    "name": "엘리 비젤",
+    "years": "1928 — 2016",
+    "hook": "15살에 아우슈비츠의 번호 A-7713을 새기고 10년의 침묵 끝에 《밤》을 써 1986년 노벨 평화상을 받았다"
+   },
   ]
  }
 ]
@@ -2944,6 +2969,8 @@ LEADERS_EN = [
    {"name": "Dave Thomas", "years": "1932 — 2002", "hook": "A high-school dropout who opened the first Wendy&rsquo;s in Columbus in 1969, named after his daughter", "story": "dthomas-1969"},
    {"name": "Fred Smith", "years": "1944 — 2025", "hook": "On the first night in 1973, 14 jets carried 186 packages &mdash; the start of FedEx&rsquo;s overnight delivery", "story": "fsmith-1973"},
    {"name": "Giorgio Armani", "years": "1934 — 2025", "hook": "At 41 he founded his own house, loosened the jacket shoulder and brought men&rsquo;s tailoring to women", "story": "armani-1975"},
+   {"name": "Jack Ma", "years": "1964 — ", "hook": "Rejected by 3 entrance exams and some 30 job applications, he founded Alibaba with 18 people in a Hangzhou apartment in 1999 and took it to a record $25 billion IPO", "story": "jackma-1999"},
+   {"name": "Oprah Winfrey", "years": "1954 — ", "hook": "Abused and a mother at 14, pushed off the anchor desk, she took The Oprah Winfrey Show national on 8 September 1986 and held number one in daytime for 25 years", "story": "oprah-1986"},
   ]
  },
  {
@@ -3136,6 +3163,7 @@ LEADERS_EN = [
    {"name": "Tu Youyou", "years": "1930 — ", "hook": "From a line in a 1,600-year-old prescription book she found the malaria drug artemisinin in 1971, in extract sample 191", "story": "youyou-1971"},
    {"name": "Sergei Korolev", "years": "1907 — 1966", "hook": "Back from a Kolyma gold mine, he put Sputnik 1 into orbit on an R-7 rocket in 1957", "story": "korolev-1957"},
    {"name": "Barry Marshall", "years": "1951 — ", "hook": "He drank a broth of H. pylori to prove that ulcers are an infection", "story": "bmarshall-1984"},
+   {"name": "Jane Goodall", "years": "1934 — 2025", "hook": "With no degree she went to Gombe and on 4 November 1960 watched a chimpanzee fish for termites with a grass stem, breaking the definition of man the tool-maker", "story": "goodall-1960"},
   ]
  },
  {
@@ -3327,6 +3355,8 @@ LEADERS_EN = [
    {"name": "Cesar Chavez", "years": "1927 — 1993", "hook": "He led the Delano grape strike in 1965 and fasted 25 days in 1968 to hold his movement to nonviolence", "story": "chavez-1968"},
    {"name": "Jeon Bong-jun", "years": "1855 — 1895", "hook": "From 1,000 at Gobu in 1894 to 10,000 at Baeksan, he led the Donghak Peasant Revolution and was hanged in 1895", "story": "jeonbongjun-1894"},
    {"name": "Steve Biko", "years": "1946 — 1977", "hook": "He said &lsquo;black is beautiful&rsquo; and led Black Consciousness until he died in police custody in 1977, aged 30", "story": "biko-1977"},
+   {"name": "Ruth Bader Ginsburg", "years": "1933 — 2020", "hook": "Turned down by every law firm, she built the ACLU Women&rsquo;s Rights Project, won 5 of 6 Supreme Court arguments and in 1993 became the second woman justice", "story": "ginsburg-1993"},
+   {"name": "Elie Wiesel", "years": "1928 — 2016", "hook": "Deported to Auschwitz at 15, tattooed A-7713, he broke 10 years of silence with Night and received the Nobel Peace Prize in 1986", "story": "wiesel-1986"},
   ]
  }
 ]
