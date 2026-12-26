@@ -50,7 +50,7 @@ jobs:
           git commit -m "chore: publish ${TODAY} story"
           git push origin main
 
- - name: Wait for deploy
+      - name: Wait for deploy
         run: sleep 90
 
       - name: Dispatch newsletter
