@@ -891,6 +891,31 @@ LINEUP = [
     "years": "1890 — 1973",
     "hook": "아버지를 잃고 7학년에 학교를 그만두고 1차대전 26승의 ‘에이스’가 됐으며, 1927년 자동차회사 파산으로 빚 25만 달러를 떠안고도 1942년 태평양에서 24일을 표류한 뒤 동부항공을 일으켰다"
    },
+   {
+    "name": "리 아이아코카",
+    "years": "1924 — 2019",
+    "hook": "포드에서 해고된 54세, 크라이슬러를 맡아 정부 보증 대출 15억 달러를 이끌어내고 1년 반 만에 흑자로 돌려놓았다"
+   },
+   {
+    "name": "마사루 이부카",
+    "years": "1908 — 1997",
+    "hook": "불탄 백화점 3층에서 38세에 20여 명과 도쿄통신공업(훗날 소니)을 세워 트랜지스터 라디오로 세계 시장을 열었다"
+   },
+   {
+    "name": "데이브 토머스",
+    "years": "1932 — 2002",
+    "hook": "고등학교 중퇴, 딸의 이름을 건 웬디스 1호점을 1969년 콜럼버스에 열었다"
+   },
+   {
+    "name": "프레드 스미스",
+    "years": "1944 — 2025",
+    "hook": "1973년 멤피스에서 14대의 제트기와 상자 186개로 첫날 밤을 시작해 하룻밤 배송을 만들었다"
+   },
+   {
+    "name": "조르조 아르마니",
+    "years": "1934 — 2025",
+    "hook": "41살에 첫 회사를 세워 재킷의 어깨를 풀고, 남성 양복의 구조를 여성에게 옮긴 디자이너"
+   },
   ]
  },
  {
@@ -1785,6 +1810,31 @@ LINEUP = [
     "years": "1906 — 1972",
     "hook": "‘교수 부인은 채용하지 않는다’는 근친 채용 금지 규정 아래 30년 가까이 무급으로 연구해 1949년 원자핵 껍질 모형을 세우고 1963년 노벨 물리학상을 받은 2번째 여성 물리학자"
    },
+   {
+    "name": "앨버트 세이빈",
+    "years": "1906 — 1993",
+    "hook": "약독화 경구 소아마비 백신을 만들어 7,700만 명이 삼켰고, 특허를 내지 않았다"
+   },
+   {
+    "name": "조슬린 벨 버넬",
+    "years": "1943 — ",
+    "hook": "24살에 기록지 더미에서 1억분의 1초의 펄서 신호를 찾아냈다"
+   },
+   {
+    "name": "투유유",
+    "years": "1930 — ",
+    "hook": "1,600년 된 처방집의 한 구절에서 착안해 1971년 191번째 추출물로 말라리아 약 청호소를 찾았다"
+   },
+   {
+    "name": "세르게이 코롤료프",
+    "years": "1907 — 1966",
+    "hook": "코리마의 금광에서 살아 돌아와 1957년 R-7으로 스푸트니크 1호를 궤도에 올렸다"
+   },
+   {
+    "name": "배리 마셜",
+    "years": "1951 — ",
+    "hook": "헬리코박터 배양액을 스스로 마셔 위염을 일으키고 위궤양이 세균병임을 증명했다"
+   },
   ]
  },
  {
@@ -2673,6 +2723,31 @@ LINEUP = [
     "years": "1940 — 1994",
     "hook": "4세에 소아마비로 왼쪽 다리를 잃고 12세까지 보조기를 찼으나, 1960년 로마 올림픽 100m·200m·4×100m 계주를 모두 이겨 한 대회에서 금메달 3개를 딴 첫 미국 여성이 됐다"
    },
+   {
+    "name": "골다 메이어",
+    "years": "1898 — 1978",
+    "hook": "71세에 이스라엘 총리가 되어 욤키푸르 전쟁을 겪고, 1974년 ‘5년이면 충분하다’며 물러났다"
+   },
+   {
+    "name": "말콤 X",
+    "years": "1925 — 1965",
+    "hook": "찰스타운 교도소에서 네이션 오브 이슬람에 들어가 12년간 대변인으로, 1964년 메카 순례 뒤 ‘엘하지 말릭 엘샤바즈’가 됐다"
+   },
+   {
+    "name": "세사르 차베스",
+    "years": "1927 — 1993",
+    "hook": "1965년 델라노 포도 파업을 이끌고 1968년 25일간 단식으로 비폭력을 다시 다졌다"
+   },
+   {
+    "name": "전봉준",
+    "years": "1855 — 1895",
+    "hook": "1894년 고부의 1,000명에서 백산 1만 명까지, 동학농민전쟁을 이끌다 1895년 교수형에 처해졌다"
+   },
+   {
+    "name": "스티브 비코",
+    "years": "1946 — 1977",
+    "hook": "‘검은 것은 아름답다’를 외치며 흑인 의식을 이끌다 1977년 경찰 구치 중 30세로 숨졌다"
+   },
   ]
  }
 ]
@@ -2864,6 +2939,11 @@ LEADERS_EN = [
    {"name": "Herb Kelleher", "years": "1931 — 2019", "hook": "A Texas lawyer who kept his client&rsquo;s airline alive through 4 years of lawsuits and saw Southwest&rsquo;s first flights take off on 18 June 1971; one aircraft type, low fares and employees first brought 35 straight profitable years", "story": "kelleher-1971"},
    {"name": "Andy Grove", "years": "1936 — 2016", "hook": "Born in Budapest in 1936, he crossed the Hungarian border alone in 1956; as Intel&rsquo;s president in 1985&ndash;86 he gave up the founding memory business, rebuilt the company around the microprocessor and was named Time&rsquo;s Man of the Year in 1997", "story": "grove-1986"},
    {"name": "Eddie Rickenbacker", "years": "1890 — 1973", "hook": "He left the seventh grade when his father died and became the 26-victory ace of World War I; after his car company went bankrupt in 1927 leaving him $250,000 in debt, he drifted 24 days in the Pacific in 1942 and built Eastern Air Lines", "story": "rickenbacker-1942"},
+   {"name": "Lee Iacocca", "years": "1924 — 2019", "hook": "Fired by Ford at 54, he took over Chrysler, won a $1.5 billion federal loan guarantee and turned it to profit within 18 months", "story": "iacocca-1978"},
+   {"name": "Masaru Ibuka", "years": "1908 — 1997", "hook": "At 38, on the burnt third floor of a department store, he started Tokyo Tsushin Kogyo, later Sony, with about 20 people", "story": "ibuka-1946"},
+   {"name": "Dave Thomas", "years": "1932 — 2002", "hook": "A high-school dropout who opened the first Wendy&rsquo;s in Columbus in 1969, named after his daughter", "story": "dthomas-1969"},
+   {"name": "Fred Smith", "years": "1944 — 2025", "hook": "On the first night in 1973, 14 jets carried 186 packages &mdash; the start of FedEx&rsquo;s overnight delivery", "story": "fsmith-1973"},
+   {"name": "Giorgio Armani", "years": "1934 — 2025", "hook": "At 41 he founded his own house, loosened the jacket shoulder and brought men&rsquo;s tailoring to women", "story": "armani-1975"},
   ]
  },
  {
@@ -3051,6 +3131,11 @@ LEADERS_EN = [
    {"name": "Nettie Stevens", "years": "1861 — 1912", "hook": "A schoolteacher who entered Stanford at 35 and took her PhD at Bryn Mawr in 1903; in Studies in Spermatogenesis (1905) she showed 20 large chromosomes in the female mealworm and 19 plus 1 small in the male, evidence that chromosomes decide sex", "story": "stevens-1905"},
    {"name": "Marie Tharp", "years": "1920 — 2006", "hook": "Barred from research ships, she drew the Atlantic floor by hand from soundings sent back to the lab and produced the first physiographic map of the North Atlantic in 1957; the rift valley dismissed as &lsquo;girl talk&rsquo; became evidence for continental drift", "story": "tharp-1957"},
    {"name": "Maria Goeppert Mayer", "years": "1906 — 1972", "hook": "Under anti-nepotism rules that kept a professor&rsquo;s wife off the faculty, she worked nearly 30 years without pay, set out the nuclear shell model in 1949 and won the 1963 Nobel Prize in Physics as the second woman to do so", "story": "mayer-1963"},
+   {"name": "Albert Sabin", "years": "1906 — 1993", "hook": "He made the oral polio vaccine that 77 million Americans swallowed, and never patented it", "story": "asabin-1960"},
+   {"name": "Jocelyn Bell Burnell", "years": "1943 — ", "hook": "At 24 she spotted a pulsar signal on a strip chart &mdash; one part in 100 million", "story": "bellburnell-1967"},
+   {"name": "Tu Youyou", "years": "1930 — ", "hook": "From a line in a 1,600-year-old prescription book she found the malaria drug artemisinin in 1971, in extract sample 191", "story": "youyou-1971"},
+   {"name": "Sergei Korolev", "years": "1907 — 1966", "hook": "Back from a Kolyma gold mine, he put Sputnik 1 into orbit on an R-7 rocket in 1957", "story": "korolev-1957"},
+   {"name": "Barry Marshall", "years": "1951 — ", "hook": "He drank a broth of H. pylori to prove that ulcers are an infection", "story": "bmarshall-1984"},
   ]
  },
  {
@@ -3237,6 +3322,11 @@ LEADERS_EN = [
    {"name": "Viktor Frankl", "years": "1905 — 1997", "hook": "He lost his parents, brother and wife in 4 Nazi camps, wrote Man&rsquo;s Search for Meaning in 9 days in 1946 and left the line that everything can be taken from a man but the last freedom, and died in 1997 at 92", "story": "frankl-1946"},
    {"name": "Kim Dae-jung", "years": "1924 — 2009", "hook": "Born on Hauido in 1924, he lost the 1971 election with 45.25%, survived a Tokyo kidnapping and a death sentence, won the first peaceful transfer of power in 1997 and signed the Pyongyang declaration of 15 June 2000 before the Nobel Peace Prize", "story": "kimdaejung-2000"},
    {"name": "Wilma Rudolph", "years": "1940 — 1994", "hook": "She lost the use of her left leg to polio at 4 and wore a brace until 12, yet at the 1960 Rome Olympics she won the 100m, the 200m and the 4 &times; 100m relay &mdash; the first American woman to win 3 gold medals at one Games", "story": "rudolph-1960"},
+   {"name": "Golda Meir", "years": "1898 — 1978", "hook": "At 71 she became prime minister of Israel, led it through the Yom Kippur War, and in 1974 said five years were sufficient", "story": "meir-1974"},
+   {"name": "Malcolm X", "years": "1925 — 1965", "hook": "He joined the Nation of Islam in prison, spoke for it for 12 years, and returned from Mecca in 1964 as el-Hajj Malik el-Shabazz", "story": "malcolmx-1964"},
+   {"name": "Cesar Chavez", "years": "1927 — 1993", "hook": "He led the Delano grape strike in 1965 and fasted 25 days in 1968 to hold his movement to nonviolence", "story": "chavez-1968"},
+   {"name": "Jeon Bong-jun", "years": "1855 — 1895", "hook": "From 1,000 at Gobu in 1894 to 10,000 at Baeksan, he led the Donghak Peasant Revolution and was hanged in 1895", "story": "jeonbongjun-1894"},
+   {"name": "Steve Biko", "years": "1946 — 1977", "hook": "He said &lsquo;black is beautiful&rsquo; and led Black Consciousness until he died in police custody in 1977, aged 30", "story": "biko-1977"},
   ]
  }
 ]
