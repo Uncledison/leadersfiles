@@ -881,6 +881,16 @@ LINEUP = [
     "years": "1931 — 2019",
     "hook": "변호사로 텍사스에 내려와 고객의 아이디어로 세운 항공사를 경쟁사 소송 4년 끝에 1971년 6월 18일 첫 비행으로 띄워, 보잉 737 단일 기종과 저요금, 직원 우선 경영으로 35년 연속 흑자를 냈다"
    },
+   {
+    "name": "앤디 그로브",
+    "years": "1936 — 2016",
+    "hook": "1936년 부다페스트에서 태어나 1956년 헝가리 혁명 때 홀로 국경을 넘어 미국에 닿았고, 인텔 사장으로서 1985~86년 창업 사업인 메모리를 버리고 마이크로프로세서로 회사를 다시 세워 1997년 타임 ‘올해의 인물’이 됐다"
+   },
+   {
+    "name": "에디 리켄배커",
+    "years": "1890 — 1973",
+    "hook": "아버지를 잃고 7학년에 학교를 그만두고 1차대전 26승의 ‘에이스’가 됐으며, 1927년 자동차회사 파산으로 빚 25만 달러를 떠안고도 1942년 태평양에서 24일을 표류한 뒤 동부항공을 일으켰다"
+   },
   ]
  },
  {
@@ -1765,6 +1775,16 @@ LINEUP = [
     "years": "1861 — 1912",
     "hook": "교사로 여러 해를 지내다 35세에 스탠퍼드에 들어가 1903년 브린마에서 박사가 됐고, 1905년 《정자형성 연구》에서 거저리 암컷의 큰 염색체 20개와 수컷의 큰 것 19개·작은 것 1개를 밝혀 성이 염색체로 정해진다는 증거를 냈다"
    },
+   {
+    "name": "마리 사프",
+    "years": "1920 — 2006",
+    "hook": "여성이 연구선에 탈 수 없던 시절, 배가 보내온 음향 자료로 대서양 바닥을 손으로 그려 1957년 북대서양 해저 지형도를 냈고, ‘여자 소리’로 무시당한 열곡이 대륙 이동의 증거가 됐다"
+   },
+   {
+    "name": "마리아 괴퍼트 메이어",
+    "years": "1906 — 1972",
+    "hook": "‘교수 부인은 채용하지 않는다’는 근친 채용 금지 규정 아래 30년 가까이 무급으로 연구해 1949년 원자핵 껍질 모형을 세우고 1963년 노벨 물리학상을 받은 2번째 여성 물리학자"
+   },
   ]
  },
  {
@@ -2648,6 +2668,11 @@ LINEUP = [
     "years": "1924 — 2009",
     "hook": "1924년 하의도에서 태어나 1971년 대선에 45.25%로 패하고 도쿄 납치와 사형 선고, 옥살이를 견딘 뒤, 1997년 첫 평화적 정권교체로 대통령이 되어 2000년 6월 15일 평양 정상회담과 노벨 평화상을 이뤘다"
    },
+   {
+    "name": "윌마 루돌프",
+    "years": "1940 — 1994",
+    "hook": "4세에 소아마비로 왼쪽 다리를 잃고 12세까지 보조기를 찼으나, 1960년 로마 올림픽 100m·200m·4×100m 계주를 모두 이겨 한 대회에서 금메달 3개를 딴 첫 미국 여성이 됐다"
+   },
   ]
  }
 ]
@@ -2837,6 +2862,8 @@ LEADERS_EN = [
    {"name": "Isambard Kingdom Brunel", "years": "1806 — 1859", "hook": "An engineer&rsquo;s son from Portsmouth who barely survived the Thames Tunnel collapse of 1828, he designed the Clifton Suspension Bridge, pushed the 7-foot broad gauge on the Great Western Railway and built three Atlantic steamships; on 5 September 1859 he was photographed on the deck of the Great Eastern, had a stroke two hours later and died on 15 September at 53, and in 1866 that ship laid the Atlantic telegraph cable", "story": "brunel-1859"},
    {"name": "Katharine Graham", "years": "1917 — 2001", "hook": "With no experience of running a newspaper, she took over The Washington Post after her husband&rsquo;s suicide in 1963, printed the Pentagon Papers on 18 June 1971 and won in the Supreme Court, then won a Pulitzer for Watergate", "story": "graham-1971"},
    {"name": "Herb Kelleher", "years": "1931 — 2019", "hook": "A Texas lawyer who kept his client&rsquo;s airline alive through 4 years of lawsuits and saw Southwest&rsquo;s first flights take off on 18 June 1971; one aircraft type, low fares and employees first brought 35 straight profitable years", "story": "kelleher-1971"},
+   {"name": "Andy Grove", "years": "1936 — 2016", "hook": "Born in Budapest in 1936, he crossed the Hungarian border alone in 1956; as Intel&rsquo;s president in 1985&ndash;86 he gave up the founding memory business, rebuilt the company around the microprocessor and was named Time&rsquo;s Man of the Year in 1997", "story": "grove-1986"},
+   {"name": "Eddie Rickenbacker", "years": "1890 — 1973", "hook": "He left the seventh grade when his father died and became the 26-victory ace of World War I; after his car company went bankrupt in 1927 leaving him $250,000 in debt, he drifted 24 days in the Pacific in 1942 and built Eastern Air Lines", "story": "rickenbacker-1942"},
   ]
  },
  {
@@ -3022,6 +3049,8 @@ LEADERS_EN = [
    {"name": "Satyendra Nath Bose", "years": "1894 — 1974", "hook": "First in mathematics at Calcutta, he became a lecturer at Dacca in 1921; when a journal rejected his paper on Planck&rsquo;s law he mailed it to Einstein on 4 June 1924, Einstein translated it, and from that way of counting indistinguishable particles came Bose&ndash;Einstein statistics, the boson and the condensate; nominated 11 times for the Nobel Prize between 1956 and 1972, he won none and died in 1974 at 80", "story": "bose-1924"},
    {"name": "Vera Rubin", "years": "1928 — 2016", "hook": "Graduated from Vassar in 1948 and turned away from Princeton as a woman, she became Palomar&rsquo;s first woman observer in 1965 and in June 1980 published the rotation curves of 21 spiral galaxies in the Astrophysical Journal, writing that non-luminous matter must exist beyond the optical galaxy; she died in 2016 at 88 and in 2019 the great survey telescope in Chile was renamed after her", "story": "rubin-1980"},
    {"name": "Nettie Stevens", "years": "1861 — 1912", "hook": "A schoolteacher who entered Stanford at 35 and took her PhD at Bryn Mawr in 1903; in Studies in Spermatogenesis (1905) she showed 20 large chromosomes in the female mealworm and 19 plus 1 small in the male, evidence that chromosomes decide sex", "story": "stevens-1905"},
+   {"name": "Marie Tharp", "years": "1920 — 2006", "hook": "Barred from research ships, she drew the Atlantic floor by hand from soundings sent back to the lab and produced the first physiographic map of the North Atlantic in 1957; the rift valley dismissed as &lsquo;girl talk&rsquo; became evidence for continental drift", "story": "tharp-1957"},
+   {"name": "Maria Goeppert Mayer", "years": "1906 — 1972", "hook": "Under anti-nepotism rules that kept a professor&rsquo;s wife off the faculty, she worked nearly 30 years without pay, set out the nuclear shell model in 1949 and won the 1963 Nobel Prize in Physics as the second woman to do so", "story": "mayer-1963"},
   ]
  },
  {
@@ -3207,6 +3236,7 @@ LEADERS_EN = [
    {"name": "Matthew Henson", "years": "1866 — 1955", "hook": "A sharecropper&rsquo;s son from Maryland who went to sea at twelve, met Robert Peary in a Washington clothing store in 1887 and sailed on seven Arctic expeditions; on 6 April 1909 he was one of six men to reach the North Pole and said his was the first footprint there, yet came home to 23 years at the New York customs house, and was reinterred at Arlington in 1988", "story": "henson-1909"},
    {"name": "Viktor Frankl", "years": "1905 — 1997", "hook": "He lost his parents, brother and wife in 4 Nazi camps, wrote Man&rsquo;s Search for Meaning in 9 days in 1946 and left the line that everything can be taken from a man but the last freedom, and died in 1997 at 92", "story": "frankl-1946"},
    {"name": "Kim Dae-jung", "years": "1924 — 2009", "hook": "Born on Hauido in 1924, he lost the 1971 election with 45.25%, survived a Tokyo kidnapping and a death sentence, won the first peaceful transfer of power in 1997 and signed the Pyongyang declaration of 15 June 2000 before the Nobel Peace Prize", "story": "kimdaejung-2000"},
+   {"name": "Wilma Rudolph", "years": "1940 — 1994", "hook": "She lost the use of her left leg to polio at 4 and wore a brace until 12, yet at the 1960 Rome Olympics she won the 100m, the 200m and the 4 &times; 100m relay &mdash; the first American woman to win 3 gold medals at one Games", "story": "rudolph-1960"},
   ]
  }
 ]
