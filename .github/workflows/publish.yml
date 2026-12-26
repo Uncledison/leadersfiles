@@ -49,3 +49,13 @@ jobs:
           git add -A
           git commit -m "chore: publish ${TODAY} story"
           git push origin main
+
+ - name: Wait for deploy
+        run: sleep 90
+
+      - name: Dispatch newsletter
+        env:
+          DISPATCH_SECRET: ${{ secrets.DISPATCH_SECRET }}
+        run: |
+          curl -fsS -X POST "https://leaders.uncledison.com/api/dispatch" \
+            -H "Authorization: Bearer ${DISPATCH_SECRET}"
