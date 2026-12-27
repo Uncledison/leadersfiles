@@ -931,6 +931,16 @@ LINEUP = [
     "years": "1957 — ",
     "hook": "재일 한국인 소년이 16살에 미국으로 건너가 1981년 24살에 후쿠오카의 작은 사무실에서 소프트뱅크를 세우고, 닷컴 버블에서 700억 달러를 잃고도 아이폰과 ARM으로 다시 일어섰다"
    },
+   {
+    "name": "고든 무어",
+    "years": "1929 — 2023",
+    "hook": "쇼클리 연구소를 나온 ‘8인’의 한 사람이 1965년 ‘무어의 법칙’을 남기고, 1968년 39살에 노이스와 인텔을 세웠다"
+   },
+   {
+    "name": "체스터 칼슨",
+    "years": "1906 — 1968",
+    "hook": "1938년 ‘10-22-38 ASTORIA’를 마른 가루로 찍어낸 발명가가 20곳 넘는 회사에서 거절당한 뒤 1959년 제록스 914로 복사 시대를 열었다"
+   },
   ]
  },
  {
@@ -1865,6 +1875,16 @@ LINEUP = [
     "years": "1951 — 2012",
     "hook": "테니스 선수를 꿈꾸다 물리학으로 돌아선 여성이 1977년 스탠퍼드 학생 신문 1면의 NASA 공고를 보고 지원해 1983년 6월 18일 미국 첫 여성 우주비행사가 됐다"
    },
+   {
+    "name": "로절린 옐로",
+    "years": "1921 — 2011",
+    "hook": "여성이라는 이유로 대학원 문이 닫혔던 물리학자가 브롱크스에서 방사면역측정법을 만들고 1977년 노벨 생리의학상을 받았다"
+   },
+   {
+    "name": "잉에 레만",
+    "years": "1888 — 1993",
+    "hook": "1929년 뉴질랜드 지진이 남긴 그림자 속 P파를 분석해 1936년 48살에 지구의 고체 내핵을 찾아냈고, 1971년 윌리엄 보위 메달을 받은 첫 여성이 됐다"
+   },
   ]
  },
  {
@@ -2798,6 +2818,11 @@ LINEUP = [
     "years": "1906 — 1975",
     "hook": "세인트루이스 뒷골목의 소녀가 1925년 10월 2일 파리 《레뷔 네그르》로 스타가 되고, 레지스탕스로 싸운 뒤 1963년 워싱턴 행진에서 연설한 유일한 여성이 됐다"
    },
+   {
+    "name": "바버라 조던",
+    "years": "1936 — 1996",
+    "hook": "텍사스 상원에서 하루 주지사 권한대행을 지낸 여성이 1974년 닉슨 탄핵 청문회에서 헌법을 증언하고 1976년 민주당 전당대회 기조연설의 첫 여성·첫 흑인이 됐다"
+   },
   ]
  }
 ]
@@ -2997,6 +3022,8 @@ LEADERS_EN = [
    {"name": "Jack Ma", "years": "1964 — ", "hook": "Rejected by 3 entrance exams and some 30 job applications, he founded Alibaba with 18 people in a Hangzhou apartment in 1999 and took it to a record $25 billion IPO", "story": "jackma-1999"},
    {"name": "Oprah Winfrey", "years": "1954 — ", "hook": "Abused and a mother at 14, pushed off the anchor desk, she took The Oprah Winfrey Show national on 8 September 1986 and held number one in daytime for 25 years", "story": "oprah-1986"},
    {"name": "Masayoshi Son", "years": "1957 — ", "hook": "A Zainichi Korean boy went to the US at 16 and founded SoftBank at 24 in 1981; after losing $70 billion in the dot-com crash he rose again with the iPhone and ARM", "story": "masayoshison-1981"},
+   {"name": "Gordon Moore", "years": "1929 — 2023", "hook": "One of the &lsquo;traitorous eight&rsquo; who left Shockley, he wrote &lsquo;Moore&rsquo;s Law&rsquo; in 1965 and founded Intel with Noyce at 39 in 1968", "story": "moore-1968"},
+   {"name": "Chester Carlson", "years": "1906 — 1968", "hook": "He printed &lsquo;10-22-38 ASTORIA&rsquo; in dry powder in 1938, was turned down by more than 20 companies, and in 1959 opened the age of the copier with the Xerox 914", "story": "carlson-1938"},
   ]
  },
  {
@@ -3192,6 +3219,8 @@ LEADERS_EN = [
    {"name": "Jane Goodall", "years": "1934 — 2025", "hook": "With no degree she went to Gombe and on 4 November 1960 watched a chimpanzee fish for termites with a grass stem, breaking the definition of man the tool-maker", "story": "goodall-1960"},
    {"name": "Norman Borlaug", "years": "1914 — 2009", "hook": "A farm boy from Iowa who failed his university entrance exam in 1933 bred the semi-dwarf wheat of the Green Revolution in Mexico and received the Nobel Peace Prize in 1970", "story": "borlaug-1944"},
    {"name": "Sally Ride", "years": "1951 — 2012", "hook": "A girl who dreamed of tennis went back to physics, answered a NASA notice in the Stanford newspaper in 1977, and on 18 June 1983 became the first American woman in space", "story": "ride-1983"},
+   {"name": "Rosalyn Yalow", "years": "1921 — 2011", "hook": "Turned away from graduate school as a woman, she built radioimmunoassay in a Bronx hospital laboratory and won the 1977 Nobel Prize in Physiology or Medicine", "story": "yalow-1959"},
+   {"name": "Inge Lehmann", "years": "1888 — 1993", "hook": "Analysing P-waves from the 1929 New Zealand earthquake, she found the Earth&rsquo;s solid inner core at 48 in 1936 and in 1971 became the first woman to win the William Bowie Medal", "story": "lehmann-1936"},
   ]
  },
  {
@@ -3387,6 +3416,7 @@ LEADERS_EN = [
    {"name": "Elie Wiesel", "years": "1928 — 2016", "hook": "Deported to Auschwitz at 15, tattooed A-7713, he broke 10 years of silence with Night and received the Nobel Peace Prize in 1986", "story": "wiesel-1986"},
    {"name": "Lech Wałęsa", "years": "1943 — ", "hook": "A sacked electrician climbed the fence of the Gdańsk Shipyard on 14 August 1980, led a strike and founded Solidarity, 10 million strong; Nobel Peace Prize 1983, first directly elected president in 1990", "story": "walesa-1980"},
    {"name": "Josephine Baker", "years": "1906 — 1975", "hook": "A girl from a St. Louis back street became a star in Paris on 2 October 1925, fought for the Resistance, and was the only woman to speak at the March on Washington in 1963", "story": "baker-1925"},
+   {"name": "Barbara Jordan", "years": "1936 — 1996", "hook": "She served one day as acting governor of Texas, testified for the Constitution in the 1974 Nixon impeachment hearings and in 1976 became the first woman and first Black keynote speaker at a Democratic National Convention", "story": "jordan-1974"},
   ]
  }
 ]
