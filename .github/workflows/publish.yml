@@ -3,7 +3,7 @@ name: Daily Publish Story
 on:
   schedule:
     # UTC 23:45 = KST(한국 시간) 매일 오전 08:45 시작 (+0~30분 랜덤 → 08:45~09:15 발행)
-    - cron: '45 23 * * *'
+    - cron: '23 23 * * *'
   workflow_dispatch:
 
 permissions:
