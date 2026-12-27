@@ -941,6 +941,16 @@ LINEUP = [
     "years": "1906 — 1968",
     "hook": "1938년 ‘10-22-38 ASTORIA’를 마른 가루로 찍어낸 발명가가 20곳 넘는 회사에서 거절당한 뒤 1959년 제록스 914로 복사 시대를 열었다"
    },
+   {
+    "name": "폴 갤빈",
+    "years": "1895 — 1959",
+    "hook": "축전지 회사를 두 번 문 닫고 750달러 경매로 일어나 1930년 110달러 자동차 라디오 ‘모토로라’를 만들고 대공황 속에서 회사를 살렸다"
+   },
+   {
+    "name": "켄 올슨",
+    "years": "1926 — 2011",
+    "hook": "1957년 7만 달러로 메이너드의 옛 방직 공장에서 DEC를 세워 1965년 1만 8,000달러 PDP-8로 미니컴퓨터 시대를 열었고, 1980년대 세계 2위 컴퓨터 회사까지 키웠다"
+   },
   ]
  },
  {
@@ -1885,6 +1895,11 @@ LINEUP = [
     "years": "1888 — 1993",
     "hook": "1929년 뉴질랜드 지진이 남긴 그림자 속 P파를 분석해 1936년 48살에 지구의 고체 내핵을 찾아냈고, 1971년 윌리엄 보위 메달을 받은 첫 여성이 됐다"
    },
+   {
+    "name": "유카와 히데키",
+    "years": "1907 — 1981",
+    "hook": "1935년 28살에 전자의 200배 무게인 중간자를 예언해 원자핵의 힘을 설명했고, 1947년 파이온 발견으로 입증돼 1949년 일본인 최초의 노벨 물리학상을 받았다"
+   },
   ]
  },
  {
@@ -2823,6 +2838,16 @@ LINEUP = [
     "years": "1936 — 1996",
     "hook": "텍사스 상원에서 하루 주지사 권한대행을 지낸 여성이 1974년 닉슨 탄핵 청문회에서 헌법을 증언하고 1976년 민주당 전당대회 기조연설의 첫 여성·첫 흑인이 됐다"
    },
+   {
+    "name": "셜리 치점",
+    "years": "1924 — 2005",
+    "hook": "‘Unbought and Unbossed’를 구호로 1968년 미국 의회 최초의 흑인 여성 의원이 됐고, 1972년 주요 정당 대선 경선에 나선 첫 흑인 여성 후보가 됐다"
+   },
+   {
+    "name": "코피 아난",
+    "years": "1938 — 2018",
+    "hook": "유엔 직원에서 사하라 이남 아프리카 첫 유엔 사무총장이 되어 밀레니엄 개발목표와 ‘보호할 책임’을 추진했고 2001년 노벨 평화상을 받았다"
+   },
   ]
  }
 ]
@@ -3024,6 +3049,8 @@ LEADERS_EN = [
    {"name": "Masayoshi Son", "years": "1957 — ", "hook": "A Zainichi Korean boy went to the US at 16 and founded SoftBank at 24 in 1981; after losing $70 billion in the dot-com crash he rose again with the iPhone and ARM", "story": "masayoshison-1981"},
    {"name": "Gordon Moore", "years": "1929 — 2023", "hook": "One of the &lsquo;traitorous eight&rsquo; who left Shockley, he wrote &lsquo;Moore&rsquo;s Law&rsquo; in 1965 and founded Intel with Noyce at 39 in 1968", "story": "moore-1968"},
    {"name": "Chester Carlson", "years": "1906 — 1968", "hook": "He printed &lsquo;10-22-38 ASTORIA&rsquo; in dry powder in 1938, was turned down by more than 20 companies, and in 1959 opened the age of the copier with the Xerox 914", "story": "carlson-1938"},
+   {"name": "Paul Galvin", "years": "1895 — 1959", "hook": "He lost two battery businesses, bought back one piece for $750 in 1928, and in 1930 saved his company with the $110 Motorola car radio", "story": "galvin-1930"},
+   {"name": "Ken Olsen", "years": "1926 — 2011", "hook": "With $70,000 and an old wool mill in Maynard he founded DEC in 1957 and opened the minicomputer age with the $18,000 PDP-8 in 1965", "story": "olsen-1957"},
   ]
  },
  {
@@ -3221,6 +3248,7 @@ LEADERS_EN = [
    {"name": "Sally Ride", "years": "1951 — 2012", "hook": "A girl who dreamed of tennis went back to physics, answered a NASA notice in the Stanford newspaper in 1977, and on 18 June 1983 became the first American woman in space", "story": "ride-1983"},
    {"name": "Rosalyn Yalow", "years": "1921 — 2011", "hook": "Turned away from graduate school as a woman, she built radioimmunoassay in a Bronx hospital laboratory and won the 1977 Nobel Prize in Physiology or Medicine", "story": "yalow-1959"},
    {"name": "Inge Lehmann", "years": "1888 — 1993", "hook": "Analysing P-waves from the 1929 New Zealand earthquake, she found the Earth&rsquo;s solid inner core at 48 in 1936 and in 1971 became the first woman to win the William Bowie Medal", "story": "lehmann-1936"},
+   {"name": "Hideki Yukawa", "years": "1907 — 1981", "hook": "At 28 he predicted a meson 200 times the mass of the electron to explain the nuclear force; the pion&rsquo;s discovery in 1947 brought him Japan&rsquo;s first Nobel Prize in 1949", "story": "yukawa-1935"},
   ]
  },
  {
@@ -3417,6 +3445,8 @@ LEADERS_EN = [
    {"name": "Lech Wałęsa", "years": "1943 — ", "hook": "A sacked electrician climbed the fence of the Gdańsk Shipyard on 14 August 1980, led a strike and founded Solidarity, 10 million strong; Nobel Peace Prize 1983, first directly elected president in 1990", "story": "walesa-1980"},
    {"name": "Josephine Baker", "years": "1906 — 1975", "hook": "A girl from a St. Louis back street became a star in Paris on 2 October 1925, fought for the Resistance, and was the only woman to speak at the March on Washington in 1963", "story": "baker-1925"},
    {"name": "Barbara Jordan", "years": "1936 — 1996", "hook": "She served one day as acting governor of Texas, testified for the Constitution in the 1974 Nixon impeachment hearings and in 1976 became the first woman and first Black keynote speaker at a Democratic National Convention", "story": "jordan-1974"},
+   {"name": "Shirley Chisholm", "years": "1924 — 2005", "hook": "Under the slogan &lsquo;Unbought and Unbossed&rsquo; she became the first Black woman elected to Congress in 1968 and in 1972 the first Black woman to seek a major party&rsquo;s presidential nomination", "story": "chisholm-1968"},
+   {"name": "Kofi Annan", "years": "1938 — 2018", "hook": "From UN staff member to the first Secretary-General from sub-Saharan Africa, he pushed the Millennium Development Goals, the Global Fund for AIDS and the &lsquo;responsibility to protect&rsquo; and shared the 2001 Nobel Peace Prize", "story": "annan-1996"},
   ]
  }
 ]
