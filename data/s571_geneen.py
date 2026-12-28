@@ -108,7 +108,7 @@ STORY = {
       <li>Wikipedia, &lsquo;Church Committee&rsquo; &mdash; 1975년 미 상원의 ITT-칠레 관련 조사. https://en.wikipedia.org/wiki/Church_Committee</li>
       <li>Wikipedia, &lsquo;Salvador Allende&rsquo; &mdash; 1970년 칠레 대통령, 1973년 쿠데타로 축출. https://en.wikipedia.org/wiki/Salvador_Allende</li>
       <li>Smithsonian Institution Archives, &lsquo;Harold Sydney Geneen (1910-1997)&rsquo;, SIA2008-1876 &mdash; Science Service Records, CC0 공개 흑백 사진(초상 원판). https://ids.si.edu/ids/manifest/SIA-SIA2008-1876</li>
-      <li>Wikipedia, &lsquo;Harold Geneen&rsquo; 영문판 인물 정보상자 &mdash; 1910.01.22~1997.11.21, 1956~1959년 Raytheon. https://en.wikipedia.org/wiki/Harold_Geneen</li>""",
+      <li>Wikipedia, &lsquo;Sheraton Hotels and Resorts&rsquo; &mdash; 1967~68년 ITT가 인수한 셰라톤 호텔 체인. https://en.wikipedia.org/wiki/Sheraton_Hotels_and_Resorts</li>
     'fine': """자료마다 조금씩 다른 세부가 있습니다.
 
 매출: ITT 공식 연혁은 7억 6,000만 달러(1960년 무렵)에서 170억 달러(1977년)로 적고, TIME(1972)은 1959년 취임 당시 매출을 7억 6,500만 달러로 적습니다. 위키백과는 1961년 7억 6,500만 달러라고 적습니다. 본문은 ‘약 7억 6,000만 달러’로 적었습니다.
@@ -231,7 +231,7 @@ STORY_EN = {
       <li>Wikipedia, &lsquo;Church Committee&rsquo; &mdash; the 1975 Senate inquiry touching on ITT and Chile. https://en.wikipedia.org/wiki/Church_Committee</li>
       <li>Wikipedia, &lsquo;Salvador Allende&rsquo; &mdash; President of Chile from 1970, overthrown in 1973. https://en.wikipedia.org/wiki/Salvador_Allende</li>
       <li>Smithsonian Institution Archives, &lsquo;Harold Sydney Geneen (1910-1997)&rsquo;, SIA2008-1876 &mdash; Science Service Records, CC0 black-and-white photograph (source of the portrait). https://ids.si.edu/ids/manifest/SIA-SIA2008-1876</li>
-      <li>Wikipedia, &lsquo;Harold Geneen&rsquo; infobox &mdash; 22 January 1910&ndash;21 November 1997, Raytheon 1956&ndash;1959. https://en.wikipedia.org/wiki/Harold_Geneen</li>""",
+      <li>Wikipedia, &lsquo;Sheraton Hotels and Resorts&rsquo; &mdash; the hotel chain ITT acquired in 1967&ndash;68. https://en.wikipedia.org/wiki/Sheraton_Hotels_and_Resorts</li>
     'fine': """Some details differ from source to source.
 
 Sales: ITT&rsquo;s official history gives $760 million around 1960 and $17 billion in 1977; TIME (1972) gives $765 million when Geneen became president in 1959; Wikipedia gives $765 million in 1961. This article uses &lsquo;about $760 million&rsquo;.
