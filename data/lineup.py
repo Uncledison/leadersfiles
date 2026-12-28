@@ -951,6 +951,16 @@ LINEUP = [
     "years": "1926 — 2011",
     "hook": "1957년 7만 달러로 메이너드의 옛 방직 공장에서 DEC를 세워 1965년 1만 8,000달러 PDP-8로 미니컴퓨터 시대를 열었고, 1980년대 세계 2위 컴퓨터 회사까지 키웠다"
    },
+   {
+    "name": "놀런 부시넬",
+    "years": "1943 — ",
+    "hook": "‘컴퓨터 스페이스’가 실패한 뒤 1972년 아타리를 세워 ‘퐁’으로 비디오 게임 산업을 열었고, 척 E. 치즈와 20개가 넘는 회사를 만들며 실패와 재기에 이어졌다"
+   },
+   {
+    "name": "후지사와 다케오",
+    "years": "1910 — 1988",
+    "hook": "간토 대지진으로 집안이 기울어 복사꾼에서 철강 영업사원으로 일어난 뒤 1949년 혼다에 합류해 1954년 도산 위기를 넘기고 ‘세계의 혼다’를 만들었다"
+   },
   ]
  },
  {
@@ -1900,6 +1910,16 @@ LINEUP = [
     "years": "1907 — 1981",
     "hook": "1935년 28살에 전자의 200배 무게인 중간자를 예언해 원자핵의 힘을 설명했고, 1947년 파이온 발견으로 입증돼 1949년 일본인 최초의 노벨 물리학상을 받았다"
    },
+   {
+    "name": "프레더릭 생어",
+    "years": "1918 — 2013",
+    "hook": "1955년 인슐린 51개 아미노산의 순서를 밝혀 1958년 노벨 화학상을 받았고, 1977년 ‘디디옥시’ 염기서열법으로 1980년 2번째 노벨 화학상을 받았다"
+   },
+   {
+    "name": "브누아 망델브로",
+    "years": "1924 — 2010",
+    "hook": "면화 가격과 해안선처럼 ‘거친’ 현상을 연구하다 1975년 ‘프랙털’을 명명했고, 만델브로 집합을 발견해 자연을 읽는 새로운 기하학을 세웠다"
+   },
   ]
  },
  {
@@ -2848,6 +2868,11 @@ LINEUP = [
     "years": "1938 — 2018",
     "hook": "유엔 직원에서 사하라 이남 아프리카 첫 유엔 사무총장이 되어 밀레니엄 개발목표와 ‘보호할 책임’을 추진했고 2001년 노벨 평화상을 받았다"
    },
+   {
+    "name": "바이어드 러스틴",
+    "years": "1912 — 1987",
+    "hook": "1953년 동성애 혐의 체포와 배제에도 비폭력 운동의 전략가로 남아, 1963년 8월 28일 워싱턴 행진을 2개월 만에 조직했다"
+   },
   ]
  }
 ]
@@ -3051,6 +3076,8 @@ LEADERS_EN = [
    {"name": "Chester Carlson", "years": "1906 — 1968", "hook": "He printed &lsquo;10-22-38 ASTORIA&rsquo; in dry powder in 1938, was turned down by more than 20 companies, and in 1959 opened the age of the copier with the Xerox 914", "story": "carlson-1938"},
    {"name": "Paul Galvin", "years": "1895 — 1959", "hook": "He lost two battery businesses, bought back one piece for $750 in 1928, and in 1930 saved his company with the $110 Motorola car radio", "story": "galvin-1930"},
    {"name": "Ken Olsen", "years": "1926 — 2011", "hook": "With $70,000 and an old wool mill in Maynard he founded DEC in 1957 and opened the minicomputer age with the $18,000 PDP-8 in 1965", "story": "olsen-1957"},
+   {"name": "Nolan Bushnell", "years": "1943 — ", "hook": "After Computer Space fell short, he founded Atari in 1972 and opened the video game industry with Pong, then went on to Chuck E. Cheese and more than 20 companies", "story": "bushnell-1972"},
+   {"name": "Takeo Fujisawa", "years": "1910 — 1988", "hook": "Rising from copyist to steel salesman after the 1923 earthquake ruined his family, he joined Honda in 1949, crossed the 1954 bankruptcy crisis and built &lsquo;Honda of the world&rsquo;", "story": "fujisawa-1949"},
   ]
  },
  {
@@ -3249,6 +3276,8 @@ LEADERS_EN = [
    {"name": "Rosalyn Yalow", "years": "1921 — 2011", "hook": "Turned away from graduate school as a woman, she built radioimmunoassay in a Bronx hospital laboratory and won the 1977 Nobel Prize in Physiology or Medicine", "story": "yalow-1959"},
    {"name": "Inge Lehmann", "years": "1888 — 1993", "hook": "Analysing P-waves from the 1929 New Zealand earthquake, she found the Earth&rsquo;s solid inner core at 48 in 1936 and in 1971 became the first woman to win the William Bowie Medal", "story": "lehmann-1936"},
    {"name": "Hideki Yukawa", "years": "1907 — 1981", "hook": "At 28 he predicted a meson 200 times the mass of the electron to explain the nuclear force; the pion&rsquo;s discovery in 1947 brought him Japan&rsquo;s first Nobel Prize in 1949", "story": "yukawa-1935"},
+   {"name": "Frederick Sanger", "years": "1918 — 2013", "hook": "He read the order of insulin&rsquo;s 51 amino acids in 1955 for the 1958 Nobel Prize in Chemistry, then gave the world the dideoxy sequencing method and a second Nobel in 1980", "story": "sanger-1955"},
+   {"name": "Benoit Mandelbrot", "years": "1924 — 2010", "hook": "Ranging across fields, he studied rough nature until he named the &lsquo;fractal&rsquo; in 1975, discovered the Mandelbrot set and wrote The Fractal Geometry of Nature in 1982", "story": "mandelbrot-1975"},
   ]
  },
  {
@@ -3447,6 +3476,7 @@ LEADERS_EN = [
    {"name": "Barbara Jordan", "years": "1936 — 1996", "hook": "She served one day as acting governor of Texas, testified for the Constitution in the 1974 Nixon impeachment hearings and in 1976 became the first woman and first Black keynote speaker at a Democratic National Convention", "story": "jordan-1974"},
    {"name": "Shirley Chisholm", "years": "1924 — 2005", "hook": "Under the slogan &lsquo;Unbought and Unbossed&rsquo; she became the first Black woman elected to Congress in 1968 and in 1972 the first Black woman to seek a major party&rsquo;s presidential nomination", "story": "chisholm-1968"},
    {"name": "Kofi Annan", "years": "1938 — 2018", "hook": "From UN staff member to the first Secretary-General from sub-Saharan Africa, he pushed the Millennium Development Goals, the Global Fund for AIDS and the &lsquo;responsibility to protect&rsquo; and shared the 2001 Nobel Peace Prize", "story": "annan-1996"},
+   {"name": "Bayard Rustin", "years": "1912 — 1987", "hook": "Through a 1953 arrest and exclusion for being gay, he stayed the strategist of nonviolence and organised the 1963 March on Washington in 2 months", "story": "rustin-1963"},
   ]
  }
 ]
