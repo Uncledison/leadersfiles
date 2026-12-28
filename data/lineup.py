@@ -961,6 +961,11 @@ LINEUP = [
     "years": "1910 — 1988",
     "hook": "간토 대지진으로 집안이 기울어 복사꾼에서 철강 영업사원으로 일어난 뒤 1949년 혼다에 합류해 1954년 도산 위기를 넘기고 ‘세계의 혼다’를 만들었다"
    },
+   {
+    "name": "해럴드 제닌",
+    "years": "1910 — 1997",
+    "hook": "회사 장부로 밀려난 회계사가 1959년 ITT를 맡아 ‘흔들리지 않는 사실’을 캐묻는 회의실로 매출 7억 달러 회사를 170억 달러 회사로 키웠다"
+   },
   ]
  },
  {
@@ -1920,6 +1925,16 @@ LINEUP = [
     "years": "1924 — 2010",
     "hook": "면화 가격과 해안선처럼 ‘거친’ 현상을 연구하다 1975년 ‘프랙털’을 명명했고, 만델브로 집합을 발견해 자연을 읽는 새로운 기하학을 세웠다"
    },
+   {
+    "name": "린 마굴리스",
+    "years": "1938 — 2011",
+    "hook": "약 15개 학술지가 거절한 1967년 논문으로 미토콘드리아와 엽록체가 원래 박테리아였다는 세포내공생설을 세우고, 10년 넘는 무시 끝에 교과서를 바꿨다"
+   },
+   {
+    "name": "야마나카 신야",
+    "years": "1962 — ",
+    "hook": "수술이 서툴다는 말을 듣고 연구실로 간 의사가 2006년 피부 세포에 4개 유전자를 넣어 iPS 세포를 만들고 2012년 노벨 생리의학상을 받았다"
+   },
   ]
  },
  {
@@ -2873,6 +2888,16 @@ LINEUP = [
     "years": "1912 — 1987",
     "hook": "1953년 동성애 혐의 체포와 배제에도 비폭력 운동의 전략가로 남아, 1963년 8월 28일 워싱턴 행진을 2개월 만에 조직했다"
    },
+   {
+    "name": "엘런 존슨 설리프",
+    "years": "1938 — ",
+    "hook": "10년 형과 두 번의 망명, 두 번의 대선 패배를 견딘 뒤 2005년 결선에서 59.4퍼센트로 아프리카 최초의 민선 여성 대통령이 됐다"
+   },
+   {
+    "name": "무함마드 유누스",
+    "years": "1940 — ",
+    "hook": "1974년 대기근을 본 경제학 교수가 1976년 여성 42명에게 27달러를 빌려주며 시작한 실험이 그라민 은행이 되어 2006년 노벨 평화상을 받았다"
+   },
   ]
  }
 ]
@@ -3078,6 +3103,7 @@ LEADERS_EN = [
    {"name": "Ken Olsen", "years": "1926 — 2011", "hook": "With $70,000 and an old wool mill in Maynard he founded DEC in 1957 and opened the minicomputer age with the $18,000 PDP-8 in 1965", "story": "olsen-1957"},
    {"name": "Nolan Bushnell", "years": "1943 — ", "hook": "After Computer Space fell short, he founded Atari in 1972 and opened the video game industry with Pong, then went on to Chuck E. Cheese and more than 20 companies", "story": "bushnell-1972"},
    {"name": "Takeo Fujisawa", "years": "1910 — 1988", "hook": "Rising from copyist to steel salesman after the 1923 earthquake ruined his family, he joined Honda in 1949, crossed the 1954 bankruptcy crisis and built &lsquo;Honda of the world&rsquo;", "story": "fujisawa-1949"},
+   {"name": "Harold Geneen", "years": "1910 &mdash; 1997", "hook": "Pushed out over the company books, he took over ITT in 1959 and grew a $700-million company into a $17-billion one by demanding &lsquo;unshakable facts&rsquo;", "story": "geneen-1959"},
   ]
  },
  {
@@ -3278,6 +3304,8 @@ LEADERS_EN = [
    {"name": "Hideki Yukawa", "years": "1907 — 1981", "hook": "At 28 he predicted a meson 200 times the mass of the electron to explain the nuclear force; the pion&rsquo;s discovery in 1947 brought him Japan&rsquo;s first Nobel Prize in 1949", "story": "yukawa-1935"},
    {"name": "Frederick Sanger", "years": "1918 — 2013", "hook": "He read the order of insulin&rsquo;s 51 amino acids in 1955 for the 1958 Nobel Prize in Chemistry, then gave the world the dideoxy sequencing method and a second Nobel in 1980", "story": "sanger-1955"},
    {"name": "Benoit Mandelbrot", "years": "1924 — 2010", "hook": "Ranging across fields, he studied rough nature until he named the &lsquo;fractal&rsquo; in 1975, discovered the Mandelbrot set and wrote The Fractal Geometry of Nature in 1982", "story": "mandelbrot-1975"},
+   {"name": "Lynn Margulis", "years": "1938 &mdash; 2011", "hook": "With a 1967 paper rejected by about 15 journals she established that mitochondria and chloroplasts were once bacteria, and changed the textbooks after a decade of neglect", "story": "margulis-1967"},
+   {"name": "Shinya Yamanaka", "years": "1962 &mdash; ", "hook": "Told he was not good enough as a surgeon, he moved to the lab and in 2006 turned skin cells back with 4 genes, winning the 2012 Nobel Prize in Physiology or Medicine", "story": "yamanaka-2006"},
   ]
  },
  {
@@ -3477,6 +3505,8 @@ LEADERS_EN = [
    {"name": "Shirley Chisholm", "years": "1924 — 2005", "hook": "Under the slogan &lsquo;Unbought and Unbossed&rsquo; she became the first Black woman elected to Congress in 1968 and in 1972 the first Black woman to seek a major party&rsquo;s presidential nomination", "story": "chisholm-1968"},
    {"name": "Kofi Annan", "years": "1938 — 2018", "hook": "From UN staff member to the first Secretary-General from sub-Saharan Africa, he pushed the Millennium Development Goals, the Global Fund for AIDS and the &lsquo;responsibility to protect&rsquo; and shared the 2001 Nobel Peace Prize", "story": "annan-1996"},
    {"name": "Bayard Rustin", "years": "1912 — 1987", "hook": "Through a 1953 arrest and exclusion for being gay, he stayed the strategist of nonviolence and organised the 1963 March on Washington in 2 months", "story": "rustin-1963"},
+   {"name": "Ellen Johnson Sirleaf", "years": "1938 &mdash; ", "hook": "After a 10-year sentence, two exiles and two lost presidential races, she won the 2005 runoff with 59.4% and became Africa&rsquo;s first elected woman president", "story": "sirleaf-2005"},
+   {"name": "Muhammad Yunus", "years": "1940 &mdash; ", "hook": "After the famine of 1974 he lent $27 to 42 women in Jobra in 1976; the experiment became Grameen Bank and won the 2006 Nobel Peace Prize", "story": "yunus-1976"},
   ]
  }
 ]
