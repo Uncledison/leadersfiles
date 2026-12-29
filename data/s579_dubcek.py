@@ -76,7 +76,7 @@ STORY = {
     <p>1989년 11월 14일, 브라티슬라바 법원 앞에 모인 군중이 그를 어깨 위로 들어 올렸고 그는 오랜만에 대중 앞에서 연설했다. 11월 17일에는 프라하의 학생 행진에 나갔다가 체포되었다가 다음 날 풀려났다. 11월 24일에는 바츨라프 하벨과 함께 바츨라프 광장을 내려다보는 발코니에 섰고, 군중은 “둡체크를 성으로!”라고 외쳤다. 12월 28일 그는 연방의회 의장으로 뽑혔고, 그해 유럽의회의 사하로프 상을 받았다.</p>
 
         <h2><span class="num">05</span>1990 — 1992, 마지막 2년</h2>
-    <p>그는 1992년 6월 총선까지 연방의회 의장을 지냈고, 1992년에는 슬로바키아 사회민주당의 당수가 됐다. 체코슬로바키아가 갈라지는 것이 확실해지자 많은 사람이 그를 새 슬로바키아 공화국의 첫 대통령으로 생각했다. 그러나 1992년 9월 1일 그는 체코 D1 고속도로 훔폴레츠 근처에서 자동차 사고를 당해 척추와 갈비뼈 등을 다쳤고, 11월 7일 프라하의 병원에서 70세로 세상을 떠났다. 71번째 생일을 20일 앞두고였다.</p>
+    <p>그는 1992년 6월 총선까지 연방의회 의장을 지냈고, 1992년에는 슬로바키아 사회민주당의 당수가 됐다. 체코슬로바키아가 갈라지는 것이 확실해지자 많은 사람이 그를 새 슬로바키아 공화국의 첫 대통령으로 생각했다. 그러나 1992년 9월 1일 그는 체코 D1 고속도로 훔폴레츠 근처에서 자동차 사고를 당해 중상을 입었고, 11월 7일 프라하의 병원에서 70세로 세상을 떠났다. 71번째 생일을 20일 앞두고였다.</p>
     <p>그가 세상을 떠나기 4일 전인 11월 3일 77 헌장은 스스로 해산했고, 연방의회는 11월 25일 체코슬로바키아의 해체를 의결했으며, 나라는 12월 31일 공식적으로 갈라졌다.""",
     'quote_text_html': """&ldquo;We shall have to remove everything that strangles artistic and scientific creativeness.&rdquo;""",
     'quote_en': '',
@@ -198,7 +198,7 @@ STORY_EN = {
     <p>On 14 November 1989 a crowd outside the Bratislava courthouse lifted him onto their shoulders and he spoke in public for the first time in years. On 17 November he attended the students&rsquo; march in Prague, was arrested and released the next morning. On 24 November, with Václav Havel, he stood on a balcony over Wenceslas Square, and the crowd chanted &lsquo;Dubček na hrad!&rsquo; &mdash; Dubček to the Castle. On 28 December he was elected chairman of the Federal Assembly, and that year he received the European Parliament&rsquo;s Sakharov Prize.</p>
 
         <h2><span class="num">05</span>1990 &mdash; 1992, the last 2 years</h2>
-    <p>He remained chairman of the Federal Assembly until the elections of June 1992, and in 1992 became leader of the Social Democratic Party of Slovakia. As Czechoslovakia&rsquo;s break-up became certain, many saw him as the first president of an independent Slovakia. But on 1 September 1992 his car crashed on the Czech D1 motorway near Humpolec and he broke his spine and other bones; he died in a Prague hospital on 7 November 1992, aged 70, 20 days before his 71st birthday.</p>
+    <p>He remained chairman of the Federal Assembly until the elections of June 1992, and in 1992 became leader of the Social Democratic Party of Slovakia. As Czechoslovakia&rsquo;s break-up became certain, many saw him as the first president of an independent Slovakia. But on 1 September 1992 his car crashed on the Czech D1 motorway near Humpolec and he was seriously injured; he died in a Prague hospital on 7 November 1992, aged 70, 20 days before his 71st birthday.</p>
     <p>Four days before he died, on 3 November 1992, Charter 77 dissolved itself; the Federal Assembly voted on 25 November to dissolve Czechoslovakia, and the state formally split on 31 December 1992.""",
     'quote_text_html': """&ldquo;We shall have to remove everything that strangles artistic and scientific creativeness.&rdquo;""",
     'quote_caption': """&mdash; Alexander Dubček, February 1968, with Leonid Brezhnev present""",

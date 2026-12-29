@@ -60,7 +60,7 @@ STORY = {
         <h2><span class="num">02</span>1946 — 1950, 한 사람이 기계 여러 대를 돌리다, 그런데 회사가 무너지려 했다</h2>
     <p>1946년 무렵 그는 기계 가공 공장 하나를 맡았다. 기계를 공정 순서대로 나란히 붙여 놓고, 한 사람이 여러 대를 돌리게 했다. 만들 때마다 한 묶음의 양을 줄여 재고 대신 필요한 만큼만 만들게 했다. 1949년 그는 기계공장장이 됐다.</p>
     <p>그런데 그해부터 도요타는 무너지고 있었다. 1949년 닷지 라인 불황으로 돈이 돌지 않게 되자 회사는 매달 2,200만 엔씩 적자를 냈다. 자금을 구하지 못해 파산을 눈앞에 두던 도요타는 일본은행 나고야 지점의 주선으로 24개 은행에서 1억 8,820만 엔을 빌려 겨우 숨을 붙였다. 1950년 4월 22일 회사는 1,600명의 희망퇴직을 노동조합에 통고했고, 2개월 가까이 이어진 파업으로 4월과 5월의 생산은 그 전 평균보다 70퍼센트나 줄었다. 6월 5일 도요다 기이치로가 책임을 지고 사장에서 물러났다.</p>
-    <p>같은 공장에서 오노의 방식은 욕을 먹었다. 노동자도 관리자도 싫어했고, 1960년대 초까지 사람들은 그것을 ‘오노 방식’, 더 나쁘게 부를 때는 ‘지긋지긋한 오노 방식’이라 불렀다. 그가 회사에 남을 수 있었던 것은 도요다 기이치로와 도요다 에이지 같은 윗사람들이 현장의 불만을 대신 맞아 주었기 때문이라고 전한다.</p>
+    <p>같은 공장에서 오노의 방식은 욕을 먹었다. 노동자도 관리자도 싫어했고, 1960년대 초까지 사람들은 그것을 ‘오노 방식’, 더 나쁘게 부를 때는 ‘지긋지긋한 오노 방식’이라 불렀다.</p>
 
         <h2><span class="num">03</span>1951 — 1956, 슈퍼마켓은 이미 3년 전에 와 있었다</h2>
     <p>오노가 뒤에 쓴 《도요타 생산 방식》에 따르면, 1951년이나 1952년에 미국에 다녀온 동료 하나가 슬라이드와 함께 슈퍼마켓 사진을 보여줬다. 그가 본 것은 손님이 필요한 것을 필요한 만큼 집어 가고, 점원은 진열대에서 빠진 만큼만 다시 채우는 가게였다. 그는 “고객이 (1) 필요한 것을, (2) 필요한 때에, (3) 필요한 만큼 가질 수 있는 곳”이라는 말로 그 원리를 적었다.</p>
@@ -182,7 +182,7 @@ STORY_EN = {
         <h2><span class="num">02</span>1946 &mdash; 1950, one man, several machines &mdash; and a company about to fall</h2>
     <p>Around 1946 he was given a machining shop of his own. He lined the machines up in the order of the process, put them close together and had one worker run several of them; he also cut lot sizes so that each run made only what was needed next. In 1949 he became manager of the machine shop.</p>
     <p>That year Toyota was sinking. The Dodge Line of 1949 left the company losing 22 million yen a month; on the edge of bankruptcy, it was saved by a loan of 188.2 million yen from a syndicate of 24 banks arranged through the Bank of Japan&rsquo;s Nagoya branch. On 22 April 1950 the company notified the union of 1,600 voluntary retirements, and the strike that followed lasted nearly 2 months; production in April and May fell 70% below its previous average. On 5 June 1950 Kiichiro Toyoda resigned as president to take responsibility.</p>
-    <p>In the same plant Ohno&rsquo;s method was hated. Neither workers nor managers liked it, and until the early 1960s people called it &lsquo;the Ohno system&rsquo; or, less kindly, &lsquo;the abominable Ohno system&rsquo;. He survived, it is said, because men above him such as Kiichiro Toyoda and Eiji Toyoda took the discontent on their own shoulders.</p>
+    <p>In the same plant Ohno&rsquo;s method was hated. Neither workers nor managers liked it, and until the early 1960s people called it &lsquo;the Ohno system&rsquo; or, less kindly, &lsquo;the abominable Ohno system&rsquo;.</p>
 
         <h2><span class="num">03</span>1951 &mdash; 1956, the supermarket had come 3 years earlier</h2>
     <p>In his book <em>Toyota Production System</em>, Ohno recalls that in 1951 or 1952 a colleague who had been to the United States came back with a slide projector and photographs of a supermarket. What he saw was a shop where the customer picks up what is needed and in the amount needed, and the shelves are refilled only by what was taken. A supermarket, he wrote, is a place where a customer can get &lsquo;(1) what is needed, (2) at the time needed, (3) in the amount needed&rsquo;.</p>
