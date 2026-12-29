@@ -966,6 +966,16 @@ LINEUP = [
     "years": "1910 — 1997",
     "hook": "회사 장부로 밀려난 회계사가 1959년 ITT를 맡아 ‘흔들리지 않는 사실’을 캐묻는 회의실로 매출 7억 달러 회사를 170억 달러 회사로 키웠다"
    },
+   {
+    "name": "오노 다이이치",
+    "years": "1912 — 1990",
+    "hook": "1950년 파산 직전의 도요타 공장에서 기계를 공정 순서대로 늘어놓고 한 사람이 여러 대를 돌리게 하던 기술자가 1953년 ‘간판’을 만들어 도요타 생산 방식을 세웠다"
+   },
+   {
+    "name": "윌리엄 휴렛",
+    "years": "1913 — 2001",
+    "hook": "열두 살에 아버지를 잃은 소년이 1939년 팔로알토 차고에서 538달러와 동전 던지기로 휴렛팩커드를 세웠고, 그 회사가 실리콘밸리의 첫 이름이 됐다"
+   },
   ]
  },
  {
@@ -1935,6 +1945,11 @@ LINEUP = [
     "years": "1962 — ",
     "hook": "수술이 서툴다는 말을 듣고 연구실로 간 의사가 2006년 피부 세포에 4개 유전자를 넣어 iPS 세포를 만들고 2012년 노벨 생리의학상을 받았다"
    },
+   {
+    "name": "도널드 커누스",
+    "years": "1938 — ",
+    "hook": "1977년 3월 30일 개정 2권의 교정지가 마음에 안 들어 직접 조판 시스템 TeX를 만들기 시작해, 오늘날 과학 논문 대부분이 그 위에서 찍힌다"
+   },
   ]
  },
  {
@@ -2898,6 +2913,16 @@ LINEUP = [
     "years": "1940 — ",
     "hook": "1974년 대기근을 본 경제학 교수가 1976년 여성 42명에게 27달러를 빌려주며 시작한 실험이 그라민 은행이 되어 2006년 노벨 평화상을 받았다"
    },
+   {
+    "name": "알렉산데르 둡체크",
+    "years": "1921 — 1992",
+    "hook": "1968년 ‘인간의 얼굴을 한 사회주의’를 시작했다가 50만 대군에 밀려 20년을 산림청 사무원으로 지낸 뒤, 1989년 바츨라프 광장으로 돌아왔다"
+   },
+   {
+    "name": "랄프 번치",
+    "years": "1904 — 1971",
+    "hook": "1948년 중재자가 예루살렘에서 암살된 뒤 그를 이은 외교관이 로도스섬에서 11개월의 협상으로 아랍-이스라엘 휴전을 맺고 1950년 흑인 최초로 노벨 평화상을 받았다"
+   },
   ]
  }
 ]
@@ -3104,6 +3129,8 @@ LEADERS_EN = [
    {"name": "Nolan Bushnell", "years": "1943 — ", "hook": "After Computer Space fell short, he founded Atari in 1972 and opened the video game industry with Pong, then went on to Chuck E. Cheese and more than 20 companies", "story": "bushnell-1972"},
    {"name": "Takeo Fujisawa", "years": "1910 — 1988", "hook": "Rising from copyist to steel salesman after the 1923 earthquake ruined his family, he joined Honda in 1949, crossed the 1954 bankruptcy crisis and built &lsquo;Honda of the world&rsquo;", "story": "fujisawa-1949"},
    {"name": "Harold Geneen", "years": "1910 &mdash; 1997", "hook": "Pushed out over the company books, he took over ITT in 1959 and grew a $700-million company into a $17-billion one by demanding &lsquo;unshakable facts&rsquo;", "story": "geneen-1959"},
+   {"name": "Taiichi Ohno", "years": "1912 — 1990", "hook": "In a Toyota factory about to fail in 1950, an engineer who had one man run several machines built the Toyota Production System out of &lsquo;kanban&rsquo; slips", "story": "ohno-1950"},
+   {"name": "William Hewlett", "years": "1913 — 2001", "hook": "A boy who lost his father at 12 started Hewlett-Packard in a Palo Alto garage in 1939 with 538 dollars and a coin toss", "story": "hewlett-1939"},
   ]
  },
  {
@@ -3306,6 +3333,7 @@ LEADERS_EN = [
    {"name": "Benoit Mandelbrot", "years": "1924 — 2010", "hook": "Ranging across fields, he studied rough nature until he named the &lsquo;fractal&rsquo; in 1975, discovered the Mandelbrot set and wrote The Fractal Geometry of Nature in 1982", "story": "mandelbrot-1975"},
    {"name": "Lynn Margulis", "years": "1938 &mdash; 2011", "hook": "With a 1967 paper rejected by about 15 journals she established that mitochondria and chloroplasts were once bacteria, and changed the textbooks after a decade of neglect", "story": "margulis-1967"},
    {"name": "Shinya Yamanaka", "years": "1962 &mdash; ", "hook": "Told he was not good enough as a surgeon, he moved to the lab and in 2006 turned skin cells back with 4 genes, winning the 2012 Nobel Prize in Physiology or Medicine", "story": "yamanaka-2006"},
+   {"name": "Donald Knuth", "years": "1938 — ", "hook": "On 30 March 1977 a computer scientist disliked his galley proofs so much that he built TeX, on which most of today&rsquo;s scientific papers are typeset", "story": "knuth-1977"},
   ]
  },
  {
@@ -3507,6 +3535,8 @@ LEADERS_EN = [
    {"name": "Bayard Rustin", "years": "1912 — 1987", "hook": "Through a 1953 arrest and exclusion for being gay, he stayed the strategist of nonviolence and organised the 1963 March on Washington in 2 months", "story": "rustin-1963"},
    {"name": "Ellen Johnson Sirleaf", "years": "1938 &mdash; ", "hook": "After a 10-year sentence, two exiles and two lost presidential races, she won the 2005 runoff with 59.4% and became Africa&rsquo;s first elected woman president", "story": "sirleaf-2005"},
    {"name": "Muhammad Yunus", "years": "1940 &mdash; ", "hook": "After the famine of 1974 he lent $27 to 42 women in Jobra in 1976; the experiment became Grameen Bank and won the 2006 Nobel Peace Prize", "story": "yunus-1976"},
+   {"name": "Alexander Dubček", "years": "1921 — 1992", "hook": "He began &lsquo;socialism with a human face&rsquo; in 1968, was pushed aside by 500,000 troops and spent 20 years as a forestry clerk before returning with the Velvet Revolution", "story": "dubcek-1968"},
+   {"name": "Ralph Bunche", "years": "1904 — 1971", "hook": "When the UN mediator was assassinated in Jerusalem in 1948, his aide won the Arab-Israeli armistices on Rhodes in 11 months and became the first Black Nobel laureate", "story": "bunche-1949"},
   ]
  }
 ]
