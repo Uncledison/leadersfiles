@@ -976,6 +976,11 @@ LINEUP = [
     "years": "1913 — 2001",
     "hook": "열두 살에 아버지를 잃은 소년이 1939년 팔로알토 차고에서 538달러와 동전 던지기로 휴렛팩커드를 세웠고, 그 회사가 실리콘밸리의 첫 이름이 됐다"
    },
+   {
+    "name": "리드 헤이스팅스",
+    "years": "1960 — ",
+    "hook": "1997년 연체료 40달러에서 떠올린 DVD 우편 대여로 넷플릭스를 세웠고, 2011년 가격 인상으로 80만 명을 잃고 ‘내가 잘못했다’며 3주 만에 분사 계획을 접고 스트리밍과 오리지널로 갔다"
+   },
   ]
  },
  {
@@ -1950,6 +1955,16 @@ LINEUP = [
     "years": "1938 — ",
     "hook": "1977년 3월 30일 개정 2권의 교정지가 마음에 안 들어 직접 조판 시스템 TeX를 만들기 시작해, 오늘날 과학 논문 대부분이 그 위에서 찍힌다"
    },
+   {
+    "name": "데니스 리치",
+    "years": "1941 — 2011",
+    "hook": "1969년 벨연구소가 멀틱스에서 손을 뗀 자리에서 켄 톰프슨과 PDP-7 위에 유닉스를 쓰고, 그 위에서 만든 C 언어로 오늘날 거의 모든 컴퓨터의 밑바닥을 깔았다"
+   },
+   {
+    "name": "제니퍼 다우드나",
+    "years": "1964 — ",
+    "hook": "2012년 세균의 CRISPR-Cas9이 원하는 DNA 부위를 자를 수 있다는 것을 보여 유전자 가위 시대를 열었고 2020년 노벨 화학상을 받았다"
+   },
   ]
  },
  {
@@ -2923,6 +2938,16 @@ LINEUP = [
     "years": "1904 — 1971",
     "hook": "1948년 중재자가 예루살렘에서 암살된 뒤 그를 이은 외교관이 로도스섬에서 11개월의 협상으로 아랍-이스라엘 휴전을 맺고 1950년 흑인 최초로 노벨 평화상을 받았다"
    },
+   {
+    "name": "안와르 사다트",
+    "years": "1918 — 1981",
+    "hook": "1977년 11월 적국 이스라엘의 의회 크네세트에서 평화를 제안한 이집트 대통령은 캠프 데이비드 협정과 1979년 평화 조약을 맺었고 1981년 퍼레이드에서 암살당했다"
+   },
+   {
+    "name": "조지 미첼",
+    "years": "1933 — ",
+    "hook": "1996년부터 22개월 교착한 북아일랜드 평화 협상을 이끌어 1998년 4월 10일 성금요일 협정을 맺었고, 1999년 자유 훈장을 받았다"
+   },
   ]
  }
 ]
@@ -3131,6 +3156,7 @@ LEADERS_EN = [
    {"name": "Harold Geneen", "years": "1910 &mdash; 1997", "hook": "Pushed out over the company books, he took over ITT in 1959 and grew a $700-million company into a $17-billion one by demanding &lsquo;unshakable facts&rsquo;", "story": "geneen-1959"},
    {"name": "Taiichi Ohno", "years": "1912 — 1990", "hook": "In a Toyota factory about to fail in 1950, an engineer who had one man run several machines built the Toyota Production System out of &lsquo;kanban&rsquo; slips", "story": "ohno-1950"},
    {"name": "William Hewlett", "years": "1913 — 2001", "hook": "A boy who lost his father at 12 started Hewlett-Packard in a Palo Alto garage in 1939 with 538 dollars and a coin toss", "story": "hewlett-1939"},
+   {"name": "Reed Hastings", "years": "1960 — ", "hook": "The man who started Netflix after a 40-dollar late fee lost 800,000 subscribers in 2011, said &lsquo;I messed up&rsquo; and scrapped his spin-off in 3 weeks", "story": "hastings-2011"},
   ]
  },
  {
@@ -3334,6 +3360,8 @@ LEADERS_EN = [
    {"name": "Lynn Margulis", "years": "1938 &mdash; 2011", "hook": "With a 1967 paper rejected by about 15 journals she established that mitochondria and chloroplasts were once bacteria, and changed the textbooks after a decade of neglect", "story": "margulis-1967"},
    {"name": "Shinya Yamanaka", "years": "1962 &mdash; ", "hook": "Told he was not good enough as a surgeon, he moved to the lab and in 2006 turned skin cells back with 4 genes, winning the 2012 Nobel Prize in Physiology or Medicine", "story": "yamanaka-2006"},
    {"name": "Donald Knuth", "years": "1938 — ", "hook": "On 30 March 1977 a computer scientist disliked his galley proofs so much that he built TeX, on which most of today&rsquo;s scientific papers are typeset", "story": "knuth-1977"},
+   {"name": "Dennis Ritchie", "years": "1941 — 2011", "hook": "When Bell Labs pulled out of Multics in 1969, he wrote Unix with Ken Thompson on a PDP-7, and the C language he built on it sits under almost every computer today", "story": "ritchie-1969"},
+   {"name": "Jennifer Doudna", "years": "1964 &mdash; ", "hook": "In 2012 she showed that bacterial CRISPR-Cas9 could cut any chosen stretch of DNA; the genetic scissors won her and Emmanuelle Charpentier the 2020 Nobel Prize in Chemistry", "story": "doudna-2012"},
   ]
  },
  {
@@ -3537,6 +3565,8 @@ LEADERS_EN = [
    {"name": "Muhammad Yunus", "years": "1940 &mdash; ", "hook": "After the famine of 1974 he lent $27 to 42 women in Jobra in 1976; the experiment became Grameen Bank and won the 2006 Nobel Peace Prize", "story": "yunus-1976"},
    {"name": "Alexander Dubček", "years": "1921 — 1992", "hook": "He began &lsquo;socialism with a human face&rsquo; in 1968, was pushed aside by 500,000 troops and spent 20 years as a forestry clerk before returning with the Velvet Revolution", "story": "dubcek-1968"},
    {"name": "Ralph Bunche", "years": "1904 — 1971", "hook": "When the UN mediator was assassinated in Jerusalem in 1948, his aide won the Arab-Israeli armistices on Rhodes in 11 months and became the first Black Nobel laureate", "story": "bunche-1949"},
+   {"name": "Anwar Sadat", "years": "1918 — 1981", "hook": "In November 1977 the Egyptian president went to his enemy&rsquo;s parliament in Jerusalem, offered peace, made the Camp David Accords and the 1979 treaty &mdash; and was assassinated at a parade in 1981", "story": "sadat-1977"},
+   {"name": "George J. Mitchell", "years": "1933 — ", "hook": "He chaired Northern Ireland&rsquo;s stalled peace talks through 22 months of deadlock and reached the Good Friday Agreement on 10 April 1998", "story": "mitchell-1998"},
   ]
  }
 ]
