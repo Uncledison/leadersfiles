@@ -1000,6 +1000,16 @@ LINEUP = [
     "years": "1964 — ",
     "hook": "1994년 시애틀 차고에서 회사를 세워 1995년 7월 16일 아마존을 열었고, 1997년 상장 뒤 주가가 6달러까지 떨어져도 장기를 택했다"
    },
+   {
+    "name": "마크 저커버그",
+    "years": "1984 — ",
+    "hook": "2004년 2월 4일 하버드 기숙사 방에서 더페이스북을 열었고, 2012년 상장과 2021년 메타로의 사명 변경을 거쳤다"
+   },
+   {
+    "name": "마이클 델",
+    "years": "1965 — ",
+    "hook": "1984년 텍사스대 기숙사 방에서 조립 PC를 팔기 시작해 27세에 포천 500대 기업 최연소 CEO가 됐고, 2001년 세계 1위 PC 회사가 됐다"
+   },
 
   ]
  },
@@ -2004,6 +2014,11 @@ LINEUP = [
     "years": "1452 — 1519",
     "hook": "1503년 피렌체에서 《모나리자》를 시작해 1519년 죽을 때까지 16년 동안 곁에 두고 끝내지 못했으며, 해부·기계·물의 노트 7,000쪽을 남겼다"
    },
+   {
+    "name": "사무엘 모스",
+    "years": "1791 — 1872",
+    "hook": "1844년 5월 24일 워싱턴에서 볼티모어로 ‘하나님이 무엇을 하셨는가’라는 첫 전보를 보내 전신 시대를 열었다"
+   },
 
   ]
  },
@@ -2997,6 +3012,16 @@ LINEUP = [
     "years": "1929 — 1945",
     "hook": "1942년 7월 6일 언니의 소집령을 피해 암스테르담 사무실 뒤 비밀의 방에 숨었고, 그곳에서 쓴 일기가 1947년 세상에 나왔다"
    },
+   {
+    "name": "존 루이스",
+    "years": "1940 — 2020",
+    "hook": "1965년 3월 7일 셀마의 에드먼드 페터스 다리에서 경찰에게 머리를 맞고도, 1987년부터 33년 동안 조지아주 하원의원으로 일했다"
+   },
+   {
+    "name": "윤봉길",
+    "years": "1908 — 1932",
+    "hook": "1932년 4월 29일 상하이 홍커우 공원의 일본군 축하식장에 폭탄을 던지고, 그해 12월 19일 가나자와에서 24세로 순국했다"
+   },
 
   ]
  }
@@ -3210,6 +3235,8 @@ LEADERS_EN = [
    {"name": "Bill Gates", "years": "1955 — ", "hook": "He left Harvard in 1975 to found Microsoft with Paul Allen and sell BASIC for the Altair 8800, and the 1986 listing made him, at 31, the world&rsquo;s youngest self-made billionaire", "story": "gates-1975"},
    {"name": "Richard Branson", "years": "1950 — ", "hook": "He left school at 16, built Virgin Records, and from a chartered plane in Puerto Rico in 1979 went on to launch Virgin Atlantic on 22 June 1984 with a single leased 747", "story": "branson-1984"},   {"name": "Warren Buffett", "years": "1930 — ", "hook": "When Berkshire Hathaway wrote $11.375 instead of the promised $11.50 in 1964 he bought more, took the textile company over in May 1965, and that mill became Berkshire Hathaway", "story": "buffett-1965"},
    {"name": "Jeff Bezos", "years": "1964 — ", "hook": "He started a company in a Seattle garage in 1994, opened Amazon on 16 July 1995, and after the 1997 listing chose the long term while the stock fell to $6", "story": "bezos-1994"},
+   {"name": "Mark Zuckerberg", "years": "1984 — ", "hook": "On 4 February 2004 he opened thefacebook from his Harvard dorm room; the company listed in 2012 and became Meta in 2021", "story": "zuckerberg-2004"},
+   {"name": "Michael Dell", "years": "1965 — ", "hook": "He began selling assembled PCs from his University of Texas dorm room in 1984, became the youngest Fortune 500 CEO at 27 and the world&rsquo;s largest PC maker in 2001", "story": "dell-1984"},
 
   ]
  },
@@ -3419,6 +3446,7 @@ LEADERS_EN = [
    {"name": "Alice Ball", "years": "1892 &mdash; 1916", "hook": "In 1915 in Hawai&lsquo;i she turned chaulmoogra oil into an injectable ethyl ester &mdash; the &lsquo;Ball Method&rsquo; against leprosy &mdash; and died at 24; her name was recovered decades later", "story": "ball-1915"},
    {"name": "Margaret Hamilton", "years": "1936 &mdash; 2026", "hook": "She led the Apollo Guidance Computer&rsquo;s flight software at MIT from 1965, and on 20 July 1969, during the 1201 and 1202 alarms minutes before touchdown, her software kept the Moon landing going", "story": "mhamilton-1969"},   {"name": "Archimedes", "years": "287 BC &mdash; 212 BC", "hook": "He set out the law of the lever and the principle of buoyancy, narrowed pi between 223/71 and 22/7, and in 212 BC was killed by a Roman soldier while drawing circles on the day Syracuse fell", "story": "archimedes-212"},
    {"name": "Leonardo da Vinci", "years": "1452 &mdash; 1519", "hook": "He began the Mona Lisa in Florence in 1503 and carried it, unfinished, for 16 years until his death in 1519; his notebooks of anatomy, machines and water run to 7,000 pages", "story": "davinci-1503"},
+   {"name": "Samuel Morse", "years": "1791 &mdash; 1872", "hook": "On 24 May 1844 he sent the first telegraph message, &lsquo;What hath God wrought&rsquo;, from Washington to Baltimore and opened the age of the telegraph", "story": "morse-1844"},
 
   ]
  },
@@ -3626,6 +3654,8 @@ LEADERS_EN = [
    {"name": "Anwar Sadat", "years": "1918 — 1981", "hook": "In November 1977 the Egyptian president went to his enemy&rsquo;s parliament in Jerusalem, offered peace, made the Camp David Accords and the 1979 treaty &mdash; and was assassinated at a parade in 1981", "story": "sadat-1977"},
    {"name": "George J. Mitchell", "years": "1933 — ", "hook": "He chaired Northern Ireland&rsquo;s stalled peace talks through 22 months of deadlock and reached the Good Friday Agreement on 10 April 1998", "story": "mitchell-1998"},
    {"name": "Fred Korematsu", "years": "1919 &mdash; 2005", "hook": "He refused the 1942 order to intern Japanese Americans and was arrested; after losing at the Supreme Court in 1944, his conviction was vacated in 1983 and he received the Medal of Freedom in 1998", "story": "korematsu-1944"},   {"name": "Anne Frank", "years": "1929 &mdash; 1945", "hook": "On 6 July 1942, escaping her sister&rsquo;s call-up, she went into hiding in the secret annex behind an Amsterdam office; the diary she wrote there was published in 1947", "story": "annefrank-1942"},
+   {"name": "John Lewis", "years": "1940 &mdash; 2020", "hook": "Beaten on the Edmund Pettus Bridge in Selma on 7 March 1965, he served Georgia in the House for 33 years from 1987", "story": "jlewis-1965"},
+   {"name": "Yun Bong-gil", "years": "1908 &mdash; 1932", "hook": "On 29 April 1932 he threw a bomb into a Japanese celebration at Hongkou Park in Shanghai and was shot at Kanazawa on 19 December, aged 24", "story": "yunbonggil-1932"},
 
   ]
  }
