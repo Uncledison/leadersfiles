@@ -1025,6 +1025,11 @@ LINEUP = [
     "years": "1921 — 2020",
     "hook": "1948년 6월 도쿄에서 자본금 100만 엔·직원 10명으로 롯데를 세우고, 1967년 롯데제과로 한국에 롯데그룹을 일궜다"
    },
+   {
+    "name": "일론 머스크",
+    "years": "1971 — ",
+    "hook": "2002년 스페이스엑스를 세웠고, 세 번 실패한 로켓을 2008년 9월 4번째 발사에서 궤도에 올려 회사를 살렸다"
+   },
 
   ]
  },
@@ -2054,6 +2059,11 @@ LINEUP = [
     "years": "1934 — 1968",
     "hook": "1961년 4월 12일 “출발!”을 외치고 보스토크 1호로 108분 동안 지구를 한 바퀴 돈 인류 최초의 우주비행사"
    },
+   {
+    "name": "스티브 워즈니악",
+    "years": "1950 — ",
+    "hook": "1975년 홈브루 컴퓨터 클럽에서 애플 1호를 혼자 설계하고, 1976년 4월 1일 잡스와 애플을 세워 1977년 애플 II를 내놨다"
+   },
 
   ]
  },
@@ -3072,6 +3082,21 @@ LINEUP = [
     "years": "1881 — 1973",
     "hook": "1937년 4월 게르니카 폭격을 듣고 그해 5월부터 〈게르니카〉를 그려 파리 만국박람회에 걸었고, 91세까지 9만 점을 남겼다"
    },
+   {
+    "name": "제인 오스틴",
+    "years": "1775 — 1817",
+    "hook": "1811년 《이성과 감성》을 익명으로 내고 1813년 《오만과 편견》으로 이름을 알렸으며, 41세로 세상을 떠난 뒤 《설득》이 나왔다"
+   },
+   {
+    "name": "모차르트",
+    "years": "1756 — 1791",
+    "hook": "1781년 봄 잘츠부르크 대주교의 궁정을 떠나 빈에 정착했고, 《피가로의 결혼》《돈 조반니》《마술피리》를 남긴 채 35세로 세상을 떠났다"
+   },
+   {
+    "name": "체 게바라",
+    "years": "1928 — 1967",
+    "hook": "1952년 오토바이를 타고 안데스를 넘어 남미 대륙을 가로질렀고, 쿠바 혁명 뒤 장관을 지내다 1967년 볼리비아에서 총살됐다"
+   },
 
   ]
  }
@@ -3290,6 +3315,7 @@ LEADERS_EN = [
    {"name": "Lee Kun-hee", "years": "1942 &mdash; 2020", "hook": "In June 1993 in Frankfurt he told his executives to change everything except their wife and children, and built Samsung Electronics into a world leader in memory chips and phones", "story": "leekunhee-1993"},
    {"name": "Larry Page", "years": "1973 — ", "hook": "At Stanford he built PageRank with Sergey Brin, and in September 1998 they founded Google in a Menlo Park garage; the company listed in 2004", "story": "lpage-1998"},
    {"name": "Shin Kyuk-ho", "years": "1921 &mdash; 2020", "hook": "In June 1948 he founded Lotte in Tokyo with 1 million yen and 10 employees, and from 1967 built the Lotte group in Korea", "story": "kyukho-1948"},
+   {"name": "Elon Musk", "years": "1971 — ", "hook": "He founded SpaceX in 2002 and, after three failed launches, reached orbit with his fourth Falcon 1 in September 2008", "story": "musk-2008"},
 
   ]
  },
@@ -3504,6 +3530,7 @@ LEADERS_EN = [
    {"name": "Tim Berners-Lee", "years": "1955 — ", "hook": "On 12 March 1989 he gave CERN a 16-page proposal, published the web on 6 August 1991 and released its technology for anyone to use free", "story": "bernerslee-1989"},
    {"name": "Mary Jackson", "years": "1921 &mdash; 2005", "hook": "In 1958, taking night classes by special permit of the city of Hampton, she became NASA&rsquo;s first Black female engineer and later led its women&rsquo;s programme", "story": "mjackson-1958"},
    {"name": "Yuri Gagarin", "years": "1934 &mdash; 1968", "hook": "On 12 April 1961 he shouted &lsquo;Let&rsquo;s go!&rsquo; and rode Vostok 1 once around the Earth in 108 minutes, the first human in space", "story": "gagarin-1961"},
+   {"name": "Steve Wozniak", "years": "1950 — ", "hook": "At the Homebrew Computer Club he designed the Apple I on his own and on 1 April 1976 founded Apple with Jobs; the Apple II followed in 1977", "story": "wozniak-1976"},
 
   ]
  },
@@ -3716,6 +3743,9 @@ LEADERS_EN = [
    {"name": "Franz Kafka", "years": "1883 &mdash; 1924", "hook": "An insurance clerk by day, he wrote The Metamorphosis at night and published it in 1915; the manuscripts he asked to have burned were published by his friend Max Brod", "story": "kafka-1915"},
    {"name": "Shin Saimdang", "years": "1504 &mdash; 1551", "hook": "Taught by her family in Gangneung, she painted insects and grapes, raised seven children including Yi I and became the face of the 50,000 won note", "story": "saimdang-1551"},
    {"name": "Pablo Picasso", "years": "1881 &mdash; 1973", "hook": "Hearing of the bombing of Guernica in April 1937, he painted Guernica from May that year for the Paris World&rsquo;s Fair and left more than 90,000 works", "story": "picasso-1937"},
+   {"name": "Jane Austen", "years": "1775 &mdash; 1817", "hook": "She published Sense and Sensibility anonymously in 1811 and won fame with Pride and Prejudice in 1813; Persuasion came out after her death at 41", "story": "austen-1813"},
+   {"name": "Mozart", "years": "1756 &mdash; 1791", "hook": "In spring 1781 he left the Archbishop of Salzburg&rsquo;s court for Vienna and wrote The Marriage of Figaro, Don Giovanni and The Magic Flute before dying at 35", "story": "mozart-1781"},
+   {"name": "Che Guevara", "years": "1928 &mdash; 1967", "hook": "In 1952 he crossed South America on a motorbike over the Andes, served as a minister after the Cuban Revolution and was shot in Bolivia in 1967", "story": "guevara-1952"},
 
   ]
  }
