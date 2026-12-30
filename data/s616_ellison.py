@@ -59,7 +59,7 @@ STORY = {
 
         <h2><span class="num">04</span>1990 — 2014, 되찾은 자리</h2>
     <p>엘리슨은 회사를 다시 세웠다. 1997년 인포믹스가 대규모 매출 차질과 실적 정정을 발표했고, 그 경쟁은 오라클의 승리로 끝났다. 1997년 스티브 잡스가 애플로 돌아온 뒤 그는 애플 이사로도 앉았다가 2002년에 물러났다. 2010년 1월 21일에는 썬 마이크로시스템즈 인수를 마무리해 오라클의 품에 MySQL을 넣었다.</p>
-    <p>스무 살 무렵부터 요트를 탄 그는 2010년 2월 14일 미국 33회 아메리카스컵에서 도전자로 우승했고, 2013년에는 1대 8로 뒤지던 결승을 9대 8로 뒤집어 “스포츠 역사상 가장 위대한 역전”이라는 말을 들었다. 2012년에는 하와이 라나이섬 땅의 98%를 5억~6억 달러에 샀다. 2014년 9월 18일 마크 허드와 사프라 캐츠를 공동 최고경영자로 앉히고, 그는 의장 겸 최고기술책임자(CTO)로 물러났다.</p>
+    <p>그는 2010년 2월 14일 미국 33회 아메리카스컵에서 도전자로 우승했고, 2013년에는 1대 8로 뒤지던 결승을 9대 8로 뒤집어 “스포츠 역사상 가장 위대한 역전”이라는 말을 들었다. 2012년에는 하와이 라나이섬 땅의 98%를 5억~6억 달러에 샀다. 2014년 9월 18일 마크 허드와 사프라 캐츠를 공동 최고경영자로 앉히고, 그는 의장 겸 최고기술책임자(CTO)로 물러났다.</p>
 
         <h2><span class="num">05</span>2014 — 오늘</h2>
     <p>2016년 11월 오라클은 넷스위트를 93억 달러에 샀다. 엘리슨은 그 회사 지분 35%를 갖고 있어 이 거래로 개인적으로도 35억 달러를 챙겼다. 2025년 9월 10일에는 오라클 주가가 뛰어 순자산이 3,930억 달러로 불어나 잠시 세계 최고 부자 자리에 올랐다. 2026년 초 기준 포브스가 추정한 그의 재산은 2,010억~2,030억 달러로 세계 6위다.</p>
@@ -167,7 +167,7 @@ STORY_EN = {
 
         <h2><span class="num">04</span>1990 &mdash; 2014, the seat retaken</h2>
     <p>Ellison rebuilt the company. In 1997 Informix announced a major revenue shortfall and earnings restatements, and the rivalry ended in Oracle&rsquo;s favour. After Steve Jobs returned to Apple in 1997 Ellison served on its board until 2002. On 21 January 2010 Oracle completed its acquisition of Sun Microsystems, bringing MySQL into the company.</p>
-    <p>A yachtsman since his twenties, he won the 33rd America&rsquo;s Cup on 14 February 2010 as a challenger, and in 2013 his team came back from 8&ndash;1 down to win 9&ndash;8, a finish called one of the greatest comebacks in sport. In June 2012 he bought 98% of the Hawaiian island of Lanai for a reported $500&ndash;600 million. On 18 September 2014 he made Mark Hurd and Safra Catz co-CEOs and stepped back to chairman and chief technology officer.</p>
+    <p>He won the 33rd America&rsquo;s Cup on 14 February 2010 as a challenger, and in 2013 his team came back from 8&ndash;1 down to win 9&ndash;8, a finish called one of the greatest comebacks in sport. In June 2012 he bought 98% of the Hawaiian island of Lanai for a reported $500&ndash;600 million. On 18 September 2014 he made Mark Hurd and Safra Catz co-CEOs and stepped back to chairman and chief technology officer.</p>
 
         <h2><span class="num">05</span>2014 &mdash; today</h2>
     <p>In November 2016 Oracle bought NetSuite for $9.3 billion. Ellison owned 35% of NetSuite at the time, which made him $3.5 billion personally. On 10 September 2025 a jump in Oracle&rsquo;s share price lifted his net worth to an estimated $393 billion and briefly made him the richest person in the world. In early 2026 Forbes put his fortune at $201&ndash;203 billion, sixth in the world.</p>
