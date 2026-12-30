@@ -1030,6 +1030,16 @@ LINEUP = [
     "years": "1971 — ",
     "hook": "2002년 스페이스엑스를 세웠고, 세 번 실패한 로켓을 2008년 9월 4번째 발사에서 궤도에 올려 회사를 살렸다"
    },
+   {
+    "name": "래리 엘리슨",
+    "years": "1944 — ",
+    "hook": "1977년 6월 16일 샌타클래라에서 2,000달러로 데이터베이스 회사를 세웠고, 1990년 파산 직전의 오라클을 되살려 2025년에는 잠시 세계 최고 부자가 됐다"
+   },
+   {
+    "name": "세라 블레이클리",
+    "years": "1971 — ",
+    "hook": "팩스기를 팔던 영업사원이던 1998년, 팬티스타킹 발끝을 잘라 5,000달러로 만든 ‘스팽스’가 2000년 11월 오프라의 쇼를 타고 첫해 400만 달러를 팔았다"
+   },
 
   ]
  },
@@ -2064,6 +2074,16 @@ LINEUP = [
     "years": "1950 — ",
     "hook": "1975년 홈브루 컴퓨터 클럽에서 애플 1호를 혼자 설계하고, 1976년 4월 1일 잡스와 애플을 세워 1977년 애플 II를 내놨다"
    },
+   {
+    "name": "닐 암스트롱",
+    "years": "1930 — 2012",
+    "hook": "16살에 혼자 비행기를 띄우고 한국전쟁에 78번 출격했으며, 1969년 7월 20일 연료 40초를 남기고 달에 내려 인류 최초로 달 표면을 밟았다"
+   },
+   {
+    "name": "리누스 토르발스",
+    "years": "1969 — ",
+    "hook": "1991년 8월 25일 “그냥 취미”라고 뉴스그룹에 올린 운영체제가 리눅스가 됐고, 2005년에는 버전 관리 프로그램 ‘깃’을 만들었다"
+   },
 
   ]
  },
@@ -3097,6 +3117,11 @@ LINEUP = [
     "years": "1928 — 1967",
     "hook": "1952년 오토바이를 타고 안데스를 넘어 남미 대륙을 가로질렀고, 쿠바 혁명 뒤 장관을 지내다 1967년 볼리비아에서 총살됐다"
    },
+   {
+    "name": "재키 로빈슨",
+    "years": "1919 — 1972",
+    "hook": "1947년 4월 15일 브루클린의 26,623명 앞에 첫 타석에 서서 메이저리그의 인종 장벽을 깼고, 그해 최초의 신인상을 받았다"
+   },
 
   ]
  }
@@ -3316,6 +3341,8 @@ LEADERS_EN = [
    {"name": "Larry Page", "years": "1973 — ", "hook": "At Stanford he built PageRank with Sergey Brin, and in September 1998 they founded Google in a Menlo Park garage; the company listed in 2004", "story": "lpage-1998"},
    {"name": "Shin Kyuk-ho", "years": "1921 &mdash; 2020", "hook": "In June 1948 he founded Lotte in Tokyo with 1 million yen and 10 employees, and from 1967 built the Lotte group in Korea", "story": "kyukho-1948"},
    {"name": "Elon Musk", "years": "1971 — ", "hook": "He founded SpaceX in 2002 and, after three failed launches, reached orbit with his fourth Falcon 1 in September 2008", "story": "musk-2008"},
+   {"name": "Larry Ellison", "years": "1944 — ", "hook": "On 16 June 1977 he founded a database company in Santa Clara with $2,000 and later revived Oracle from the brink of bankruptcy in 1990; in 2025 he was briefly the richest person in the world", "story": "ellison-1977"},
+   {"name": "Sara Blakely", "years": "1971 — ", "hook": "A door-to-door fax saleswoman, she turned a cut-up pair of pantyhose and $5,000 into Spanx, which sold $4 million in its first year after Oprah featured it in November 2000", "story": "blakely-2000"},
 
   ]
  },
@@ -3531,6 +3558,8 @@ LEADERS_EN = [
    {"name": "Mary Jackson", "years": "1921 &mdash; 2005", "hook": "In 1958, taking night classes by special permit of the city of Hampton, she became NASA&rsquo;s first Black female engineer and later led its women&rsquo;s programme", "story": "mjackson-1958"},
    {"name": "Yuri Gagarin", "years": "1934 &mdash; 1968", "hook": "On 12 April 1961 he shouted &lsquo;Let&rsquo;s go!&rsquo; and rode Vostok 1 once around the Earth in 108 minutes, the first human in space", "story": "gagarin-1961"},
    {"name": "Steve Wozniak", "years": "1950 — ", "hook": "At the Homebrew Computer Club he designed the Apple I on his own and on 1 April 1976 founded Apple with Jobs; the Apple II followed in 1977", "story": "wozniak-1976"},
+   {"name": "Neil Armstrong", "years": "1930 — 2012", "hook": "He flew a plane alone at 16 and 78 missions in Korea, and on 20 July 1969 landed on the Moon with 40 seconds of fuel to become the first person to walk there", "story": "narmstrong-1969"},
+   {"name": "Linus Torvalds", "years": "1969 — ", "hook": "On 25 August 1991 he posted to a newsgroup the operating system he called &lsquo;just a hobby&rsquo;; it became Linux, and in 2005 he created Git", "story": "torvalds-1991"},
 
   ]
  },
@@ -3746,6 +3775,7 @@ LEADERS_EN = [
    {"name": "Jane Austen", "years": "1775 &mdash; 1817", "hook": "She published Sense and Sensibility anonymously in 1811 and won fame with Pride and Prejudice in 1813; Persuasion came out after her death at 41", "story": "austen-1813"},
    {"name": "Mozart", "years": "1756 &mdash; 1791", "hook": "In spring 1781 he left the Archbishop of Salzburg&rsquo;s court for Vienna and wrote The Marriage of Figaro, Don Giovanni and The Magic Flute before dying at 35", "story": "mozart-1781"},
    {"name": "Che Guevara", "years": "1928 &mdash; 1967", "hook": "In 1952 he crossed South America on a motorbike over the Andes, served as a minister after the Cuban Revolution and was shot in Bolivia in 1967", "story": "guevara-1952"},
+   {"name": "Jackie Robinson", "years": "1919 &mdash; 1972", "hook": "On 15 April 1947 he stood at first base before 26,623 at Ebbets Field and broke Major League Baseball&rsquo;s colour line; he won the first Rookie of the Year award that year", "story": "robinson-1947"},
 
   ]
  }
