@@ -981,6 +981,16 @@ LINEUP = [
     "years": "1960 — ",
     "hook": "1997년 연체료 40달러에서 떠올린 DVD 우편 대여로 넷플릭스를 세웠고, 2011년 가격 인상으로 80만 명을 잃고 ‘내가 잘못했다’며 3주 만에 분사 계획을 접고 스트리밍과 오리지널로 갔다"
    },
+   {
+    "name": "빌 게이츠",
+    "years": "1955 — ",
+    "hook": "1975년 하버드를 그만두고 폴 앨런과 마이크로소프트를 세워 알테어 8800용 BASIC을 팔았고, 1986년 상장으로 31세에 세계 최연소 자수성가 억만장자가 됐다"
+   },
+   {
+    "name": "리처드 브랜슨",
+    "years": "1950 — ",
+    "hook": "16세에 학교를 그만두고 버진 레코드를 세웠으며, 1979년 푸에르토리코의 결항장에서 전세기로 시작해 1984년 6월 22일 빌린 747 1대로 버진 애틀랜틱 첫 비행을 띄웠다"
+   },
   ]
  },
  {
@@ -1965,6 +1975,16 @@ LINEUP = [
     "years": "1964 — ",
     "hook": "2012년 세균의 CRISPR-Cas9이 원하는 DNA 부위를 자를 수 있다는 것을 보여 유전자 가위 시대를 열었고 2020년 노벨 화학상을 받았다"
    },
+   {
+    "name": "앨리스 볼",
+    "years": "1892 — 1916",
+    "hook": "1915년 하와이에서 차울무그라 기름을 주사 가능한 에틸에스터로 바꿔 한센병을 치료하는 ‘볼 방법’을 만들었고, 24세에 세상을 떠난 뒤 오랜 시간이 지나 이름이 되찾아졌다"
+   },
+   {
+    "name": "마거릿 해밀턴",
+    "years": "1936 — 2026",
+    "hook": "1965년부터 MIT 계측 연구소에서 아폴로 유도 컴퓨터의 비행 소프트웨어를 이끌어, 1969년 7월 20일 달 착륙 직전의 1201·1202 알람 속에서도 착륙을 지켜냈다"
+   },
   ]
  },
  {
@@ -2948,6 +2968,11 @@ LINEUP = [
     "years": "1933 — ",
     "hook": "1996년부터 22개월 교착한 북아일랜드 평화 협상을 이끌어 1998년 4월 10일 성금요일 협정을 맺었고, 1999년 자유 훈장을 받았다"
    },
+   {
+    "name": "프레드 코레마츠",
+    "years": "1919 — 2005",
+    "hook": "1942년 일본계 미국인 강제수용 명령을 거부해 체포됐고, 1944년 대법원에서 진 뒤 40년 만에 1983년 유죄 판결을 취소받았으며, 1998년 대통령 자유 훈장을 받았다"
+   },
   ]
  }
 ]
@@ -3157,6 +3182,8 @@ LEADERS_EN = [
    {"name": "Taiichi Ohno", "years": "1912 — 1990", "hook": "In a Toyota factory about to fail in 1950, an engineer who had one man run several machines built the Toyota Production System out of &lsquo;kanban&rsquo; slips", "story": "ohno-1950"},
    {"name": "William Hewlett", "years": "1913 — 2001", "hook": "A boy who lost his father at 12 started Hewlett-Packard in a Palo Alto garage in 1939 with 538 dollars and a coin toss", "story": "hewlett-1939"},
    {"name": "Reed Hastings", "years": "1960 — ", "hook": "The man who started Netflix after a 40-dollar late fee lost 800,000 subscribers in 2011, said &lsquo;I messed up&rsquo; and scrapped his spin-off in 3 weeks", "story": "hastings-2011"},
+   {"name": "Bill Gates", "years": "1955 — ", "hook": "He left Harvard in 1975 to found Microsoft with Paul Allen and sell BASIC for the Altair 8800, and the 1986 listing made him, at 31, the world&rsquo;s youngest self-made billionaire", "story": "gates-1975"},
+   {"name": "Richard Branson", "years": "1950 — ", "hook": "He left school at 16, built Virgin Records, and from a chartered plane in Puerto Rico in 1979 went on to launch Virgin Atlantic on 22 June 1984 with a single leased 747", "story": "branson-1984"},
   ]
  },
  {
@@ -3362,6 +3389,8 @@ LEADERS_EN = [
    {"name": "Donald Knuth", "years": "1938 — ", "hook": "On 30 March 1977 a computer scientist disliked his galley proofs so much that he built TeX, on which most of today&rsquo;s scientific papers are typeset", "story": "knuth-1977"},
    {"name": "Dennis Ritchie", "years": "1941 — 2011", "hook": "When Bell Labs pulled out of Multics in 1969, he wrote Unix with Ken Thompson on a PDP-7, and the C language he built on it sits under almost every computer today", "story": "ritchie-1969"},
    {"name": "Jennifer Doudna", "years": "1964 &mdash; ", "hook": "In 2012 she showed that bacterial CRISPR-Cas9 could cut any chosen stretch of DNA; the genetic scissors won her and Emmanuelle Charpentier the 2020 Nobel Prize in Chemistry", "story": "doudna-2012"},
+   {"name": "Alice Ball", "years": "1892 &mdash; 1916", "hook": "In 1915 in Hawai&lsquo;i she turned chaulmoogra oil into an injectable ethyl ester &mdash; the &lsquo;Ball Method&rsquo; against leprosy &mdash; and died at 24; her name was recovered decades later", "story": "ball-1915"},
+   {"name": "Margaret Hamilton", "years": "1936 &mdash; 2026", "hook": "She led the Apollo Guidance Computer&rsquo;s flight software at MIT from 1965, and on 20 July 1969, during the 1201 and 1202 alarms minutes before touchdown, her software kept the Moon landing going", "story": "mhamilton-1969"},
   ]
  },
  {
@@ -3567,6 +3596,7 @@ LEADERS_EN = [
    {"name": "Ralph Bunche", "years": "1904 — 1971", "hook": "When the UN mediator was assassinated in Jerusalem in 1948, his aide won the Arab-Israeli armistices on Rhodes in 11 months and became the first Black Nobel laureate", "story": "bunche-1949"},
    {"name": "Anwar Sadat", "years": "1918 — 1981", "hook": "In November 1977 the Egyptian president went to his enemy&rsquo;s parliament in Jerusalem, offered peace, made the Camp David Accords and the 1979 treaty &mdash; and was assassinated at a parade in 1981", "story": "sadat-1977"},
    {"name": "George J. Mitchell", "years": "1933 — ", "hook": "He chaired Northern Ireland&rsquo;s stalled peace talks through 22 months of deadlock and reached the Good Friday Agreement on 10 April 1998", "story": "mitchell-1998"},
+   {"name": "Fred Korematsu", "years": "1919 &mdash; 2005", "hook": "He refused the 1942 order to intern Japanese Americans and was arrested; after losing at the Supreme Court in 1944, his conviction was vacated in 1983 and he received the Medal of Freedom in 1998", "story": "korematsu-1944"},
   ]
  }
 ]
