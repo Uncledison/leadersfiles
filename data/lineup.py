@@ -990,7 +990,17 @@ LINEUP = [
     "name": "리처드 브랜슨",
     "years": "1950 — ",
     "hook": "16세에 학교를 그만두고 버진 레코드를 세웠으며, 1979년 푸에르토리코의 결항장에서 전세기로 시작해 1984년 6월 22일 빌린 747 1대로 버진 애틀랜틱 첫 비행을 띄웠다"
+   },   {
+    "name": "워런 버핏",
+    "years": "1930 — ",
+    "hook": "1964년 버크셔 해서웨이가 약속한 11.50달러 대신 11.375달러를 적어 보내자 더 사들여 1965년 5월 방직 회사를 넘겨받았고, 그 회사가 버크셔 해서웨이가 됐다"
    },
+   {
+    "name": "제프 베조스",
+    "years": "1964 — ",
+    "hook": "1994년 시애틀 차고에서 회사를 세워 1995년 7월 16일 아마존을 열었고, 1997년 상장 뒤 주가가 6달러까지 떨어져도 장기를 택했다"
+   },
+
   ]
  },
  {
@@ -1984,7 +1994,17 @@ LINEUP = [
     "name": "마거릿 해밀턴",
     "years": "1936 — 2026",
     "hook": "1965년부터 MIT 계측 연구소에서 아폴로 유도 컴퓨터의 비행 소프트웨어를 이끌어, 1969년 7월 20일 달 착륙 직전의 1201·1202 알람 속에서도 착륙을 지켜냈다"
+   },   {
+    "name": "아르키메데스",
+    "years": "BC 287 — BC 212",
+    "hook": "지레의 원리와 부력의 법칙을 세우고 원주율을 223/71과 22/7 사이로 좁혔으며, 기원전 212년 시라쿠사가 함락되는 날 원을 그리던 자리에서 로마 병사에게 죽었다"
    },
+   {
+    "name": "레오나르도 다 빈치",
+    "years": "1452 — 1519",
+    "hook": "1503년 피렌체에서 《모나리자》를 시작해 1519년 죽을 때까지 16년 동안 곁에 두고 끝내지 못했으며, 해부·기계·물의 노트 7,000쪽을 남겼다"
+   },
+
   ]
  },
  {
@@ -2972,7 +2992,12 @@ LINEUP = [
     "name": "프레드 코레마츠",
     "years": "1919 — 2005",
     "hook": "1942년 일본계 미국인 강제수용 명령을 거부해 체포됐고, 1944년 대법원에서 진 뒤 40년 만에 1983년 유죄 판결을 취소받았으며, 1998년 대통령 자유 훈장을 받았다"
+   },   {
+    "name": "안네 프랑크",
+    "years": "1929 — 1945",
+    "hook": "1942년 7월 6일 언니의 소집령을 피해 암스테르담 사무실 뒤 비밀의 방에 숨었고, 그곳에서 쓴 일기가 1947년 세상에 나왔다"
    },
+
   ]
  }
 ]
@@ -3183,7 +3208,9 @@ LEADERS_EN = [
    {"name": "William Hewlett", "years": "1913 — 2001", "hook": "A boy who lost his father at 12 started Hewlett-Packard in a Palo Alto garage in 1939 with 538 dollars and a coin toss", "story": "hewlett-1939"},
    {"name": "Reed Hastings", "years": "1960 — ", "hook": "The man who started Netflix after a 40-dollar late fee lost 800,000 subscribers in 2011, said &lsquo;I messed up&rsquo; and scrapped his spin-off in 3 weeks", "story": "hastings-2011"},
    {"name": "Bill Gates", "years": "1955 — ", "hook": "He left Harvard in 1975 to found Microsoft with Paul Allen and sell BASIC for the Altair 8800, and the 1986 listing made him, at 31, the world&rsquo;s youngest self-made billionaire", "story": "gates-1975"},
-   {"name": "Richard Branson", "years": "1950 — ", "hook": "He left school at 16, built Virgin Records, and from a chartered plane in Puerto Rico in 1979 went on to launch Virgin Atlantic on 22 June 1984 with a single leased 747", "story": "branson-1984"},
+   {"name": "Richard Branson", "years": "1950 — ", "hook": "He left school at 16, built Virgin Records, and from a chartered plane in Puerto Rico in 1979 went on to launch Virgin Atlantic on 22 June 1984 with a single leased 747", "story": "branson-1984"},   {"name": "Warren Buffett", "years": "1930 — ", "hook": "When Berkshire Hathaway wrote $11.375 instead of the promised $11.50 in 1964 he bought more, took the textile company over in May 1965, and that mill became Berkshire Hathaway", "story": "buffett-1965"},
+   {"name": "Jeff Bezos", "years": "1964 — ", "hook": "He started a company in a Seattle garage in 1994, opened Amazon on 16 July 1995, and after the 1997 listing chose the long term while the stock fell to $6", "story": "bezos-1994"},
+
   ]
  },
  {
@@ -3390,7 +3417,9 @@ LEADERS_EN = [
    {"name": "Dennis Ritchie", "years": "1941 — 2011", "hook": "When Bell Labs pulled out of Multics in 1969, he wrote Unix with Ken Thompson on a PDP-7, and the C language he built on it sits under almost every computer today", "story": "ritchie-1969"},
    {"name": "Jennifer Doudna", "years": "1964 &mdash; ", "hook": "In 2012 she showed that bacterial CRISPR-Cas9 could cut any chosen stretch of DNA; the genetic scissors won her and Emmanuelle Charpentier the 2020 Nobel Prize in Chemistry", "story": "doudna-2012"},
    {"name": "Alice Ball", "years": "1892 &mdash; 1916", "hook": "In 1915 in Hawai&lsquo;i she turned chaulmoogra oil into an injectable ethyl ester &mdash; the &lsquo;Ball Method&rsquo; against leprosy &mdash; and died at 24; her name was recovered decades later", "story": "ball-1915"},
-   {"name": "Margaret Hamilton", "years": "1936 &mdash; 2026", "hook": "She led the Apollo Guidance Computer&rsquo;s flight software at MIT from 1965, and on 20 July 1969, during the 1201 and 1202 alarms minutes before touchdown, her software kept the Moon landing going", "story": "mhamilton-1969"},
+   {"name": "Margaret Hamilton", "years": "1936 &mdash; 2026", "hook": "She led the Apollo Guidance Computer&rsquo;s flight software at MIT from 1965, and on 20 July 1969, during the 1201 and 1202 alarms minutes before touchdown, her software kept the Moon landing going", "story": "mhamilton-1969"},   {"name": "Archimedes", "years": "287 BC &mdash; 212 BC", "hook": "He set out the law of the lever and the principle of buoyancy, narrowed pi between 223/71 and 22/7, and in 212 BC was killed by a Roman soldier while drawing circles on the day Syracuse fell", "story": "archimedes-212"},
+   {"name": "Leonardo da Vinci", "years": "1452 &mdash; 1519", "hook": "He began the Mona Lisa in Florence in 1503 and carried it, unfinished, for 16 years until his death in 1519; his notebooks of anatomy, machines and water run to 7,000 pages", "story": "davinci-1503"},
+
   ]
  },
  {
@@ -3596,7 +3625,8 @@ LEADERS_EN = [
    {"name": "Ralph Bunche", "years": "1904 — 1971", "hook": "When the UN mediator was assassinated in Jerusalem in 1948, his aide won the Arab-Israeli armistices on Rhodes in 11 months and became the first Black Nobel laureate", "story": "bunche-1949"},
    {"name": "Anwar Sadat", "years": "1918 — 1981", "hook": "In November 1977 the Egyptian president went to his enemy&rsquo;s parliament in Jerusalem, offered peace, made the Camp David Accords and the 1979 treaty &mdash; and was assassinated at a parade in 1981", "story": "sadat-1977"},
    {"name": "George J. Mitchell", "years": "1933 — ", "hook": "He chaired Northern Ireland&rsquo;s stalled peace talks through 22 months of deadlock and reached the Good Friday Agreement on 10 April 1998", "story": "mitchell-1998"},
-   {"name": "Fred Korematsu", "years": "1919 &mdash; 2005", "hook": "He refused the 1942 order to intern Japanese Americans and was arrested; after losing at the Supreme Court in 1944, his conviction was vacated in 1983 and he received the Medal of Freedom in 1998", "story": "korematsu-1944"},
+   {"name": "Fred Korematsu", "years": "1919 &mdash; 2005", "hook": "He refused the 1942 order to intern Japanese Americans and was arrested; after losing at the Supreme Court in 1944, his conviction was vacated in 1983 and he received the Medal of Freedom in 1998", "story": "korematsu-1944"},   {"name": "Anne Frank", "years": "1929 &mdash; 1945", "hook": "On 6 July 1942, escaping her sister&rsquo;s call-up, she went into hiding in the secret annex behind an Amsterdam office; the diary she wrote there was published in 1947", "story": "annefrank-1942"},
+
   ]
  }
 ]
