@@ -1020,6 +1020,11 @@ LINEUP = [
     "years": "1973 — ",
     "hook": "스탠퍼드에서 세르게이 브린과 ‘페이지랭크’를 만들었고, 1998년 9월 멘로파크 차고에서 구글을 세워 2004년 상장했다"
    },
+   {
+    "name": "신격호",
+    "years": "1921 — 2020",
+    "hook": "1948년 6월 도쿄에서 자본금 100만 엔·직원 10명으로 롯데를 세우고, 1967년 롯데제과로 한국에 롯데그룹을 일궜다"
+   },
 
   ]
  },
@@ -2039,6 +2044,16 @@ LINEUP = [
     "years": "1955 — ",
     "hook": "1989년 3월 12일 CERN에 16쪽 제안서를 내고 1991년 8월 6일 웹을 세상에 공개했으며, 웹 기술을 누구나 무료로 쓰게 했다"
    },
+   {
+    "name": "메리 잭슨",
+    "years": "1921 — 2005",
+    "hook": "1958년 햄프턴 시의 특별 허가로 야간 강의를 들어 NASA 최초의 흑인 여성 엔지니어가 됐고, 여성들의 승진을 이끌었다"
+   },
+   {
+    "name": "유리 가가린",
+    "years": "1934 — 1968",
+    "hook": "1961년 4월 12일 “출발!”을 외치고 보스토크 1호로 108분 동안 지구를 한 바퀴 돈 인류 최초의 우주비행사"
+   },
 
   ]
  },
@@ -3047,6 +3062,16 @@ LINEUP = [
     "years": "1883 — 1924",
     "hook": "낮에는 산재보험 공사에서 일하고 밤에 〈변신〉을 써 1915년 발표했으며, 불태워 달라는 원고는 친구 막스 브로트가 세상에 냈다"
    },
+   {
+    "name": "신사임당",
+    "years": "1504 — 1551",
+    "hook": "강릉의 외가에서 글과 그림을 배워 초충도를 남기고, 율곡 이이를 포함한 일곱 자녀를 가르친 조선의 여성 화가"
+   },
+   {
+    "name": "파블로 피카소",
+    "years": "1881 — 1973",
+    "hook": "1937년 4월 게르니카 폭격을 듣고 그해 5월부터 〈게르니카〉를 그려 파리 만국박람회에 걸었고, 91세까지 9만 점을 남겼다"
+   },
 
   ]
  }
@@ -3264,6 +3289,7 @@ LEADERS_EN = [
    {"name": "Michael Dell", "years": "1965 — ", "hook": "He began selling assembled PCs from his University of Texas dorm room in 1984, became the youngest Fortune 500 CEO at 27 and the world&rsquo;s largest PC maker in 2001", "story": "dell-1984"},
    {"name": "Lee Kun-hee", "years": "1942 &mdash; 2020", "hook": "In June 1993 in Frankfurt he told his executives to change everything except their wife and children, and built Samsung Electronics into a world leader in memory chips and phones", "story": "leekunhee-1993"},
    {"name": "Larry Page", "years": "1973 — ", "hook": "At Stanford he built PageRank with Sergey Brin, and in September 1998 they founded Google in a Menlo Park garage; the company listed in 2004", "story": "lpage-1998"},
+   {"name": "Shin Kyuk-ho", "years": "1921 &mdash; 2020", "hook": "In June 1948 he founded Lotte in Tokyo with 1 million yen and 10 employees, and from 1967 built the Lotte group in Korea", "story": "kyukho-1948"},
 
   ]
  },
@@ -3476,6 +3502,8 @@ LEADERS_EN = [
    {"name": "Samuel Morse", "years": "1791 &mdash; 1872", "hook": "On 24 May 1844 he sent the first telegraph message, &lsquo;What hath God wrought&rsquo;, from Washington to Baltimore and opened the age of the telegraph", "story": "morse-1844"},
    {"name": "Carl Sagan", "years": "1934 &mdash; 1996", "hook": "He made the Voyager Golden Record in 1977 and in 1980 sent the television series Cosmos to audiences in 60 countries", "story": "sagan-1980"},
    {"name": "Tim Berners-Lee", "years": "1955 — ", "hook": "On 12 March 1989 he gave CERN a 16-page proposal, published the web on 6 August 1991 and released its technology for anyone to use free", "story": "bernerslee-1989"},
+   {"name": "Mary Jackson", "years": "1921 &mdash; 2005", "hook": "In 1958, taking night classes by special permit of the city of Hampton, she became NASA&rsquo;s first Black female engineer and later led its women&rsquo;s programme", "story": "mjackson-1958"},
+   {"name": "Yuri Gagarin", "years": "1934 &mdash; 1968", "hook": "On 12 April 1961 he shouted &lsquo;Let&rsquo;s go!&rsquo; and rode Vostok 1 once around the Earth in 108 minutes, the first human in space", "story": "gagarin-1961"},
 
   ]
  },
@@ -3686,6 +3714,8 @@ LEADERS_EN = [
    {"name": "John Lewis", "years": "1940 &mdash; 2020", "hook": "Beaten on the Edmund Pettus Bridge in Selma on 7 March 1965, he served Georgia in the House for 33 years from 1987", "story": "jlewis-1965"},
    {"name": "Yun Bong-gil", "years": "1908 &mdash; 1932", "hook": "On 29 April 1932 he threw a bomb into a Japanese celebration at Hongkou Park in Shanghai and was shot at Kanazawa on 19 December, aged 24", "story": "yunbonggil-1932"},
    {"name": "Franz Kafka", "years": "1883 &mdash; 1924", "hook": "An insurance clerk by day, he wrote The Metamorphosis at night and published it in 1915; the manuscripts he asked to have burned were published by his friend Max Brod", "story": "kafka-1915"},
+   {"name": "Shin Saimdang", "years": "1504 &mdash; 1551", "hook": "Taught by her family in Gangneung, she painted insects and grapes, raised seven children including Yi I and became the face of the 50,000 won note", "story": "saimdang-1551"},
+   {"name": "Pablo Picasso", "years": "1881 &mdash; 1973", "hook": "Hearing of the bombing of Guernica in April 1937, he painted Guernica from May that year for the Paris World&rsquo;s Fair and left more than 90,000 works", "story": "picasso-1937"},
 
   ]
  }
