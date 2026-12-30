@@ -1010,6 +1010,16 @@ LINEUP = [
     "years": "1965 — ",
     "hook": "1984년 텍사스대 기숙사 방에서 조립 PC를 팔기 시작해 27세에 포천 500대 기업 최연소 CEO가 됐고, 2001년 세계 1위 PC 회사가 됐다"
    },
+   {
+    "name": "이건희",
+    "years": "1942 — 2020",
+    "hook": "1993년 6월 프랑크푸르트에서 ‘마누라와 자식 빼고 다 바꿔라’고 선언하고 삼성전자를 세계 1위 반도체·휴대전화 회사로 키웠다"
+   },
+   {
+    "name": "래리 페이지",
+    "years": "1973 — ",
+    "hook": "스탠퍼드에서 세르게이 브린과 ‘페이지랭크’를 만들었고, 1998년 9월 멘로파크 차고에서 구글을 세워 2004년 상장했다"
+   },
 
   ]
  },
@@ -2019,6 +2029,16 @@ LINEUP = [
     "years": "1791 — 1872",
     "hook": "1844년 5월 24일 워싱턴에서 볼티모어로 ‘하나님이 무엇을 하셨는가’라는 첫 전보를 보내 전신 시대를 열었다"
    },
+   {
+    "name": "칼 세이건",
+    "years": "1934 — 1996",
+    "hook": "1977년 보이저호 금제 레코드를 만들었고, 1980년 텔레비전 연재 ‘코스모스’로 60개국 시청자를 우주 앞에 세웠다"
+   },
+   {
+    "name": "팀 버너스리",
+    "years": "1955 — ",
+    "hook": "1989년 3월 12일 CERN에 16쪽 제안서를 내고 1991년 8월 6일 웹을 세상에 공개했으며, 웹 기술을 누구나 무료로 쓰게 했다"
+   },
 
   ]
  },
@@ -3022,6 +3042,11 @@ LINEUP = [
     "years": "1908 — 1932",
     "hook": "1932년 4월 29일 상하이 홍커우 공원의 일본군 축하식장에 폭탄을 던지고, 그해 12월 19일 가나자와에서 24세로 순국했다"
    },
+   {
+    "name": "프란츠 카프카",
+    "years": "1883 — 1924",
+    "hook": "낮에는 산재보험 공사에서 일하고 밤에 〈변신〉을 써 1915년 발표했으며, 불태워 달라는 원고는 친구 막스 브로트가 세상에 냈다"
+   },
 
   ]
  }
@@ -3237,6 +3262,8 @@ LEADERS_EN = [
    {"name": "Jeff Bezos", "years": "1964 — ", "hook": "He started a company in a Seattle garage in 1994, opened Amazon on 16 July 1995, and after the 1997 listing chose the long term while the stock fell to $6", "story": "bezos-1994"},
    {"name": "Mark Zuckerberg", "years": "1984 — ", "hook": "On 4 February 2004 he opened thefacebook from his Harvard dorm room; the company listed in 2012 and became Meta in 2021", "story": "zuckerberg-2004"},
    {"name": "Michael Dell", "years": "1965 — ", "hook": "He began selling assembled PCs from his University of Texas dorm room in 1984, became the youngest Fortune 500 CEO at 27 and the world&rsquo;s largest PC maker in 2001", "story": "dell-1984"},
+   {"name": "Lee Kun-hee", "years": "1942 &mdash; 2020", "hook": "In June 1993 in Frankfurt he told his executives to change everything except their wife and children, and built Samsung Electronics into a world leader in memory chips and phones", "story": "leekunhee-1993"},
+   {"name": "Larry Page", "years": "1973 — ", "hook": "At Stanford he built PageRank with Sergey Brin, and in September 1998 they founded Google in a Menlo Park garage; the company listed in 2004", "story": "lpage-1998"},
 
   ]
  },
@@ -3447,6 +3474,8 @@ LEADERS_EN = [
    {"name": "Margaret Hamilton", "years": "1936 &mdash; 2026", "hook": "She led the Apollo Guidance Computer&rsquo;s flight software at MIT from 1965, and on 20 July 1969, during the 1201 and 1202 alarms minutes before touchdown, her software kept the Moon landing going", "story": "mhamilton-1969"},   {"name": "Archimedes", "years": "287 BC &mdash; 212 BC", "hook": "He set out the law of the lever and the principle of buoyancy, narrowed pi between 223/71 and 22/7, and in 212 BC was killed by a Roman soldier while drawing circles on the day Syracuse fell", "story": "archimedes-212"},
    {"name": "Leonardo da Vinci", "years": "1452 &mdash; 1519", "hook": "He began the Mona Lisa in Florence in 1503 and carried it, unfinished, for 16 years until his death in 1519; his notebooks of anatomy, machines and water run to 7,000 pages", "story": "davinci-1503"},
    {"name": "Samuel Morse", "years": "1791 &mdash; 1872", "hook": "On 24 May 1844 he sent the first telegraph message, &lsquo;What hath God wrought&rsquo;, from Washington to Baltimore and opened the age of the telegraph", "story": "morse-1844"},
+   {"name": "Carl Sagan", "years": "1934 &mdash; 1996", "hook": "He made the Voyager Golden Record in 1977 and in 1980 sent the television series Cosmos to audiences in 60 countries", "story": "sagan-1980"},
+   {"name": "Tim Berners-Lee", "years": "1955 — ", "hook": "On 12 March 1989 he gave CERN a 16-page proposal, published the web on 6 August 1991 and released its technology for anyone to use free", "story": "bernerslee-1989"},
 
   ]
  },
@@ -3656,6 +3685,7 @@ LEADERS_EN = [
    {"name": "Fred Korematsu", "years": "1919 &mdash; 2005", "hook": "He refused the 1942 order to intern Japanese Americans and was arrested; after losing at the Supreme Court in 1944, his conviction was vacated in 1983 and he received the Medal of Freedom in 1998", "story": "korematsu-1944"},   {"name": "Anne Frank", "years": "1929 &mdash; 1945", "hook": "On 6 July 1942, escaping her sister&rsquo;s call-up, she went into hiding in the secret annex behind an Amsterdam office; the diary she wrote there was published in 1947", "story": "annefrank-1942"},
    {"name": "John Lewis", "years": "1940 &mdash; 2020", "hook": "Beaten on the Edmund Pettus Bridge in Selma on 7 March 1965, he served Georgia in the House for 33 years from 1987", "story": "jlewis-1965"},
    {"name": "Yun Bong-gil", "years": "1908 &mdash; 1932", "hook": "On 29 April 1932 he threw a bomb into a Japanese celebration at Hongkou Park in Shanghai and was shot at Kanazawa on 19 December, aged 24", "story": "yunbonggil-1932"},
+   {"name": "Franz Kafka", "years": "1883 &mdash; 1924", "hook": "An insurance clerk by day, he wrote The Metamorphosis at night and published it in 1915; the manuscripts he asked to have burned were published by his friend Max Brod", "story": "kafka-1915"},
 
   ]
  }
