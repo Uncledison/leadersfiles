@@ -1040,6 +1040,11 @@ LINEUP = [
     "years": "1971 — ",
     "hook": "팩스기를 팔던 영업사원이던 1998년, 팬티스타킹 발끝을 잘라 5,000달러로 만든 ‘스팽스’가 2000년 11월 오프라의 쇼를 타고 첫해 400만 달러를 팔았다"
    },
+   {
+    "name": "마사 스튜어트",
+    "years": "1941 — ",
+    "hook": "스톡브로커에서 케이터링·출판·방송을 묶은 생활용품 제국을 세웠고, 2004년 5개월 수감 뒤에도 회사를 다시 일으켜 81세에 《스포츠 일러스트레이티드》 수영복 표지를 장식했다"
+   },
 
   ]
  },
@@ -2084,6 +2089,11 @@ LINEUP = [
     "years": "1969 — ",
     "hook": "1991년 8월 25일 “그냥 취미”라고 뉴스그룹에 올린 운영체제가 리눅스가 됐고, 2005년에는 버전 관리 프로그램 ‘깃’을 만들었다"
    },
+   {
+    "name": "메이 제미슨",
+    "years": "1956 — ",
+    "hook": "1992년 인데버호(STS-47)로 190시간 동안 지구를 127바퀴 돌며 첫 흑인 여성 우주비행사가 됐고, 2012년에는 DARPA의 ‘100년 우주선’ 책임자가 됐다"
+   },
 
   ]
  },
@@ -3122,6 +3132,21 @@ LINEUP = [
     "years": "1919 — 1972",
     "hook": "1947년 4월 15일 브루클린의 26,623명 앞에 첫 타석에 서서 메이저리그의 인종 장벽을 깼고, 그해 최초의 신인상을 받았다"
    },
+   {
+    "name": "무하마드 알리",
+    "years": "1942 — 2016",
+    "hook": "1967년 4월 28일 휴스턴 징병장에서 이름이 3번 불려도 응하지 않아 챔피언 자리를 잃었고, 1974년 ‘정글의 럼블’에서 포먼을 꺾어 타이틀을 되찾았다"
+   },
+   {
+    "name": "에드먼드 힐러리",
+    "years": "1919 — 2008",
+    "hook": "1953년 5월 29일 텐징 노르가이와 함께 8,848미터 에베레스트 정상에 처음 섰고, 1958년 남극점·1985년 북극점을 밟아 지구의 3극을 모두 이뤘다"
+   },
+   {
+    "name": "지미 카터",
+    "years": "1924 — 2024",
+    "hook": "땅콩 농장에서 백악관까지 올랐고, 1980년 재선에서 489 대 49로 패한 뒤 카터 센터와 해비타트로 기니 벌레 퇴치와 집짓기에 앞장서 2002년 노벨평화상을 받았다"
+   },
 
   ]
  }
@@ -3343,6 +3368,7 @@ LEADERS_EN = [
    {"name": "Elon Musk", "years": "1971 — ", "hook": "He founded SpaceX in 2002 and, after three failed launches, reached orbit with his fourth Falcon 1 in September 2008", "story": "musk-2008"},
    {"name": "Larry Ellison", "years": "1944 — ", "hook": "On 16 June 1977 he founded a database company in Santa Clara with $2,000 and later revived Oracle from the brink of bankruptcy in 1990; in 2025 he was briefly the richest person in the world", "story": "ellison-1977"},
    {"name": "Sara Blakely", "years": "1971 — ", "hook": "A door-to-door fax saleswoman, she turned a cut-up pair of pantyhose and $5,000 into Spanx, which sold $4 million in its first year after Oprah featured it in November 2000", "story": "blakely-2000"},
+   {"name": "Martha Stewart", "years": "1941 — ", "hook": "From a Wall Street stockbroker to a home-goods empire built on catering, books and television, she served five months in prison in 2004 and came back to be on the cover of the Sports Illustrated Swimsuit Issue at 81", "story": "stewart-2004"},
 
   ]
  },
@@ -3560,6 +3586,7 @@ LEADERS_EN = [
    {"name": "Steve Wozniak", "years": "1950 — ", "hook": "At the Homebrew Computer Club he designed the Apple I on his own and on 1 April 1976 founded Apple with Jobs; the Apple II followed in 1977", "story": "wozniak-1976"},
    {"name": "Neil Armstrong", "years": "1930 — 2012", "hook": "He flew a plane alone at 16 and 78 missions in Korea, and on 20 July 1969 landed on the Moon with 40 seconds of fuel to become the first person to walk there", "story": "narmstrong-1969"},
    {"name": "Linus Torvalds", "years": "1969 — ", "hook": "On 25 August 1991 he posted to a newsgroup the operating system he called &lsquo;just a hobby&rsquo;; it became Linux, and in 2005 he created Git", "story": "torvalds-1991"},
+   {"name": "Mae Jemison", "years": "1956 — ", "hook": "In 1992 she orbited the Earth 127 times in 190 hours aboard Endeavour on STS-47 and became the first Black woman in space; in 2012 she took charge of DARPA&rsquo;s 100 Year Starship", "story": "jemison-1992"},
 
   ]
  },
@@ -3776,6 +3803,9 @@ LEADERS_EN = [
    {"name": "Mozart", "years": "1756 &mdash; 1791", "hook": "In spring 1781 he left the Archbishop of Salzburg&rsquo;s court for Vienna and wrote The Marriage of Figaro, Don Giovanni and The Magic Flute before dying at 35", "story": "mozart-1781"},
    {"name": "Che Guevara", "years": "1928 &mdash; 1967", "hook": "In 1952 he crossed South America on a motorbike over the Andes, served as a minister after the Cuban Revolution and was shot in Bolivia in 1967", "story": "guevara-1952"},
    {"name": "Jackie Robinson", "years": "1919 &mdash; 1972", "hook": "On 15 April 1947 he stood at first base before 26,623 at Ebbets Field and broke Major League Baseball&rsquo;s colour line; he won the first Rookie of the Year award that year", "story": "robinson-1947"},
+   {"name": "Muhammad Ali", "years": "1942 &mdash; 2016", "hook": "On 28 April 1967 he refused to answer when his name was called 3 times at the Houston induction centre and lost his title; in 1974 he knocked out George Foreman in the Rumble in the Jungle to win it back", "story": "ali-1967"},
+   {"name": "Edmund Hillary", "years": "1919 &mdash; 2008", "hook": "On 29 May 1953 he stood on the 8,848-metre summit of Everest with Tenzing Norgay, and later reached both poles, the first person to stand at all three", "story": "hillary-1953"},
+   {"name": "Jimmy Carter", "years": "1924 &mdash; 2024", "hook": "From a peanut farm to the White House, he lost re-election 489 to 49 in 1980 and then, through the Carter Center and Habitat for Humanity, led the fight against Guinea worm and won the 2002 Nobel Peace Prize", "story": "carter-1980"},
 
   ]
  }
