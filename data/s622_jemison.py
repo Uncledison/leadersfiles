@@ -22,7 +22,7 @@ STORY = {
     'minutes': """60분""",
     'sources_count': 30,
     'img': """jemison""",
-    'alt': """메이 제미슨의 다크 시네마틱 흑백 에디토리얼 초상, 짧은 자연스러운 머리와 환한 미소, 주황색 우주복과 어깨의 미국 국기 패치, 무릎에 받친 검은 헬멧, 짙은 숯빛 배경과 오른쪽의 따뜻한 금빛 림라이트(NASA 공식 초상 기반)""",
+    'alt': """메이 제미슨의 다크 시네마틱 흑백 에디토리얼 초상, 짧은 자연스러운 머리와 환한 미소, 검은 목 고리 칼라가 올라온 우주복 차림의 가슴 위 상반신 클로즈업, 짙은 숯빛 배경과 오른쪽의 따뜻한 금빛 림라이트(NASA 공식 초상 기반)""",
     'tl_head': """1956년 디케이터,<br>1992년 9월 12일 인데버호,<br>그리고 2012년 100년 우주선""",
     'tl_hint': """단계를 눌러보세요""",
     'filebox': [
@@ -116,7 +116,7 @@ STORY = {
 
 평화봉사단: 파견지는 라이베리아와 시에라리온입니다. 일부 소개는 시에라리온만 적기도 합니다.
 
-초상은 NASA 공식 초상(퍼블릭 도메인)을 바탕으로 AI 이미지 도구가 다시 그린 에디토리얼 초상입니다. 주황색 우주복과 헬멧은 유지했고, 푸른색 스튜디오 배경을 짙은 숯빛으로 바꿨으며 흑백 톤과 금빛 림라이트를 더했습니다. 실제 사료 사진이 아닙니다.""",
+초상은 NASA 공식 초상(퍼블릭 도메인)을 바탕으로 AI 이미지 도구가 다시 그린 에디토리얼 초상입니다. 푸른색 스튜디오 배경과 무릎의 헬멧은 빼고 얼굴 중심의 상반신 클로즈업으로 다시 그렸으며, 흑백 톤과 금빛 림라이트를 더했습니다. 실제 사료 사진이 아닙니다.""",
     'timeline': [
         {"k": "1단계", "name": "간호사가 아니라 과학자", "year": "1956 — 1977", "sub": ["1956.10.17", "1968", "1973"], "title": "간호사가 아니라 과학자", "body": "앨라배마에서 태어나 시카고에서 자랐고, 《스타 트렉》을 보며 우주를 꿈꿨다. 16세에 스탠퍼드에 입학해 화학공학과 아프리카계 미국인학을 공부했다."},
         {"k": "2단계", "name": "코넬의 의사, 평화봉사단", "year": "1977 — 1985", "sub": ["1981", "1983", "1985"], "title": "코넬의 의사, 평화봉사단", "body": "코넬 의대에서 의학박사를 받고 로스앤젤레스에서 인턴을 마쳤다. 평화봉사단 의료 담당관으로 라이베리아와 시에라리온의 봉사단원 건강을 맡았다."},
@@ -136,7 +136,7 @@ STORY_EN = {
     'desc': """Mae Carol Jemison was born on 17 October 1956 in Decatur, Alabama, and grew up in Chicago. She entered Stanford University at 16, studied chemical engineering and African and African-American studies, and became a doctor at Cornell. She served as a medical officer for the Peace Corps in Liberia and Sierra Leone, and in 1987 was one of 15 chosen from about 2,000 applicants for NASA&rsquo;s astronaut corps. From 12 to 20 September 1992 she flew aboard the shuttle Endeavour on STS-47, orbiting the Earth 127 times in 190 hours 30 minutes 23 seconds and becoming the first Black woman in space.""",
     'card_desc': """The first Black woman in space, orbiting the Earth 127 times aboard Endeavour in 1992. A doctor and engineer, she later led DARPA&rsquo;s 100 Year Starship project.""",
     'minutes': """60 min read""",
-    'alt': """Dark cinematic black-and-white editorial portrait of Mae Jemison, short natural hair, a warm smile, an orange astronaut flight suit with a US flag patch, a black helmet held in her lap, warm gold rim light on the right against a deep charcoal background (after a NASA portrait)""",
+    'alt': """Dark cinematic black-and-white editorial portrait of Mae Jemison, short natural hair and a bright smile, a tight head-and-shoulders close-up in her astronaut flight suit with the black helmet neck-ring collar visible, warm gold rim light on the right against a deep charcoal background (after a NASA portrait)""",
     'tl_head': """Decatur in 1956,<br>Endeavour on 12 September 1992,<br>and the 100 Year Starship in 2012""",
     'filebox_title': """Case file""",
     'filebox': [
@@ -229,7 +229,7 @@ The &ldquo;first&rdquo;: Valentina Tereshkova was the first woman in space in 19
 
 The Peace Corps: she served in Liberia and Sierra Leone; some profiles mention only Sierra Leone.
 
-The portrait is an AI-generated editorial image based on an official NASA portrait (public domain). The orange flight suit and helmet were kept; the blue studio backdrop was replaced with deep charcoal, and the black-and-white toning and gold rim light are studio effects not present in the original.""",
+The portrait is an AI-generated editorial image based on an official NASA portrait (public domain). It was redrawn as a tight head-and-shoulders close-up without the blue backdrop or the helmet; the black-and-white toning and gold rim light are studio effects not present in the original.""",
     'timeline': [
         {"k": "Stage 1", "name": "A scientist, not a nurse", "year": "1956 — 1977", "sub": ["17 October 1956", "1968", "1973"], "title": "A scientist, not a nurse", "body": "Born in Alabama and raised in Chicago, she dreamed of space watching Star Trek and entered Stanford at 16 to study chemical engineering and African-American studies."},
         {"k": "Stage 2", "name": "A Cornell doctor, and the Peace Corps", "year": "1977 — 1985", "sub": ["1981", "1983", "1985"], "title": "A Cornell doctor, and the Peace Corps", "body": "She took her MD at Cornell and interned in Los Angeles, then served as a Peace Corps medical officer for volunteers in Liberia and Sierra Leone."},

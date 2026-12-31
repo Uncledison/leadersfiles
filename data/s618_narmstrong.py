@@ -22,7 +22,7 @@ STORY = {
     'minutes': """60분""",
     'sources_count': 30,
     'img': """narmstrong""",
-    'alt': """닐 암스트롱의 다크 시네마틱 흑백 에디토리얼 초상, 짧은 금발, NASA 휘장과 미국 국기가 달린 흰 아폴로 우주복, 팔에 헬멧을 들고 달을 등진 구도, 오른쪽의 따뜻한 금빛 림라이트와 짙은 숯빛 배경(NASA 공식 초상 기반)""",
+    'alt': """닐 암스트롱의 다크 시네마틱 흑백 에디토리얼 초상, 짧은 금발, 검은 목 고리가 달린 흰 아폴로 우주복을 입고 정면을 바라보는 가슴 위 상반신 클로즈업, 오른쪽의 따뜻한 금빛 림라이트와 짙은 숯빛 배경(NASA 공식 초상 기반)""",
     'tl_head': """1930년 오하이오,<br>1969년 7월 20일 고요의 바다,<br>그리고 1969년 7월 21일 첫걸음""",
     'tl_hint': """단계를 눌러보세요""",
     'filebox': [
@@ -113,7 +113,7 @@ STORY = {
 
 학력: 소개 문헌에는 1971년 NASA를 떠나 1979년까지 신시내티 대학교에서 가르쳤다고 적혀 있으나, 위키백과 세부 항목은 8년 뒤인 1980년에 그만뒀다고 적습니다.
 
-초상은 NASA의 1969년 공식 초상(위키미디어 공용, 퍼블릭 도메인)을 바탕으로 AI 이미지 도구가 다시 그린 에디토리얼 초상입니다. 달 배경을 짙은 숯빛으로 바꿨고, 흑백 톤과 금빛 림라이트는 원판에 없는 연출입니다. 실제 사료 사진이 아닙니다.""",
+초상은 NASA의 1969년 공식 초상(위키미디어 공용, 퍼블릭 도메인)을 바탕으로 AI 이미지 도구가 다시 그린 에디토리얼 초상입니다. 달 배경과 헬멧은 빼고 얼굴 중심의 상반신 클로즈업으로 다시 그렸으며, 흑백 톤과 금빛 림라이트는 원판에 없는 연출입니다. 실제 사료 사진이 아닙니다.""",
     'timeline': [
         {"k": "1단계", "name": "와파코네타의 비행기", "year": "1930 — 1949", "sub": ["1930.08.05", "1946.08.05", "1947"], "title": "와파코네타의 비행기", "body": "두 살에 에어 레이스를 보고 비행에 빠졌고, 16살 생일에 학생 비행 자격증을 받은 뒤 운전면허도 없이 혼자 비행기를 띄웠다."},
         {"k": "2단계", "name": "팬서와 함께 한국전쟁으로", "year": "1949 — 1955", "sub": ["1950.08.16", "1951 — 1952", "1955.01"], "title": "팬서와 함께 한국전쟁으로", "body": "해군 비행사가 되어 한국전쟁에서 78번 출격했다. 날개가 찢긴 채 탈출했고, 전역 뒤 퍼듀를 졸업했다."},
@@ -133,7 +133,7 @@ STORY_EN = {
     'desc': """Neil Armstrong was born on 5 August 1930 near Wapakoneta, Ohio. He had a student pilot&rsquo;s certificate on his 16th birthday, studied aeronautical engineering at Purdue, and flew 78 missions as a Navy pilot in the Korean War. At 20:17 UTC on 20 July 1969, as commander of Apollo 11, he landed in the Moon&rsquo;s Sea of Tranquility and reported, &ldquo;Houston, Tranquility Base here. The Eagle has landed.&rdquo; The next day he became the first person to walk on the Moon.""",
     'card_desc': """He flew a plane alone at 16 and flew 78 missions in the Korean War. On 20 July 1969, believing he had 40 seconds of fuel left, he landed on the Moon.""",
     'minutes': """60 min read""",
-    'alt': """Dark cinematic black-and-white editorial portrait of Neil Armstrong, short fair hair, white Apollo spacesuit with the NASA patch and US flag, holding his helmet, with the Moon behind him, a warm gold rim light on the right against a deep charcoal background (after the official NASA portrait)""",
+    'alt': """Dark cinematic black-and-white editorial portrait of Neil Armstrong, short fair hair, a tight head-and-shoulders close-up in his white Apollo spacesuit with its black neck-ring collar, looking straight at the camera, a warm gold rim light on the right against a deep charcoal background (after the official NASA portrait)""",
     'tl_head': """Ohio, 1930,<br>the Sea of Tranquility on 20 July 1969,<br>and one step on 21 July 1969""",
     'filebox_title': """Case file""",
     'filebox': [
@@ -223,7 +223,7 @@ The famous line: the article &lsquo;a&rsquo; is inaudible on the recording, and 
 
 Teaching: his introduction gives 1971 to 1979 at the University of Cincinnati, while the detailed article says he resigned after 8 years, in 1980.
 
-The portrait is an AI-generated editorial image based on NASA&rsquo;s official 1969 portrait (Wikimedia Commons, public domain). The lunar backdrop was darkened to deep charcoal, and the black-and-white toning and gold rim light are studio effects not present in the original.""",
+The portrait is an AI-generated editorial image based on NASA&rsquo;s official 1969 portrait (Wikimedia Commons, public domain). It was redrawn as a tight head-and-shoulders close-up without the lunar backdrop or the helmet; the black-and-white toning and gold rim light are studio effects not present in the original.""",
     'timeline': [
         {"k": "Stage 1", "name": "Aeroplanes in Wapakoneta", "year": "1930 — 1949", "sub": ["5 August 1930", "5 August 1946", "1947"], "title": "Aeroplanes in Wapakoneta", "body": "He fell for flight at 2, had a student pilot&rsquo;s certificate on his 16th birthday and flew alone before he had a driver&rsquo;s licence."},
         {"k": "Stage 2", "name": "Korea with the Panthers", "year": "1949 — 1955", "sub": ["16 August 1950", "1951 — 1952", "January 1955"], "title": "Korea with the Panthers", "body": "He became a naval aviator, flew 78 missions in Korea, escaped a torn wing, and graduated from Purdue after the war."},
