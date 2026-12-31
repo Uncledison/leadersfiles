@@ -1056,6 +1056,16 @@ LINEUP = [
     "years": "1938 — 2026",
     "hook": "대학에서 퇴학당하고 24세에 아버지의 빌보드 회사를 이어받아 슈퍼스테이션 WTBS와 24시간 뉴스 CNN을 세웠고, 1997년 유엔에 10억 달러를 기부했다"
    },
+   {
+    "name": "세자르 리츠",
+    "years": "1850 — 1918",
+    "hook": "15세에 ‘호텔 일엔 소질이 없다’는 말과 함께 해고당한 소년이 파리 방돔 광장에 오텔 리츠를 열고 ‘호텔인의 왕’이 됐다"
+   },
+   {
+    "name": "벤저민 그레이엄",
+    "years": "1894 — 1976",
+    "hook": "1929년 대공황으로 4년 동안 70%를 잃고도 《증권분석》과 《현명한 투자자》를 써서 가치투자의 길을 열고 워런 버핏을 길러낸 스승"
+   },
 
   ]
  },
@@ -2116,6 +2126,11 @@ LINEUP = [
     "years": "1910 — 1997",
     "hook": "자동차 사고로 해군 비행사의 꿈을 접은 26세가 바다로 눈을 돌려 1943년 에밀 가냥과 아쿠아렁을 만들고, 1956년 《침묵의 세계》로 황금종려상을 받았다"
    },
+   {
+    "name": "버즈 올드린",
+    "years": "1930 — ",
+    "hook": "1969년 닐 암스트롱에 이어 두 번째로 달을 밟았고, 돌아온 뒤 우울증과 알코올 중독을 겪다 1978년 10월 금주하고 다시 일어섰다"
+   },
 
   ]
  },
@@ -3175,6 +3190,16 @@ LINEUP = [
     "years": "1913 — 1980",
     "hook": "1936년 베를린 올림픽에서 금메달 4개를 땄지만 고향에서는 장학금도 일자리도 없어 말과 자동차를 상대로 달렸다 — ‘금메달은 먹을 수 없다’"
    },
+   {
+    "name": "J. R. R. 톨킨",
+    "years": "1892 — 1973",
+    "hook": "3세에 아버지를, 12세에 어머니를 잃고 소모 전투에서 참호열로 후송된 학자가 1937년 《호빗》과 1954년 《반지의 제왕》을 썼다"
+   },
+   {
+    "name": "애거사 크리스티",
+    "years": "1890 — 1976",
+    "hook": "1926년 12월 어머니를 잃고 이혼을 요구받던 가운데 11일 동안 사라졌다 돌아와, 66편의 추리소설과 《쥐덫》으로 ‘추리소설의 여왕’이 됐다"
+   },
   ]
  }
 ]
@@ -3398,6 +3423,8 @@ LEADERS_EN = [
    {"name": "Martha Stewart", "years": "1941 — ", "hook": "From a Wall Street stockbroker to a home-goods empire built on catering, books and television, she served five months in prison in 2004 and came back to be on the cover of the Sports Illustrated Swimsuit Issue at 81", "story": "stewart-2004"},
    {"name": "David Ogilvy", "years": "1911 — 1999", "hook": "He failed his Oxford exams, washed dishes in Paris and gave up farming; at 37 he opened an advertising agency with $6,000 and became the Father of Advertising", "story": "ogilvy-1948"},
    {"name": "Ted Turner", "years": "1938 — 2026", "hook": "Expelled from Brown and left fatherless at 24, he built WTBS and launched CNN, the first 24-hour news channel, and in 1997 gave $1 billion to the UN", "story": "turner-1980"},
+   {"name": "César Ritz", "years": "1850 — 1918", "hook": "Dismissed at 15 as having no knack for hotels, he opened the Hôtel Ritz on the Place Vend&ocirc;me in 1898 and became the King of Hoteliers", "story": "ritz-1898"},
+   {"name": "Benjamin Graham", "years": "1894 — 1976", "hook": "After losing 70% in 4 years from 1929, he wrote Security Analysis and The Intelligent Investor and taught Warren Buffett", "story": "graham-1934"},
 
   ]
  },
@@ -3618,6 +3645,7 @@ LEADERS_EN = [
    {"name": "Mae Jemison", "years": "1956 — ", "hook": "In 1992 she orbited the Earth 127 times in 190 hours aboard Endeavour on STS-47 and became the first Black woman in space; in 2012 she took charge of DARPA&rsquo;s 100 Year Starship", "story": "jemison-1992"},
    {"name": "Sigmund Freud", "years": "1856 — 1939", "hook": "His book on dreams did not sell, his followers left and jaw cancer took more than 30 operations; at 82 he fled the Nazis from Vienna for London", "story": "freud-1938"},
    {"name": "Jacques Cousteau", "years": "1910 — 1997", "hook": "A car accident ended his dream of flying in 1936; he turned to the sea, built the Aqua-Lung in 1943 and won the Palme d&rsquo;Or with The Silent World in 1956", "story": "cousteau-1943"},
+   {"name": "Buzz Aldrin", "years": "1930 — ", "hook": "In 1969 he became the second man on the Moon, then fell into depression and alcoholism before stopping drinking in October 1978", "story": "aldrin-1969"},
 
   ]
  },
@@ -3838,6 +3866,8 @@ LEADERS_EN = [
    {"name": "Edmund Hillary", "years": "1919 &mdash; 2008", "hook": "On 29 May 1953 he stood on the 8,848-metre summit of Everest with Tenzing Norgay, and later reached both poles, the first person to stand at all three", "story": "hillary-1953"},
    {"name": "Jimmy Carter", "years": "1924 &mdash; 2024", "hook": "From a peanut farm to the White House, he lost re-election 489 to 49 in 1980 and then, through the Carter Center and Habitat for Humanity, led the fight against Guinea worm and won the 2002 Nobel Peace Prize", "story": "carter-1980"},
    {"name": "Jesse Owens", "years": "1913 — 1980", "hook": "4 gold medals in Berlin in 1936, yet no scholarship or job at home; he raced horses for a living and said you cannot eat four gold medals", "story": "owens-1936"},
+   {"name": "J. R. R. Tolkien", "years": "1892 — 1973", "hook": "Orphaned at 3 and 12 and invalided from the Somme, he wrote The Hobbit in 1937 and The Lord of the Rings in 1954&ndash;1955", "story": "tolkien-1937"},
+   {"name": "Agatha Christie", "years": "1890 — 1976", "hook": "She vanished for 11 days in December 1926, came back, and wrote 66 detective novels and The Mousetrap to become the Queen of Crime", "story": "christie-1926"},
 
   ]
  }
