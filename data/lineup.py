@@ -1046,6 +1046,17 @@ LINEUP = [
     "hook": "스톡브로커에서 케이터링·출판·방송을 묶은 생활용품 제국을 세웠고, 2004년 5개월 수감 뒤에도 회사를 다시 일으켜 81세에 《스포츠 일러스트레이티드》 수영복 표지를 장식했다"
    },
 
+   {
+    "name": "데이비드 오길비",
+    "years": "1911 — 1999",
+    "hook": "옥스퍼드 시험에 떨어지고 주방 일꾼·외판원·농부를 전전한 37세가 1948년 뉴욕에서 6,000달러로 세운 광고회사는 ‘광고의 아버지’를 낳았다"
+   },
+   {
+    "name": "테드 터너",
+    "years": "1938 — 2026",
+    "hook": "대학에서 퇴학당하고 24세에 아버지의 빌보드 회사를 이어받아 슈퍼스테이션 WTBS와 24시간 뉴스 CNN을 세웠고, 1997년 유엔에 10억 달러를 기부했다"
+   },
+
   ]
  },
  {
@@ -2093,6 +2104,17 @@ LINEUP = [
     "name": "메이 제미슨",
     "years": "1956 — ",
     "hook": "1992년 인데버호(STS-47)로 190시간 동안 지구를 127바퀴 돌며 첫 흑인 여성 우주비행사가 됐고, 2012년에는 DARPA의 ‘100년 우주선’ 책임자가 됐다"
+   },
+
+   {
+    "name": "지그문트 프로이트",
+    "years": "1856 — 1939",
+    "hook": "《꿈의 해석》은 팔리지 않았고 동료들은 떠났으며 턱암으로 30번이 넘는 수술을 받았지만, 82세에 나치를 피해 빈을 떠나 런던에서 마지막 책을 썼다"
+   },
+   {
+    "name": "자크 쿠스토",
+    "years": "1910 — 1997",
+    "hook": "자동차 사고로 해군 비행사의 꿈을 접은 26세가 바다로 눈을 돌려 1943년 에밀 가냥과 아쿠아렁을 만들고, 1956년 《침묵의 세계》로 황금종려상을 받았다"
    },
 
   ]
@@ -3148,6 +3170,11 @@ LINEUP = [
     "hook": "땅콩 농장에서 백악관까지 올랐고, 1980년 재선에서 489 대 49로 패한 뒤 카터 센터와 해비타트로 기니 벌레 퇴치와 집짓기에 앞장서 2002년 노벨평화상을 받았다"
    },
 
+   {
+    "name": "제시 오언스",
+    "years": "1913 — 1980",
+    "hook": "1936년 베를린 올림픽에서 금메달 4개를 땄지만 고향에서는 장학금도 일자리도 없어 말과 자동차를 상대로 달렸다 — ‘금메달은 먹을 수 없다’"
+   },
   ]
  }
 ]
@@ -3369,6 +3396,8 @@ LEADERS_EN = [
    {"name": "Larry Ellison", "years": "1944 — ", "hook": "On 16 June 1977 he founded a database company in Santa Clara with $2,000 and later revived Oracle from the brink of bankruptcy in 1990; in 2025 he was briefly the richest person in the world", "story": "ellison-1977"},
    {"name": "Sara Blakely", "years": "1971 — ", "hook": "A door-to-door fax saleswoman, she turned a cut-up pair of pantyhose and $5,000 into Spanx, which sold $4 million in its first year after Oprah featured it in November 2000", "story": "blakely-2000"},
    {"name": "Martha Stewart", "years": "1941 — ", "hook": "From a Wall Street stockbroker to a home-goods empire built on catering, books and television, she served five months in prison in 2004 and came back to be on the cover of the Sports Illustrated Swimsuit Issue at 81", "story": "stewart-2004"},
+   {"name": "David Ogilvy", "years": "1911 — 1999", "hook": "He failed his Oxford exams, washed dishes in Paris and gave up farming; at 37 he opened an advertising agency with $6,000 and became the Father of Advertising", "story": "ogilvy-1948"},
+   {"name": "Ted Turner", "years": "1938 — 2026", "hook": "Expelled from Brown and left fatherless at 24, he built WTBS and launched CNN, the first 24-hour news channel, and in 1997 gave $1 billion to the UN", "story": "turner-1980"},
 
   ]
  },
@@ -3587,6 +3616,8 @@ LEADERS_EN = [
    {"name": "Neil Armstrong", "years": "1930 — 2012", "hook": "He flew a plane alone at 16 and 78 missions in Korea, and on 20 July 1969 landed on the Moon with 40 seconds of fuel to become the first person to walk there", "story": "narmstrong-1969"},
    {"name": "Linus Torvalds", "years": "1969 — ", "hook": "On 25 August 1991 he posted to a newsgroup the operating system he called &lsquo;just a hobby&rsquo;; it became Linux, and in 2005 he created Git", "story": "torvalds-1991"},
    {"name": "Mae Jemison", "years": "1956 — ", "hook": "In 1992 she orbited the Earth 127 times in 190 hours aboard Endeavour on STS-47 and became the first Black woman in space; in 2012 she took charge of DARPA&rsquo;s 100 Year Starship", "story": "jemison-1992"},
+   {"name": "Sigmund Freud", "years": "1856 — 1939", "hook": "His book on dreams did not sell, his followers left and jaw cancer took more than 30 operations; at 82 he fled the Nazis from Vienna for London", "story": "freud-1938"},
+   {"name": "Jacques Cousteau", "years": "1910 — 1997", "hook": "A car accident ended his dream of flying in 1936; he turned to the sea, built the Aqua-Lung in 1943 and won the Palme d&rsquo;Or with The Silent World in 1956", "story": "cousteau-1943"},
 
   ]
  },
@@ -3806,6 +3837,7 @@ LEADERS_EN = [
    {"name": "Muhammad Ali", "years": "1942 &mdash; 2016", "hook": "On 28 April 1967 he refused to answer when his name was called 3 times at the Houston induction centre and lost his title; in 1974 he knocked out George Foreman in the Rumble in the Jungle to win it back", "story": "ali-1967"},
    {"name": "Edmund Hillary", "years": "1919 &mdash; 2008", "hook": "On 29 May 1953 he stood on the 8,848-metre summit of Everest with Tenzing Norgay, and later reached both poles, the first person to stand at all three", "story": "hillary-1953"},
    {"name": "Jimmy Carter", "years": "1924 &mdash; 2024", "hook": "From a peanut farm to the White House, he lost re-election 489 to 49 in 1980 and then, through the Carter Center and Habitat for Humanity, led the fight against Guinea worm and won the 2002 Nobel Peace Prize", "story": "carter-1980"},
+   {"name": "Jesse Owens", "years": "1913 — 1980", "hook": "4 gold medals in Berlin in 1936, yet no scholarship or job at home; he raced horses for a living and said you cannot eat four gold medals", "story": "owens-1936"},
 
   ]
  }
