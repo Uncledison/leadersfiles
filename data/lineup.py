@@ -2156,6 +2156,16 @@ LINEUP = [
     "years": "1930 — 2002",
     "hook": "1956년 카페 테라스에서 20분 만에 최단 경로 알고리즘을 고안해 인터넷의 경로 선택에 남겼고, 1968년 《Go To 문장은 해롭다》와 1972년 튜링상으로 구조적 프로그래밍을 세웠다"
    },
+   {
+    "name": "존 매카시",
+    "years": "1927 — 2011",
+    "hook": "1955년 다트머스 제안서에 ‘인공지능’이라는 이름을 처음 적었고, 1956년 여름 연구 모임이 이 분야를 열었다 — Lisp·가비지 컬렉션·시분할을 남기고 1971년 튜링상을 받았다"
+   },
+   {
+    "name": "월리스 캐러더스",
+    "years": "1896 — 1937",
+    "hook": "1935년 2월 28일 듀폰 실험실에서 반 온스의 폴리아미드 6-6을 만들어 1938년 나일론이 될 길을 열었고, 1930년에는 합성 고무 네오프렌의 원료를 분리했다"
+   },
 
   ]
  },
@@ -3225,6 +3235,21 @@ LINEUP = [
     "years": "1890 — 1976",
     "hook": "1926년 12월 어머니를 잃고 이혼을 요구받던 가운데 11일 동안 사라졌다 돌아와, 66편의 추리소설과 《쥐덫》으로 ‘추리소설의 여왕’이 됐다"
    },
+   {
+    "name": "앨프리드 히치콕",
+    "years": "1899 — 1980",
+    "hook": "1960년 80만 달러짜리 흑백 영화 《싸이코》로 공포영화의 문법을 바꾸고 기록을 깼으며, 《현기증》은 2012년 《사이트 앤드 사운드》가 뽑은 역대 최고 영화가 됐다"
+   },
+   {
+    "name": "구로사와 아키라",
+    "years": "1910 — 1998",
+    "hook": "1950년 《라쇼몽》으로 베네치아 황금사자상을 받아 일본 영화를 세계에 열었고, 1954년 《7인의 사무라이》는 148일 촬영과 당시 최고 제작비로 그해 최고 흥행작이 됐다"
+   },
+   {
+    "name": "마리아 칼라스",
+    "years": "1923 — 1977",
+    "hook": "1951년 12월 7일 라 스칼라 개막의 밤 《시칠리아의 저녁기도》로 28세에 공식 데뷔해 벨칸토 오페라를 되살렸고, 1965년 코벤트 가든 《토스카》로 무대를 마쳤다"
+   },
   ]
  }
 ]
@@ -3676,6 +3701,8 @@ LEADERS_EN = [
    {"name": "Buzz Aldrin", "years": "1930 — ", "hook": "In 1969 he became the second man on the Moon, then fell into depression and alcoholism before stopping drinking in October 1978", "story": "aldrin-1969"},
    {"name": "Vint Cerf", "years": "1943 — ", "hook": "In 1974 he co-wrote the paper behind TCP and, in RFC 675 that December, put the word internet into print for the first time; in July 2026 he retired from Google to build an interplanetary internet", "story": "cerf-1974"},
    {"name": "Edsger W. Dijkstra", "years": "1930 — 2002", "hook": "In 1956 he designed his shortest-path algorithm in 20 minutes at a café table; it still routes internet traffic, and his 1968 letter and 1972 Turing Award shaped structured programming", "story": "dijkstra-1956"},
+   {"name": "John McCarthy", "years": "1927 — 2011", "hook": "He first wrote the name &lsquo;artificial intelligence&rsquo; in a 1955 Dartmouth proposal and opened the field with the summer workshop of 1956; he created Lisp, garbage collection and time-sharing and won the 1971 Turing Award", "story": "mccarthy-1956"},
+   {"name": "Wallace Carothers", "years": "1896 — 1937", "hook": "On 28 February 1935 his DuPont laboratory made half an ounce of polyamide 6-6, the path to nylon; he had isolated the source of neoprene in 1930 and died in 1937 aged 41", "story": "carothers-1935"},
 
   ]
  },
@@ -3898,6 +3925,9 @@ LEADERS_EN = [
    {"name": "Jesse Owens", "years": "1913 — 1980", "hook": "4 gold medals in Berlin in 1936, yet no scholarship or job at home; he raced horses for a living and said you cannot eat four gold medals", "story": "owens-1936"},
    {"name": "J. R. R. Tolkien", "years": "1892 — 1973", "hook": "Orphaned at 3 and 12 and invalided from the Somme, he wrote The Hobbit in 1937 and The Lord of the Rings in 1954&ndash;1955", "story": "tolkien-1937"},
    {"name": "Agatha Christie", "years": "1890 — 1976", "hook": "She vanished for 11 days in December 1926, came back, and wrote 66 detective novels and The Mousetrap to become the Queen of Crime", "story": "christie-1926"},
+   {"name": "Alfred Hitchcock", "years": "1899 — 1980", "hook": "His $800,000 black-and-white Psycho (1960) changed the horror film and broke the records; Vertigo was voted the greatest film ever in the 2012 Sight &amp; Sound poll", "story": "hitchcock-1960"},
+   {"name": "Akira Kurosawa", "years": "1910 — 1998", "hook": "Rashomon won the Golden Lion in 1951 and opened the world to Japanese film; Seven Samurai (1954), after 148 shooting days, was the most expensive Japanese film yet and the biggest hit of its year", "story": "kurosawa-1954"},
+   {"name": "Maria Callas", "years": "1923 — 1977", "hook": "She made her official La Scala debut on opening night, 7 December 1951, at 28 and revived bel canto opera; her last stage was Tosca at Covent Garden in 1965 and she died in 1977 aged 53", "story": "callas-1951"},
 
   ]
  }
