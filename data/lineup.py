@@ -1066,6 +1066,21 @@ LINEUP = [
     "years": "1894 — 1976",
     "hook": "1929년 대공황으로 4년 동안 70%를 잃고도 《증권분석》과 《현명한 투자자》를 써서 가치투자의 길을 열고 워런 버핏을 길러낸 스승"
    },
+   {
+    "name": "얼 터퍼",
+    "years": "1907 — 1983",
+    "hook": "대공황에 나무 수술 사업이 파산해 플라스틱 공장에 들어갔던 남자가 1946년 석유 찌꺼기에서 뚜껑이 딸깍 닫히는 그릇을 만들어 1958년 1,600만 달러에 회사를 팔았다"
+   },
+   {
+    "name": "로스 페로",
+    "years": "1930 — 2019",
+    "hook": "1962년 IBM을 나와 77번 거절당한 끝에 데이터 처리 회사 EDS를 세워 10억 달러를 넘겼고, 1992년 무소속 대통령 후보로 1,974만 표를 얻었다"
+   },
+   {
+    "name": "케먼스 윌슨",
+    "years": "1913 — 2003",
+    "hook": "1951년 가족 여행에서 아이 1명당 2달러를 더 받는 모텔에 화가 나, 1952년 멤피스에 첫 홀리데이 인을 열어 20년 뒤 전 세계 1,400곳이 넘는 체인을 만들었다"
+   },
 
   ]
  },
@@ -2130,6 +2145,16 @@ LINEUP = [
     "name": "버즈 올드린",
     "years": "1930 — ",
     "hook": "1969년 닐 암스트롱에 이어 두 번째로 달을 밟았고, 돌아온 뒤 우울증과 알코올 중독을 겪다 1978년 10월 금주하고 다시 일어섰다"
+   },
+   {
+    "name": "빈트 서프",
+    "years": "1943 — ",
+    "hook": "1974년 로버트 칸과 TCP의 설계도를 쓰고 RFC 675에 ‘인터넷’이라는 말을 처음 남겼으며, 2026년 7월 구글을 떠나 행성 간 인터넷을 만들고 있다"
+   },
+   {
+    "name": "에츠허르 데이크스트라",
+    "years": "1930 — 2002",
+    "hook": "1956년 카페 테라스에서 20분 만에 최단 경로 알고리즘을 고안해 인터넷의 경로 선택에 남겼고, 1968년 《Go To 문장은 해롭다》와 1972년 튜링상으로 구조적 프로그래밍을 세웠다"
    },
 
   ]
@@ -3425,6 +3450,9 @@ LEADERS_EN = [
    {"name": "Ted Turner", "years": "1938 — 2026", "hook": "Expelled from Brown and left fatherless at 24, he built WTBS and launched CNN, the first 24-hour news channel, and in 1997 gave $1 billion to the UN", "story": "turner-1980"},
    {"name": "César Ritz", "years": "1850 — 1918", "hook": "Dismissed at 15 as having no knack for hotels, he opened the Hôtel Ritz on the Place Vend&ocirc;me in 1898 and became the King of Hoteliers", "story": "ritz-1898"},
    {"name": "Benjamin Graham", "years": "1894 — 1976", "hook": "After losing 70% in 4 years from 1929, he wrote Security Analysis and The Intelligent Investor and taught Warren Buffett", "story": "graham-1934"},
+   {"name": "Earl Tupper", "years": "1907 — 1983", "hook": "After his tree-surgery business went bankrupt in 1936, he took a job in a plastics plant and in 1946 turned polyethylene slag into bowls with a snapping seal, selling the company for $16 million in 1958", "story": "tupper-1946"},
+   {"name": "Ross Perot", "years": "1930 — 2019", "hook": "He left IBM in 1962, was rejected 77 times before building EDS into a billion-dollar company, and in 1992 won 19.7 million votes as an independent presidential candidate", "story": "perot-1962"},
+   {"name": "Kemmons Wilson", "years": "1913 — 2003", "hook": "Angered on a 1951 family trip by motels that charged $2 extra for each child, he opened the first Holiday Inn in Memphis in 1952 and built more than 1,400 hotels worldwide within 20 years", "story": "wilson-1952"},
 
   ]
  },
@@ -3646,6 +3674,8 @@ LEADERS_EN = [
    {"name": "Sigmund Freud", "years": "1856 — 1939", "hook": "His book on dreams did not sell, his followers left and jaw cancer took more than 30 operations; at 82 he fled the Nazis from Vienna for London", "story": "freud-1938"},
    {"name": "Jacques Cousteau", "years": "1910 — 1997", "hook": "A car accident ended his dream of flying in 1936; he turned to the sea, built the Aqua-Lung in 1943 and won the Palme d&rsquo;Or with The Silent World in 1956", "story": "cousteau-1943"},
    {"name": "Buzz Aldrin", "years": "1930 — ", "hook": "In 1969 he became the second man on the Moon, then fell into depression and alcoholism before stopping drinking in October 1978", "story": "aldrin-1969"},
+   {"name": "Vint Cerf", "years": "1943 — ", "hook": "In 1974 he co-wrote the paper behind TCP and, in RFC 675 that December, put the word internet into print for the first time; in July 2026 he retired from Google to build an interplanetary internet", "story": "cerf-1974"},
+   {"name": "Edsger W. Dijkstra", "years": "1930 — 2002", "hook": "In 1956 he designed his shortest-path algorithm in 20 minutes at a café table; it still routes internet traffic, and his 1968 letter and 1972 Turing Award shaped structured programming", "story": "dijkstra-1956"},
 
   ]
  },
