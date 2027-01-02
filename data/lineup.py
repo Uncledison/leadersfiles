@@ -1081,6 +1081,21 @@ LINEUP = [
     "years": "1913 — 2003",
     "hook": "1951년 가족 여행에서 아이 1명당 2달러를 더 받는 모텔에 화가 나, 1952년 멤피스에 첫 홀리데이 인을 열어 20년 뒤 전 세계 1,400곳이 넘는 체인을 만들었다"
    },
+   {
+    "name": "이본 쉬나드",
+    "years": "1938 — ",
+    "hook": "1957년 고철 화덕으로 피톤을 벌려 팔던 등반가가 1973년 벤투라의 옛 육가공 공장에 가게를 열어 패타고니아를 세웠고, 2022년 회사 전체를 지구에 넘겼다"
+   },
+   {
+    "name": "짐 시네갈",
+    "years": "1936 — ",
+    "hook": "1955년 페드마트에서 식료품 봉지를 담던 소년이 솔 프라이스에게 유통을 배워 1983년 9월 15일 시애틀에 코스트코 첫 창고 매장을 열고 도매가에 8~9%만 얹어 팔았다"
+   },
+   {
+    "name": "척 피니",
+    "years": "1931 — 2023",
+    "hook": "1960년 홍콩에서 면세점 회사를 세워 번 재산을 1984년 비밀리에 재단에 넘기고, 80억 달러 이상을 이름 없이 내놓은 뒤 2020년 재단을 닫았다"
+   },
 
   ]
  },
@@ -2165,6 +2180,16 @@ LINEUP = [
     "name": "월리스 캐러더스",
     "years": "1896 — 1937",
     "hook": "1935년 2월 28일 듀폰 실험실에서 반 온스의 폴리아미드 6-6을 만들어 1938년 나일론이 될 길을 열었고, 1930년에는 합성 고무 네오프렌의 원료를 분리했다"
+   },
+   {
+    "name": "레슬리 램포트",
+    "years": "1941 — ",
+    "hook": "1978년 《시간, 시계, 그리고 분산 시스템에서 사건의 순서》로 논리적 시계를 만들었고, LaTeX와 비잔틴 장군 문제, 팍소스, TLA+를 남기고 2013년 튜링상을 받았다"
+   },
+   {
+    "name": "니클라우스 비르트",
+    "years": "1934 — 2024",
+    "hook": "ALGOL 위원회를 떠나 1970년 작은 언어 파스칼을 만들고 모듈라-2와 오베론을 설계했으며, 1984년 튜링상을 받았다"
    },
 
   ]
@@ -3478,6 +3503,9 @@ LEADERS_EN = [
    {"name": "Earl Tupper", "years": "1907 — 1983", "hook": "After his tree-surgery business went bankrupt in 1936, he took a job in a plastics plant and in 1946 turned polyethylene slag into bowls with a snapping seal, selling the company for $16 million in 1958", "story": "tupper-1946"},
    {"name": "Ross Perot", "years": "1930 — 2019", "hook": "He left IBM in 1962, was rejected 77 times before building EDS into a billion-dollar company, and in 1992 won 19.7 million votes as an independent presidential candidate", "story": "perot-1962"},
    {"name": "Kemmons Wilson", "years": "1913 — 2003", "hook": "Angered on a 1951 family trip by motels that charged $2 extra for each child, he opened the first Holiday Inn in Memphis in 1952 and built more than 1,400 hotels worldwide within 20 years", "story": "wilson-1952"},
+   {"name": "Yvon Chouinard", "years": "1938 &mdash; ", "hook": "A climber who forged pitons on a scrap coal forge in 1957 opened a shop in Ventura&rsquo;s old meat-packing plant in 1973 and built Patagonia; in 2022 he handed the whole company to the Earth", "story": "chouinard-1973"},
+   {"name": "Jim Sinegal", "years": "1936 &mdash; ", "hook": "A grocery bagger at FedMart in 1955 learned retail from Sol Price and on 15 September 1983 opened the first Costco warehouse in Seattle, selling at only 8&ndash;9% over wholesale", "story": "sinegal-1983"},
+   {"name": "Chuck Feeney", "years": "1931 &mdash; 2023", "hook": "He made his fortune from a Hong Kong duty-free company founded in 1960, secretly handed his stake to a foundation in 1984, gave away more than $8 billion without his name and closed the foundation in 2020", "story": "feeney-1960"},
 
   ]
  },
@@ -3703,6 +3731,8 @@ LEADERS_EN = [
    {"name": "Edsger W. Dijkstra", "years": "1930 — 2002", "hook": "In 1956 he designed his shortest-path algorithm in 20 minutes at a café table; it still routes internet traffic, and his 1968 letter and 1972 Turing Award shaped structured programming", "story": "dijkstra-1956"},
    {"name": "John McCarthy", "years": "1927 — 2011", "hook": "He first wrote the name &lsquo;artificial intelligence&rsquo; in a 1955 Dartmouth proposal and opened the field with the summer workshop of 1956; he created Lisp, garbage collection and time-sharing and won the 1971 Turing Award", "story": "mccarthy-1956"},
    {"name": "Wallace Carothers", "years": "1896 — 1937", "hook": "On 28 February 1935 his DuPont laboratory made half an ounce of polyamide 6-6, the path to nylon; he had isolated the source of neoprene in 1930 and died in 1937 aged 41", "story": "carothers-1935"},
+   {"name": "Leslie Lamport", "years": "1941 &mdash; ", "hook": "His 1978 paper &lsquo;Time, Clocks, and the Ordering of Events in a Distributed System&rsquo; gave computing logical clocks; LaTeX, the Byzantine Generals Problem, Paxos and TLA+ followed, and the 2013 Turing Award", "story": "lamport-1978"},
+   {"name": "Niklaus Wirth", "years": "1934 &mdash; 2024", "hook": "He left the ALGOL committee to build the small language Pascal in 1970, then designed Modula-2 and Oberon, and received the 1984 Turing Award", "story": "wirth-1970"},
 
   ]
  },
